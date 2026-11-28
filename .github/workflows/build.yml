@@ -14,6 +14,11 @@ on:
       - "**.md"
       - "subir.html"
       - "server.py"
+      - "build_catalog.py"
+      - ".github/workflows/build.yml"
+      - ".github/workflows/catalog.yml"
+      - ".github/workflows/catalog-preview.yml"
+      - ".github/workflows/music.yml"
   workflow_dispatch:
 
 permissions:

@@ -377,49 +377,68 @@ def main():
     local_imgs = {e["img"] for e in items if e["img"]}
     logos = {}  # nombre de miniatura -> url del logo
     shot_urls = {}  # nombre -> hasta 3 urls de capturas
-    index = 0
-    while index < limit:
-        size = min(FETCH_SIZE, limit - index)
-        data = cf("/mods/search", {
-            "gameId": GAME_ID, "pageSize": size, "index": index,
-            "sortField": 2, "sortOrder": "desc",
-        })
-        mods = data.get("data", [])
-        if not mods:
-            break
-        for m in mods:
-            f = pick_file(m)
-            if not f:
-                continue
-            summary = (m.get("summary") or "").replace("\n", " ").strip()
-            vs = versions_of(f)
-            logo = (m.get("logo") or {}).get("thumbnailUrl") or (m.get("logo") or {}).get("url") or ""
-            img = ("cf%d" % m["id"]) if logo else ""
-            if img:
-                logos[img] = logo
-                su = [(x.get("thumbnailUrl") or x.get("url") or "") for x in (m.get("screenshots") or [])]
-                shot_urls[img] = [u for u in su if u][:3]
-            items.append({
-                "name": m["name"],
-                "summary": summary[:200],
-                "file": unique_name(m["id"], f["fileName"]),
-                "url": forge_url(f),
-                "size": f.get("fileLength", 0),
-                "ver": vs[0] if vs else "",
-                "vers": ",".join(vs)[:46],
-                "cls": class_code(classes.get(m.get("classId"), "")),
-                "img": img,
-                "author": ((m.get("authors") or [{}])[0].get("name") or "")[:39],
-                "dl": int(m.get("downloadCount") or 0),
-                "upd": (f.get("fileDate") or m.get("dateModified") or "")[:10],
-                "tags": tags_of(m),
-            })
-        index += len(mods)
-        total = data.get("pagination", {}).get("totalCount", 0)
-        print("Revisados %d | mcpack guardados %d | total en CF %d" % (index, len(items), total))
-        if total and index >= total:
-            break
-        time.sleep(0.5)
+    def crawl(extra, cap, need=""):
+        index = 0
+        while index < cap:
+            size = min(FETCH_SIZE, cap - index)
+            params = {
+                "gameId": GAME_ID, "pageSize": size, "index": index,
+                "sortField": 2, "sortOrder": "desc",
+            }
+            params.update(extra)
+            data = cf("/mods/search", params)
+            mods = data.get("data", [])
+            if not mods:
+                break
+            for m in mods:
+                if m["id"] in seen_ids:
+                    continue
+                f = pick_file(m)
+                if not f:
+                    continue
+                if need and need not in versions_of(f):
+                    continue  # pasada de version nueva: solo si el archivo elegido es de esa version
+                seen_ids.add(m["id"])
+                summary = (m.get("summary") or "").replace("\n", " ").strip()
+                vs = versions_of(f)
+                logo = (m.get("logo") or {}).get("thumbnailUrl") or (m.get("logo") or {}).get("url") or ""
+                img = ("cf%d" % m["id"]) if logo else ""
+                if img:
+                    logos[img] = logo
+                    su = [(x.get("thumbnailUrl") or x.get("url") or "") for x in (m.get("screenshots") or [])]
+                    shot_urls[img] = [u for u in su if u][:3]
+                items.append({
+                    "name": m["name"],
+                    "summary": summary[:200],
+                    "file": unique_name(m["id"], f["fileName"]),
+                    "url": forge_url(f),
+                    "size": f.get("fileLength", 0),
+                    "ver": vs[0] if vs else "",
+                    "vers": ",".join(vs)[:46],
+                    "cls": class_code(classes.get(m.get("classId"), "")),
+                    "img": img,
+                    "author": ((m.get("authors") or [{}])[0].get("name") or "")[:39],
+                    "dl": int(m.get("downloadCount") or 0),
+                    "upd": (f.get("fileDate") or m.get("dateModified") or "")[:10],
+                    "tags": tags_of(m),
+                })
+            index += len(mods)
+            total = data.get("pagination", {}).get("totalCount", 0)
+            print("Revisados %d | mcpack guardados %d | total en CF %d%s" % (index, len(items), total, (" | version " + need) if need else ""))
+            if total and index >= total:
+                break
+            time.sleep(0.5)
+
+    seen_ids = set()
+    crawl({}, limit)  # pasada normal: lo mas popular de CurseForge
+    # Pasadas extra: los packs de las ULTIMAS versiones de Bedrock (aunque no esten entre los mas populares).
+    # Se cambian con la variable CF_NEWVERS (ej. "26.60,26.51"); vacia = sin pasadas extra.
+    for v in [x.strip() for x in os.environ.get("CF_NEWVERS", "26.60,26.51").split(",") if x.strip()]:
+        if limit:
+            try:
+                crawl({"gameVersion": v}, min(limit, 1500), v)
+            except SystemExit:
+                print("Pasada de la version %s fallo; se sigue con lo que hay." % v)
 
     if not items:
         raise SystemExit("No se encontro ningun .mcpack; no se modifica %s" % OUT)
