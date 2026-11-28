@@ -42,6 +42,8 @@ OUT = "catalog.json"
 GOOD_EXT = (".mcpack", ".mcaddon")  # la app instala los dos (el .mcaddon trae varios packs)
 THUMBS = "thumbs"
 DESCS = "desc"
+FILES_DIR = "archivos"  # tus archivos (musica, imagenes, texto, pdf): se listan en la app como "Otros" y se bajan con X
+FILE_EXT = (".wav", ".mp3", ".m4a", ".ogg", ".png", ".jpg", ".jpeg", ".txt", ".pdf")
 ADDONS = "addons"  # tus propios .mcpack / .mcaddon: sube los archivos aqui y se agregan solos al catalogo
 SHOTS = "shots"
 SHOT_W, SHOT_H = 160, 90
@@ -193,6 +195,26 @@ def _icon(z):
         if os.path.basename(n).lower() in ("pack_icon.png", "pack_icon.jpg", "pack_icon.jpeg"):
             return z.read(n)
     return None
+
+
+def file_entries(old):
+    """Entradas para los archivos sueltos de archivos/ (musica, imagenes, texto). Sin manifest: nombre = nombre del archivo."""
+    out = []
+    if not os.path.isdir(FILES_DIR):
+        return out
+    today = datetime.date.today().isoformat()
+    for fn in sorted(os.listdir(FILES_DIR), key=str.lower):
+        if not fn.lower().endswith(FILE_EXT):
+            continue
+        path = os.path.join(FILES_DIR, fn)
+        name = unicodedata.normalize("NFKD", os.path.splitext(fn)[0].replace("_", " ")).encode("ascii", "ignore").decode().strip() or fn
+        out.append({
+            "name": name[:90], "summary": "Archivo publicado por el creador de McStore", "file": fn[:90],
+            "url": "%s/%s" % (FILES_DIR, urllib.parse.quote(fn)), "size": os.path.getsize(path),
+            "ver": "", "vers": "", "cls": "file", "author": "McStore", "dl": 0,
+            "upd": (old.get(fn) or {}).get("upd") or today, "tags": "", "img": "",
+        })
+    return out
 
 
 def local_entries(old):
@@ -373,7 +395,7 @@ def main():
         print("Clases:", ", ".join("%s=%s" % (k, v) for k, v in classes.items()))
     except SystemExit:
         print("No se pudieron leer las clases: el filtro de tipo usara el nombre del pack.")
-    items = local_entries(old)
+    items = local_entries(old) + file_entries(old)
     local_imgs = {e["img"] for e in items if e["img"]}
     logos = {}  # nombre de miniatura -> url del logo
     shot_urls = {}  # nombre -> hasta 3 urls de capturas
