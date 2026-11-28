@@ -57,6 +57,9 @@ MODS = {}       # id -> datos del mod (de CurseForge)
 LOCALS = {}     # id -> ("file", ruta) | ("url", enlace)
 _cache = {}     # clave -> (hora, valor)
 _inflight = {}  # clave -> Event (evita trabajos repetidos)
+_up_rate = {}   # ip -> [timestamps] (rate limit de subidas)
+_UP_MAX = int(os.environ.get("MCSTORE_UP_MAX", "20"))  # max subidas por ventana
+_UP_WIN = 60                                            # ventana en segundos
 
 
 def fold(s):
@@ -102,6 +105,18 @@ def cf_json(path, params=None):
     req = urllib.request.Request(url, headers=dict(UA, **{"x-api-key": CF_KEY, "Accept": "application/json"}))
     with urllib.request.urlopen(req, timeout=15) as r:
         return json.load(r)
+
+
+def _safe_url(url):
+    """True si la URL es de un host de CurseForge permitido (anti-SSRF)."""
+    try:
+        host = urllib.parse.urlparse(url).netloc.lower().split(":")[0]
+    except Exception:
+        return False
+    return host.endswith(".forgecdn.net") or host in {
+        "api.curseforge.com", "www.curseforge.com",
+        "media.curseforge.com", "edge.curseforge.com",
+    }
 
 
 def best_file(m):
@@ -236,6 +251,9 @@ def _thumb_source(mid):
         url = ((m or {}).get("logo") or {}).get("thumbnailUrl")
         if not url:
             return None
+        if not _safe_url(url):
+            print("miniatura: URL no permitida:", url)
+            return None
         with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=15) as r:
             return r.read(4_000_000)
     kv = LOCALS.get(mid)
@@ -368,7 +386,11 @@ def prepare_download(mid):
         m = MODS.get(num) or load_mod(num)
         f = best_file(m) if m else None
         if f:
-            kv = ("url", f["downloadUrl"], f["fileName"])
+            dl_url = f["downloadUrl"]
+            if not _safe_url(dl_url):
+                print("descarga CF: URL bloqueada:", dl_url)
+                return None
+            kv = ("url", dl_url, f["fileName"])
     else:
         v = LOCALS.get(mid)
         if not v:
@@ -453,7 +475,7 @@ def gh_publish(path, name):
         return False, "sin conexion con GitHub: %s" % e
 
 
-UPLOAD_PAGE = "<!doctype html><html><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>McStore</title><style>\nbody{font-family:-apple-system,Helvetica,Arial,sans-serif;background:#16181d;color:#eee;margin:0;padding:22px;max-width:640px;margin:auto}\nh1{color:#6fd45a;margin:.2em 0}p{color:#aab}\nlabel.b,button{display:block;width:100%;box-sizing:border-box;padding:16px;margin:12px 0;border:0;border-radius:12px;font-size:18px;text-align:center;background:#6fd45a;color:#10200a;font-weight:700}\nbutton[disabled]{opacity:.4}input[type=file]{display:none}\ninput[type=password]{width:100%;box-sizing:border-box;padding:14px;margin:6px 0;border-radius:10px;border:1px solid #3a3f4b;background:#20232b;color:#eee;font-size:16px}\n.f{background:#262a33;border-radius:10px;padding:10px 12px;margin:8px 0;word-break:break-all}\n.bar{height:8px;background:#3a3f4b;border-radius:4px;margin-top:6px}.bar i{display:block;height:8px;background:#6fd45a;border-radius:4px;width:0}\n.ok{color:#6fd45a}.er{color:#ff7a6b}.pub{background:#262a33;border-radius:10px;padding:12px;margin:10px 0}summary{color:#6fd45a;font-weight:700;margin:14px 0}\n</style></head><body>\n<h1>McStore</h1><p>Sube archivos a la PS4 (.mcpack, .mcaddon, .elf, .pkg, etc). / Upload files to the PS4.</p>\n<label class=b for=f>1. Elegir archivos / Choose files</label><input id=f type=file multiple>\n<div id=l></div>\n<div class=pub id=own style='display:none'><label><input type=checkbox id=pub checked style='display:inline;width:auto'> Publicar tambien para TODOS (catalogo de McStore)</label></div>\n<button id=go disabled>2. Subir / Upload</button><p id=t></p>\n<details id=cr><summary>Modo creador (solo para el dueno)</summary>\n<p>Pega tu token de GitHub (Contents: Read and write) para poder publicar para todos. Se guarda solo en la PS4.</p>\n<input id=tk type=password placeholder='github_pat_...' autocapitalize=off autocorrect=off><button id=stk type=button>Guardar token</button></details>\n<script>\nvar f=document.getElementById('f'),l=document.getElementById('l'),go=document.getElementById('go'),t=document.getElementById('t'),own=document.getElementById('own'),pub=document.getElementById('pub');\nfetch('/info').then(function(r){return r.text()}).then(function(x){if(x=='1')own.style.display='block'}).catch(function(){});\ndocument.getElementById('stk').onclick=function(){var v=document.getElementById('tk').value.trim();var x=new XMLHttpRequest();x.open('PUT','/token');\nx.onload=function(){if(x.status==200){own.style.display='block';t.innerHTML='<b class=ok>Token guardado.</b>';document.getElementById('tk').value=''}else t.innerHTML='<span class=er>Token no valido</span>'};x.send(v)};\nf.onchange=function(){l.innerHTML='';for(var i=0;i<f.files.length;i++){var d=document.createElement('div');d.className='f';\nd.innerHTML=f.files[i].name+' ('+Math.round(f.files[i].size/1024)+' KB)<div class=bar><i></i></div>';l.appendChild(d)}go.disabled=!f.files.length};\nfunction up(i){if(i>=f.files.length){t.innerHTML='<b class=ok>Listo. En la PS4 pulsa R2 para instalar. / Done: press R2 on the PS4.</b>';go.disabled=false;return}\nvar d=l.children[i],bar=d.querySelector('i'),x=new XMLHttpRequest();\nx.open('PUT','/up?name='+encodeURIComponent(f.files[i].name)+(own.style.display=='block'&&pub.checked?'&pub=1':''));\nx.upload.onprogress=function(e){if(e.lengthComputable)bar.style.width=(100*e.loaded/e.total)+'%'};\nx.onload=function(){if(x.status==200){bar.style.width='100%';d.className='f ok';if(x.responseText.indexOf('publicado')>0)d.innerHTML+='<br>Publicado para todos'}else{d.className='f er';d.innerHTML+='<br>'+x.responseText}up(i+1)};\nx.onerror=function(){d.className='f er';d.innerHTML+='<br>Error de red / network error';up(i+1)};x.send(f.files[i])}\ngo.onclick=function(){go.disabled=true;t.textContent='';up(0)};\n</script></body></html>\n"
+UPLOAD_PAGE = "<!doctype html><html><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>McStore</title><style>\nbody{font-family:-apple-system,Helvetica,Arial,sans-serif;background:#16181d;color:#eee;margin:0;padding:22px;max-width:640px;margin:auto}\nh1{color:#6fd45a;margin:.2em 0}p{color:#aab}\nlabel.b,button{display:block;width:100%;box-sizing:border-box;padding:16px;margin:12px 0;border:0;border-radius:12px;font-size:18px;text-align:center;background:#6fd45a;color:#10200a;font-weight:700}\nbutton[disabled]{opacity:.4}input[type=file]{display:none}\ninput[type=password]{width:100%;box-sizing:border-box;padding:14px;margin:6px 0;border-radius:10px;border:1px solid #3a3f4b;background:#20232b;color:#eee;font-size:16px}\n.f{background:#262a33;border-radius:10px;padding:10px 12px;margin:8px 0;word-break:break-all}\n.bar{height:8px;background:#3a3f4b;border-radius:4px;margin-top:6px}.bar i{display:block;height:8px;background:#6fd45a;border-radius:4px;width:0}\n.ok{color:#6fd45a}.er{color:#ff7a6b}.pub{background:#262a33;border-radius:10px;padding:12px;margin:10px 0}summary{color:#6fd45a;font-weight:700;margin:14px 0}\n</style></head><body>\n<h1>McStore</h1><p>Sube archivos a la PS4 (.mcpack, .mcaddon, .elf, .pkg, etc). / Upload files to the PS4.</p>\n<label class=b for=f>1. Elegir archivos / Choose files</label><input id=f type=file multiple>\n<input id=key type=password placeholder='Clave de acceso (si el servidor la exige) / Access key' autocapitalize=off autocorrect=off style='margin:4px 0'>\n<div id=l></div>\n<div class=pub id=own style='display:none'><label><input type=checkbox id=pub checked style='display:inline;width:auto'> Publicar tambien para TODOS (catalogo de McStore)</label></div>\n<button id=go disabled>2. Subir / Upload</button><p id=t></p>\n<details id=cr><summary>Modo creador (solo para el dueno)</summary>\n<p>Pega tu token de GitHub (Contents: Read and write) para poder publicar para todos. Se guarda solo en la PS4.</p>\n<input id=tk type=password placeholder='github_pat_...' autocapitalize=off autocorrect=off><button id=stk type=button>Guardar token</button></details>\n<script>\nvar f=document.getElementById('f'),l=document.getElementById('l'),go=document.getElementById('go'),t=document.getElementById('t'),own=document.getElementById('own'),pub=document.getElementById('pub');\nfetch('/info').then(function(r){return r.text()}).then(function(x){if(x=='1')own.style.display='block'}).catch(function(){});\ndocument.getElementById('stk').onclick=function(){var v=document.getElementById('tk').value.trim();var x=new XMLHttpRequest();x.open('PUT','/token');\nx.onload=function(){if(x.status==200){own.style.display='block';t.innerHTML='<b class=ok>Token guardado.</b>';document.getElementById('tk').value=''}else t.innerHTML='<span class=er>Token no valido</span>'};x.send(v)};\nf.onchange=function(){l.innerHTML='';for(var i=0;i<f.files.length;i++){var d=document.createElement('div');d.className='f';\nd.innerHTML=f.files[i].name+' ('+Math.round(f.files[i].size/1024)+' KB)<div class=bar><i></i></div>';l.appendChild(d)}go.disabled=!f.files.length};\nfunction up(i){if(i>=f.files.length){t.innerHTML='<b class=ok>Listo. En la PS4 pulsa R2 para instalar. / Done: press R2 on the PS4.</b>';go.disabled=false;return}\nvar d=l.children[i],bar=d.querySelector('i'),x=new XMLHttpRequest();\nx.open('PUT','/up?name='+encodeURIComponent(f.files[i].name)+(own.style.display=='block'&&pub.checked?'&pub=1':''));\nvar key=document.getElementById('key').value;if(key)x.setRequestHeader('X-McStore-Key',key);\nx.upload.onprogress=function(e){if(e.lengthComputable)bar.style.width=(100*e.loaded/e.total)+'%'};\nx.onload=function(){if(x.status==200){bar.style.width='100%';d.className='f ok';if(x.responseText.indexOf('publicado')>0)d.innerHTML+='<br>Publicado para todos'}else{d.className='f er';d.innerHTML+='<br>'+x.responseText}up(i+1)};\nx.onerror=function(){d.className='f er';d.innerHTML+='<br>Error de red / network error';up(i+1)};x.send(f.files[i])}\ngo.onclick=function(){go.disabled=true;t.textContent='';up(0)};\n</script></body></html>\n"
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -495,6 +517,19 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Content-Length", "0")
             self.end_headers()
             return
+        # Auth opcional: si MCSTORE_ADMIN_KEY está definida, exige X-McStore-Key
+        admin = os.environ.get("MCSTORE_ADMIN_KEY", "").strip()
+        if admin and self.headers.get("X-McStore-Key", "") != admin:
+            return self._send(b"forbidden", "text/plain", 403)
+        # Rate limit por IP: max _UP_MAX subidas en _UP_WIN segundos
+        now_ts = time.time()
+        ip = self.client_address[0]
+        with _lock:
+            times = [t for t in _up_rate.get(ip, []) if now_ts - t < _UP_WIN]
+            if len(times) >= _UP_MAX:
+                return self._send(b"demasiadas subidas, espera un momento", "text/plain", 429)
+            times.append(now_ts)
+            _up_rate[ip] = times
         os.makedirs(FILES_DIR, exist_ok=True)
         part = os.path.join(FILES_DIR, name + ".part")
         left = size
