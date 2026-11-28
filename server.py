@@ -44,8 +44,8 @@ CACHE_DIR = os.environ.get("MCSTORE_CACHE", os.path.join(HERE, "cache"))
 CF_KEY = os.environ.get("CF_API_KEY", "")
 CF_BASE = os.environ.get("CF_API_BASE", "https://api.curseforge.com")
 CF_GAME_ID = int(os.environ.get("CF_GAME_ID", "78022"))  # Minecraft Bedrock
-VERSION = "13.1"
-PAGE_SIZE = 24
+VERSION = "13.2"
+PAGE_SIZE = 16
 EXTS = (".mcpack", ".mcaddon", ".mcworld", ".mctemplate", ".zip", ".elf", ".pkg", ".bin")
 PACK_EXTS = (".mcpack", ".mcaddon", ".mcworld", ".mctemplate")
 SORTS = {"popular": (2, "desc"), "downloads": (6, "desc"), "updated": (3, "desc"),
@@ -138,7 +138,7 @@ def cf_item(m):
     if name.lower().endswith(".zip"):
         name = name[:-4] + ".mcpack"
     authors = m.get("authors") or [{}]
-    return {"id": "C%d" % m["id"], "name": fold(m["name"]), "summary": fold(m.get("summary", ""))[:190],
+    return {"id": "C%d" % m["id"], "name": fold(m["name"]), "summary": fold(m.get("summary", ""))[:80],
             "file": fold(name), "size": f.get("fileLength", 0), "author": fold(authors[0].get("name", "")),
             "dl": int(m.get("downloadCount", 0)), "upd": (m.get("dateModified") or "")[:10],
             "th": 1 if (m.get("logo") or {}).get("thumbnailUrl") else 0}
@@ -336,7 +336,7 @@ def detail(mid):
                 return ""
         desc = cached("d:%d" % num, 3600, go) or it["summary"]
         f = best_file(m) or {}
-        it = dict(it, desc=desc[:1800], ver=fold(", ".join((f.get("gameVersions") or [])[:3])))
+        it = dict(it, desc=desc[:600], ver=fold(", ".join((f.get("gameVersions") or [])[:3])))
         POOL.submit(prepare_download, mid)  # el archivo se baja mientras lees la descripcion
         POOL.submit(get_thumb, mid, 256)
         return it
