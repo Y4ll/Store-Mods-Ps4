@@ -44,6 +44,7 @@ CACHE_DIR = os.environ.get("MCSTORE_CACHE", os.path.join(HERE, "cache"))
 CF_KEY = os.environ.get("CF_API_KEY", "")
 CF_BASE = os.environ.get("CF_API_BASE", "https://api.curseforge.com")
 CF_GAME_ID = int(os.environ.get("CF_GAME_ID", "78022"))  # Minecraft Bedrock
+VERSION = "13.1"
 PAGE_SIZE = 24
 EXTS = (".mcpack", ".mcaddon", ".mcworld", ".mctemplate", ".zip", ".elf", ".pkg", ".bin")
 PACK_EXTS = (".mcpack", ".mcaddon", ".mcworld", ".mctemplate")
@@ -557,6 +558,8 @@ class Handler(BaseHTTPRequestHandler):
         u = urllib.parse.urlparse(self.path)
         qs = {k: v[0] for k, v in urllib.parse.parse_qs(u.query).items()}
         try:
+            if u.path == "/version":
+                return self._json({"version": VERSION})
             if u.path == "/info":
                 return self._send(b"1" if gh_token() else b"0", "text/plain")
             if u.path in ("/", "/index.html"):
