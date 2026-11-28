@@ -1,0 +1,57 @@
+AntiEnd
+
+Block The End
+
+How It Works
+
+AntiEnd is a simple add-on that automatically detects when a player enters The End and teleports them back to world spawn. Perfect for servers, realms, or challenge maps!
+
+Enable it through Behavior Packs in world settings after importing.
+
+Player Blocked from Entering The End
+
+Instantly Teleported Back
+
+Need Access? Use the Bypass!
+
+Use this command to bypass the protection and enter The End:
+
+/tag @s add antiend_bypass
+
+Remove the bypass:
+
+/tag @s remove antiend_bypass
+
+Add-on Info
+
+- Works on Minecraft 1.21.70+
+
+- Fully compatible with servers and realms
+
+- No experimental features required
+
+- Does not modify player.json
+
+Changelog
+
+- Fixed title issue
+
+- Licensed under MIT License
+
+- Added antiend_bypass tag
+
+- Fixed unintended End access exploit
+
+How to Install
+
+- Download the latest .mcaddon from the Files tab
+
+- Open it Minecraft should auto-launch
+
+- Create or edit a world
+
+- Go to Behavior Packs and apply AntiEnd
+
+- Launch and enjoy!
+
+AntiEnd - V1.1

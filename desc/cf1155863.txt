@@ -1,0 +1,13 @@
+Mob Effects on HUD Screen
+
+This resource pack allows you to see your effects on your main HUD screen while playing on any server or world.
+
+You can see everything including all your effects, time left, name, etc.
+
+Usage
+
+-
+You just have to click your Mob effects key-bind button which is 'Z' and effects will appear if any.
+
+-
+FUNCTIONAL ON PC/XBOX only.

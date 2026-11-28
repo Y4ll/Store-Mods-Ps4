@@ -1,0 +1,77 @@
+Cobblelucky
+
+Cobblelucky is an addon for CobbleDrock in Minecraft Bedrock, adding 3 types of Lucky Blocks.
+
+Lucky Blocks can generate common Pokemon, legendary Pokemon, Poke Balls, XP, Mega Bracelets, Mega Stones, Arceus Plates, and other items.
+
+Crafts
+
+PokeLucky - 8 units
+
+- 6 Red Concrete
+
+- 1 Diamond
+
+- 3 Iron Blocks
+
+UltraLucky - 8 units
+
+- 3 Gray Concrete
+
+- 3 Yellow Concrete
+
+- 1 Netherite Ingot
+
+- 3 Iron Blocks
+
+MasterLucky - 8 units
+
+- 4 Purple Concrete
+
+- 1 White Concrete
+
+- 1 Nether Star
+
+- 3 Iron Blocks
+
+Required: Minecraft Bedrock + CobbleDrock.
+
+Portuguese-BR
+
+Cobblelucky
+
+O Cobblelucky e um complemento para o addon CobbleDrock no Minecraft Bedrock, adicionando 3 tipos de Lucky Blocks.
+
+As Lucky Blocks podem gerar Pokemon comuns, Pokemon lendarios, Pokebolas, XP, Braceletes Mega, Pedras Mega, Plates do Arceus e outros itens.
+
+Crafts
+
+PokeLucky - 8 unidades
+
+- 6 Concretos Vermelhos
+
+- 1 Diamante
+
+- 3 Blocos de Ferro
+
+UltraLucky - 8 unidades
+
+- 3 Concretos Cinzas
+
+- 3 Concretos Amarelos
+
+- 1 Barra de Netherita
+
+- 3 Blocos de Ferro
+
+MasterLucky - 8 unidades
+
+- 4 Concretos Roxos
+
+- 1 Concreto Branco
+
+- 1 Estrela do Nether
+
+- 3 Blocos de Ferro
+
+Necessario: Minecraft Bedrock + CobbleDrock.

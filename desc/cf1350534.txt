@@ -1,0 +1,21 @@
+Message To Moderators: I have already uploaded the permission screenshot on the page. Please take note.
+
+GUI REVISION Bedrock / MCPE Port
+
+Original version: OG GUI REVISION (Modrinth)
+
+I have ported this pack for MCPE and Bedrock with the owner's permission.
+
+Thanks to CrisXlot and Redstone Chicken for the code.
+
+Features:
+
+- Changes to containers of every usable block, including crafting table, smithing table, furnace, brewing stand, anvil, and more.
+
+- The Java version of this pack didnt have a dark mode, so a dark mode version has been created.
+
+- Both dark and white modes are included; you can switch them using subpacks as per your preference.
+
+Proof of permission:
+
+Preview:

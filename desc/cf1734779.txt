@@ -1,0 +1,63 @@
+TREES DROP OP ITEMS [ YS ] Every Leaf Is A Jackpot
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21+
+
+Trees Drop OP Items [ YS ] turns every leaf block in your world into a loot box. Break a single leaf and walk away with diamonds, netherite or enchanted golden apples. Keep chopping and you might get a fully enchanted Netherite armor piece, an Elytra, or a Totem of Undying.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: every tree should be worth cutting down.
+
+WHAT'S INSIDE
+
+One Leaf = One OP Drop
+
+Every leaf you break gives one random reward. No piles of junk, just one good drop each time. Rewards include Diamonds, Emeralds, Gold, Iron, Enchanted Golden Apples, Golden Apples, Bottles o' Enchanting, Ender Pearls, Arrows, Torches and cooked food.
+
+Enchanted Weapons & Tools
+
+Rare drops include enchanted Diamond Swords, Pickaxes, Axes and Shovels, plus Bows, Crossbows and Shields. All gear comes pre-enchanted, so there is no enchanting table and no XP grinding.
+
+Netherite Gear
+
+Epic drops include Netherite Ingots, enchanted Netherite Swords, Pickaxes, Axes and full armor pieces (Helmet, Chestplate, Leggings, Boots), plus Tridents, Enchanted Golden Apples and Totems of Undying.
+
+Legendary Treasures
+
+Keep an eye out for the rarest drops: Elytra, Mace, Netherite Blocks, Nether Stars and Beacons. They are rare, but they are out there.
+
+DROP TIERS
+
+Common (~58%): food, iron, gold, emeralds, diamonds, arrows, XP bottles, ender pearls, golden apples
+Rare (~25%): enchanted Diamond gear, Bow, Crossbow, Shield, Diamond Blocks
+Epic (~13%): Netherite Ingots, enchanted Netherite gear, Trident, Enchanted Golden Apples, Totems
+Legendary (~3.5%): Elytra, Mace, Netherite Block, Nether Star, Beacon
+
+HOW IT WORKS
+
+1) Works On All Leaves: Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Pale Oak, Azalea and Flowering Azalea.
+
+2) Pre-Enchanted Gear: Weapons, tools and armor drop with strong enchantments already applied.
+
+3) Zero Setup: No commands, no configuration. Add it to any world and start chopping.
+
+4) Lightweight: No scripts, no extra entities, no resource pack and no performance overhead.
+
+5) Good To Know: Shears and Silk Touch also give OP drops instead of the leaf block. Leaves that decay naturally can drop loot too.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Trees Drop OP Items [ YS ] is an evolving project. Future updates are planned to add new loot tiers and more rare drops.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Trees Drop OP Items [ YS ] v1.0 Bedrock Edition

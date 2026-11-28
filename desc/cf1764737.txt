@@ -1,0 +1,69 @@
+Watch the Nuclear & Missile Update showcase on YouTube Watch the previous Petroleum Update showcase
+
+Auto Machines 2.7.92 Survival Automation
+
+From your first machine to a connected industrial base.
+
+Turn everyday survival work into an industrial project. Harvest wood, excavate a quarry, automate crops and deliver resources to your chests. Power the system with sunlight, uranium, storms or refined fuel, store the energy and build a water-cooling network to support your reactor.
+
+Auto Machines connects survival progression with machines you can craft, configure and watch at work. Moving parts, animated panels, work beams and visible transfer effects make your production line part of the base itself.
+
+Release version: 2.7.92
+Created by CROMOS.GG for Minecraft Bedrock Edition.
+
+Join our Discord support, feedback and community Official CurseForge project
+
+HARVEST GENERATE CONNECT COOL STORE
+Grow from a single machine into a connected industrial base.
+
+55 crafting recipes Automatic Portuguese, English and Spanish localization
+
+Start here: Installation First machine Production Power Petroleum Cooling 55 recipes Video
+
+What is new Nuclear & Missile Update
+
+- Industrial Nuclear Accumulator: store up to 1,000,000 EU, supply cooling water and watch the reservoir and battery indicators respond to the machine state.
+
+- Heat and radiation: increased cooling demands, temperature-dependent colors, steam, cooling bubbles, operating sounds, warning sirens, radiation leaks and a destructive accumulator rupture if extreme heat is left unchecked.
+
+- Nuclear missile system: craft the launch platform, target designator and missile; select your target, confirm the countdown and watch the launch with exhaust, smoke and original sounds.
+
+- Radioactive aftermath: an impact flash, overlapping explosions, scorched terrain, uranium debris and a temporary contaminated area with distorted vision and radiation hazards.
+
+- Industrial Workbench: browse machines and items by category, inspect their 3 3 recipes, check missing materials and craft from your inventory.
+
+- Longer power networks: up to 512 connected loaded cable segments, with the existing transfer limits of each cable tier.
+
+- Existing industry retained: petroleum processing, jetpacks, ore grinding, automatic farming, quarry mining, woodcutting, solar and storm power remain part of your base.
+
+Set up your first machine
+
+- Craft a Solar Panel, a Rechargeable Solar Battery, a Machine Wrench and the producer you want to run.
+
+- Place the panel under open sky in the Overworld. Install a battery in the machine and connect it to the panel with energy cables.
+
+- Use the wrench to configure the machine. Supply the materials it needs, set its area if supported and turn it on. Check its status and battery if it stops working.
+
+- Expand storage and power as needed. Item pipes move items between supported endpoints. Energy cables carry power. Fluid pipes carry their matching liquid.
+
+Production machines Put your resources to work
+
+Lumber Machine
+
+Collect supported logs and Nether stems, clear matching foliage without filling storage with leaves, and replant using the replacement saplings or fungi you supply.
+
+- Choose a 17 17, 25 25 or 33 33 work area.
+
+- Provide the replacement species you want: oak stays oak, acacia stays acacia.
+
+- Cutting does not require spare saplings; replanting does.
+
+- Dark oak and pale oak need four matching saplings and a valid 2 2 planting space.
+
+Keep the work area away from wooden builds: supported logs inside it may be harvested too.
+
+Mining Machine
+
+Build a quarry with an automatic frame, moving mining head, gantry and vertical work beam. Collect supported terrain and ores across a 7 7, 15 15, 23 23 or 31 31 interior, with depths of 16, 32, 64 blocks or down to bedrock.
+
+Water remains in the world while the scan continues beneath it. Lava, bedrock, containers and unsupported/protected blocks still stop their columns. The automatic boundary clears supported vegetation and common 

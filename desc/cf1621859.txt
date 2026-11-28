@@ -1,0 +1,145 @@
+CREEPER DOLL DANCE BY BAKU
+
+Turn Your Minecraft World Into a Dance Party!
+
+Bring fun, movement, and entertainment to your Minecraft Bedrock world with Creeper Doll Dance! Place your very own Creeper Doll and watch nearby mobs bounce, squash, stretch, and sway with adorable spongy dance animations.
+
+Whether you're decorating your base, building a party area, or just having fun with friends, this addon brings a unique dancing experience to Minecraft without unnecessary sounds or distracting particles!
+
+OFFICIAL GAMEPLAY SHOWCASE
+
+See the Creeper Doll Dance addon in action!
+
+WATCH THE OFFICIAL VIDEO ON YOUTUBE
+
+PREMIUM FEATURES
+
+- 20-Block Dance Radius: Nearby supported mobs automatically join the dance party whenever the doll is active.
+
+- Spongy Dance Animations: Watch ground mobs squash, stretch, bounce, and move sideways with playful dance motions.
+
+- Peaceful Dance Mode: Participating mobs temporarily stop attacking inside the active party radius. Their normal behavior returns once the party ends or they leave the area.
+
+- Original Vanilla Appearance: Mobs keep their recognizable Minecraft models and textures while dancing.
+
+- Easy ON/OFF Controls: Simply interact with your Creeper Doll to activate or deactivate its dance party.
+
+- Multiple Dance Zones: Place multiple dolls around your world to create separate or overlapping party areas.
+
+- Survival Friendly: Craft your Creeper Doll using regular Minecraft materials, place it anywhere suitable, and collect it by breaking it.
+
+- No Extra Music or Particles: Enjoy dancing without additional audio or unnecessary visual effects.
+
+SUPPORTED MOBS
+
+Bring your favorite Minecraft creatures together for an unforgettable dance party!
+
+- Creepers
+
+- Zombies
+
+- Skeletons
+
+- Villagers
+
+- Cows
+
+- Pigs
+
+- Sheep
+
+- Chickens
+
+- Other compatible vanilla mobs
+
+Special Mob Support: Flying mobs, aquatic creatures, and certain special mobs use compatible visual dancing and combat suppression without forced ground hopping.
+
+HOW TO USE
+
+- Get Your Doll: Find the Creeper Doll in Creative inventory or craft it in Survival Mode.
+
+- Place the Doll: Place it on open, level ground near your favorite mobs.
+
+- Start Dancing: The Creeper Doll starts in ON mode automatically.
+
+- Control Your Party: Interact with the doll to switch between Turn Dance ON and Turn Dance OFF.
+
+- Collect Anytime: Break the doll to collect it. Normal world mob-loot rules apply.
+
+CRAFTING RECIPE
+
+Craft your very own Creeper Doll using these materials:
+
+- 4 Lime Wool
+
+- 2 Gunpowder
+
+- 1 Redstone Dust
+
+- 1 Note Block
+
+Crafting Table Layout:
+
+Lime Wool
+Redstone Dust
+Lime Wool
+
+Gunpowder
+Note Block
+Gunpowder
+
+Lime Wool
+Empty
+Lime Wool
+
+Output: 1 Creeper Doll
+
+INSTALLATION GUIDE
+
+- Download the Creeper Doll Dance .mcaddon file.
+
+- Open the file using Minecraft Bedrock Edition.
+
+- Create a new world or edit an existing world.
+
+- Enable Creeper Doll Dance [BP] under Behavior Packs.
+
+- Enable Creeper Doll Dance [RP] under Resource Packs.
+
+- Enter your world, place your Creeper Doll, and enjoy the party!
+
+COMPATIBILITY & PERFORMANCE
+
+- Platform: Minecraft Bedrock Edition / MCPE
+
+- Designed Version: 26.52
+
+- Experimental Features: Not required
+
+- Survival Mode: Supported
+
+- Creative Mode: Supported
+
+Important: Other addons that modify the same vanilla mobs may cause compatibility conflicts. Open and level ground provides the clearest dance movements, while low ceilings and uneven terrain may affect hopping animations.
+
+CONNECT WITH BAKU
+
+Love Minecraft addons, custom creations, and unique gameplay experiences? Join the Baku community for more exciting Minecraft content!
+
+YouTube Baku The Builder
+
+Discord Join Our Community
+
+Instagram Follow Baku
+
+CurseForge More Addons
+
+MCPEDL Baku's Projects
+
+CREDITS & CREATOR
+
+Created by Baku
+
+All addon development and project credit goes to BAKU.
+
+Minecraft's original assets remain credited to their respective owners. This is an unofficial community-made Minecraft addon and is not affiliated with Mojang or

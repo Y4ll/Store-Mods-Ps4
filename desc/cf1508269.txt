@@ -1,0 +1,27 @@
+MY DISCORD
+
+(disclaimer the image is made by ai)
+
+Sung Jin-Woo Awakening gives you abilities inspired by Sung Jin-Woo, such as dash, poison effects, paralysis effects, double jump, invisibility, and more.
+
+With this awakening, your character becomes faster, deadlier, and more versatile in combat. You can quickly close the distance with enemies using dash, control fights with status effects like poison and paralysis, and gain mobility advantages with double jump and invisibility. This system transforms your gameplay into a fast-paced, shadow-like combat style, allowing you to dominate mobs and bosses with powerful and strategic abilities.
+
+Skills:
+Active Skill 1: Dash Sprint to perform a dash
+Active Skill 2: Double Jump Jump again in mid-air to perform a double jump
+Active Skill 3: Poison Fist Attack to apply a poison effect to the target
+Active Skill 4: Paralyze Fist Attack to apply a paralysis effect to the target
+Active Skill 5: Stealth Sneak to activate this ability
+Active Skill 6: Necromancer Summon undead allies to fight for you
+Active Skill 7: Daily Reset Reset all stats
+Active Skill 8: Longevity Neutralizes poison and curses, then grants the user a random reward
+Active Skill 9: Locked ???
+
+This addon is still in development, so please understand if you encounter any bugs.
+
+This add-on is achievements friendly.
+This add-on does not include player.json.
+This add-on does not require experimental features.
+If the add-on does not work, please report it on Discord.
+If you want to request an add-on, please make a request on Discord.
+If you want to collaborate or work together, please contact me on Discord.

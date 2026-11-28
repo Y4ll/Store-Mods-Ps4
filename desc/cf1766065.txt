@@ -1,0 +1,95 @@
+This project was discontinued because I, the creator, became discouraged from continuing to do it due to many bugs and a lot of things to do. I know it's good but it's a lot of work and I'm focused on another project that's much better, in my opinion, when it launches it will be. my profile may take a long time, regarding this project it may even be continued again but focused on fixing the bugs thank you
+
+IMPORTANTE: ESTE ADDON FUNCIONA APENAS COM AS APIs "BETA" ATIVADAS
+
+Antes de jogar, abra as configuracoes do seu mundo Experimentos ative "APIs Beta". Ative tambem o Pacote de Comportamento e o Pacote de Recursos. Sem isso, o complemento nao funcionara.
+
+VERSAO BETA: AINDA EM DESENVOLVIMENTO
+
+Este complemento ainda esta em desenvolvimento. Voce podera encontrar bugs, funcionalidades incompletas ou alteracoes entre as atualizacoes. Novos eventos, correcoes e melhorias sao adicionados regularmente. Agradecemos por jogar e pela sua paciencia!
+
+Tem algo errado com o Steve.
+
+Explore, sobreviva e nao desvie o olhar.
+
+Este complemento transforma o Minecraft Bedrock em uma experiencia de terror psicologico. O mundo se altera, dimensoes escondem segredos e coisas estranhas acontecem por conta propria quando voce menos espera. Nem tudo que voce ve e real, e nem tudo que desaparece realmente desaparece.
+
+RECURSOS
+
+Eventos raros e imprevisiveis que se desencadeiam sozinhos, sem necessidade de comandos.
+
+Entidades estranhas, novas dimensoes e lugares escondidos para descobrir
+
+Eventos que continuam te perseguindo ate que voce os perceba
+
+Sons, animacoes, texturas e efeitos de tela personalizados
+
+Funciona em modo multijogador: os eventos reagem a qualquer jogador.
+
+Cada sessao pode ser diferente. Alguns eventos podem nunca acontecer em um mundo e ocorrer logo no inicio de outro.
+
+REQUISITOS
+
+Minecraft Bedrock 1.21.110 ou mais recente
+
+A opcao experimental "APIs Beta" deve estar ativada nas configuracoes do mundo.
+
+Tanto o Pacote de Comportamentos quanto o Pacote de Recursos devem estar ativados.
+
+COMO INSTALAR
+
+1. Baixe o arquivo .mcaddon
+
+2. Abra-o (o Minecraft o importa automaticamente)
+
+3. Crie um novo mundo ou edite um ja existente.
+
+4. Adicione o Pacote de Comportamentos e o Pacote de Recursos.
+
+5. Va para Experimentos e ative "APIs Beta".
+
+6. Jogar
+
+DICAS
+
+Melhor apreciado a noite, com fones de ouvido e sozinho.
+
+Os eventos comecam cerca de 30 segundos apos voce entrar no mundo.
+
+Se algo parecer errado, provavelmente esta.
+
+MULTIJOGADOR
+
+Funciona em mundos multijogador hospedados por um jogador ou servidor que tenha o experimento "APIs Beta" ativado.
+
+LIMITES CONHECIDOS
+
+Esta e uma versao beta: podem ocorrer erros e algumas funcionalidades ainda estao em desenvolvimento.
+
+Como utiliza APIs Beta, futuras atualizacoes do Minecraft podem quebrar partes do addon ate que ele seja atualizado.
+
+Nao recomendado para jogadores que se assustam facilmente
+
+PERMISSOES E LICENCA (Todos os direitos reservados)
+
+Todos os direitos reservados.
+
+Voce PODE: reproduzir, gravar videos e transmitir o conteudo, e compartilhar o link desta pagina.
+
+Voce NAO pode, sem autorizacao por escrito:
+
+E proibido copiar, extrair, editar, reutilizar ou redistribuir qualquer script (.js), arquivo JSON, entidade, modelo, textura, som, animacao ou estrutura deste complemento.
+
+Nao faca o upload deste complemento em nenhum lugar, mesmo com creditos.
+
+Inclua-o em pacotes de mods, pacotes de mapas ou conteudo pago.
+
+Reivindique a autoria do trabalho.
+
+Copias roubadas ou republicadas serao denunciadas para remocao (DMCA).
+
+RELATORIOS DE ERROS
+
+Por favor, informe a versao do Minecraft, sua plataforma e o que aconteceu. Nao deixe spoilers nos comentarios.
+
+Alguns bugs podem ocorrer devido a falta da versao mais recente do Minecraft ou das APIs BETA. Recomendo excluir a versao antiga antes de baixar a nova, pois a versao antiga pode se mesclar com a nova e causar bugs. Portanto, nao presuma que sejam bugs ou qualquer outra coisa. Este complemento, como prometido na descricao,

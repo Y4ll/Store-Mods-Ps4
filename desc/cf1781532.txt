@@ -1,0 +1,45 @@
+Rift Gun
+
+Open portals and travel through your Minecraft Bedrock world with Rift Gun!
+
+Shoot a Blue Rift and an Orange Rift onto walls, floors or ceilings. Enter one portal and instantly exit through the other while keeping your movement and direction.
+
+How It Works
+
+Right Click Shoot a Rift Portal
+Sneak + Right Click Change the next portal color
+Rift Cell Close all of your active portals
+
+Each player can create their own blue and orange portal pair.
+
+Portal Travel
+
+Rifts aren't just simple teleporters.
+
+You can:
+
+Run through portals
+Fall into them from above
+Jump through walls and ceilings
+Keep your momentum after teleporting
+Exit facing the correct direction
+Use portals with mobs and other players
+Send items and arrows through them
+
+Your movement speed is carried through the portal, allowing you to create fast and creative traversal routes.
+
+Features
+
+Blue & Orange Rift Portals
+Custom 3D Rift Gun
+Wall, floor & ceiling portals
+Momentum-based portal travel
+Custom portal animations
+Glowing portal effects
+Custom particles and sounds
+Mobs, players, items & arrows can travel through portals
+Fall-damage protection after portal travel
+Craftable Rift Gun & Rift Cells
+No Experimental Toggles required
+
+Create shortcuts, launch yourself across the world and experiment with crazy portal combinations using Rift Gun!

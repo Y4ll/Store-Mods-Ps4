@@ -1,0 +1,69 @@
+Military Guns
+
+Bring modern military combat to Minecraft Bedrock with Military Guns!
+
+This add-on adds 6 detailed 3D military weapons, each with its own damage, range, magazine size, reload animations, sounds and combat style.
+
+6 Unique Weapons
+
+Marshal Accurate semi-automatic pistol
+Viper Suppressed full-auto SMG for close combat
+
+Ranger Assault rifle with high accuracy while aiming
+
+Breacher Powerful pump-action shotgun with 9 pellets per shot
+Anvil Light machine gun with a massive 100-round magazine
+
+Reaper Heavy anti-materiel sniper rifle with extreme range and penetration
+
+The Reaper can even pierce up to 4 targets with a single shot.
+
+Combat Features
+
+Hold fire with the Viper, Ranger and Anvil for full-auto shooting.
+
+Sneak to aim more accurately, and use the Reaper's powerful zoom for long-range shots.
+
+Weapons also feature:
+
+Custom reload animations
+Custom 3D weapon models
+Headshots
+Hitmarkers
+Distance damage falloff
+Weapon recoil
+Bullet tracers
+Muzzle flashes
+Custom impact particles
+PvP & PvE support
+
+Ammo & Reloading
+
+Each weapon uses its own ammunition type, including magazines, shotgun shells, ammo belts and sniper clips.
+
+Reload using the Q key, automatically when the magazine is empty, or by using the alternative reload control.
+
+Creative Mode provides unlimited ammunition.
+
+Custom Sounds
+
+Every weapon comes with its own custom firing sounds along with reload, pump, bolt, hit, headshot and impact sounds.
+
+The Viper is intentionally quieter because of its suppressor.
+
+Features
+
+6 military weapons
+Custom 3D models
+Custom animations
+Different ammo types
+Semi-auto & full-auto weapons
+Shotgun pellet system
+Sniper zoom
+Bullet penetration
+Headshots & hitmarkers
+Custom particles and sounds
+Craftable weapons and ammo
+No Experimental Toggles required
+
+Gear up and bring tactical combat to your Minecraft world with Military Guns!

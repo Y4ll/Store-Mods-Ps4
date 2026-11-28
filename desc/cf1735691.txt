@@ -1,0 +1,19 @@
+All the information you need to use this Add-On is listed below!
+
+Requirements
+
+- The Education Edition slider (found in settings under cheats) must be turned on in order for this Add-On to work!
+
+How to use this Add-On
+
+- Once you obtain an Iron Ingot you are given a new recipe! Look in the recipe book to find what you need to craft a special arc reactor that lets you deploy a symbiote swarm of tendrils (best way it can be described xD) to form a suit of Ironman armor! When Ironman you can fly like in creative mode and sprint to change the animation. You are also given items that let you do the following:
+
+- Suit-Up: Can be right-clicked to deploy the armor and gives you some new items!
+
+- Arc Repulsors: Can be right-clicked to fire a repulsor blast, unibeam, or arc nova! Sneak + right-click to swap between the different repulsor types.
+
+- Nanite Blade: Can be right-clicked to slash forward.
+
+- Boot Thrusters: Can be right-clicked (perferably while flying / sprinting while in the air) to boost yourself forward with a small sonic boom particle.
+
+- Retract Armor: Can be right-clicked to retract the armor back into your arc reactor. You can also sneak + right-click to just retract the helmet!

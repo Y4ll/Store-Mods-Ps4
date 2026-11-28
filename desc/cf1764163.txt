@@ -1,0 +1,105 @@
+Greencraft Corp is a power-ring adventure addon for Minecraft Bedrock Edition. Find a crashed alien ship, earn your ring from a wounded guardian, and grow from a rookie into a ring bearer who flies, builds with willpower and fights with light.
+
+Features
+
+Crashed ships and wounded guardians
+
+- Several crashed ships are scattered across the world, at least 240 blocks apart. One is near the spawn, and the rest are found by exploring.
+
+- Each ship hides a wounded alien guardian with its own look (8 different skins).
+
+- Complete his short trial and he gives you the ring. He then fades away, so you must find another ship if you want another ring.
+
+The power ring
+
+- Gives you small bonuses from the start: +2 hearts, +1 melee damage and 10% less damage taken.
+
+- Custom health and energy bar on the HUD, with the option to hide the vanilla hearts and effect icons while the ring is worn.
+
+- Levels, stat points and mastery progress, with missions and XP.
+
+- An in-game menu for everything: suit, flight, abilities, tools, missions, settings and travel.
+
+Flight and suit
+
+- Ring flight with adjustable speed and safe landing.
+
+- Two suit styles with an animated dress-up effect, plus a plain suit when effects are turned off.
+
+Constructs and abilities
+
+- Sword, axe and pickaxe constructs made of light.
+
+- Shield, big shield, cage, bridge, platform, wall, giant fist and a sustained laser ray.
+
+Batteries and a floating home world
+
+- Power batteries and a central battery to recharge your ring. Sneak + right-click a placed battery to pick it up again.
+
+- A custom floating dimension built by script, with friendly NPCs, dialogues and training.
+
+Settings
+
+- Per-player options for the health bar, vanilla hearts, effect icons and ring sounds.
+
+- A world option for particles and glow: full, reduced or off.
+
+Languages: English and Spanish.
+
+Installation
+
+- Download Greencraft_Corp.mcaddon and open it. Minecraft imports both packs.
+
+- Create or edit a world and add both the Behavior Pack and the Resource Pack.
+
+- No experimental toggles are needed. If the floating dimension fails to generate, enable Beta APIs for the world.
+
+- If you update, remove the old packs from the world and add them again.
+
+Commands
+
+- /gl:locate arrow to the nearest crashed ship (on/off)
+
+- /gl:menu opens the ring menu (needs the ring)
+
+- Admin only: /gl:nave, /gl:resetnaves, /gl:oa
+
+Multiplayer
+
+Progress, missions, levels and settings are saved per player. Each player earns their own ring.
+
+Espanol:
+
+Greencraft Corp es un addon de aventura con anillo de poder para Minecraft Bedrock Edition. Encuentra una nave alienigena estrellada, recibe tu anillo de un guardian herido y crece de recluta a portador del anillo: vuela, construye con tu voluntad y pelea con luz.
+
+Caracteristicas
+
+Naves estrelladas y guardianes heridos
+
+- Hay varias naves estrelladas repartidas por el mundo, con al menos 240 bloques entre ellas. Una esta cerca del spawn y las demas se encuentran explorando.
+
+- Cada nave esconde a un guardian alienigena herido con su propio aspecto (8 pieles distintas).
+
+- Completa su breve prueba y te entrega el anillo. Despues desaparece, asi que si quieres otro anillo tendras que buscar otra nave.
+
+El anillo de poder
+
+- Te da pequenas ventajas desde el inicio: +2 corazones, +1 de dano cuerpo a cuerpo y 10 % menos de dano recibido.
+
+- Barra de vida y energia propia en pantalla, con la opcion de ocultar los corazones y los iconos de efectos de Minecraft mientras llevas el anillo.
+
+- Niveles, puntos de estadisticas y progreso de maestria, con misiones y experiencia.
+
+- Un menu dentro del juego para todo: traje, vuelo, habilidades, herramientas, misiones, ajustes y viajes.
+
+Vuelo y traje
+
+- Vuelo con el anillo, con velocidad ajustable y aterrizaje seguro.
+
+- Dos estilos de traje con efecto animado al vestirse, y una version simple cuando apagas los efectos.
+
+Constructos y habilidades
+
+- Espada, hacha y pico de constructos hechos de luz.
+
+- Escudo, escudo grande, jaula, puente, plataform

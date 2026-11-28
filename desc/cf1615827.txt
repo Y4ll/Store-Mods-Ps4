@@ -1,0 +1,23 @@
+[Beta Version - Incomplete]
+
+This pack is currently in an experimental stage and is not fully completed yet!
+
+Description:
+
+A compatibility pack that adds 3D models for the Blazerite Armor addon, along with custom animations for weapons and items.
+
+This is a resource pack that improves the appearance of items from the Blazerite Armor addon and requires the Blazerite Armor addon to work.
+
+In this order:
+
+[Armor models inspired by Reforged Armors by Hydra Team]
+
+Armor glowing in the dark in Vibrant Visual and Fancy modes.
+
+Vibrant Visual:
+
+Fancy:
+
+Improved Item Icons:
+
+3D Models Close up:

@@ -1,0 +1,18 @@
+It works with most texture packs!
+
+Features.
+- Glass design see your world behind the menu while you change settings.
+- New top bar with back button and centered title.
+- Organized layout every option in its own card, with clear section titles.
+- Modern controls new switches, sliders, dropdowns and checkboxes.
+- Smooth animations when opening and closing the screen.
+- Lightweight only changes the Pack Settings screen.
+
+Subpacks.
+Transparent only: Vanilla layout with a glass background.
+Transparent + Redesigned UI: Full redesign with transparency.
+Redesigned UI only: Full redesign with a solid dark background.
+
+i Notes.
+- Transparency is visible (Pause Settings Global Resources). In the main menu the background is dark because there is no world behind.
+- The short pause before the screen opens comes from the game itself, not from this pack.

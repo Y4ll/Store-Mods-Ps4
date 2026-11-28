@@ -1,0 +1,81 @@
+Gojo Powers (Limitless)
+
+Become the strongest! Hold the Six Eyes Blindfold, right-click, and a special menu opens where you can use powerful Gojo-style techniques: Infinity, Blue, Red, Hollow Purple, Domain Expansion and more.
+
+FEATURES
+
+Custom item: Six Eyes Blindfold, which opens the power menu
+
+9 menu options with different techniques
+
+Real Domain Expansion: a black void sphere with white stars forms around you, then restores the terrain when it ends
+
+Cooldowns for balance (can be removed with Six Eyes)
+
+Toggle to stop Hollow Purple from destroying blocks
+
+Lightweight and script-based
+
+HOW TO GET THE ITEM
+
+You get the Six Eyes Blindfold automatically when you first join the world
+
+Craft it: 1 Diamond + 1 Lapis Lazuli (shapeless)
+
+Or find it in the Creative inventory under Items
+
+HOW TO USE
+
+Hold the Six Eyes Blindfold and right-click. Pick a technique from the menu.
+
+TECHNIQUES
+
+Infinity (toggle): Almost no damage, projectiles are removed and anything that gets close is pushed away.
+
+Cursed Technique Lapse: Blue (5s cooldown): Pulls enemies toward a point in front of you and deals small damage.
+
+Cursed Technique Reversal: Red (8s cooldown): A strong blast in front of you that damages and launches enemies away.
+
+Hollow Purple (20s cooldown): Charges for 2 seconds, then fires a huge beam that deals massive damage and can destroy blocks in its path.
+
+Domain Expansion: Infinite Void (60s cooldown): For 15 seconds, a black sphere with stars surrounds you. Enemies inside are frozen, weakened, blinded and cannot mine. You get Strength, Resistance, Speed and Night Vision. Blocks are restored when it ends.
+
+Blink: Teleport to where you are looking (up to about 30 blocks).
+
+Reverse Cursed Technique (10s cooldown): Heals you, removes bad effects and gives Regeneration and Absorption.
+
+Six Eyes (toggle): Removes all cooldowns and gives Night Vision, Speed, Haste and Jump Boost.
+
+Purple Destroys Blocks (toggle): Turn block destruction on or off for Hollow Purple.
+
+INSTALLATION
+
+1. Download the .mcaddon file and open it with Minecraft.
+
+2. Create or edit a world.
+
+3. Activate "Gojo Powers" in both Behavior Packs and Resource Packs.
+
+4. Join the world and right-click the Six Eyes Blindfold.
+
+NOTES
+
+Hollow Purple is very strong and can destroy terrain. Use the toggle in the menu if you want to protect your build.
+
+Do not close the game or leave the world while a Domain is active, or some black blocks may stay.
+
+Chests, furnaces, bedrock, beacons and other special blocks are never replaced by the Domain.
+
+Works on multiplayer too, so use PvP powers carefully.
+
+This is a fan-made addon and is not affiliated with or endorsed by the creators of Jujutsu Kaisen.
+
+Made for Minecraft Bedrock Edition (MCPE) 26.60.
+
+Full review on YOUTUBE
+
+Channel name :YTZPOWER
+
+CREDITS
+
+Made by YTZPOWER

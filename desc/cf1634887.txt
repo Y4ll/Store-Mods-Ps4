@@ -1,0 +1,95 @@
+Note: I need to make some adjustments to the add-on description because the interface system was changed in the new update, but overall it works similarly to the older version (from 2023) and is easy to understand.
+
+Have you ever felt alone when playing minecraft? Do you want to have some company on your adventures? Well this add-on is perfect for you.This adds new mobs basically players with a very realistic Npc style and with many functions and features, what are you waiting for to try it !!!
+
+Hi, I'm ALEXYSSSJ4 and I'm back with a new add-on (and yes, it's been a while, actually more than a year...) My partner, The_absent and I have been working on this new add-on.
+
+In summary, this add-on adds artificial players in to your Minecraft world which naturally spawn, with many interesting features, among which are being able to open and close doors, eat, sleep, swim, fight, farm, fish, build, talk, use crafting tables, use tools, armor, and weapons (melee and ranged) and more!!!
+
+To start we have 4 player variants (Currently, the new version has more than 20 variants.)
+
+these are:
+
+Steve / Alex / The Absent / ALEXYSSSJ4 /
+
+Alex melee fighting, using a sword against a husk
+
+Alex fighting from a distance using a crossbow against a husk
+
+</figure>
+
+ALEXYSSSJ4 harvest
+
+ALEXYSSSJ4 sleeping in her bed
+
+Steve swimming in the sea
+
+The_Absent building a bridge to get closer to his enemy
+
+How to tame a player?
+
+Well this is easy, you will only need several diamonds, depending on your luck it will be cheap or more expensive
+
+To start you will have to deliver the diamonds into their hands
+
+Then he will accept it and think about whether to accept your gift or ask you for more
+
+In case he does not accept it, you will have to give him another
+
+If he accepts it, he will thank you
+
+Then you will have to talk to him again since he will ask you one last thing to be your friend (tame him)
+
+In this case I ask for one of 3 skulls (I am obviously referring to one wither skull, but any other skull can work as well, as seen in the image normal skeleton skulls work)
+
+important: players can ask you a 3 different things
+
+Alexys_ask1: I'm experimenting with something, can you bring me one of 3 skulls? (Give a one Wither skull, but any other skull will do)
+
+Alexys_ask2: In the sky there are horrible creatures, I want a piece of them (Give a one phatom membrane)
+
+Alexys_ask3: I have a Illager beast, it trust me but it doesn't follow, any idea? (Give a one Saddle)
+
+Once you give him the object he asked for, he will be tamed and will thank you.
+
+When you already have your tamed player you can talk to him and enter his npc menu
+
+In the other players like Steve, The_Absent and Alex, the items are different, you will have to find out what they are
+
+(Possible items)
+
+The_Absent (Spyglass, blaze dust, golden carrot)
+
+Alex (Nautilus shell, magma cream, emerald)
+
+Steve (Diamond, turtle helmet, experience bottle)
+
+Bonus Example: Taming Alex (In Creative Mode) if you play in creative, there will be edit menu when talking to a tamed player, simply when you open touch the edit dialog button and you can use your player (this only happens in creative, in survival you can talk directly with your player without that problem)
+
+Npc menu in tamed players, with various functions
+
+*Follow and unfollow
+
+*Establish home or relocate (with this you can make a player set a place as his home and so he will return to it from time to time or you can say no and roam freely in the world)
+
+*Bater (there are 4 options, raw blocks of copper, gold, iron and ancient debris)
+
+Copper:
+
+Iron:
+
+Gold:
+
+Ancient debris:
+
+*Status (know life and what options your tamed player has active)
+
+</figure>
+
+*Inventory (to return the things he took)
+
+*Armor (to make him be able to put on the armor he gets on the ground if they are better than what he has or to make him not be able to put on the armor he gets and just keep it)
+
+Extra details:
+
+When a player is tamed there is a chance that when you try to talk to h

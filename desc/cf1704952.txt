@@ -1,0 +1,33 @@
+Step into a cherry grove every time you open Minecraft.
+
+Features
+
+- Animated cherry-grove background: 60-frame flip-book with a seamless loop of about 11 seconds
+
+- Color, contrast and sharpness enhanced for vivid, clean visuals
+
+- Oversized background that fills every screen ratio with no gaps
+
+- Animation on the start, Play, pre-game Settings and loading screens
+
+- Static still and panorama fallbacks included
+
+- Clean start, settings, chat and pause screens
+
+- Mainhand durability, compass/clock and EXP/boss percent on the HUD
+
+- No extra dependency pack required
+
+- Requires Minecraft Bedrock 1.21.100 or later
+
+Installation
+
+- Download the .mcpack file and open it with Minecraft. It imports automatically.
+
+- Go to Settings Storage / Global Resources and activate Cherry Blossom UI PACK.
+
+- Restart the game so the animated background loads.
+
+Created by Mods Tabi. Built on the open-source BetMC UI template by BetMC2411 (GPL-3.0). Base edition: YashGameplay's Main UI.
+
+Disclaimer: This is unofficial, fan-made content, not affiliated with or endorsed by Mojang Studios, Microsoft, or the original owners of the source artwork and footage. It is shared for the community, and all original rights remain with their respective owners

@@ -1,0 +1,17 @@
+Tree Chopper makes chopping entire trees faster and easier by automatically breaking connected logs with an axe.
+
+How to Use
+
+- Hold any compatible axe.
+
+- Find a tree.
+
+- Crouch or sneak.
+
+- Break the bottom log.
+
+- Tree Chopper will chop the connected logs automatically.
+
+Credits
+
+Created by: Ash Blast

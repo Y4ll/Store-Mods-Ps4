@@ -1,0 +1,111 @@
+Massive Furniture
+
+Cozy furniture, garden decor and smart roofs for Minecraft Bedrock Edition. More than 1,400 blocks to furnish every room and build whole houses. Everything is crafted in survival with vanilla items.
+
+Features
+
+- 18 themed furniture sets: Oak Cottage, Spruce Cabin, Birch Scandi, Dark Oak Victorian, Cherry Blossom, Bamboo Zen, Jungle Boho, Acacia Mediterranean, Pale Oak Coastal, Mangrove Autumn, Japanese Ryokan, Chinese Imperial, Korean Hanok, French Provincial, Alpine Chalet, Tudor Manor, Moroccan Riad and Mexican Hacienda. Each set furnishes the living room, bedroom, kitchen & dining, bathroom and outdoor & pool area.
+
+- 47 unique garden pieces: planters, a bonsai, a wishing well, a rose arch, a fountain, a lily pond, a beehive, a scarecrow, a garden gnome and many more.
+
+- 8 pool floats: duck, flamingo, donut, swan, turtle, lifebuoy, watermelon and unicorn.
+
+- Build whole houses: 8 roof styles (Terracotta, Slate, Wood Shingle, Thatch, Copper, Kawara, Glazed Tile and Giwa) with smart roof blocks that shape themselves into slopes, ridges, eaves and gables as you build. Walls, windows, opening doors, dormers, chimneys and ridge ends are included.
+
+Crafting
+
+- Craft the Furniture Workbench in a regular crafting table with 3 iron ingots, 1 crafting table and 4 planks.
+
+- Open the workbench. Its recipe book shows every recipe in the add-on.
+
+Furniture sets: every piece has its own shape. The set is decided by its planks and its set key:
+
+Set
+Planks
+Set key
+
+Oak Cottage
+Oak
+Pink Dye
+
+Spruce Cabin
+Spruce
+Leather
+
+Birch Scandi
+Birch
+White Dye
+
+Dark Oak Victorian
+Dark Oak
+Purple Dye
+
+Cherry Blossom
+Cherry
+Pink Petals
+
+Bamboo Zen
+Bamboo
+Bamboo
+
+Jungle Boho
+Jungle
+Orange Dye
+
+Acacia Mediterranean
+Acacia
+Blue Dye
+
+Pale Oak Coastal
+Pale Oak
+Light Blue Dye
+
+Mangrove Autumn
+Mangrove
+Copper Ingot
+
+Japanese Ryokan
+Spruce
+Paper
+
+Chinese Imperial
+Crimson
+Red Dye
+
+Korean Hanok
+Birch
+Gold Nugget
+
+French Provincial
+Pale Oak
+Gold Ingot
+
+Alpine Chalet
+Oak
+Green Dye
+
+Tudor Manor
+Dark Oak
+Black Dye
+
+Moroccan Riad
+Warped
+Cyan Dye
+
+Mexican Hacienda
+Jungle
+Cactus
+
+Roof styles: every piece uses its style's roof material: Terracotta (terracotta), Slate (cobbled deepslate), Wood Shingle (spruce slab), Thatch (hay bale), Copper (copper ingot), Kawara (gray terracotta), Glazed Tile (green glazed terracotta) and Giwa (black terracotta).
+
+Recipes with wool accept any wool color. Garden and roof recipes accept any planks.
+
+Tips
+
+- Place roof blocks and keep building: they adjust to the roof around them.
+
+- Place the Chimney in place of a roof slope, or the Ridge Chimney in place of a ridge piece.
+
+- The Ridge End turns on its own so the ornament faces the open end of the ridge.
+
+- The Hanging Basket and the Hanging Bird Feeder hang from the top of their block, so place them under a ceiling or a beam.

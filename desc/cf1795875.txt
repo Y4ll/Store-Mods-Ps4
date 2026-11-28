@@ -1,0 +1,109 @@
+Grimoire Magic Add-On
+
+-------------------------------- ASTA's ANTI MAGIC SWORD-------------------------------
+
+Enter a world where magic chooses you.
+
+[ mana absorption orb ( Arcane Mana Orb ) - pick in offhand. ]
+
+Inspired by the epic grimoire and magic-system atmosphere of Black Clover, this Minecraft Bedrock addon brings an original magic adventure system to your Survival world. Each new world gives you a random magical affinity, and once chosen, your magic becomes your permanent power in that world.
+
+What Awaits You?
+
+4 Unique Magic Types
+
+-
+
+Fire Magic
+
+-
+
+Water Magic
+
+-
+
+Wind Magic
+
+-
+
+Earth Magic
+
+-
+
+A Powerful Grimoire System
+
+-
+
+Obtain your magical Grimoire
+
+-
+
+Open and interact with its pages
+
+-
+
+Discover your magic and spells
+
+-
+
+Select and unlock abilities
+
+-
+
+Experience custom magical visuals and animations
+
+8 Functional Spells
+
+-
+
+Fire Bolt
+
+-
+
+Flame Burst
+
+-
+
+Water Shot
+
+-
+
+Water Shield
+
+-
+
+Wind Gust
+
+-
+
+Wind Jump
+
+-
+
+Stone Projectile
+
+-
+
+Earth Wall
+
+Mana System
+Every spell requires mana. Manage your mana, wait for regeneration, and choose the right moment to unleash your strongest abilities.
+
+Custom Magic Effects
+Each magic type has its own visual identity, including custom particles, energy effects, projectiles, impacts, animations, and magical formations.
+
+Magic Is Unique to Your World
+Your magic affinity is randomly selected when you enter a new world. Your magic remains permanent in that world, while a different world can give you a completely different magical power.
+
+Built for Survival
+The addon is designed to work naturally in a normal Minecraft Bedrock Survival world without requiring a separate game mode.
+
+Future Updates
+
+This is only the beginning.
+
+More magic types, new spells, stronger abilities, advanced Grimoire pages, new progression systems, bosses, and other magical features can be added in future updates.
+
+Choose your magic. Open your Grimoire. Master your power.
+
+Your magical journey begins now.

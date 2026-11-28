@@ -1,0 +1,87 @@
+Space: Beyond Earth
+
+Build rockets, launch from Earth and explore 20 destinations across the Solar System. Every place has its own ground, sky, gravity, ores, structures and night-time mobs.
+
+DESTINATIONS
+
+- Planets: Mars, Venus and Mercury.
+
+- Moons: the Moon, Phobos, Deimos, Io, Europa, Ganymede, Callisto, Titan, Enceladus, Miranda, Oberon, Proteus and Triton.
+
+- Dwarf planets: Ceres, Pluto and Haumea.
+
+- The Asteroid Belt.
+
+- The sky: each destination shows the Sun, planets and moons as you'd see them from there.
+
+- Gravity: different everywhere, like higher jumps on the Moon.
+
+- Titan: red liquid methane lakes that hurt you.
+
+- Falling off: falling off the edge of a destination drops you into the void.
+
+GETTING THERE
+
+- There's one rocket for each destination. Place it on a Launch Pad, then after a 5-second countdown climb to altitude 2000 to arrive.
+
+- A parachute brings you down, and the Lander and Earth Module help you land and get home.
+
+- There's also a buggy for driving around.
+
+SPACE SUITS
+
+- Diamond, Netherite, Gold, Iron and Copper Space Suits, with see-through helmet visors.
+
+- Wear all 4 pieces to survive on any destination.
+
+DUNGEONS AND BOSSES
+
+- Dungeons on the Moon, Mars, Venus, Mercury, Io and the Asteroid Belt, each with a boss at the bottom.
+
+STRUCTURES
+
+- Crashed rockets, outposts, landing sites, mining rigs and monoliths spread across the destinations.
+
+- Crashed meteors made of crying obsidian and amethyst in the Moon's craters.
+
+ORES AND TOOLS
+
+- Sapphire and cheese on the Moon, Ruby on Mars, Venus ore on Venus, and Space ore everywhere.
+
+- Ruby, Sapphire, Venus and Space tools.
+
+GUIDEBOOK
+
+- Given to you when you first join, and craftable from a Book and Black Dye.
+
+- Pages: How To Play, Destinations and Crafting Recipes.
+
+TELESCOPE
+
+- A block you place. Tap it to see every destination's type, what it's made of and whether it has dungeons.
+
+COMMANDS
+
+- /space:locate finds the nearest structure or dungeon. It needs cheats on.
+
+WHAT'S NEW IN THIS UPDATE
+
+- Detailed Jupiter, Saturn, Uranus and Neptune, and Charon's own texture.
+
+- Titan's methane lakes and reddish sky.
+
+- The Sun's dark square removed.
+
+- Structures and Moon meteors.
+
+- /space:locate for structures and dungeons.
+
+- Void falls and night mobs on every destination.
+
+- Five new Space Suits.
+
+- The altitude 2000 trip and 5-second countdown.
+
+- The Guidebook and the Telescope.
+
+- The new logo.i

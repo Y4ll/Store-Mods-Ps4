@@ -1,0 +1,35 @@
+New update: Power Grid V2.6.2 (Bedrock) by nyx77
+
+A Minecraft Bedrock port of the Power Grid mod, built to work alongside the Create addon. Spin a generator with Create, wire up real circuits, and power lamps, motors and more.
+
+What's included
+
+Full generator setup: Generator Clutch, Induction Rotors, Commutator, Windings and Generator Housings (horizontal and vertical). The clutch switches between Generator and Motor mode.
+
+Wires and circuits: connect the copper pins on devices with Copper Wire and build closed loops. Also includes Device Connector, Cord Junction and Insulated Wire.
+
+Devices: Electric Motor, Light Fixture, Rheostat, Resistors, Switches, Buttons, Alarm Bell, Transformer, Servo and more.
+
+Light bulbs: regular, low voltage and growth lamp (speeds up crop growth while lit). They can be dyed and will burn out on overvoltage.
+
+Solar power: Solar Panels with a Solar Panel Bearing. Output depends on open sky, time of day and rain.
+
+Protection and safety: Fuse, High Voltage Breaker and Grounding Rod. Short circuits and overvoltage are dangerous, and generator windings can overheat.
+
+Tools: Multimeter, Engineer's Goggles, Wire Cutter, Voltmeter, Ammeter and Power Meter.
+
+In-game guide: the Power Grid Guide explains everything in 8 pages.
+
+Requirements
+
+Create addon installed.
+
+Minecraft Bedrock 1.26.0 or higher.
+
+Enable experimental features if your world asks for them.
+
+Installation
+
+Open the .mcaddon file, enable the BP and RP on your world, and start with the Power Grid Guide.
+
+Languages: Portuguese (BR/PT), English and Spanish.

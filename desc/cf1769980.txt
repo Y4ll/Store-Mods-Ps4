@@ -1,0 +1,135 @@
+Bedrock All Tools adds a brand new ore, a new metal called Bedrock, a full arsenal of
+weapons and tools, and a complete set of Bedrock armour. Everything here is stronger
+than netherite: more damage, more durability, faster mining and better protection.
+It works in survival and creative, needs no experimental toggles, and uses no scripts.
+
+--------------------------------------------------
+WHAT'S INSIDE
+--------------------------------------------------
+
+15 items:
+- Bedrock Sword
+- Bedrock Pickaxe
+- Bedrock Axe
+- Bedrock Shovel
+- Bedrock Hoe
+- Bedrock Spear
+- Bedrock Paxel (pickaxe + axe + shovel in one)
+- Bedrock Bow
+- Bedrock Apple
+- Bedrock Helmet
+- Bedrock Chestplate
+- Bedrock Leggings
+- Bedrock Boots
+- Bedrock Shard
+- Bedrock Ingot
+
+4 blocks:
+- Bedrock Shard Ore
+- Deepslate Bedrock Shard Ore
+- Bedrock Block
+- Bedrock Lamp
+
+18 recipes in total.
+
+--------------------------------------------------
+THE ORE
+--------------------------------------------------
+
+Bedrock Shard Ore spawns naturally in the Overworld, in both stone and deepslate
+variants. It generates between Y -24 and Y 16, with 4 vein attempts per chunk, so it
+is not hard to find once you start digging down. Each ore drops 1 to 2 Bedrock Shards.
+
+The ore is slow to mine, so bring a good pickaxe (or the Bedrock Pickaxe). Smelt a
+Bedrock Shard in a furnace to get a Bedrock Ingot.
+
+If you do not want to go mining at all, there is a shortcut recipe:
+4 Obsidian + 1 Diamond (shapeless) = 2 Bedrock Ingots.
+
+--------------------------------------------------
+WEAPONS
+--------------------------------------------------
+
+Bedrock Sword
+Damage: 14 Durability: 4200
+
+Bedrock Axe
+Damage: 18 Durability: 4200
+
+Bedrock Spear
+Damage: 12 Durability: 4000
+
+Bedrock Bow
+Durability: 2400, uses normal Arrows
+
+For comparison, a netherite sword does 8 damage. The Bedrock Sword does 14.
+
+--------------------------------------------------
+TOOLS
+--------------------------------------------------
+
+All Bedrock tools have a dig speed of 14 and 4200 durability (the Paxel has 5200).
+
+Bedrock Pickaxe
+Damage: 8, mines stone, ores and metal blocks
+
+Bedrock Shovel
+Damage: 8, mines dirt, sand, gravel and grass
+
+Bedrock Hoe
+Damage: 6, hoes dirt and grass
+
+Bedrock Paxel
+Damage: 10, works as pickaxe, axe and shovel at the same time
+
+--------------------------------------------------
+ARMOUR
+--------------------------------------------------
+
+Bedrock Helmet 4 protection, 2400 durability
+Bedrock Chestplate 9 protection, 2600 durability
+Bedrock Leggings 7 protection, 2500 durability
+Bedrock Boots 4 protection, 2400 durability
+
+Full set gives 24 protection points. A full netherite set gives 20, so this set is
+stronger than netherite. Every piece can be enchanted.
+
+--------------------------------------------------
+OTHER ITEMS
+--------------------------------------------------
+
+Bedrock Shard - raw drop from the ore, smelt it for an ingot
+Bedrock Ingot - the main material for the whole pack
+Bedrock Apple - 12 hunger points, can be eaten at any time, very good saturation
+
+--------------------------------------------------
+RECIPES
+--------------------------------------------------
+
+(# = Bedrock Ingot, S = Stick, D = Diamond, G = Glowstone)
+
+Bedrock Ingot
+Furnace: 1 Bedrock Shard = 1 Bedrock Ingot
+Or shapeless: 4 Obsidian + 1 Diamond = 2 Bedrock Ingots
+Or 1 Bedrock Block = 9 Bedrock Ingots
+
+more
+
+Bedrock Apple
+1 Golden Apple + 4 Bedrock Ingots (shapeless)
+
+All recipes are simple on purpose. Nothing needs more than 9 ingots, so it is easy to
+get in survival. It is meant to be faster than grinding for netherite.
+
+--------------------------------------------------
+HOW TO INSTALL
+--------------------------------------------------
+
+1. Download the .mcaddon file.
+2. Open it with Minecraft. The behaviour pack and the resource pack both import
+automatically.
+3. Open your world, go to Add-Ons and enable "Bedrock All Tools" on both sides.
+4. Do not turn on experimental gameplay. It is not needed.
+5. Play.
+
+For old worlds, the new

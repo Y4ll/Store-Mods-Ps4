@@ -1,0 +1,16 @@
+BLOXD.IO MODE
+
+Bloxd.io is a web-based io game based off of minecrat. It has minigames, survival and more. but they have less features and use 8x8 textures unlike real minecraft. This texture pack adds bloxd.io textures to actuall minecraft.
+
+This project is still in development, it currently does not have textures for every block and item. (More screenshots coming soon)
+
+COMPATABILITY
+
+- Compatable with shaders
+
+- Compatable with ui/hud texture packs
+
+- Not compatable with texture packs changing blocks and/or items
+
+On Cursfeorge
+On MCPEDL

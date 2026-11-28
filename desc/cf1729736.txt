@@ -1,0 +1,73 @@
+CheatBox
+
+The Ultimate Achievement-Friendly Utility, Navigation & Cheats Suite for Minecraft Bedrock (1.21.x+)
+Fly, teleport, give items, and over-enchant, without disabling Xbox Live Achievements or PSN Trophies.
+
+What's New Why Achievement-Friendly Flight System Full Feature List Installation FAQ Changelog
+
+What's New in v1.0.1
+
+Version 1.0.1 adds a full Aim Assist & Guided Homing system for Bows, Crossbows, and Tridents, plus a more polished interface and tighter admin and safety controls.
+
+Combat Aim Assist & Guided Homing
+
+1. Magnetic Soft-Assist A natural 12 FOV friction bubble (about 0.85 per tick) that helps with crosshair placement without fighting your hand or taking over the camera. Swipe away at any time and you break free instantly.
+
+2. Active Guided Homing Projectiles Fired arrows and tridents steer and curve through the air straight into the enemy's hitbox, with ballistic gravity compensation. You can hit even sprinting or jumping targets.
+
+3. Target Hitbox Halo Aura Locked enemies are encircled by a rotating dual-tier particle halo (golden Totem sparkles and emerald stars), so you can recognize your target in pitch darkness without cluttered tracer lines.
+
+4. Smarter Triggering and Targeting
+
+- Bow-draw exclusive trigger: engages only while you are drawing a Bow, Crossbow, or Trident. It stays idle during normal movement, mining, or when holding other weapons.
+
+- Line-of-sight check: mobs hidden behind walls or caves are never locked onto.
+
+- Hostile mob detection overhaul: fixed native Bedrock monster family matching and full hostile ID sets.
+
+More in This Update
+
+- Automatic bilingual engine: smooth switching between Bahasa Indonesia (id_ID) and English for every other locale (en_US, en_GB, es_ES, zh_CN, ja_JP, and more).
+
+- Dual-Engine Flight enhancements: stabilized Air-Glide trajectory and instant emergency Slow Falling landing protection.
+
+- Bring Player safety and consent suite: 24-hour request blocking, anti-spam cooldown, and individual player consent dialogs.
+
+- Granular admin lockdown: selectively hide or reveal individual feature categories and sub-features from regular members.
+
+- Performance sweep: further optimized sliced scanning for Ore Radar, Chest Finder, and Mob Tracker.
+
+- High-contrast UI theme: low-visibility tints (cyan, white, gray, yellow, black) replaced with vibrant green, red, gold, and light purple.
+
+The #1 Selling Point: 100% Achievement-Friendly
+
+Why is CheatBox a game-changer compared to other cheat menus?
+
+In vanilla Minecraft Bedrock, the moment you flip the "Activate Cheats" toggle in your world settings (to use commands like /gamemode, /give, /teleport), all Xbox Live Achievements and PlayStation Trophies for that world are permanently disabled.
+
+CheatBox solves this completely:
+
+- "Activate Cheats" stays OFF: you never need to turn cheats on in world settings.
+
+- Achievements & Trophies stay 100% unlockable: fly, spawn gear, use the Ore Radar, and teleport without ever invalidating your world's achievement status.
+
+- Native Script Engine execution: all world interactions, item giving, enchants, and teleports run directly in memory via the @minecraft/server Script API, bypassing vanilla command restrictions.
+
+- Hardcore & Survival safe: Flight and status buffs work seamlessly in Hardcore mode without altering your gamemode or corrupting Hardcore heart textures.
+
+Intelligent Dual-Engine Flight System
+
+One of the biggest hurdles in Bedrock is that vanilla creative flight (/ability @s mayfly true) is locked behind the world's "Education Edition" setting. In standard Survival worlds where this is off, other cheat packs simply fail with "Could not toggle flight ability directly."
+
+CheatBox detects your world automatically and switches between two flight engines:
+
+Mode 1: Native Mayfly
+Mode 2: Air-Glide Jetpack
+
+Trigger
+Education Edition is ON
+Education Edition is OFF (pure Survival)
+
+Controls
+Double-tap Jump to fly, ascend, hover, and descend, exactly like vanilla Creative
+Look u

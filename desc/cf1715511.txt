@@ -1,0 +1,22 @@
+Naruto Shild is a Minecraft Bedrock addon inspired by the Naruto universe. It expands the game with ninja abilities, transformations, clans, powerful enemies, weapons, and progression systems.
+
+Main Features
+
+Various jutsus and elemental techniques
+Dojutsus with different abilities and evolution stages
+Chakra modes and special transformations
+Tailed beasts and jinchuriki-inspired powers
+Susanoo forms and powerful combat abilities
+Ninja clans with unique progression paths
+Iconic weapons and craftable items
+Bosses, summons, creatures, and custom models
+Custom animations, textures, effects, and sounds
+Content designed for survival gameplay and combat
+
+The addon is still being developed, so new content, improvements, and balancing changes may be added in future updates.
+
+Important
+
+This project is made for Minecraft Bedrock Edition. Enable the required experimental features if the addon does not work correctly.
+
+Naruto Shild is an unofficial fan-made project created for entertainment.

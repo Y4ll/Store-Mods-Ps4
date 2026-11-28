@@ -1,0 +1,69 @@
+RPG Skills & Prestige: Evolved
+
+Take your Minecraft Bedrock gameplay to the next level! This addon transforms your world into a deep RPG adventure, introducing a robust leveling system, powerful abilities, new ores and structures, dynamic world events, and legendary equipment. With interactive menus, dynamic XP notifications, and an immersive prestige shop, your server will be bursting with new challenges and rewards.
+
+Please subscribe trying to reach 1000 subs all support is appreciated :)
+Check out our discord for custom rewards and special updates and early access
+
+You May Also Enjoy
+[Realm Compatible]master miner core - Minecraft Bedrock Addons - CurseForge
+
+New tools and armour textures.
+
+How to Get Started
+
+Getting started is simple! To access all the features, you must first craft the Tome of Skills. Once you have it, simply use (right-click/long-press) the tome to open the main menu and begin your journey! Tome of Skills is a Shapless recipe . Mobile users can now use !menu chat command download version stated for mobile
+
+U can now use /scriptevent nasa:menu if the items fail to open the menu and u may also use a defualt mc stick interact with it to see the menu
+
+Key Features
+
+Multi-Skill Progression
+
+Master nine unique skill branches by performing actions in the world. Each skill has unique perks and abilities that unlock as you level up. (Each skill will require use of tool to earn xp example miners only get xp when using pickaxes, fishing xp using fishing rod etc..) Custom items can be added along with adding tools in admin menu see below in admin section
+
+- Miner: Earn XP by mining ores and stone. Unlock perks like Fortunate for double ore drops and the Vein Miner ability to instantly mine an entire ore vein.
+
+- Lumberjack: Chop down trees to progress. Unlock the Apple Orchard perk to find apples and the Tree Feller ability to fell an entire tree in one swing.
+
+- Combat: Defeat hostile mobs for combat XP. Unlock Adrenaline Rush for a strength boost and Life Leech to regenerate health on kills.
+
+- Farming: Harvest crops to level up. Unlock Bountiful Harvest for double drops and the Greenthumb perk to automatically replant crops.
+
+- Excavator: Dig dirt, sand, and gravel for XP. The Archaeologist perk lets you unearth treasures, and the Excavation ability clears a 3x3 area.
+
+- Explorer: Passively gain XP just by traveling and discovering new chunks. Unlock Pathfinder for a speed boost on paths.
+
+- Fishing: Gain XP for every catch. Unlock the Lucky Lure perk for a higher chance of reeling in valuable treasure.
+
+- Hunter: Hunt passive animals for XP. Unlock Butcher's Bounty for a chance to get extra food drops.
+
+- Forager: Gain experience from harvesting natural flora. Unlock Gatherer's Grace for a chance at double drops.
+
+Prestige & Token System
+
+- Once a skill reaches Level 50, you can "Prestige"resetting that skill to Level 1 in exchange for a permanent XP boost and a valuable Prestige Token .
+
+- Spend your tokens in the Prestige Shop to purchase endgame items like the Elytra, Beacons, and powerful buffs.
+
+The Bestiary
+
+- Become the ultimate monster hunter! As you defeat creatures, you will unlock entries in your Bestiary.
+
+- Reach the mastery kill count for a mob to unlock a permanent special buff that activates whenever you kill one of them.
+
+New textures below for version 7.1.0
+
+Challenges & Adventures
+
+Quests & Bounties
+
+Open your Tome of Skills to find a constant stream of new challenges that reward you for your efforts.
+
+- Quests: Take on quests with three tiers of difficulty: Easy, Medium, and Hard. The harder the quest, the greater the reward! Earn massive amounts of Skill XP, rare items, and even Prestige Tokens for completing the toughest challenges.
+
+- Bounty Board: Accept up to three bounties at a time from the Bounty Board. These are smaller, rotating tasks perfect for earning a steady stream of extra XP while you play.
+
+Dynamic World Events
+
+The world is unpredictable and reacts to you! Based on your sk

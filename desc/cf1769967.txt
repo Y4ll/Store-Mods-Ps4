@@ -1,0 +1,98 @@
+ENDLESS INVENTORY
+Never see "Inventory Full" again.
+
+Imagine carrying a whole storage room... in your pocket.
+
+No more dropping loot to pick up loot
+No more half-finished mining trips
+No more "where did I put that sword?!"
+
+Endless Inventory gives you hundreds of inventory pages and a magical Page Dial that slides through ALL of them like flipping through a book.
+One tap = next page. Hold the button and... WHOOOOSH you fly through everything you own in seconds.
+
+Fast. Smooth. Addictive.
+
+FEATURES
+
+Endless Pages
+Up to 512 pages 27 slots = 13,824 slots of personal storage. All searchable, all sortable, all yours and it travels with you.
+
+The Page Dial (the fun part)
+Tap next page
+Sneak + tap previous page
+HOLD smooth fast slide (~4 pages/second) stops the instant you let go
+The dial always shows your page: "Page #3"
+Your hotbar becomes your slide control.
+
+Real Items. Real Slots.
+The page you're on IS your inventory real stacks, real counts (X/27). Nothing fake. Nothing ghosted.
+
+Instant Search
+Type 3 letters find any item across every page. Even in page 247.
+
+Hotbar Loadouts
+Save 6 presets ( fight, mine, build, brew...) switch with one tap. Your dial says "Loadout #2" at all times.
+
+Smart Auto-Sort
+One tap = Tools Ores Food Mob Drops Potions Redstone Blocks plus duplicate-stack merging. Neat freaks, rejoice.
+
+Death-Safe Storage
+Soulbound (default) all stored pages survive death
+Hardcore stored pages drop in dramatic Vault Remnant barrels at your death spot
+Either way: zero dupes, zero losses.
+
+Your World. Your Rules.
+Progression economy (8 64 cap) or full Open mode Void filter Auto-store Seal pages Chat commands all in-game configurable.
+
+Play Anywhere
+Android iOS Windows 10/11
+Touch or keyboard. Realms & multiplayer ready every player gets a private vault.
+
+CONTROLS
+Yes it's THIS simple.
+
+Next page tap the Page Dial
+Previous page sneak + tap
+Fast slide HOLD the dial & watch pages fly
+Full menu tap the Endless Satchel
+Loadouts tap the Loadout Dial
+Help the Endless Manual (or the golden strip on your inventory!)
+
+CRAFTING
+
+Endless Satchel 1 Ender Chest + 2 Shulker Shells + 2 Gold + 2 Leather
+Page Dial 1 Compass + 1 Amethyst + 2 Gold + 2 Redstone
+Loadout Dial 1 Clock + 1 Amethyst + 2 Gold + 2 Iron
+Free starter kit on first join!
+
+INSTALL in 30 Seconds
+
+1 Download Endless Inventory.mcpack
+2 Double-tap activate in Behavior Packs
+3 Join your kit arrives automatically
+
+No experiments needed MCPE + Bedrock 1.21.80+ .mcaddon fallback included
+
+GOOD to KNOW
+
+Versions? 1.21.80 latest (mobile, PC, Realms, servers)
+Experiments? Nope. Zero toggles.
+Multiplayer? Yes 100% private vaults.
+Items safe? Auto-save every 5s + corruption-proof format. Items are never deleted.
+World safe? Yes it only adds; uninstalling leaves your vanilla inventory untouched.
+
+AUTHOR & CREDITS
+
+Created, designed & coded by
+
+Concept & Game Design GURJAR
+100% Original Code GURJAR
+Recipes UI Balancing Docs GURJAR
+Published on CurseForge & MCPEDL GURJAR
+
+Original work Not affiliated with Mojang, Microsoft or any Marketplace add-on.
+Video/review? Awesome just credit GURJAR & link the page.
+
+RULES
+Play Share Make videos (with credit)
+Don't re-upload Don't resell Don't claim as yours

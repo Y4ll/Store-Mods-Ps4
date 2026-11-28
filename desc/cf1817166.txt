@@ -1,0 +1,65 @@
+This resource pack revamps the grey boxes you're always looking at into something with a bit more personality, with small pixel art scenes of what you're looking at. Now available on Bedrock edition, by Shrimpsnail and QuartzEnder.
+
+Main Features
+
+- redesigned GUI screens
+
+- toggleable animated screens
+
+- dynamic title backgrounds' sizes
+
+- coloured shulker boxes based on their prefix (see guide below)
+
+- solid compatibility with most resource packs
+
+- dedicated compatibility support for Deesse UI
+
+Available customization
+
+- removing the big left panel in the loom and in the grindstone: click the recipe book toggle
+
+- disabling animations in the stonecutter screen: click on the animation toggle on the top right
+
+- enlarging/diminishing the close button and the animation toggle: go to Settings -> Video -> select 'Pocket UI' if you want to enlarge, 'Classic UI' if you want to diminish it.
+
+Colouring Shulker boxes
+
+Due to Bedrock Edition's limitations, shulker boxes' screens do not automatically inherit their colour. In order to colour shulker boxes, you can either rename them manually with the anvil or download a script to do that automatically. We'll first go the renaming method first. Add one of these prefixes to your shulker box's name. The text doesn't necessarily need to be 'Shulker Box', it just needs to start with one of the prefixes, otherwise it will display the default colour. Here is the full table. Some colours have multiple colour codes:
+
+Black: 0r or jr
+
+Blue: 9r or 1r
+
+Brown: nr
+
+Cyan: 3r or sr
+
+Grey: 8r
+
+Green: 2 or q
+
+Light Blue: br
+
+Light Grey: 7, h or ir
+
+Lime: ar
+
+Magenta: 5r
+
+Orange: pr, 6r or vr
+
+Pink: dr
+
+Purple: ur
+
+Red: c, 4 or mr
+
+White: fr
+
+Yellow: er or gr
+
+Incomplete screens
+
+- villager
+
+- copper chest

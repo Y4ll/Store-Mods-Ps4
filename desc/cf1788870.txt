@@ -1,0 +1,170 @@
+TerraNova: Victorian Civil War add-on works for Minecraft Bedrock version 26.60+ and higher.
+
+Experience warfare like never before with longbows, ballistas, cannons, flintlocks, and more! War of the Charlottes from Terra to Minecraft! TerraNova: Victorian Civil War 2026 Ennea Apelpisia. All Rights Reserved.
+
+Overview:
+
+After the execution of Ennia Dyo and the Red Candles of the Blazing Castle tragedy, Evelina Charlotte declares all out war within the Victori Empire, planning to overthrow the house of Victorian Charlotte roses.
+The Victorian Civil War will decide on who will eventually rule over the Empire, will it be the south-western houses of Vallis Stellae and Altitudines Aurreae Montes led by house Charlotte Spider Lily or the north-eastern houses of Hortus Victoriae, Campi Mirabiles, and Serpentis Lacum led by house Victorian Charlotte Rose?
+
+Disclaimer:
+
+Photograph showcases a Minecraft build using parts of the add-on. That doesn't mean that the add-on has structures of any kind added to the base game for you to find as of now.
+
+Note: Not all information has been written here about the add-on so far. We have only specified the important and main content that you would like to know about.
+
+Table of Contents
+
+[BIOMES]
+Prairie
+Draconic Taiga
+
+[BLOCKS]
+[Nature Category]
+[Ores]
+Galena Ore
+Sphalerite Ore
+[Plants]
+Wild Barley
+Wild Flax
+Wild Wheat
+Crops:
+Barley
+Flax
+Flowers:
+Goldenrod
+[Items Category]
+[Crafting Stations]
+Metalworking Anvil
+Metalworking Table
+[Construction Category]
+[Metals]
+Brass
+Block of Brass Charge
+Block of Brass
+Iron
+Block of Pig Iron Charge
+Block of Pig Iron
+Lead
+Block of Raw Galena
+Block of Lead
+Steel
+Block of Steel Charge
+Block of Steel
+Block of Steel Plate
+Block of Carbon Steel Charge
+Block of Carbon Steel
+Block of Carbon Steel Plate
+Zinc
+Block of Raw Sphalerite
+Block of Zinc
+[Plants]
+Fibre Bale
+
+[ITEMS]
+[Equipment Category]
+[Bows]
+Longbow
+Draconic Longbow
+[Arrows]
+Sheaf Arrow
+[Flintlocks]
+Flintlock
+Flintlock Musket
+Flintlock Pistol
+Flintlock Rifle
+Flintlock Shotgun
+Flintlock Musket with Bayonet
+Flintlock Pistol with Bayonet
+[Cannons]
+Iron Cannon
+[Items Category]
+[Ingots]
+Brass Ingot
+Lead Ingot
+Pig Iron Ingot
+Steel Ingot
+Carbon Steel Ingot
+Zinc Ingot
+[Nature Category]
+[Plants]
+Crops:
+Barley
+Fibre
+Seeds:
+Barley Seeds
+Flax Seeds
+
+[MOBS]
+Syltheron
+
+Biomes:
+
+Biomes are regions in a world with distinct geographical features, plants, mobs, temperatures, humidity levels, colors, and more. Biomes separate every generated world into different environments, such as forests, deserts, and oceans.
+
+Prairie
+
+A new biome that can be found usually nearby plains and sunflower plains biomes.
+
+The biome has a yellowish tint to express the feeling of warmth summer, with wild barley, wheat, and goldenrods growing all over the biome.
+
+Plains villages can sometimes spawn in the biome.
+
+Draconic Taiga
+
+A new biome that can be found usually nearby taigas and mega taiga biomes.
+
+The biome has a dark evergreen tint with large bushes & ferns, wild wheat and mushrooms, dandelions and wildflowers, growing all over the biome.
+
+Taiga villages can sometimes spawn in the biome.
+
+Syltheron nests can sometimes be found in the biome, however they do not exist yet.
+
+Blocks:
+
+Crafting Stations
+
+The different crafting stations you can use in your world.
+
+Metalworking Anvil
+
+Rarity: Common
+Metalworking Level: Low
+Crafted at: Crafting Table
+Ingredients:
+Block of Pig Iron
+Pig Iron Ingot 3pcs
+
+Metalworking Table
+
+Rarity: Common
+Metalworking Level: Medium
+Crafted at: Crafting Table
+Ingredients:
+Steel Ingot 3pcs
+Logs 2pcs
+Metalworking Anvil
+Steel Rod 3pcs
+
+Items:
+
+Arrows
+
+Arrows have existed for a long time with all different functions and purpose.
+
+Sheaf Arrow
+
+Rarity: Common
+Crafted at: Crafting Table
+Ingredients:
+Metal Nuggets
+Stick 2pcs
+Feather
+
+Ballistas
+
+Ballistas are placeable equipment in which you can use to exterminate targets.
+
+To span and loose the ballista, you either have to sneak while interacting or jump when operating.
+
+Ballista tur

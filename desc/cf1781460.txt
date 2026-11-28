@@ -1,0 +1,233 @@
+EVERY BLOCK DROPS RANDOM ITEMS
+
+ONE BLOCK. ONE RANDOM REWARD. ENDLESS POSSIBILITIES.
+
+What if EVERY block you break could give you something completely unexpected?
+
+Imagine mining a piece of Dirt and suddenly receiving Diamonds. Breaking Stone and getting TNT. Or hitting the jackpot with a Netherite Ingot!
+
+Welcome to Every Block Drops Random Items, a chaotic Minecraft experience that transforms ordinary mining into an unpredictable game of luck.
+
+Every time you break a block, you receive ONE ADDITIONAL RANDOM ITEM.
+
+You might get something common, something valuable, or an incredibly rare treasure!
+
+You never know what the next block will give you!
+
+FEATURES
+
+1. RANDOM ITEM DROPS
+
+Every block broken by a player generates an additional random item.
+
+The reward is completely independent of the block being mined.
+
+- Break Stone Random Item
+
+- Break Dirt Random Item
+
+- Break Oak Log Random Item
+
+- Break Diamond Ore Random Item
+
+Any block can potentially reward you with something extraordinary!
+
+2. FOUR RARITY TIERS
+
+The addon features a weighted rarity system with four different reward categories.
+
+Rarity
+Drop Chance
+Description
+
+COMMON
+70%
+Everyday materials and resources
+
+UNCOMMON
+22%
+Valuable items and equipment
+
+RARE
+7%
+Powerful items and treasures
+
+LEGENDARY
+1%
+Extremely valuable rewards
+
+TOTAL DROP CHANCE: 100%
+
+Each block break selects a rarity tier first, then randomly selects an item from that tier.
+
+3. 135 RANDOM ITEM ENTRIES
+
+Discover 135 different reward entries across four rarity tiers!
+
+COMMON REWARDS 70%
+
+Everyday materials, crafting ingredients and basic resources.
+
+Coal, Raw Iron, Raw Copper, Raw Gold, Iron Ingot, Copper Ingot, Gold Ingot, Redstone, Lapis Lazuli, Quartz, Amethyst Shard, Flint, Stick, String, Bone, Feather, Leather, Rotten Flesh, Wheat, Carrot, Potato, Beetroot, Apple, Bread, Torch, Cobblestone, Dirt, Sand, Gravel, Oak Log, Oak Planks, Glass, Clay Ball, Brick, Paper, Book, Arrow, Egg, Snowball, Slime Ball, Gunpowder, Ink Sac, Glow Ink Sac, Prismarine Shard, Prismarine Crystals, Phantom Membrane, Honeycomb, Honey Bottle, Melon Slice, Pumpkin, Cookie, Bone Meal, Glowstone Dust, Obsidian, Iron Nugget, Gold Nugget, Kelp, Dried Kelp, Sweet Berries, Cocoa Beans, Sugar Cane, Red Mushroom, Brown Mushroom, Wheat Seeds, Beetroot Seeds, Melon Seeds and Pumpkin Seeds.
+
+UNCOMMON REWARDS 22%
+
+Valuable resources, useful equipment and special items.
+
+- Iron Pickaxe
+
+- Iron Axe
+
+- Iron Shovel
+
+- Ender Pearl
+
+- Emerald
+
+- Diamond
+
+- Golden Apple
+
+- Golden Carrot
+
+- Blaze Rod
+
+- Ghast Tear
+
+- Magma Cream
+
+- Experience Bottle
+
+- Name Tag
+
+- Saddle
+
+- Lead
+
+- Clock
+
+- Compass
+
+- Recovery Compass
+
+- Spyglass
+
+- Bucket
+
+- Water Bucket
+
+- Lava Bucket
+
+- Milk Bucket
+
+- TNT
+
+- Enchanted Book
+
+- Music Disc 13
+
+- Music Disc Cat
+
+- Music Disc Blocks
+
+- Music Disc Chirp
+
+- Music Disc Far
+
+- Music Disc Mall
+
+- Music Disc Mellohi
+
+- Music Disc Stal
+
+- Music Disc Strad
+
+- Music Disc Ward
+
+- Music Disc 11
+
+- Music Disc Wait
+
+- Music Disc Otherside
+
+RARE REWARDS 7%
+
+Powerful treasures, valuable blocks and Mob Spawn Eggs.
+
+- Diamond Block
+
+- Emerald Block
+
+- Gold Block
+
+- Iron Block
+
+- Ancient Debris
+
+- Netherite Scrap
+
+- Totem of Undying
+
+- Enchanted Golden Apple
+
+- Nether Star
+
+- Shulker Shell
+
+- Elytra
+
+- Heart of the Sea
+
+- Dragon Breath
+
+- Echo Shard
+
+- Trial Key
+
+- Ominous Trial Key
+
+- Heavy Core
+
+- Wind Charge
+
+- Breeze Rod
+
+- Zombie Spawn Egg
+
+- Skeleton Spawn Egg
+
+- Creeper Spawn Egg
+
+- Spider Spawn Egg
+
+- Enderman Spawn Egg
+
+- Witch Spawn Egg
+
+LEGENDARY REWARDS 1%
+
+The most valuable and extraordinary rewards in the addon!
+
+- Netherite Ingot
+
+- Netherite Block
+
+- Beacon
+
+- Conduit
+
+- Dragon Egg
+
+Only the luckiest players will discover these legendary treasures!
+
+4. SPECIAL REWARD ANNOUNCEMENTS
+
+Finding valuable loot feels even better when you receive a notification!
+
+When you obtain a Rare or Legendary reward, the addon displays a special message in chat.
+
+- Rare Drop Announcement
+
+- Legendary Drop Announcement
+
+Announcemen

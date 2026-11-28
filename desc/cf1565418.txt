@@ -1,0 +1,33 @@
+ACHIEVEMENT COMPATIBLE | NO player.json | NO EXPERIMENTAL FEATURES
+
+Avoid fall damage automatically with a smart water bucket system that performs an instant MLG whenever you fall from dangerous heights. As long as you have a Water Bucket anywhere in your inventory, the addon will handle the landing for you without requiring any manual action.
+
+How It Works
+
+When falling from a height greater than 4 blocks, the addon automatically places water at the landing position just before impact and removes it immediately afterward. This prevents fall damage while keeping the area clean.
+
+Requirements
+
+You must have at least one Water Bucket in your inventory. The bucket does not need to be equipped or held in your hand.
+
+If no Water Bucket is present in your inventory, the addon remains inactive and fall damage works normally.
+
+Automatic MLG Protection
+
+The system continuously checks for dangerous falls and activates only when needed. There are no buttons, commands, or extra items requiredsimply carry a Water Bucket and the protection will work automatically.
+
+Cross-Dimension Support
+
+The addon works in all dimensions, including:
+
+Overworld | The Nether | The End
+
+This allows safe travel and exploration without worrying about accidental fall damage, regardless of where you are.
+
+OTHER ADDONS YOU MIGHT LIKE
+
+No Fall Damage
+
+Zero fall damage! Automatic Resistance during free fall. No items, commands, or configs needed. 100% Achievement compatible & No Experimental features!
+
+If you prefer a solution that requires zero inventory management, check out No Fall Damage. While the bucket system automates the classic MLG mechanic, this addon applies an instant, temporary Resistance effect the moment you fallnegating all impact damage without needing a Water Bucket (or any other item) in your inventory.

@@ -1,0 +1,19 @@
+Project Description:
+
+Double Doors is a lightweight quality-of-life add-on designed to streamline your gameplay by allowing you to open and close adjacent double doors simultaneously with a single interaction. Compatible with every vanilla and custom door type in the game, it removes the tedious friction of having to click each panel individually. It is clean, reliable, and effective, integrating seamlessly into any world without requiring experimental toggles or complex setup.
+
+Important Information:
+
+- No Experiments will need to be activated to play.
+
+- No Player files are used in this project.
+
+- Real-time double door feature.
+
+- Lightweight script.
+
+- Have something to say? Join the Discord.
+
+- This Project is 100% achievement compatible.
+
+It is often the smallest details that define a polished gameplay experience, and having only one door swing open while its counterpart remains shut instantly breaks immersion. This add-on fixes that minor annoyance, ensuring every grand entrance or cozy cottage threshold functions the exact way it should.

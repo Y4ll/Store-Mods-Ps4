@@ -1,0 +1,24 @@
+Robot Survival Assistant
+
+Meet Robot, your personal survival assistant in Minecraft Bedrock!
+
+Robot is designed to help you during your adventures and make survival more enjoyable. It can assist with missions, mining, combat, item management, and other useful survival tasks.
+
+Features
+
+- Interactive robot companion
+- Mining assistance
+- Missions and tasks
+- Combat assistance
+- Item and inventory management
+- Useful survival features
+- Designed for Minecraft Bedrock survival
+
+Important Information
+- Experimental Features: Not Required (This may change in future updates).
+- Designed for Minecraft Bedrock Edition.
+- The addon can be used in Survival and Creative worlds.
+- Make sure you are using a compatible version of Minecraft Bedrock.
+- For the best experience, install both the Behavior Pack and Resource Pack included in the mcaddon.
+
+- Two files available: one in English and another in Spanish

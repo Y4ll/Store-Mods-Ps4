@@ -1,0 +1,50 @@
+Iron Vehicles is a vehicle and industry addon for Minecraft Bedrock Edition that adds functional vehicles, fuel production, machines, resources, and crafting systems to your world.
+
+=Oil=
+
+You can now find Oil throughout the world. Mining it will give you Crude Oil.
+
+=Refinery=
+
+This machine is used to refine Crude Oil. Provide Crude Oil and an Empty Bucket to receive a Bucket of Refined Oil.
+
+-consumes coal
+
+=Distiller=
+
+This machine transforms a Bucket of Refined Oil into Fuel for your vehicles!
+
+-consumes coal
+
+=Industrial Anvil=
+
+This block is used to craft Metal Plates. Place 4 Iron Ingots on the Industrial Anvil and interact with it using the Hammer.
+
+=Vehicle Assembler=
+
+To build the addons vehicles, you will need this machine. Using it is simple: select a vehicle, provide the required materials, and that's it you've built your first vehicle!
+
+=Vehicles=
+
+To make the vehicles work, remember to fuel them first!
+
+-Car-
+
+Seats up to 2 players.
+
+-Airplane-
+
+Seats 1 player only.
+
+-Drill-
+
+3x3 excavation
+dedicated inventory
+space for one player
+
+=Motorcycle=
+
+space for one player
+DASH ability
+
+More vehicles, machines and features may be added in future updates!

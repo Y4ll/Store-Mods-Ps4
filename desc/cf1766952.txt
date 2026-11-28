@@ -1,0 +1,55 @@
+Meta Core Superheroes for Minecraft Bedrock
+
+Build your hero, unlock powerful abilities, and explore a world of advanced technology. Meta Core combines playable superhero content with a framework that lets creators build their own heroes, villains, and heropacks.
+
+Suits That Bring Your Hero to Life
+
+Discover superhero suits with custom models, textures, and animations. Deploy nano armor, control supported masks and hoods, and fabricate new suits using dedicated crafting stations.
+
+Collect Beetle Scarabs, wield Lantern Rings, and develop your character through Gene-Tech skill trees.
+
+Choose Your Powers
+
+Create your own combination of active abilities and passive upgrades, including:
+
+- Flight, gliding, super strength, and enhanced speed
+
+- Energy beams, blasts, bombs, and construct weapons
+
+- Ground Smash, Super Punch, Thunderclap, and Rocket Slam
+
+- Web abilities, forcefields, damage resistance, and immunities
+
+- Custom weapons, gadgets, and throwables
+
+Available abilities and upgrades depend on your equipped suit, active powers, and installed heropacks.
+
+Technology and Progression
+
+Gather ores and materials, craft specialized technology, and build your next upgrade. Meta Core includes material fabrication, suit construction, injections, and tools for managing your powers.
+
+The T-Phone brings useful apps and guidance into the game, while the Gene-Tech Chip unlocks access to supported upgrade apps.
+
+Create Your Own Heropack
+
+Want to make your own superhero or villain? Start with the Template Heropack and connect your suits, textures, abilities, injections, and recipes to Meta Cores systems.
+
+Heropacks require Meta Cores Behavior Pack and Resource Pack.
+
+Getting Started
+
+- Import Meta Core and activate both its Behavior Pack and Resource Pack in your world.
+
+- Craft the T-Phone and open the Fourth Wall app for guidance.
+
+- Craft a Gene-Tech Chip to access upgrade apps.
+
+- Gather materials, obtain a suit or power source, and start developing your hero.
+
+Guides and Community
+
+Visit the Meta Core Hub for tutorials, crafting information, and creator references.
+
+Join the Discord for support, updates, and sharing your creations.
+
+Meta Core is a community addon for Minecraft Bedrock Edition and is not affiliated with Mojang or Microsoft.

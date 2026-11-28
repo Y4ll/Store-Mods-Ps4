@@ -1,0 +1,53 @@
+Become a Mermaid in Minecraft!
+
+Transform into a Mermaid: Swim freely and explore the ocean like never before.
+
+Magical Accessories & Ancient Weapons: Equip powerful gear to resist the Old One.
+
+Dive into an enchanting underwater adventure!
+
+Enable Beta API Options for the best experience
+
+V4.0 Showcase
+
+V3.1
+
+V3
+
+V2
+
+V1
+
+V4.0
+
+Sea of Lament addedSea of Lament is an experimental item that consumes mana to summon homing magic blades.
+
+Its mechanics may be redesigned and rebalanced in the future.
+
+V3.1
+
+trident effect rollback
+
+(but removed buff)eternity_breath rollback
+
+Now if you're not in the water in a mermaid state, fin dont goes back to the human leg
+
+V3
+
+- Cheat activation and beta api must be on
+
+model remake
+
+- armor added
+
+lim:m_diadem
+
+lim:m_magic_circle
+
+lim:m_eternity_fin
+
+lim:m_pattern_of_the_ancient_sea
+
+it all added in creative inventory
+
+Any unauthorized modifications or uploads to another site without Lim's permission may be legally processed

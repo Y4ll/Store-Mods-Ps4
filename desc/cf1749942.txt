@@ -1,0 +1,81 @@
+The Ultimate Performance-Friendly Deferred PBR Shader for Minecraft Bedrock
+
+About The Project
+
+ZenXveda Reimagined Shaders (v2.0.0) is an overhauled visual pack built specifically for the Minecraft Bedrock Deferred Technical Preview (Vibrant Visuals). Engineered from the ground up to bring iconic Java-shader visuals3D layered clouds, dynamic fluid caustics, filmic 6000K sunlight, and vibrant biomeswhile strictly delivering buttery-smooth 60+ to 144+ FPS on PC, Mobile, and Consoles!
+
+Key Features & Next-Gen Upgrades
+
+Next-Gen Ultra Fluid Water & Optical Caustics
+
+Powered by 24 to 30 Gerstner wave octaves, Bedrock 26.60+ PBR specular reflections, and animated real-time caustics (power: 4, scale: 0.4). Sunlight refracts into dancing networks across riverbeds and ocean trenches with crystal-clear underwater clarity.
+
+Exclusive Shader Clouds & 100% Vanilla Cloud Occlusion
+
+Zero cloud clipping! Vanilla clouds are completely occluded, allowing only our custom stylized 3D volumetric shader clouds and skybox cubemaps to illuminate the sky. Enjoy breathtaking blocky formations during the day and dramatic warm silhouettes at dusk.
+
+6000K Photometric Daylight & Filmic ACES Tonemapping
+
+Calibrated to an authentic ACES filmic tonemapping curve. Midday solar illuminance peaks at a natural 95,000 lux (6000K daylight) with soft highlight rolloff, smoothly transitioning into rich amber sunrises and cool, peaceful midnight skies.
+
+Vibrant Biome Color Grading & Alive Worlds
+
+No more washed-out vanilla palettes! Custom color curves bring punchy contrast and vibrant life to every biome: lush plains, cherry groves, deep dark caverns, and golden savannas look stunning in every biome transition.
+
+Infinite Horizon Sightlines & Zero Fog Walls
+
+Blinding fog cutoffs are officially removed! Fog start distance is pushed all the way out to 0.92 1.0 of your chunk boundary, letting you marvel at massive megabases, mountain chains, and ocean vistas with crystal clarity.
+
+Specular Glowing Ores & Optical Flame Bloom
+
+Never miss rare ores in the dark again! Diamond, Gold, Emerald, Copper, and Iron blocks feature multi-frame specular glints, while torches, campfires, soul lanterns, and Nether lava emit a warm in-engine optical bloom.
+
+Performance First 100% Lag-Free (60+ FPS)
+
+Purged of all lag-inducing bloat and unnecessary textures. At an ultra-lightweight ~5.0 MB file size, ZenXveda Reimagined Shaders guarantees rock-solid 60+ to 144+ FPS performance across Windows PC, Android, iOS, and Consoles!
+
+Installation & Setup Guide
+
+Compatible with Minecraft Bedrock Edition 1.20+ through 1.21.60+ (and Preview 26.60+):
+
+1. Ensure you are running Minecraft Bedrock Edition (1.20+, 1.21+, or 26.60+).
+2. Download ZenXveda_Reimagined_Shaders_v2.0.0.mcpack from the Files tab and open it.
+3. In World Settings or Global Resources, activate ZenXveda Reimagined Shaders at the top.
+4. (For Full PBR Visuals): Go to Settings Video and switch Graphics Mode to Deferred Technical Preview!
+
+Platform Compatibility & Benchmarks
+
+Platform
+Engine Version
+Supported Enhancements
+Target Frame Rate
+
+Windows 10 / 11 PC
+Bedrock 1.20+ / 1.21+ / 26.60+
+Full Deferred PBR + 30-Octave Waves + Caustics
+60 144+ FPS
+
+Android (Vulkan / GLES)
+Bedrock 1.20+ / 1.21+ / 26.60+
+Atmospheric Sky + Fluid Water + Glowing Ores
+60 FPS Stable
+
+iOS (Apple Metal)
+Bedrock 1.20+ / 1.21+ / 26.60+
+Atmospheric Sky + Fluid Water + Glowing Ores
+60 120 FPS
+
+Consoles (Xbox / PS)
+Bedrock 1.20+ / 1.21+ / 26.60+
+Custom Skybox + Block Gleam + Emissive Bloom
+60 FPS Rock-Solid
+
+Recommended Companion Pack: Glowing Ores Pro
+
+Glowing Ores Pro by ZenXveda (64K+ Downloads)
+
+The perfect partner for ZenXveda Reimagined Shaders! Spot Diamond, Netherite, Ancient Debris, Gold, Iron, and Emerald ores effortlessly in dark caverns with vibrant, 100% achievement-safe glowing ore outlines. Fully optimized to illuminate deep caves with spectacular specular shine!
+
+Join The Community & Support ZenXveda
+
+Help fund future shader updates, vote on new vis

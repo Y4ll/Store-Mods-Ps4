@@ -1,0 +1,95 @@
+Aces End is a Minecraft: Bedrock Edition add-on that expands the End with three new regions, End storms, nine new creatures, two boss fights, upgraded End cities and ships, new structures, equipment, farming and building blocks.
+
+Beyond the main island, the outer End is reworked into distinct regions, each with its own terrain, plants, mobs, fog and ambient sounds. End cities and end ships are upgraded with trial-style spawners and vaults, new structures generate across the islands, and two bosses guard the add-on's best rewards.
+
+Upcoming Creator Features Is Required
+
+Three new regions generate in the outer End, more than 1,000 blocks from the centre: the crystal End Spire, the golden End Wilds and the poisoned Blighted Barrens.
+
+End Spire
+
+- Ground: Broach, Spire Base and Albite crystal formations
+
+- Terrain: crystal spikes, floating islands, hanging formations, ceiling crystals, landmark spires and Broach veins
+
+- Albite crystals: Small Albite Bud, Albite Bud and Lengthened Albite grow up from floors or hang from ceilings. A crystal that loses the block it grows from breaks into Albite Shards. Landing on an upward bud deals damage like pointed dripstone.
+
+- Mobs: Referents only
+
+- Atmosphere: cold slate-violet fog, drifting crystal glints and amethyst chimes. Occasionally every crystal rings at once.
+
+End Wilds
+
+- Ground: Flaxen End Stone and End Sediment
+
+- Plants: Flaxen Growth, Flaxen Thicket, Flaxen Litter, Flaxen Lichen and Flaxen trees
+
+- Mobs: mostly Hurlers, sometimes Enderjowls, plus End Bovines
+
+- Atmosphere: dusk-amber fog, drifting golden fluff, fireflies and rustling growth, with occasional gusts of wind
+
+- End storms never reach the End Wilds.
+
+Blighted Barrens
+
+- Ground: End Blight and Faded Blight, patched with End Sediment
+
+- Plants: Blighted Growth, Blighted Fungus and Blighted Litter
+
+- Terrain: blight mounds, cones, spikes and vents
+
+- Blight Geysers: they rumble for a second, then launch anything standing on them high into the air. Stepping on one sets it off sooner.
+
+- Mobs: the Ender Imago and endermites, with the occasional End Bovine
+
+- Atmosphere: sickly plum fog, rising spores and low moans. Now and then the darkness closes in for a few seconds.
+
+Purple thunderstorms roll over the End on their own: dark violet fog, a blackened sky, purple rain, frequent lightning that can strike players, and hostile mobs drawn out of the dark.
+
+When and where
+
+- Each storm lasts 3-7 minutes, with 8-20 minutes of clear weather between storms.
+
+- The storm timer only runs while a player is in the End, and it is saved with the world.
+
+- End Spire and Blighted Barrens: every storm
+
+- Plain End islands: heavy storms only (about 40% of storms)
+
+- End Wilds: never
+
+- Storms fade in and out gradually, including at region borders.
+
+Lightning
+
+- Purple bolts strike every few seconds, sometimes in pairs. Each flash briefly lifts the fog, and close strikes shake the camera.
+
+- Lightning can strike a player standing in the open. The air crackles around the player for about a second first, and moving away avoids the strike.
+
+- A strike deals 5 damage and sets the target on fire.
+
+Sky and fog
+
+- Dark violet fog closes in to a few dozen blocks and a cloud layer covers the sky.
+
+- Purple rain falls everywhere except under a roof.
+
+- All storm sounds are vanilla Minecraft sounds.
+
+Storm spawns
+
+- Storms bring hostile mobs: mostly endermen that hunt players, plus endermites and Enderjowls.
+
+- Up to 5 storm mobs can be near each player.
+
+Commands
+
+- /scriptevent ae:end_storm start starts a storm, start heavy starts a heavy storm, stop ends it and status shows the timer.
+
+Nine new creatures, each tied to its own part of the End: predators, flyers, grazers and the things that hunt endermen.
+
+Referent (End Spire)
+
+- Hungry: its jaw is open and it hunts players. It swallows any mob that comes within reach, then sleeps for 2-4 minutes. Hitting a sleeping Referent wakes it.
+
+- Feeding: throw items into its open mouth (up to 10 per feeding)

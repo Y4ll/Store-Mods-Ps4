@@ -1,0 +1,203 @@
+Way More Golems lets you build golems out of almost any block in the game. There are over 300 of them, from cheap Dirt and Planks Golems to huge Netherite and Beacon Golems. Every golem looks like the block it's made of, and the block decides how strong it is.
+
+How to build
+
+Build them just like an Iron Golem: four blocks in a T-shape and a Carved Pumpkin on top.
+
+Blocks for Golems
+
+There are golems made of well-known blocks like Diamond, Gold and Emerald, but also of blocks from the latest updates: a Creaking Heart Golem that wakes up at night, Poplar and Pale Oak golems, Resin Golems, and Sulfur and Cinnabar golems from the new caves.
+
+Special abilities
+
+Many golems come with their own ability, based on the block they're made of. Some examples:
+
+- Dispenser Golem shoots arrows, wind charges or fire charges you load into it
+
+- Beehive Golem sends angry bees after your enemies
+
+- Sulfur Golem makes geysers erupt that launch enemies away
+
+- Furnace Golem smelts your items while it walks around
+
+- Jukebox Golem plays your music discs
+
+- Redstone Golem's electric hits jump from enemy to enemy
+
+And many more! For an in-game guide, craft a Golem Guide (Book + Carved Pumpkin) to see what each golem can do.
+
+All Golems
+
+The stats and abilities of every golem:
+
+Unique Golems:
+
+Golem
+HP
+Damage
+Ability
+
+Beacon Golem
+220
+15
+A walking beacon. Right-click to choose its effects.
+
+Netherite Golem
+280
+25
+The strongest golem. Immune to fire and lava.
+
+Ancient Debris Golem
+200
+19
+Very strong and immune to explosions, fire and lava.
+
+Diamond Golem
+180
+20
+Tougher and stronger than an Iron Golem.
+
+Emerald Golem
+100
+13
+A sturdy defender, about as strong as an Iron Golem.
+
+Obsidian Golem
+180
+11
+A slow, heavy tank. Immune to fire and lava.
+
+Crying Obsidian Golem
+140
+10
+A heavy tank that slowly heals itself. Immune to fire and lava.
+
+Gold Golem
+70
+11
+Weaker, but faster than other golems.
+
+Lapis Golem
+80
+9
+Enemies it kills drop extra XP.
+
+Redstone Golem
+70
+8
+Its hits jump between nearby enemies.
+
+Coal Golem
+70
+8
+Immune to fire and stronger while burning. Refuels Furnace Golems.
+
+Quartz Golem
+60
+7
+A solid defender from the Nether.
+
+Amethyst Golem
+70
+9
+Crystal shards hit enemies around its target.
+
+Raw Iron Block Golem
+85
+11
+A rough, unpolished defender. Weaker than an Iron Golem.
+
+Raw Gold Block Golem
+65
+8
+Fast but fragile, like the Gold Golem.
+
+Raw Copper Block Golem
+65
+7
+A cheap, rough defender.
+
+Cut Copper Golem (+ Exposed, Weathered, Oxidized)
+75
+8
+Slowly oxidizes and gets slower. Wax it with honeycomb, scrape it with an axe.
+
+Chiseled Copper Golem (+ Exposed, Weathered, Oxidized)
+75
+8
+Slowly oxidizes and gets slower. Wax it with honeycomb, scrape it with an axe.
+
+Copper Block Golem (+ Exposed, Weathered, Oxidized)
+75
+8
+Slowly oxidizes and gets slower. Wax it with honeycomb, scrape it with an axe.
+
+Copper Grate Golem (+ Exposed, Weathered, Oxidized)
+65
+8
+Slowly oxidizes and gets slower. Wax it with honeycomb, scrape it with an axe.
+
+Sculk Golem
+70
+9
+Blinds enemies with Darkness.
+
+Sulfur Golem (also: Polished Sulfur, Chiseled Sulfur, Sulfur Bricks)
+90
+8
+Every few hits a sulfur geyser erupts and launches enemies away.
+
+Potent Sulfur Golem
+100
+8
+Like the Sulfur Golem, but tougher. Erupts every 4th hit.
+
+Cinnabar Golem (also: Polished Cinnabar, Chiseled Cinnabar, Cinnabar Bricks)
+90
+8
+Poisons everything it hits.
+
+Dripstone Golem
+80
+9
+Every 4th hit drops a stalactite on its target.
+
+Tuff Golem
+50
+6
+A cheap, simple defender.
+
+Magma Golem
+60
+8
+Sets enemies on fire. Immune to fire.
+
+Netherrack Golem (also: Warped Nylium, Crimson Nylium)
+35
+5
+Its head burns forever and sometimes sets enemies on fire.
+
+Nether Wart Block Golem
+45
+5
+A cheap Nether defender. Immune to fire.
+
+Warped Wart Block Golem
+45
+5
+A cheap Nether defender. Immune to fire.
+
+Basalt Golem (also: Smooth Basalt, Polished Basalt)
+65
+7
+Weakens enemies with every hit. Immune to fire.
+
+Blackstone Golem
+55
+6
+A Nether defender. Immune to fire.
+
+Soul Sand Golem (also: Soul Soil)
+60
+6
+Slows down all ene

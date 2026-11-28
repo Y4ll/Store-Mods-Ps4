@@ -1,0 +1,169 @@
+Farmers Toolkit
+
+Farmers Toolkit is a farming expansion that adds practical, immersive tools to improve animal handling and everyday agriculture in Minecraft. Whether you're running a small homestead or building a massive ranch, this addon gives you better control over your livestock and farming workflow.
+
+New Items
+
+Shepherds Crook
+
+Move animals with precision. Gently push or pull livestock to where you actually want them. No more chaotic herding or awkward nudging. Perfect for:
+
+- Organizing pens
+
+- Loading animals into transport
+
+- Adjusting mob positioning
+
+- Building cleaner, more controlled farms
+
+Pull
+Push
+
+Crafting
+
+The Shepherds crook can be crafted with sticks and planks
+
+Sickle
+
+Harvest smarter, not harder. The Sickle lets you harvest fully grown wheat without breaking the crop. Instead of destroying the plant and forcing you to replant, the Sickle cuts it back down to the first growth stage Perfect for:
+
+- Large wheat fields
+
+- Survival farms
+
+- Reducing repetitive replanting No more constant seed replanting. No more uneven crop patches. Just smooth, efficient farming.
+
+Crafting
+
+The sickle can be crafted with iron ingots and sticks
+
+Livestock Transport Crate
+
+Transport animals safely and cleanly. No leads, boats, or chaos required.
+
+The Livestock Transport Crate allows you to pick up and relocate select passive mobs with ease. Perfect for organizing farms, building trading halls, or moving animals long distances.
+
+These mobs can be captured at any age:
+
+- Chicken
+
+- Cat
+
+- Rabbit
+
+- Frog
+
+- Parrot
+
+- Ocelot
+
+Some mobs are Baby Capture Only
+
+- Turtle
+
+- Goat
+
+- Mooshroom
+
+- Wolf
+
+- Sheep
+
+- Pig
+
+- Cow
+
+- Armadillo
+
+- Fox
+
+Because let's be real a fully grown cow isn't gonna fit.
+
+Perfect for:
+
+- Compact transport solutions
+
+- Clean barn organization
+
+- Long-distance relocation
+
+No more dragging mobs across half the world. No more broken leads. Just simple, controlled transport.
+
+Capture
+Free
+
+Crafting
+
+The Livestock transport crate can be crafted with planks and an iron bar.
+
+Watering can
+
+Give your crops a helping hand.
+
+The watering can works on crops, saplings and farmland. For crops and saplings it works like bonemeal giving the crop or sapling a chance to advance to the next growth stage. For farmland it will moisten the soil.
+
+Perfect for:
+
+- Aesthetic farms with no water source
+
+- Early game when bones can be hard to come by
+
+Crafting
+
+the watering can is crafted with iron ingots
+
+Farmer's Hat
+
+The Farmers Hat gives you a subtle edge in the fields by granting Speed and Haste while worn. Move faster, harvest quicker, and breeze through farm chores.
+
+Perfect for:
+
+- Tending large farms efficiently
+
+- Speeding up harvesting and planting
+
+- Adding a stylish, practical accessory
+
+Crafting
+
+The farmers hat can be crafted with wheat and string.
+
+Traps
+
+Make fishing easier and keep your farm rabbit free with the new Farmer's Toolkit traps!
+
+Rabbit trap
+
+The rabbit trap can be placed on any solid block and will need to be baited with a carrot after placing to attract rabbits. The bait can be retrieved by crouching and clicking on the trap.
+
+After catching a rabbit the trap will be closed and can be reset by emptying the rabbit from the trap.
+
+Crafting
+
+Fish trap
+
+The Fish trap can be placed on the surface of water and will over time catch fish (or junk) for you.
+
+Crafting
+
+Designed for Survival
+
+- Every tool in this pack is:
+
+- Balanced for survival gameplay
+
+- Crafted to feel vanilla-friendly
+
+- Built with multiplayer compatibility in mind
+
+No unnecessary clutter. No overpowered mechanics. Just smarter farming.
+
+Keep in touch!
+
+If you have any feedback, suggestions, bug reports or just want to know what's coming next join us on our socials!
+
+Support Voxel Forge Studios
+
+We love creating Minecraft content, and with your support, we can continue making even more of it free for the community.
+
+Every contribution means a lot to us. If you'd like to support our work, you can find us on Ko-fi.

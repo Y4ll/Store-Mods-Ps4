@@ -1,0 +1,44 @@
+Natural Mystic PLUS
+
+Natural Mystic Plus is an updated version of PHOs Natural Mystic Shaders for Minecraft bedrock edition.
+
+Changes from the original project:
+
+- Updated for the latest version (1.26.60+)
+
+- Added cloud reflection for water
+
+- Better detection hacks
+
+Supported platforms
+
+- Windows (Direct3D Shader Model 4.0+)
+
+- Android (OpenGL ES 3.1+)
+
+- iOS (Untested & Unrecommended)
+
+Installations
+
+Install these tools depending on your device:
+
+- Windows: BetterRenderDragon or Wyvern Loader
+
+- Android: MB Loader
+
+- iOS: Hynis
+
+And now, your game is able to load shaders from resource packs.
+See "Files" to download the .mcpack and apply it!
+
+Building
+
+Source codes: https://github.com/Rinloid/natural-mystic-plus
+
+Install Lazurite and follow its documentation to build.
+You also need uniform overrides for the base vanilla materials which is also described on the documentation: add BUILTIN_MinecraftCameraPosition as MinecraftCameraPosition and BUILTIN_MinecraftTimeOfDay as MinecraftTimeOfDay.
+
+License
+
+CC0
+No Rights Reserved

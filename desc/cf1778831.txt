@@ -1,0 +1,13 @@
+DH Vein Miner enhances the mining experience in Minecraft Bedrock by allowing you to automatically extract all connected ore blocks when you break one of them with a pickaxe. This feature makes resource gathering easier, saves time, and reduces the effort required to mine large quantities of ores.
+
+You no longer have to break each block individually: simply use your pickaxe on an ore, and the add-on will take care of the rest. Make your mining expeditions faster, more convenient, and more efficient!
+
+___________________________________________________________
+
+Report errors or bugs to Support.dhdev@gmail.com
+
+___________________________________________________________
+
+The add-on will be updated soon, adding new mechanics and improvements.
+
+By DHdev

@@ -1,0 +1,154 @@
+<center>
+
+ZenXveda Infinite Enchanter
+
+Break Vanilla Limits Over-Enchant Up To Level 32,767!
+
+Forge unstoppable God Weapons, impenetrable God Armors, and hyper-efficient God Tools with an interactive Bedrock Slider UI and real-time Script API simulation!
+
+NO COMMAND GLITCHES NO LEVEL CAPS 100% SURVIVAL READY
+
+ABOUT THIS ADD-ON
+
+Tired of being capped at Sharpness V, Fortune III, or Protection IV? The ZenXveda Infinite Enchanter introduces the ZxV Advance Enchanting Table to Minecraft Bedrock Edition allowing you to craft unstoppable God Weapons, impenetrable God Armors, and hyper-efficient God Tools without glitches or command limits!
+
+Unlike standard commands that glitch or reset upon reloading your world, this add-on utilizes a custom-built Script API Simulation Engine. Over-limit enchantments are tracked via persistent dynamic properties and execute true in-game mechanics: direct damage multipliers, guaranteed ore drop batches, high-speed haste scaling, and authentic golden glowing lore!
+
+WHY CHOOSE THIS ADD-ON?
+
+INTERACTIVE SLIDER UI
+
+Equip any weapon, tool, or armor piece and interact with the table to open a custom Bedrock form with real-time level sliders up to Level 32,767!
+
+INSTANT GOD TIER PRESETS
+
+Choose between rapid 1-click presets: Custom Sliders, instant Max God Tier (32,767), standard vanilla caps, or reset all with a single tap.
+
+REAL SCRIPT SIMULATION ENGINE
+
+Calculates true bonus melee damage, supersonic projectile velocity, instant mining haste scaling, and multi-ore drop batches without crashing or resets!
+
+3D ANIMATED ALTAR BLOCK
+
+Features a handcrafted 3D obsidian altar topped with a floating arcane spellbook that opens and emits glowing enchantment particles!
+
+AUTHENTIC GOLDEN GLOWING LORE
+
+Over-limit enchantments permanently register in item lore with authentic golden glowing text and dynamic Script API properties!
+
+UNIVERSAL GEAR SUPPORT
+
+Works across all equipment: Swords, Maces, Axes, Pickaxes, Full Armor Sets, Bows, Crossbows, Tridents, Shears, and Fishing Rods!
+
+SURVIVAL CRAFTING RECIPE
+
+Craft the ZxV Advance Enchanting Table in any standard Crafting Table using balanced survival ingredients:
+
+2x Diamonds 1x Netherite Ingot 5x Crying Obsidian 1x Enchanting Table
+
+Spoiler
+
+ZxV Advance
+Enchanting Table
+
+GOD-TIER ENCHANTMENT SHOWCASE
+
+Witness true scaling power across Sharpness, Fortune, and Looting pushed beyond vanilla barriers to level 32,767!
+
+Sharpness 32,767 God Weapons
+
+Vanilla Sharpness V grants only +3.0 bonus damage. In the ZenXveda Infinite Enchanter, every single level injects direct true melee scaling one-shotting the Warden and Ender Dragon!
+
+Spoiler
+
+Sharpness V (Vanilla)
+
+~11 Damage
+
+2-3 hits for basic mobs
+
+Sharpness 100
+
+108+ Damage
+
+One-shots Iron Golems
+
+Sharpness 32,767 (GOD TIER)
+
+32,775+ Damage!
+
+One-shots Warden & Dragon!
+
+Netherite Sword GOD WEAPON
+
+Sharpness 32767
+
++32,775 Attack Damage
+
+Fortune 32,767 God Tools
+
+Mining with Fortune multiplies harvests across Diamonds, Deepslate Ores, Emeralds, Lapis, Redstone, Amethyst, and Raw Ores! Capped at 256 items (4 full stacks per ore) with anti-crash protection.
+
+Spoiler
+
+Fortune III (Vanilla)
+
+1 4 Diamonds
+
+Average ~2.2 per ore
+
+Fortune 100
+
+~60 120 Diamonds
+
+Instant 1-2 stacks per ore!
+
+Fortune 32,767 (GOD TIER)
+
+Up to 256 Diamonds!
+
+4 FULL STACKS per single ore!
+
+Netherite Pickaxe GOD TOOL
+
+Fortune 32767
+
+Yields 4 stacks per diamond ore
+
+Looting 32,767 God Weapons
+
+Tired of grinding hours for Wither Skeleton Skulls, Ender Pearls, or Tridents? Over-limit Looting guarantees extreme mob drop amounts:
+
+Spoiler
+
+Looting III (Vanilla)
+
+~5.5% Skull Chance
+
+Average 1 skull per 20 kills
+
+Looting 50
+
+2 5 Guaranteed Skulls
+
+Plus 60+ bones & coal
+
+Looting 32,767 (GOD TIER)
+
+16 32 Skulls PER KILL!
+
+Summon multiple Withers in 1 kill!
+
+Netherite Sword GOD WEAPON
+
+Looting 32767
+
+Guarantees 16-32 rare drops per mob
+
+QUICK INSTALLATION GUIDE
+
+Follow these simple setup steps to activate the add-on in your world:
+
+Spoiler
+
+1. Download the .mcaddon (

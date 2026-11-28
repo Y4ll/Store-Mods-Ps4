@@ -1,0 +1,25 @@
+A small custom resource pack for the XP Games Backrooms addon.
+
+It replaces lobby walls, carpet, ceiling, lights, and phased wallpaper with my own textures, plus a few model/texture tweaks for the hazmat suit and villager faceling also made by me.
+
+Includes:
+
+- Custom lobby walls (arrow, spotted, striped) + baseboards and slabs
+
+- Carpet and ceiling textures
+
+- Ceiling lights (on / off / broken)
+
+- Phased wallpaper & carpet (exits area)
+
+- New hazmat suit
+
+- Custom stilllifes
+
+put this pack above it in the list so the texture apply.
+
+By namenotgreg. Have fun! :)
+
+The Gregrooms discord server https://discord.gg/XjbZmcVeS
+
+special thanks to my supporters Qwertyblitz4431, Someonesleeping, Kalashini1192, Speedy0204yt and TreyboneFairban!

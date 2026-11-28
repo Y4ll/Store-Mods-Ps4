@@ -1,0 +1,11 @@
+How to use this Add-On
+
+- Look in the recipe book to find what you need to craft an item which, when worn, lets you become One Punch Man! You are super strong and resistant, every punch does a ton of damage! You are also given some items that let you do the following:
+
+- Serious Punch: Right-click for a short wind-up, then a shockwave straight ahead. You can hold right-click to charge it up. On the low end it deals 5000 damage to everything in a cone (about 35) up to 40 blocks away. It also digs a 40-block tunnel that widens from 3 to 8 blocks across.
+
+- Consecutive Normal Punches: Right-click to start a 1.2-second flurry of fists. Anything within 5 blocks in front of you (a wide, roughly 60 cone) takes 200 damage every 0.2 seconds, with a little knockback.
+
+- Serious Jump: Right-click launches you far forward and up. You can hold right-click to charge it up. When you land, a shockwave knocks back mobs within 4 blocks, without damaging them.
+
+- Serious Speed: Right-click makes you go "so fast time seems to stop". Mobs around you are "frozen" and you leave behind an after-image.

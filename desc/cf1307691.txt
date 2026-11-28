@@ -1,0 +1,117 @@
+Minecraft Forum Thread
+
+GitHub Page | Issue Tracker
+
+Overview
+
+This addon humanizes vanilla mobs with Moe anthropomorphism style.
+Most designs are from Mob Talker Mod and old Cute Mob Models Mod, other designs are by many artists who love Mob Talker and Cute Mob Models.
+
+It's mostly just a visual change, though some options allow to change the mob's textures by using a name tag.
+
+This is not a 1:1 recreation of the CMM mod by Yarrmateys, as there are some limitations on Bedrock Edition and we will build new things upon it.
+
+Meanwhile, This add-on uses behavior packs to correct the hitboxes to match the mob's size, and it also enables texture variants. It's best to leave it on due to some mobs such as the villagers that will have a weird texture state without the behavior pack.
+
+Future updates will add more supported mobs, fix bugs, and make improvements.
+
+Instructions
+
+NOTE: This Add-on requires the fancy or simple graphics settings in order to function properly!
+
+High End Users Fancy Graphics ON.
+Low End Users Simple Graphics ON.
+
+Vibrant Visuals isn't recommended.
+
+Contributing
+
+if you want to participate on helping out Cute Mob Models, you can join our Discord and GitHub to keep you all up-to-date on our development!
+
+Call for Collaboration
+
+When uploading videos featuring Cute Mob Models, please help us find them easily by adding the hashtag #CuteMobModels to your posts.
+
+Additional Suggestions
+
+- You can also include a brief description of the video in your caption, highlighting the Cute Mob Models featured.
+
+- Tagging the Cute Mob Models Twitter Account (@CuteMobTeam) can further increase visibility.
+
+- Engaging with other users who use the hashtag can help build a community around Cute Mob Models.
+
+Thank you so much!
+
+Credits
+
+Cute Mob Models Credits
+
+Cute Mob Models: Bedrock Edition
+
+- Tomanex - Lead Developer and Maintainer
+
+- NGFuji.mp4 - Former Lead Developer and Textures, Designs, Models
+
+- JujuStyle7 - Developer and Animations
+
+- LionHead07 - Developer and Animations, Bug Fixes
+
+- AT2. - The Creator and Designer of the Mob Talker characters
+
+- Yarrmateys - Original author of the CMM Remake mod
+
+- _jx - Original author of the Cute Mob Models mod
+
+Cute Mob Models: Resource Pack
+
+- Shirotamaya_64 - Lead Developer and Textures, Designs, Models
+
+- NGFuji.mp4 - Developer and Textures, Designs, Models
+
+- Emmie_4 - Resource Pack Porter/Developer and Textures, Designs, Models
+
+- AT2. - The Creator and Designer of the Mob Talker characters
+
+- Yarrmateys - Original author of the CMM Remake mod
+
+- _jx - Original author of the Cute Mob Models mod
+
+Supporting Artists/Designers
+
+- Rabbotic - Retired Charming Design Artist
+
+- Minedoll - Retired Developer and Textures, Designs, Models
+
+- Parna - CMM Design Artist
+
+- Pamm - Mob Talker Artist and CMM Designer
+
+- Beev - Mob Talker Artist, CMM Designer, Animator and Modeler
+
+- Philip - Retired Modeler
+
+- Momoiro Kohi - Retired Developer and Textures, Models
+
+- Kyubi - Retired Developer and Textures, Models
+
+- TwikeySi - Retired Developer and Textures, Models
+
+- RandomRaven - Retired Designer
+
+- Kibbleknight - Retired Designer
+
+- ItsMeSiri - Retired Designer
+
+- Shingel42 - Retired Thumbnail Designer
+
+Guest Designer Artists
+
+- KadoKawa - Creator of the Ghast Sister
+
+- Tosura Ayano - Creator of the Pale Wolf Design
+
+- MissPuffyFluff - Creator of the Ocelot Design
+
+- EzPinZee - Creator of the Axolotl Design
+
+No experimental features are required to use this add-on.

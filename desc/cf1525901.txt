@@ -1,0 +1,17 @@
+Project Description:
+
+Never again will you have to frantically check your inventory or risk a devastating misclick during high-stakes combat. Whether you are charging headfirst into a midnight raid, navigating a crowded cavern, or facing down the Ender Dragon, Auto Totem ensures your ultimate safety net is never more than a fraction of a second away.
+
+Important Information:
+
+- No Experiments will need to be activated to play.
+
+- No Player files are used in this project.
+
+- Lightweight script.
+
+- Have something to say? Join the Discord.
+
+- This Project is 100% achievement compatible.
+
+Auto Totem automatically equips a Totem of Undying into your offhand slot whenever you have one available in your inventory, provided your offhand is currently empty.

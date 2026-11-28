@@ -1,0 +1,5 @@
+It's been requested that i have a simpler version of my held light sources addon. This one only lights up items in the main hand no options with potions or going to creative to toggle settings. I would do off hand items as well but vanilla bedrock doesn't support off hand items that are light sources.
+
+the original project is https://www.curseforge.com/minecraft-bedrock/addons/held-light-sources which has more features if that's what you want.
+
+To be clear, dropped light sources, light sources on mobs and every other aspect in held light sources is identical. Indeed some lights don't work underwater (torches for example) while others do. The only Real difference is the hotbar slots (other than the selected item) and inventory slots no longer work to produce light even if something is there that could.

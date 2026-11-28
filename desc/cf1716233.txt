@@ -1,0 +1,37 @@
+Faithful Bedrock Edition: Twin-Pack (32x | 64x)
+
+Faithful Bedrock Edition: Twin-Pack brings the iconic, enhanced visual experience of the official Faithful project to Minecraft Bedrock Edition in a streamlined, dual-resolution package. Designed to preserve $100% of Minecrafts original vanilla aesthetic, this resource pack doubles and quadruples pixel density to give your world crisp, high-definition clarity.
+
+Instead of managing multiple downloads, Twin-Pack bundles both 32x32 (Standard HD) and 64x64 (Ultra HD) textures into a single file with built-in subpack support for instant switching.
+
+Features
+
+- Built-in Subpacks: Easily toggle between 32x and 64x resolutions using the slider in your world or video settings.
+
+- True Vanilla Feel: Upgrades block, item, and entity detail while keeping the authentic look of classic Minecraft.
+
+- Bedrock Optimized: Configured for maximum compatibility and smooth performance across Mobile, PC, and Consoles.
+
+Credits & Licensing Attribution
+
+This project is an unofficial community adaptation focused on structure, subpack integration, and platform compatibility for Minecraft Bedrock Edition. It does not claim ownership or authorship of the Faithful brand or its original art assets.
+
+- Original Project: Faithful
+
+- Authors: Faithful Team & Community Contributors
+
+- Official Website: faithfulpack.net
+
+- Official Repository: GitHub - Faithful Resource Pack
+
+The scope of this package is strictly limited to file formatting, manifest configuration, subpack arrangement, and Bedrock platform adaptation.
+
+Official Faithful Links
+
+Support the original creators and explore their primary releases through these official channels:
+
+- Official Website & Downloads: faithfulpack.net | Downloads
+
+- GitHub Repository: github.com/Faithful-Resource-Pack
+
+- About the Project: faithfulpack.net/about

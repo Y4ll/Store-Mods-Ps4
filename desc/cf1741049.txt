@@ -1,0 +1,33 @@
+PVP Guns
+
+Bring fast and tactical gun combat into Minecraft Bedrock with PVP Guns. This addon adds a collection of custom firearms that can be used in PvP battles, survival worlds, custom maps, or combat challenges.
+
+The weapons are designed to feel more immersive than normal Minecraft combat. You can switch between different gun types, use rifles and pistols for regular fights, and choose heavier weapons or sniper-style guns for longer-range combat.
+
+One of the main features is the special aiming perspective while sneaking. When you sneak with certain weapons, the view changes into a more focused aiming position, making the gun feel closer to a real first-person shooter and giving battles a more tactical feeling.
+
+Features
+
+- Multiple custom guns
+
+- Assault rifles, pistols, SMG-style weapons, and sniper rifles
+
+- Different weapons for close, medium, and long-range fights
+
+- Special aiming view while sneaking
+
+- Ammo display while using weapons
+
+- Fast-paced shooting gameplay
+
+- Great for PvP and multiplayer battles
+
+- Can also be used against mobs
+
+- Perfect for combat maps and survival challenges
+
+- Custom weapon models designed for Minecraft Bedrock
+
+- More tactical and action-focused gameplay
+
+Whether you want to fight other players, defend yourself against mobs, or create your own battle arena, PVP Guns adds a completely different combat experience to Minecraft.

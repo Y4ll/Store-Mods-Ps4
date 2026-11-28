@@ -1,0 +1,45 @@
+Mobs Drop OP Loot
+
+Defeat mobs, get OP loot! The stronger the mob, the better the drop and every drop lights up with a colored loot beam. No experiments needed.
+
+What it does
+
+- Defeat a mob and it drops OP loot: enchanted diamond & netherite gear, totems, golden apples, elytra and more.
+
+- Stronger mobs drop better loot. A chicken gives a little. A Warden can drop legendary gear.
+
+- Works with all hostile mobs and animals even mobs from other add-ons. (Villagers and golems are excluded, so no farm abuse.)
+
+Rarity & Loot Beams
+
+Common Rare Epic Legendary
+
+Every drop shines in its rarity color, so you can spot it from far away. Legendary drops are announced to everyone.
+
+Settings
+
+Open your world settings and press the button on this add-on:
+
+- How OP A little / OP / Chaos (Chaos adds traps: TNT, ambushes and curses!)
+
+- Drop chance
+
+- Only when a player defeats the mob no farm or trap abuse (on by default)
+
+- Animals drop loot Loot beams Legendary announcements
+
+Better together
+
+- Mob Levels higher-level mobs drop better loot (v1.0.2 or later).
+
+- OP Gear Upgrader Epic and Legendary drops include Ward Charms for upgrading your new gear.
+
+- Mob Health Bar & Damage Numbers see how tough a mob is before you fight it.
+
+Compatibility
+
+- No experimental features required
+
+- Multiplayer ready
+
+- English & Japanese

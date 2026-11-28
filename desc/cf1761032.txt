@@ -1,0 +1,64 @@
+CHESTS HAVE OP ITEMS [ YS ] Every Chest Is A Jackpot
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21+
+
+Chests Have OP Items [ YS ] turns every structure chest in your world into a treasure vault. Open a plain village chest and find enchanted Diamond armor. Break into a Stronghold, Ancient City or End City and you could walk away with enchanted Netherite gear, an Elytra, a Mace or a Nether Star.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: every chest you find should be worth opening.
+
+WHAT'S INSIDE
+
+Chests Full Of OP Loot
+
+Structure chests no longer give bread, coal and rotten flesh. Every chest now rolls several OP rewards, including Diamonds, Emeralds, Diamond, Emerald, Gold and Iron Blocks, Golden Apples, Enchanted Golden Apples, Bottles o' Enchanting, Ender Pearls, Firework Rockets, Wind Charges and TNT.
+
+Enchanted Tools & Armor
+
+Chests can contain enchanted Diamond Swords, Pickaxes, Axes, Shovels and full armor pieces, plus Bows, Crossbows, Shields and Enchanted Books. All gear comes pre-enchanted at level 30, so there is no enchanting table and no XP grinding.
+
+Netherite Gear & Materials
+
+The best chests hold Netherite Ingots, Netherite Scrap, Ancient Debris, Netherite Blocks, Netherite Upgrade Smithing Templates and fully enchanted Netherite Swords, Pickaxes, Axes, Shovels, Hoes and armor pieces. Tridents, Maces and Totems of Undying are in the pool too.
+
+Legendary Treasures
+
+The rarest finds are Elytra, Nether Stars, Beacons, Conduits, Hearts of the Sea, End Crystals, Heavy Cores, Echo Shards and even the Dragon Egg. Treasure hunters will love the deeper structures.
+
+CHEST TIERS
+
+Basic Chests: All 17 Village chests, Simple Dungeon, Abandoned Mineshaft, Desert Pyramid, Jungle Temple, Igloo, Pillager Outpost, Ruined Portal, Shipwrecks (Treasure, Supply, Map), Underwater Ruins and the Spawn Bonus Chest
+5 to 8 rewards per chest. Mostly enchanted Diamond gear, Diamonds, Emeralds, valuable blocks and golden apples. Netherite, Totems, Tridents and Elytra can appear rarely.
+
+Rich Chests: Stronghold (Corridor, Crossing, Library), Ancient City, Bastion (Treasure, Other, Bridge, Hoglin Stable), Nether Fortress, End City, Woodland Mansion and Buried Treasure
+8 to 12 rewards per chest. Enchanted Netherite gear, Netherite materials, Tridents, Maces, Elytra and Totems, with legendary items as the rare jackpot.
+
+HOW IT WORKS
+
+1) Works On 43 Chest Types: Villages, dungeons, temples, shipwrecks, ruins, strongholds, bastions, fortresses, end cities and more.
+
+2) Pre-Enchanted Gear: Tools and armor are found with strong enchantments already applied.
+
+3) Zero Setup: No commands, no configuration. Add it to a world and go exploring.
+
+4) Lightweight: No scripts, no extra entities, no resource pack and no performance overhead.
+
+5) Good To Know: The addon changes the loot of newly generated chests. Structures in chunks you have already explored keep their old loot, so for the best experience use a new world or explore new areas. Trial Chamber chests are not changed in this version.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Chests Have OP Items [ YS ] is an evolving project. Future updates are planned to add Trial Chamber chests, new loot tiers and more rare drops.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Chests Have OP Items [ YS ] v1.0 Bedrock Edition

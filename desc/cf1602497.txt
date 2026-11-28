@@ -1,0 +1,19 @@
+A simple user-friendly configuration tool for other addons to use.
+
+This pack adds 1 item, it is the Config Menu.
+
+It opens a menu that lists out all addons that are currently using it in your world.
+
+Once you click on one of those addons, then you can set configs that was added by that addon.
+
+This is how the item looks, and it's crafting recipe if ever lost.
+
+Below this text is 2 API files for addon developers to use and put in their pack.
+
+JAVASCRIPT API
+
+TYPESCRIPT API
+
+My current addons/behavior packs that use this tool:
+
+- VeinCapitator

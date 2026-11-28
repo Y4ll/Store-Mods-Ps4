@@ -1,0 +1,61 @@
+In Minecraft, some items cannot be crafted, such as elytra. By using this mod, you can craft things that are not able to be crafted and break down the armour into Ingots. Phone and PC are supported.
+
+First, you can craft the items you cannot craft. You can craft:
+
+Totem of Undying
+
+You need 1 emerald, 1 golden apple and 4 gold ingots to craft it
+
+Blaze Rod
+
+You need 1 stick and 4 lava buckets to craft it
+
+Name Tag
+
+You need 1 iron nugget and 2 pieces of paper to craft it
+
+Elytra
+
+Yeah~! In original Minecraft, elytra cannot be crafted, and can only be found in end cities. Now, you can craft it with 5 phantom membranes and 2 diamonds!
+
+Horse armour
+
+You need 5 diamond/gold ingots/iron ingots and a saddle to craft it. Also, you can break down the horse armour into their relative materials.
+
+TNT
+
+While you are surviving in the desert, you may find lots of TNT in the desert Pyramid. However, TNT does not have use value while you are in solo survival. Now you can break-down the TNT into 5 gunpowders!
+
+Bucket
+
+A bucket can break down into 3 iron ingots.
+
+Second, when you craft armour, you can only repair it with an anvil or a grinding wheel. Using this mod, you can break down the armour into Ingots.
+
+- Helmets can break down into 5 ingots
+
+- Chestplates can break down into 8 ingots
+
+- Leggings can break down into 7 ingots
+
+- Boots can break down into 4 ingots
+
+They are the same whether leather, iron, gold or diamond armour. Netherite armour can only break down into 1 ingot.
+
+Third, you can break down the tools into Ingots.
+
+- Sword can break down into 1 ingot
+
+- Pickaxe can break down into 3 ingots
+
+- Axe can break down into 3 ingots
+
+- Shovel can break down into 2 ingots
+
+- Hoe can break down into 2 ingots
+
+They are the same whether wooden, stone, iron, gold or diamond tools. Netherite armour can only break down into 1 ingot.
+
+<mark class="pen-red">Attention</mark>
+
+The author Yummysheep Studio now allows this mod to be used for personal and commercial purposes, but the mod cannot be rewritten without my permission.

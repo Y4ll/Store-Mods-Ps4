@@ -1,0 +1,103 @@
+2.3
+
+CALM BLUE UPDATE
+
+This update adds the new MANA DESERT biome and now gives you the ability to CRAFT MAGIC CRYSTALS! (Check YT Tutorial on How To MW or read details below)
+
+Mana Desert biome has random colored flora and some standing dead branches. It also has huge Blooms and Buds.
+
+New Boss - Mana Sentinel spawns on this biome
+
+- It can barrage you with falling blocks and summon mana zombies
+- It can also shoot projectiles and spawn homing bullets
+
+Blooms drop Mysterious Blooms of different colors when hit and it can be used to craft Magic Crystals
+Buds drop Mana Buds when hit
+
+Blooms and Buds can grow again and will drop their corresponding items when hit again
+
+Their drops can also be used to plant them on a light blue concrete powder [Mana Bud, Green Mysterious Bloom, Light Blue Mysterious Bloom]
+
+They can be destroyed while small by setting them on fire
+
+TURN ON BETA API's AND UPCOMING CREATOR FEATURES EXPERIMENTS
+
+THIS IS A TUTORIAL FOR MAGICAL WARFARE STARTING 2.3
+
+IMPORTANT!!
+
+Obtaining magic skills is now not instant. You will now have to travel around the world and gather crystals within structures (or Craft it with the Calm Blue Update) that can be found in different biomes.
+
+THIS SECTION IS AN IMPORTANT PART TO OBTAIN MAGIC SKILLS (Or Watch the YT Vid on HOW TO MW above)
+
+YOU CAN NOW HAVE DIFFERENT MAGIC TYPES OF THE DIFFERENT SKILLS!!!
+
+[Meaning You can have a fire type basic skill then have a soul type skill 1 or any tpe of magic you want and so on. BUT you can only have one of each of the skills {1 Basic, 1 Skill 1, 1 Skill 2, 1 Skill 3, 1 Ultimate} of any kind of magic type]
+
+There's now a new base that will serve as a safe zone. It will have the basic instructions about the add-on and also a starting Skill 2 Magic [Drown] that you can craft.
+
+There will be new magic crystals that can be found in different biomes. These crystals will drop magic crystals corresponding to their type that can be used to craft the magic's base weapons
+
+Air Crystal - Desert Biome --- Earth Crystal - Jungle --- Fire Crystal - Nether --- End Crystal - The End
+
+Dark Crystal - Despair Forest --- Blood Crystal - Crimson Forest --- Shadow Crystal - Underground
+
+Nature Crystal - Forests --- Moonblade Crystal - Mana Desert --- Lightning Crystal - Plains
+
+Light Crystal - Sky --- Frost Crystal - Frost Biomes --- Soul Crystal - Soulsand Valley
+
+Water Crystal - Underwater
+
+Mana Essence has been redesigned and is now important for unlocking skills. You can craft different variants of mana essence that you can use to unlock higher magic skills. Enhancing Mana Regeneration is now done through Mana Cubes and Increasing Mana Capacity can be done with Mana Orbs
+
+Clear Magic items can also be crafted using redstone which can reset your magic skills. [Guide AT THE BOTTOM]
+
+To craft magic skills you will need mana essence and the base weapon of the magic type of your selection. Base weapons alone doesn't have any skills
+
+[BASE WEAPON AND MANA ESSENCE FOR BASIC SKILL]
+
+[BASE WEAPON AND FINE MANA ESSENCE FOR SKILL 1]
+
+[BASE WEAPON AND CONDENSED MANA ESSENCE FOR SKILL 2]
+
+[BASE WEAPON AND ENHANCED MANA ESSENCE FOR SKILL 3]
+
+[BASE WEAPON AND RADIANT MANA ESSENCE FOR ULTIMATE]
+
+[SIMILAR RECIPE WILL APPLY TO ALL MAGIC TYPES, ONLY WITH VARYING BASE WEAPONS]
+
+[RECIPES FOR THE DIFFERENT BASE WEAPONS, MANA ESSENCE VARIANTS, AND CLEAR MAGIC IS AVAILABLE IN GAME OR IN INDIVIDUAL MAGIC PAGES SINCE I'VE REACH THE UPLOAD SIZE LIMIT]
+
+Magic Types!!!
+
+Nature Magic
+
+Passive
+
+Blight Protection [Immunity]
+
+- Immune to poison, hunger, darkness, blindness, and wither
+
+Basic Atk
+
+Pine Grenade [Explosion | Damage]
+
+- Throw pines that explodes and deals poison
+
+Skill 1
+
+Healing Flower [Healing | Purify]
+
+- Summons a field of flowers that heals caster and allies within and removes debuffs
+
+Skill 2
+
+Thorny Adventure [Weaken | Damage]
+
+- Encase the targets with poisonous thorns for w while and slow enemies within
+
+Skil 3
+
+Mysterious Blossom [Enhance | Weaken | Heal]
+
+- Summons

@@ -1,0 +1,33 @@
+Fullbright: Night Vision
+
+Tired of dark caves, pitch-black nights and murky oceans? **Fullbright** gives you permanent night vision, so you can see clearly anywhere in your world, with no torches and no potions.
+
+Features
+
+- Permanent Night Vision:Caves, nights and dark areas are bright and clear, all the time.
+
+- No Particles: The effect is applied without swirling particles, so your screen stays clean.
+
+- Clearer Oceans:Underwater fog is pushed back, so deep oceans, rivers and swamps are easier to see through.
+
+- No Darkness or Blindness: Removes the Darkness and Blindness effects, so the Deep Dark and Wardens won't dim your screen.
+
+- Works for Every Player: Applies automatically to everyone in the world, so it's great for multiplayer too.
+
+- Lightweight: No custom items, no commands, no setup. Turn it on and play.
+
+Installation
+
+1. Download the mcaddon file.
+2. Open it with Minecraft Bedrock. It will import automatically.
+3. Create or edit your world.
+4. Under Behavior Packs, activate Fullbright (Behavior)
+5. Under Resource Packs, activate Fullbright (Resources).
+6. Load into your world and enjoy!
+
+Notes
+
+- Works on Minecraft Bedrock Edition (Windows, Android, iOS and consoles that support add-ons). It requires version 1.21.0 or newer.
+- The behavior pack uses the Script API, so no Experimental toggles should be needed on current versions. If your version asks for them, enable them in the world settings.
+- The brightness comes from the Night Vision effect, so it is not a full shader replacement.
+- The ocean visibility may vary slightly between game versions and biomes.

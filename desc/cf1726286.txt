@@ -1,0 +1,17 @@
+A Bedrock add-on that gives blocks a smooth, bouncy wobble when you place them.
+
+Update v1.17.21: Support Achievement On.
+
+: Add-on supports about 527 blocks, Achievement Friendly.
+
+Full blocks: 378
+
+Slabs: 70
+
+Stairs: 68
+
+Furnaces: 8
+
+Pistons: 2 (piston and sticky piston)
+
+Special blocks: 3 (crafting table, honey block, slime block etc.)

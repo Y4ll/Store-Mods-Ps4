@@ -1,0 +1,17 @@
+Ray Trace Visuals
+
+Ray Trace Visuals is a shader pack for Minecraft Bedrock's Vibrant Visuals designed to deliver an RTX-inspired visual experience. Inspired by Kelly RTX, it enhances lighting, color grading, and bloom to create a more immersive visual style while maintaining optimized performance.
+
+Features:
+
+RTX Style
+
+Enhanced lighting and bloom
+
+Improved color grading
+
+Refine default water
+
+Biome Base Lighting
+
+Note: Ray Trace Visuals is inspired by the visual style of RTX. It does not provide hardware-accelerated ray tracing and does not require an RTX-compatible graphics card.

@@ -1,0 +1,91 @@
+INTRODUCTION
+
+Welcome, challenge seekers!
+
+Grab your Quest Log Book and get ready for adventure-over 120 Quests and 50+ Challenges can now be completed in your world!
+
+DAILY QUESTS
+
+Daily Quests are repeatable bounties that range in difficulty from easy, to normal, to hard depending on the quest.
+
+They can be found by opening your Quest Log Book.
+
+You can complete 6 quests per day. After that, you'll need to wait until the next daily reset
+
+QUEST REROLLS
+
+If you find a quest too difficult, you can reroll it by opening the quest and pressing the reroll button.
+
+Each day you can reroll up to 6 quests.
+
+DAILY QUEST RESET
+
+Once per real-life day, your daily quests reset.
+
+This means
+
+1. Completed quests are restocked.
+
+2. In-progress quests are cleared.
+
+3. Used Quest Rerolls are replenished.
+
+Don't worry if you can't finish a quest in time-there will always be more!
+
+GOODIE BAGS
+
+Completing a Daily Quest rewards you with a Goodie Bag based on the quest's difficulty.
+
+s
+
+Easy Quests
+
+reward you with early-game foods, tools, and consumables.
+
+s s
+
+Medium Quests
+
+reward you with iron tools, Nether items, and fancier foods.
+
+s
+
+Hard Quests
+
+reward you with diamond tools, trims, and even rarer items!
+
+LOST BOOK
+
+You spawn with one of each book, but if you ever lose your Quest Log Book or this Guide Book, you can craft them again with single dirt.
+
+CHALLENGES
+
+Challenges are long-term goals you can work on as you play the game and complete Daily Quests.
+
+Some challenges come in bronze, silver, and gold tiers, while others are unique and standalone.
+
+They aren't meant to be finished quickly, so take your time.
+
+TROPHIES
+
+Every Challenge tier rewards a trophy specific to that Challenge.
+
+Each trophy occasionally creates particles based on its tier or material.
+
+There are 70 trophies in total-try to collect them all!
+
+COMMAND
+
+To make your experience easier, we've included a few commands you can enter in chati
+
+/quests
+
+Opens the quests page, even without a Quest Log Book in your inventory.
+
+/challenges
+
+Opens the challenges page, even without a Quest Log Book in your inventory.
+
+/resetquests
+
+COperator only) Reloads all quests and rerolls, as if a new day has passed.

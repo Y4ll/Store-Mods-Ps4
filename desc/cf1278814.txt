@@ -1,0 +1,63 @@
+NOTE: This addon only works on the newest bedrock, and it doesn't work properly on the version before 1.21.90.
+
+Required Dependencies:
+
+- UI Queue
+
+- Adventure Condiment (Optional)
+
+- Kamii's Script Configuration (Optional)
+
+This addon adds more bar to give player more information like armor toughness and more detailed hunger information.
+
+Features:
+
+Overloaded Armor Bar: This adds extra bars if your armor is used more than 20 (it would be effective by using custom armor, as vanilla has only a maximum of 20 armor).
+
+Armor Toughness Bar: Show armor toughness information of the armor that the player used.
+
+Food Hunger Preview Bar: It will give a preview when players are holding food
+
+Saturation Bar: It will expose the saturation of players.
+
+Exhaustion Bar: It will show the exhaustion of players.
+
+Thirst Saturation Bar: Displays the players current thirst saturation (requires Adventure Condiment).
+
+Enderman Glitch Effect: A visual glitch effect triggers whenever an Enderman appears on the players screen.
+
+Damage Overlay: Shows a visual overlay when the player takes damage.
+
+Step Direction Indicator: Highlights the direction of the nearest entity while moving.
+
+Hurt Direction Indicator: It will reveal the direction from which the player was attacked.
+
+Explosion Flash Effect: The screen briefly flashes when nearby explosions occur.
+
+Glow Squid Hypnotize Effect: A visual effect triggers whenever a player is near the glow squid.
+
+Potion Screen Effect: Show an effect visual that matches the effect color.
+
+Food Thirst Preview Bar: It will give a thirst preview when players are holding food.
+
+Target View Indicator: Show block or entity detail information of the player's target object.
+
+Pick Up Notification Indicator: Show which item the player picked up
+
+Biome Notification: Show player's current biome name
+
+DEV NOTES:
+
+PLEASEEEEE, I'm begging you to install UI Queue first. Don't comment "UI doesn't show" or anything before you make sure to install all of the dependencies that I listed on this page. But it's your own decision to comment. This addon will use the title command to show the UI, so the title command won't work with this addon.
+
+Installation:
+
+This addon requires the UI Queue addon to make it work, or you can use one of my addons that has built-in UI Queue, like A Magic Way or Roll and Stamina
+
+You need to put the resource pack at the top of the other resource packs.
+
+Link Depedencies:
+
+UI Queue
+
+Adventure Condiment (Optional)

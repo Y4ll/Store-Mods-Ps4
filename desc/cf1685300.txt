@@ -1,0 +1,98 @@
+ADDON DEVELOPED BY XavierEmeralds
+
+PASTELS
+
+Bring a softer side to Minecraft with 200+ new blocks and items, all built around a carefully designed palette of 16 pastel colors.
+
+v1.2 released
+
+WHAT IS PASTELS?
+
+Pastels adds a wide variety of colorful building blocks and items to Minecraft while keeping the look and feel of vanilla Minecraft. The goal is simple: give you more ways to build with soft, coordinated colors without replacing the blocks you already know.
+
+With 200+ blocks and items across 16 different pastel colors, Pastels gives you plenty of options for everything from cozy houses and colorful shops to gardens, paths, and larger builds.
+
+THE PALETTE
+
+Pastels features a carefully designed palette of 16 colors, made to work well together and give your builds a consistent pastel look.
+
+Rose Milk Blush Cotton Candy Buttercream Lemonpuff Mint Pistachio Baby Blue Cloud Blue Cloud Cream Seafoam Lilac Lavender Peach Cream Periwinkle Powder Blue
+
+WHAT'S INCLUDED?
+
+Pastels currently includes:
+
+- 16 new pastel dyes
+
+- 16 pastel concrete blocks, stairs, slabs, and walls
+
+- 16 pastel wool blocks, stairs, slabs, and carpets
+
+- Stained glass and stained glass panes
+
+- Doors and trapdoors
+
+- Additional decorative blocks and items
+
+- And more!
+
+MADE FOR VANILLA MINECRAFT
+
+Pastels is designed to work alongside vanilla Minecraft, not replace it. Mix Pastels blocks with the materials already in the game to create colorful builds while keeping the familiar Minecraft style.
+
+Vanilla Minecraft Pastels
+
+BUILD YOUR WAY
+
+Use the pastel palette however you want. Keep things soft and subtle, mix several colors together, or use a few pastel blocks as accents in an otherwise vanilla build.
+
+SURVIVAL FRIENDLY
+
+All blocks and dyes are survival-friendly and can be crafted using vanilla dye colors. Each block, wall, and slab has crafting recipes that match their vanilla counterparts.
+
+Convert pastel concrete powder into concrete blocks by having it come into contact with water!
+
+Vanilla tools also work on them as expected!
+
+VIBRANT VISUALS
+
+Pastels also looks great with Minecraft's Vibrant Visuals, bringing out the colors and details of the blocks through improved lighting and shadows.
+
+v1.2 Changes
+
+- Fixed broken recipes and loot tables
+
+- Added stone cutter recipes
+
+- Updated for 26.60+
+
+Planned Features
+
+- Dyeable sheep for all 16 pastel colors
+
+- Dyeable cauldron water
+
+- Pastel colored leather armor
+
+- Pastel colored banners
+
+- 16 pastel colors of candles
+
+- 16 pastel colors of terracotta and glazed terracotta
+
+INSTALLATION
+
+- Download the addon.
+
+- Import the .mcaddon file into Minecraft.
+
+- Activate the pack on your world.
+
+- Activate Beta APIs and Upcoming Creator Features in the Experiments tab
+
+- Start building!
+
+CREDITS
+
+Pastels
+Developed by XavierEmeralds

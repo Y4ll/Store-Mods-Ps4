@@ -1,0 +1,71 @@
+THE FORCE A Star Wars Inspired Minecraft Bedrock Addon
+
+JOIN THE COMMUNITY
+
+r/TheForceMinecraft https://www.reddit.com/r/TheForceMinecraft/
+
+Got a suggestion? Found a bug? Want to see a specific power or lightsaber added? This is where I'm active. Post anything ideas, screenshots, questions and I'll reply.
+
+A lot of what's already in this addon came straight from player suggestions. If you want something in it, say so.
+
+The Java Edition is now available! Give it a try!
+
+The Force Minecraft Java (fabric, neoforge, 26.2) link: https://www.curseforge.com/minecraft/mc-mods/the-force-mod-star-wars
+
+"May the Force be with you... or against you."
+
+Have you ever wanted to lift your enemies into the air with a wave of your hand, deflect arrows with a spinning lightsaber, or raise the enemies you just killed to fight at your side? The Force brings the mystical power of the galaxy's greatest warriors directly into Minecraft Bedrock Edition and it's unlike anything you've played before.
+
+29 Force abilities and a devastating Ultimate you charge through combat. Every power can be mastered to Level 2 for a permanent upgrade. 33 fully 3D lightsabers across five distinct blade types including the legendary Darksaber. Three iconic blasters Han Solo's pistol, the Stormtrooper's rapid-fire rifle, and a scoped sniper that zooms 4x. A Holocron progression system that makes you earn every ability. Three separate paths of mastery with permanent rewards. A combat loadout of three powers you can switch between without ever opening a menu. Full-body cast animations and sound for every power.
+
+Whether you're a Jedi, a Sith, or something in between the galaxy is waiting.
+
+HOW TO GET STARTED
+
+The moment you enter the world, the Force awakens within you. The Force item the conduit through which all powers flow is given to you automatically. It is bound to your very soul: it cannot be dropped, cannot be lost on death, and if it somehow leaves your inventory, it returns on its own. The Force is not an item you own. It is a part of you.
+
+Using Your Powers
+
+- Force item + Shift + Right Click open the power menu
+
+- Force item + Right Click use your selected power
+
+- Force item + Shift + Jump instantly cycle to your next power no menu, no interruption
+
+- Force item + Shift Jump Shift unleash your ULTIMATE (when charged)
+
+The Force HUD
+
+Just above your hotbar sits your Force display always there, never in the way:
+
+Force Lightning 12/20
+
+Your selected power on the left, your Ultimate charge on the right, and your cooldown when one is running. When something happens a power fires, a rank breaks, a Holocron shatters, a power reaches Level 2 the message appears on the line directly above, then fades. The bar never leaves.
+
+THE HOLOCRON SYSTEM
+
+You do not begin as a Force master. You begin as a student.
+
+When you first awaken to the Force, only two powers answer your call: Force Push and Force Pull. Every other ability lies dormant, locked away inside ancient Holocrons glowing crystalline artifacts scattered across every corner of the world, left behind by long-dead Jedi and Sith.
+
+To grow in power, you must explore, hunt, and shatter these Holocrons. Each one you break reveals a new power, chosen from its side of the Force. The powers you unlock are permanent they stay with you across deaths, across sessions, forever bound to your soul.
+
+Open the power menu at any time to see your progress. Locked powers appear as ??? [LOCKED] you won't even know what you're about to learn until the Holocron shatters in your hands.
+
+The Three Holocrons
+
+Holocron
+Where It Hides
+What It Teaches
+
+Jedi Holocron
+The Overworld
+The Light Side (14) Push, Pull, Heal, Sight, Multiverse, Stop, Speed, Leap, Barrier, Mind Trick, Serenity, Projection, Levitation, Rewind
+
+Sith Holocron
+The Nether
+The Dark Side (14) Grip, Choke, Lightning, Confuse, Throw, Storm, Drain, Aura, Corruption, Shadow Step, Crush, Gravity Well, Swap, Raise
+
+Master Holocron
+The End
+Knowledge of both sides, drawn from the ful

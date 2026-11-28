@@ -1,0 +1,68 @@
+Durability HUD - Armor & Tool Durability Viewer
+
+See the exact durability of your gear at a glance! Armor, offhand and the item in your hand show their icon and remaining durability on the HUD, like 1432/1561. The same number is added to the item tooltip.
+
+What it does
+
+- HUD shows helmet, chestplate, leggings, boots, offhand and held item with exact durability.
+
+- The number turns green yellow red, and blinks when an item is about to break.
+
+- Tooltips get a Durability: 1432/1561 line, so you can check items in your inventory and chests too.
+
+Features
+
+- Works with other add-ons' items any armor or tool with durability is shown automatically.
+
+- 3 HUD layouts left, right, or next to the hotbar.
+
+- No experimental toggles stable Script API only.
+
+- English & Japanese
+
+Settings
+
+Behavior Packs list, gear icon of Durability HUD (per world):
+
+- Show durability on the HUD only damaged items
+
+- Show max durability (120/250) show as percentage
+
+- Blink at this percent or less (0 = never)
+
+- Show durability in item tooltips
+
+HUD layout: gear icon of Durability HUD in the Resource Packs list.
+
+Better together
+
+- OP Gear Upgrader upgrade your gear to +10 and keep an eye on its durability.
+
+- Mobs Drop OP Loot new OP gear drops from mobs, and the HUD shows how long it lasts.
+
+- Mob Health Bar & Damage Numbers the same idea for mobs.
+
+Compatibility
+
+- No experimental features required
+
+- Minecraft Bedrock 1.26.30 or later (tested on 26.52, Windows)
+
+- Single player and multiplayer
+
+- Doesn't replace any vanilla entity or item
+
+Install: open the .mcaddon file, then activate Durability HUD under Behavior Packs (the Resource Pack is added automatically).
+Updating: remove the old version in your world settings and activate the new one.
+
+Good to know
+
+- Removing the add-on: turn off "Show durability in item tooltips" first and wait a moment, or the line stays on your items (shown as dhud.lore).
+
+- The tooltip updates about a second after you stop using an item.
+
+- The HUD receives data through titles. A /title or another add-on's title at the exact moment may disappear early.
+
+- Resource packs that replace the whole HUD screen may hide this HUD.
+
+Feel free to use this add-on in videos and streams (a link is appreciated). Re-uploading to other sites is not allowed.

@@ -1,0 +1,36 @@
+Gambling Upgrader
+
+Turn normal Minecraft progression into a risky upgrade system with Gambling Upgrader. Instead of simply crafting or finding better gear, this addon lets you gamble your items for stronger and more valuable upgrades.
+
+Choose the item you want to use, select your upgrade target, and take the risk. Every upgrade has its own success chance and value, so the better the reward, the more dangerous the gamble can become.
+
+You can also choose different multipliers such as x2, x4, or x8, or work with different percentage chances depending on how much risk you want to take. A successful upgrade can turn your item into something much more valuable, while a failed attempt can make the gamble hurt.
+
+Rare and powerful items such as Elytra, enchanted equipment, valuable resources, weapons, tools, and other high-tier rewards can become part of your upgrading journey.
+
+Features
+
+- Gamble items for better rewards
+
+- Different upgrade chances
+
+- Item values for balancing upgrades
+
+- Multiple risk levels and multipliers
+
+- Powerful upgrade targets
+
+- Rare rewards such as Elytra
+
+- Weapons, tools, resources, and special items
+
+- Risk vs. reward gameplay
+
+- Great for survival and multiplayer
+
+- Adds a completely new progression system
+
+- Perfect for players who enjoy gambling-style upgrade mechanics
+
+With Gambling Upgrader, every upgrade becomes a decision: play it safe, increase the risk, or go all-in for the reward you really want.
+'

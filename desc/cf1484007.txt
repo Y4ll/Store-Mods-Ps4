@@ -1,0 +1,86 @@
+UPDATE 2.1
+
+Street Rider v2.1 Update New Features: The Phon Lon weapon now has skills! - [Passive] Every hit on an enemy: applies Slowness II + Weakness I for 2s. - [Active] "Piercing Thrust" (right-click): dash forward, dealing 6 damage + knockback + Slowness III to mobs within 4 blocks in front of you. 8-second cooldown. Bug Fixes: Fixed an issue where the pa_phonglon_effect function was being called every tick but didn't exist, causing content log spam.
+
+Street Rider v2.0
+
+NEW: Color-Based Tier System for Motorcycles
+
+Each moto color is now a distinct tier with its own speed, jump power, and health no more identical stats across colors.
+
+Tier
+Moto (color)
+Speed
+Jump Power
+Health
+
+1
+Thep (Steel)
+0.30
+0.40
+40
+
+2
+Vang (Yellow)
+0.32
+0.41
+45
+
+3
+Do (Red)
+0.34
+0.42
+50
+
+4
+Xanh (Blue)
+0.36
+0.43
+55
+
+5
+Trang (White)
+0.38
+0.44
+65
+
+6
+Gold
+0.40
+0.46
+75
+
+7
+Gold2
+0.42
+0.48
+90
+
+8
+Kim Cuong (Diamond)
+0.45
+0.52
+110
+
+This is my new addon; currently, it only includes a few motorcycles and pig-slaughtering knives.
+
+PHONG LON:
+
+Motorcycles:
+
+ORTHER ADDON:
+
+WEAPONS-True Yamato
+
+WEAPONS-True Yamato - Minecraft Bedrock Addons - CurseForge
+WEAPONS-True Yamato - MCPEDL
+
+Magic-Ninefold Arcana
+
+Magic-Ninefold Arcana - Minecraft Bedrock Addons - CurseForge
+Magic-Ninefold Arcana - MCPEDL
+
+BOSS-Yeti
+
+BOSS-Yeti - Minecraft Bedrock Addons - CurseForge
+BOSS-Yeti - MCPEDL

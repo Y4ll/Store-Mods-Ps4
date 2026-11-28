@@ -1,0 +1,7 @@
+How to use this Add-On
+
+- When you start a world with this add-on enabled you are given the Dragon Radar. Right-click it and it will point you towards / help you find all 7 Dragon Balls.
+
+- Right-click a Dragon Ball to pick it up off the ground. Right-click again to place it.
+
+- Place all 7 Dragon Balls nearby to summon Shenron! A menu will open up letting you choose different OP boosts granted by Shenron. After you have been rewarded, Shenron will dissapear. The Dragon Radar can be used again but only after some time.

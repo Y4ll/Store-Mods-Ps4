@@ -1,0 +1,71 @@
+# Avaritia MCPE + Extreme Crafting
+
+A Minecraft Bedrock addon inspired by the PC mod Avaritia. Craft ultra-rare materials, build extreme crafting tables, and forge god-tier "infinity" gear.
+
+**Requires:** Minecraft 1.26.10 or newer. No Beta APIs toggle needed.
+
+**World setting:** turn on the Education Edition experimental toggle (Experiments). The infinity armor's flight uses the /ability command, which only works with it enabled.
+
+**Use Classic UI** (Settings Video select Classic) or the crafting table and inventory UI will be misaligned.
+
+# Cosmic Effects
+
+- Infinity Sword: a living cosmic texture that scrolls and shifts as you turn your screen
+
+- Infinity Armor: a starfield aura that moves as you or anyone looking at you rotates
+
+## Materials
+
+- Neutronium: Pile of Neutrons, Neutronium Nugget, Ingot, Gear, Star and Block
+
+- Crystal Matrix (item and block), Diamond Lattice
+
+- Infinity Nugget, Infinity Ingot, Infinity Catalyst and Block of Infinity
+
+- Record Fragment and Star Fuel
+
+- 17 singularities: Iron, Gold, Copper, Coal, Diamond, Emerald, Netherite, Redstone, Lapis, Quartz, Obsidian, Slime, Honey, Soul Sand, Amethyst, Experience and Ultimate
+
+## Infinity Gear
+
+- Weapons: Infinity Sword, Skullfire Sword, Infinity Mace, Spear (Cosmic Lunge), Scythe (Soul Reaper), Trident, Bow (plus Dragon Bow), Crossbow and Shield
+
+- Tools: Pickaxe, Axe, Shovel, Hoe, Hammer and Destroyer
+
+- Armor: Helmet, Chestplate, Leggings and Boots
+
+- Extras: vein mining, heaven arrow rain (Heaven Arrow Ammo), infinite-ammo bow, sword swing effects and armor buffs
+
+## Blocks & Machines
+
+- Crafting tables: Compressed, Double Compressed and Dire Crafting Table, plus the Dire Altar
+
+- Neutronium Compressor and Neutron Collector, each with its own UI
+
+- Record Furnace with a live progress bar
+
+- Gacha Machine with a spin animation
+
+- Blocks: Neutronium Block, Crystal Matrix Block, Block of Infinity
+
+## Other Items
+
+- Matter Cluster, XP Vial, Endest Pearl and the Asgardandelion flower
+
+- Food: Cosmic Meatballs and Ultimate Stew
+
+## Credits
+
+Created by Athan213 and remade by ethancabuno.
+
+Compatible with UtilityCraft by Dorios Studios (optional, not required).
+
+Compatible with Project E:To place my addon package under the addon project, avoid addon project errors.
+
+Texture used is from alkan_mc
+
+Recipe:
+
+1.1.0:Recipes
+
+1.0.0:Recipes

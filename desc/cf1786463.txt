@@ -1,0 +1,38 @@
+What it does
+SepWorks RG Shader is a Renderdragon-compatible shader for Minecraft Bedrock that transforms how your world looks. It adds realistic fog, warm godrays, waving leaves and water, smooth lifelike lighting and shadows, reflective water, and realistic skies with clouds and sunrises and sunsets while aiming for no lag and high FPS, even on low- to mid-end devices.
+
+Features
+
+- Realistic fog and atmospheric fog and bloom for depth in every biome.
+
+- Warm godrays shining through trees at sunrise and sunset.
+
+- Waving leaves and water that bring the world to life.
+
+- Smooth, lifelike lighting and shadows.
+
+- Reflective water with a natural shine.
+
+- Realistic skies with clouds, sunrises and sunsets.
+
+- Built for performance: smooth FPS on low- to mid-end devices.
+
+- Two looks in one pack: Default with animations, or No Animation for a still world.
+
+How to use
+
+- Add the resource pack to your world (or to Global Resources to use it everywhere).
+
+- In the pack settings, pick the Default subpack for animated leaves and water, or No Animation for a still look.
+
+- No behaviour pack is needed and no experimental toggles are required.
+
+- Works alongside your favourite addons just activate it like any other resource pack.
+
+Compatibility
+
+- Works on Minecraft Bedrock 26.50 and 26.40.
+
+- Renderdragon-compatible shader; no patch or behaviour pack needed.
+
+- No Beta APIs, experimental gameplay or cheats required.

@@ -1,0 +1,241 @@
+YGP! OP Librarian v2.0.0 Ultimate Enchanted Books & OP Villager Trades | Minecraft Bedrock 26.60+
+
+Unlock powerful enchanted books, YGP V2 equipment, rare End items, and valuable survival resources for just 1 Emerald! YGP! OP Librarian transforms Minecraft Bedrock villager trading with an expanded collection of powerful Librarian trades, custom equipment, Dragon Egg rewards, and an in-game YGP Wiki. Upgrade your survival world with the ultimate OP Librarian addon for Minecraft Bedrock 26.xx!
+
+About YGP! OP Librarian
+
+YGP! OP Librarian upgrades the traditional Minecraft Librarian trading experience with powerful enchanted books, custom YGP V2 equipment, and valuable survival items. Instead of spending hours searching for specific enchantments or collecting rare resources, players can access an extensive collection of useful trades through the Librarian villager. The addon is designed around affordable trading, with the listed books and equipment costing just 1 Emerald each.
+
+Version 2.0.0 expands the original project with additional End-related rewards, a Dragon Egg trade, and the dedicated YGP Librarian Wiki. Players can access information about enchanted books, YGP V2 equipment, End items, and official YGP links directly inside their Minecraft world. With its combination of enchantments, equipment, and survival resources, YGP! OP Librarian offers a different approach to villager trading while keeping the familiar Minecraft survival experience.
+
+Complete Librarian Trading System
+
+The addon includes several categories of trades designed to help players upgrade their equipment and progress through survival gameplay.
+
+Trade Category
+Available Items
+Listed Cost
+
+Paper Trading
+Paper to Emerald
+1 Paper
+
+Enchanted Books
+Powerful enchantments
+1 Emerald each
+
+YGP V2 Weapons
+Sword
+1 Emerald
+
+YGP V2 Tools
+Pickaxe, Axe, Shovel, Hoe
+1 Emerald each
+
+YGP V2 Armor
+Helmet, Chestplate, Leggings, Boots
+1 Emerald each
+
+Survival Items
+Totem, Golden Apple, Name Tags, XP Bottles, Elytra
+1 Emerald each
+
+End Items
+Eyes of Ender, End Portal Frames
+1 Emerald each
+
+Rare Resources
+Nether Star, Beacon, Diamonds
+1 Emerald each
+
+Dragon Egg
+Dragon Egg
+1 Emerald, limited to 1 use
+
+Paper-to-Emerald Trading
+
+One of the useful features of YGP! OP Librarian is its Paper-to-Emerald trade.
+
+Item Given
+Item Received
+
+1 Paper
+1 Emerald
+
+This trade provides another way to obtain Emeralds through villager trading using Paper.
+
+Enchanted Books Powerful Enchantments for 1 Emerald
+
+The Librarian's enchanted-book collection covers armor, weapons, tools, bows, fishing equipment, and tridents.
+
+Armor Enchantments
+
+Enchanted Book
+Enchantment Level
+Cost
+
+Protection
+IV
+1 Emerald
+
+Fire Protection
+IV
+1 Emerald
+
+Blast Protection
+IV
+1 Emerald
+
+Projectile Protection
+IV
+1 Emerald
+
+Feather Falling
+IV
+1 Emerald
+
+Thorns
+III
+1 Emerald
+
+Respiration
+III
+1 Emerald
+
+Depth Strider
+III
+1 Emerald
+
+Weapon Enchantments
+
+Enchanted Book
+Enchantment Level
+Cost
+
+Sharpness
+V
+1 Emerald
+
+Smite
+V
+1 Emerald
+
+Knockback
+II
+1 Emerald
+
+Fire Aspect
+II
+1 Emerald
+
+Looting
+III
+1 Emerald
+
+Tool Enchantments
+
+Enchanted Book
+Enchantment Level
+Cost
+
+Efficiency
+V
+1 Emerald
+
+Silk Touch
+Standard
+1 Emerald
+
+Fortune
+III
+1 Emerald
+
+Unbreaking
+III
+1 Emerald
+
+Mending
+Standard
+1 Emerald
+
+Bow Enchantments
+
+Enchanted Book
+Enchantment Level
+Cost
+
+Power
+V
+1 Emerald
+
+Punch
+II
+1 Emerald
+
+Flame
+Standard
+1 Emerald
+
+Infinity
+Standard
+1 Emerald
+
+Fishing Enchantments
+
+Enchanted Book
+Enchantment Level
+Cost
+
+Luck of the Sea
+III
+1 Emerald
+
+Lure
+III
+1 Emerald
+
+Trident Enchantments
+
+Enchanted Book
+Enchantment Level
+Cost
+
+Loyalty
+III
+1 Emerald
+
+Impaling
+V
+1 Emerald
+
+Riptide
+III
+1 Emerald
+
+Channeling
+Standard
+1 Emerald
+
+Crossbow Enchantments
+
+Enchanted Book
+Enchantment Level
+Cost
+
+Multishot
+Standard
+1 Emerald
+
+Quick Charge
+III
+1 Emerald
+
+Piercing
+IV
+1 Emerald
+
+These enchantment categories make it easier to find books for different equipment and gameplay styles.
+
+YGP V2 Complete Equipment Collection
+
+YGP! OP Librarian also includes the Generation

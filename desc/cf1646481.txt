@@ -1,0 +1,39 @@
+Note: Following the new update (26.50), non-Marketplace add-ons disable achievements.
+
+Tree Capitator is an add-on that makes felling trees fast and convenientyou only need to break a single block! Designed with performance primarily in mind, this add-on won't cause lag or negatively impact your world.
+
+Check out this add-on as well.: Tree Chopper Add-on
+
+How It Works
+
+To trigger the tree-felling feature, simply sneak (crouch) while breaking the log!
+
+Features
+
+- Extremely Optimized (NoLag)
+
+- Survival Friendly
+
+- Compatible with Visual Vibrants
+
+- Compatible with Custom Resource Packs
+
+Mechanics
+
+- Tool durability decreases proportionally to the number of logs broken.
+
+- Using improper tools increases wear and tear (Axes are strongly recommended!).
+
+- Felling a large tree bare-handed will deplete your hunger.
+
+- Durability and tool penalties scale smoothly with tree size.
+
+What's New in v1.1
+
+- Drops from trees (trunks, branches, etc.) are automatically added to the inventory.
+
+- Major system optimization
+
+- Fixes for reported issues
+
+Discord Server: Click here!

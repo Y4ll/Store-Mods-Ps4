@@ -1,0 +1,22 @@
+Better Animated Nature by Myloveee adds gentle, frame-based movement to the natural details of Minecraft Bedrock Edition. A wide range of foliage and plant textures animate in place, giving your surroundings a more lively look while keeping the pack focused on visual texture changes.
+
+FEATURES
+- Animated leaves across multiple tree varieties, including standard and opaque foliage textures.
+- Animated grass, ferns, vines, hanging plants, and flower textures.
+- Expanded coverage for Poplar leaves, Poplar Sapling, Bush, Firefly Bush, Wildflowers, Eyeblossom, Golden Dandelion, Cactus Flower, and other plant textures.
+- Resource-pack focused; no behavior pack or gameplay changes are required.
+
+HOW IT WORKS
+This pack uses flipbook texture animation, cycling through texture frames to create visual movement. It does not add true 3D wind physics or custom gameplay mechanics.
+
+COMPATIBILITY
+Designed for Minecraft Bedrock Edition 26.50 and later. The manifest minimum engine version is 1.26.50. Compatibility may vary by game build or by other packs that replace the same textures.
+
+INSTALLATION
+Import the .mcpack file into Minecraft Bedrock Edition, then enable Better Animated Nature in the active Resource Packs list for your world. If another pack changes the same plant textures, review pack order and test for conflicts.
+
+OFFICIAL DISTRIBUTION ONLY STRICT ENFORCEMENT
+Download this pack only from myloveees official MCPEDL or CurseForge project page. Reviews and shares must link directly to the original official page, and the URL must remain exactly as published. Do not edit, shorten, replace, redirect, mirror, rehost, or remove the official link.
+
+No one is permitted to extract, copy, paste, reuse, repackage, redistribute, or reupload any texture, sprite sheet, flipbook definition, or other pack asset without prior written permission from myloveee. Unauthorized use and redistribution may be reported to the hosting platform for takedown and may result in platform enforcement. Downloading, reviewing, or sharing this project does not grant permission to reuse its assets.VERSION
+2.0.0

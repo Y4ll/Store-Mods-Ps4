@@ -1,0 +1,19 @@
+Welcome to the ultimate Shinobi experience in Minecraft Bedrock Edition! The **Epic Naruto Addon** brings the ninja world to your survival world with custom 3D models, epic particle effects, and unique character abilities.
+
+Key Features:
+
+* Interactive UI (Shinobi Changer): Use the custom Shinobi Changer item to open a special UI menu and transform into your favorite characters.
+
+* Naruto Uzumaki: Unlock the Six Paths Sage Mode! Surround yourself with custom Chakra Aura particles and use devastating attacks like the Rasengan and Rasenshuriken.
+
+* Sasuke Uchiha: Transform into Sasuke to summon your very own Susanoo. Strike down your enemies with the lightning-fast Chidori, complete with custom hand animations and sparks.
+
+* Sakura Haruno: Experience pure super strength! Use Sakura's unique "Rock Throw" ability with custom rock visual entities and dust particles.
+
+* Ninja Arts & Jutsus: Trick your enemies by spawning Shadow Clones or escaping deadly attacks using the Substitution Jutsu (with custom poof particles and sound effects).
+
+* Mission System: Take on new challenges using Mission Scrolls integrated directly into the addon.
+
+- Custom Functions: Easily manage your gameplay using built-in commands like "/function unlock_all" and "/function reset_pr
+
+- ogress".

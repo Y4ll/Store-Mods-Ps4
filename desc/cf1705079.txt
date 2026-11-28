@@ -1,0 +1,148 @@
+Create Your Own Painting
+
+Turn your Minecraft world into an art gallery. Craft canvases, paint pixel art, name and collect your paintings, and hang them in frames.
+
+Features
+
+- Ten canvas sizes, from 1 x 1 up to 4 x 4 blocks (16 x 16 to 64 x 64 pixels)
+
+- Brush and Eraser from size 1 to 9, round or square
+
+- Paint Bucket, Selection, Undo and Redo
+
+- Eyedropper for copying a color from your artwork
+
+- 32 quick colors, plus over 16 million custom colors through the color picker or hex codes
+
+- Color Palettes that hold 16 of your own colors each
+
+- Frame styles from any planks, ingots, Diamond, Emerald, Quartz, Amethyst, Prismarine or Glass Pane
+
+- Lock your paintings so other players can't paint, collect or copy them
+
+- Painting Duplicator for copying a painting
+
+- Painting Export & Import: share a painting with friends or another world as a text code
+
+- Standard and Free Painting modes
+
+- A built-in Painting Guide with recipes and instructions
+
+Canvas sizes
+
+Size in blocks
+Size in pixels
+
+1 x 1
+16 x 16
+
+1 x 2
+16 x 32
+
+2 x 1
+32 x 16
+
+2 x 2
+32 x 32
+
+2 x 3
+32 x 48
+
+3 x 2
+48 x 32
+
+3 x 3
+48 x 48
+
+3 x 4
+48 x 64
+
+4 x 3
+64 x 48
+
+4 x 4
+64 x 64
+
+Canvases of 3 x 3 and above can be heavy on some devices, especially phones and older computers. If your game lags near large paintings, turn on Performance Mode in the Painting Guide settings, or use smaller canvases.
+
+Painting modes
+
+Standard Painting
+
+Interact with a canvas to open the editor. Your hotbar turns into painting tools. Paint, then select Confirm to save, or Cancel to undo everything.
+
+Free Painting
+
+Turn on Free Painting in the Painting Guide settings. Craft the painting tools at the Artist's Workbench and paint while you move around. Changes save right away.
+
+Quick start
+
+- Craft an Artist's Workbench, then a canvas.
+
+- Place the canvas on a solid wall.
+
+- Interact with it to start painting.
+
+- Pick a color and paint with the Brush.
+
+- Select Confirm.
+
+- Use Shears to name and collect your painting.
+
+- Hang it on a wall or in a frame of the same size.
+
+Tables
+
+- Artist's Workbench. Crafts every add-on item.
+
+- Painter's Table. Choose which tools appear on your painting hotbar.
+
+- Palette Table. Edit a Color Palette on a 4 x 4 board, rename it, or clone one.
+
+Color Palettes
+
+A Color Palette holds 16 colors of your choice. Craft one at the Artist's Workbench.
+
+Customize a palette
+
+- Hold a Color Palette and use it on a Palette Table. A 4 x 4 board appears above the table.
+
+- Use a cell to set its color with a hex code, or to clear it.
+
+- Use the name above the board to rename the palette.
+
+- Select the green check to save, or the red X to discard your changes.
+
+Paint with it
+
+While painting, add the Color Palette tool to your hotbar at the Painter's Table, then pick a color from your palette's grid. In Free Painting, use a palette item near the canvas.
+
+Clone a palette
+
+Use the Palette Table with an empty hand to see your palettes. Pick one to clone, rename or remove it. You can also hold another player's palette and use the table to make your own copy.
+
+Share your paintings
+
+Use Painting Export & Import on a painting to get its code. Use it on a blank canvas of the same size to paste a code in. Long codes split into parts, and you can paste them one at a time.
+
+Mobile controls
+
+For easier aiming, open Minecraft Settings, then Touch, and set Control Mode to "Joystick & aim crosshair".
+
+You can also turn on Canvas Aim Marker in the Painting Guide settings to see which pixels your tool will paint.
+
+Painting Guide
+
+Every player gets a Painting Guide when they first join. It covers the quick start, controls, canvas sizes, frames, palettes, tables, recipes, settings and troubleshooting.
+
+Lost it? Craft one from a Book and Red Dye, or run /cyop:guidebook.
+
+Installation
+
+- Download and open the .mcaddon file.
+
+- Wait for Minecraft to import both packs.
+
+- In your world settings, activate "Create Your Own Painting 2.0 BP" and "Create Your Own Painting 2.0 RP".
+
+- Enter the world and start 

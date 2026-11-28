@@ -1,0 +1,64 @@
+Morph Mastery: Block Hide & Seek
+
+Become any block. Hide in plain sight. Dont get found.
+
+Morph Mastery turns Minecraft into a game of block hide and seek. Mine blocks to collect them as disguises, then turn into one and blend into the world. Your player disappears completely, so the only thing anyone sees is a block. Stand still long enough and you become a real block in the world, lined up perfectly with every other block around you.
+
+How It Works
+
+- Collect disguises by mining
+Every full-size block you mine is unlocked as a disguise. Stone, dirt, logs, planks, ores, wool, concrete, glass, leaves and more: 390 blocks to collect. Each new block shows a New disguise message so you can track your progress.
+
+-
+
+2. Open the Morph Codex
+Every player gets a Morph Codex when they first join. Open it to browse your disguises, with each blocks real texture shown on its button. Your 5 most recent disguises are right at the top for quick switching.
+
+3. Become the block
+Pick a disguise and you turn into that exact block. If you mined a sideways log or a specific color of wool, thats what you become. Your player model, shadow and name tag are all hidden. Other players only see a block moving around.
+
+4. Hold still to blend in
+Stand still for 5 seconds and you snap into the world as a real block, perfectly aligned with the grid. Seekers can walk right past you without knowing.
+
+5. Dont get found!
+Moving breaks you free. If a seeker hits you or tries to break your block, youre FOUND! Both of you get a message, and your hiding block never drops as an item.
+
+Features
+
+- 390 vanilla blocks to collect and become
+
+- Unlock disguises by mining them, in survival or creative
+
+- Player model, shadow and name tag fully hidden while disguised
+
+- Become a real, solid block after holding still for 5 seconds
+
+- Seekers find you by hitting you or breaking your block
+
+- Taunt: double-tap sneak to play a sound and particles that tease the seekers (on a short cooldown)
+
+- No fall damage while disguised
+
+- Uses vanilla textures, so it matches any world
+
+Tips
+
+- Pick a block that matches your surroundings. A stone block in a cave is nearly impossible to spot.
+
+- Disguises only work with full-size blocks. Stairs, slabs, flowers, torches and doors cant be collected.
+
+- When you turn solid youll be standing hidden on top of your block, so blend in where theres open space above you.
+
+Crafting the Morph Codex
+
+- Shapeless: Book + Cobblestone
+
+- Shaped: Glowstone Dust on top, Spider Eye Book Spider Eye in the middle, Slime Ball on the bottom
+
+Installation
+
+- Download and open the .mcaddon file.
+
+- Turn on both the Behavior Pack and the Resource Pack in your world settings.
+
+@JunieClientDev

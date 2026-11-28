@@ -1,0 +1,60 @@
+EVERY BLOCKS DROPS OP ITEMS [ YS ] Every Block Is A Jackpot
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.26+
+
+Every Blocks Drops OP Items [ YS ] turns every single block in your world into a loot box. Break a block of dirt and walk away with diamonds, netherite and enchanted golden apples. Break a few more and you might get a fully enchanted Netherite armor set, a maxed Elytra, or a Totem of Undying.
+
+This is a lightweight script-based addon built for Bedrock Edition, designed around one idea: mining should always feel rewarding.
+
+WHAT'S INSIDE
+
+OP Loot On Every Block
+
+Every block you break drops 1 to 3 stacks of powerful items, guaranteed. Diamonds, Diamond Blocks, Netherite Ingots, Emeralds, Gold, Enchanted Golden Apples, Golden Apples, Bottles o' Enchanting, Ender Pearls, Fireworks, Obsidian, Arrows and bulk food.
+
+Fully Enchanted Weapons & Tools
+
+20% of broken blocks also drop a maxed OP tool or weapon: Netherite Sword, Pickaxe, Axe, Shovel, Hoe, Bow, Crossbow, Trident, Mace, Fishing Rod or Shield every enchantment applied at its highest level, including Mending and Unbreaking III.
+
+Maxed Netherite Armor
+
+12% chance for a fully enchanted Netherite armor piece, and a 3% chance for the complete Helmet, Chestplate, Leggings and Boots set. Protection IV, Thorns III, Unbreaking III, Mending and specialty enchants like Respiration, Aqua Affinity, Swift Sneak, Feather Falling, Depth Strider and Soul Speed.
+
+Rare Treasures
+
+Keep an eye out for Totems of Undying (6%), maxed Elytra (2%), Beacons (2%) and Nether Stars (1%). Rare drops come with a level-up sound so you know something special just dropped.
+
+Mega Jackpot
+
+Every block has a 0.3% chance to trigger the Mega Jackpot: a full maxed Netherite armor set, five god-tier tools, an Elytra, 2 Totems of Undying, 4 Netherite Blocks, 2 Nether Stars, a Beacon and 16 Enchanted Golden Apples, all at once.
+
+HOW IT WORKS
+
+1) Works On Every Block: Stone, dirt, wood, ores, leaves if you can break it, it can drop OP loot.
+
+2) Extra Drops, Nothing Removed: The block's normal drop still happens. The OP loot is added on top.
+
+3) Pre-Enchanted Gear: Every weapon, tool and armor piece drops with its enchantments already applied no enchanting table, no anvil, no XP grinding. Conflicting enchantments are skipped automatically.
+
+4) Zero Setup: No commands, no configuration add it to any world and start mining.
+
+5) Lightweight: A single small script with no extra entities, no resource pack and no performance overhead.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.26+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Every Blocks Drops OP Items [ YS ] is an evolving project. Future updates are planned to add new loot tiers, more rare events and optional drop-rate settings.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Every Blocks Drops OP Items [ YS ] v1.0 Bedrock Edition

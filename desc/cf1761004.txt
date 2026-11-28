@@ -1,0 +1,281 @@
+Gunfront: Modern Guns
+
+Bring modern firearms into Minecraft Bedrock with Gunfront: Modern Guns!
+
+This add-on adds 6 fully functional 3D weapons with individual ammunition, magazines, reload animations, recoil, headshots, distance-based damage, custom sounds, muzzle flashes, tracers and detailed first- and third-person models.
+
+The weapons are not just decorative items each one has its own handling, accuracy, range, magazine size and combat role.
+
+6 Modern Guns
+
+MP6
+
+A fast automatic weapon designed for close and medium-range fights.
+
+-
+
+Ammo: 9mm Rounds
+
+-
+
+Magazine: 30 rounds
+
+-
+
+Fire Mode: Automatic
+
+-
+
+Range: 45 blocks
+
+-
+
+Reload: 1.55 seconds
+
+-
+
+Fast rate of fire
+
+-
+
+Low recoil
+
+-
+
+Better accuracy while aiming
+
+The MP6 is the fastest-firing weapon in the pack and works especially well in quick PvP encounters.
+
+Tactical Shotgun
+
+A powerful close-range weapon that fires multiple pellets with every shot.
+
+-
+
+Ammo: 12 Gauge Shells
+
+-
+
+Magazine: 6 shells
+
+-
+
+Fire Mode: Semi-Automatic
+
+-
+
+Pellets: 9 per shot
+
+-
+
+Range: 26 blocks
+
+-
+
+Reload: 2.9 seconds
+
+-
+
+Heavy recoil
+
+-
+
+Strong close-range damage
+
+Damage drops considerably over distance, making the shotgun most effective when you get close to your target.
+
+AK-47
+
+A powerful automatic rifle with strong damage and noticeable recoil.
+
+-
+
+Ammo: 7.62 Rounds
+
+-
+
+Magazine: 30 rounds
+
+-
+
+Fire Mode: Automatic
+
+-
+
+Range: 90 blocks
+
+-
+
+Reload: 2.2 seconds
+
+-
+
+Strong damage
+
+-
+
+Medium-high recoil
+
+The AK-47 rewards players who can control its stronger recoil while keeping their shots accurate.
+
+M4 Assault Rifle
+
+A balanced automatic rifle with excellent accuracy and long effective range.
+
+-
+
+Ammo: 5.56 Rounds
+
+-
+
+Magazine: 30 rounds
+
+-
+
+Fire Mode: Automatic
+
+-
+
+Range: 100 blocks
+
+-
+
+Reload: 1.9 seconds
+
+-
+
+Lower recoil than the AK-47
+
+-
+
+High accuracy while aiming
+
+The M4 is a strong all-round weapon for both PvP and fighting mobs.
+
+Heavy Sniper
+
+The longest-range and hardest-hitting weapon in Gunfront.
+
+-
+
+Ammo: .50 Rounds
+
+-
+
+Magazine: 5 rounds
+
+-
+
+Fire Mode: Semi-Automatic
+
+-
+
+Range: 180 blocks
+
+-
+
+Reload: 2.8 seconds
+
+-
+
+Extremely high damage
+
+-
+
+Heavy recoil
+
+-
+
+Perfect accuracy while aiming
+
+-
+
+Dedicated sniper zoom
+
+Sneak while holding the Heavy Sniper to activate its 24 FOV scope zoom for long-distance shots.
+
+Combat Pistol
+
+A lightweight secondary weapon with quick handling and a fast reload.
+
+-
+
+Ammo: 9mm Rounds
+
+-
+
+Magazine: 15 rounds
+
+-
+
+Fire Mode: Semi-Automatic
+
+-
+
+Range: 55 blocks
+
+-
+
+Reload: 1.3 seconds
+
+-
+
+Good accuracy
+
+-
+
+Quick firing
+
+-
+
+Lightweight handling
+
+The Combat Pistol shares its 9mm ammunition with the MP6.
+
+Real Shooting System
+
+Gunfront uses its own scripted hit-scan shooting system rather than simply reskinning vanilla projectiles.
+
+Shots instantly trace toward the target while still taking weapon accuracy, range and obstacles into account.
+
+This makes every weapon feel different instead of behaving like the same item with another model.
+
+Headshots
+
+Headshots are fully supported.
+
+Most weapons deal 1.5x damage on a successful headshot, while the Tactical Shotgun uses its own balanced headshot multiplier.
+
+A special headshot hitmarker sound lets you know when you landed one.
+
+Recoil
+
+Every gun has individual recoil.
+
+Firing physically kicks your view upward and slightly sideways.
+
+Weapons such as the MP6 have relatively light recoil, while the Heavy Sniper and Tactical Shotgun have much stronger kick.
+
+Aiming reduces the recoil slightly.
+
+Aim for Better Accuracy
+
+Sneak while holding a weapon to aim.
+
+Aiming reduces weapon spread and makes your shots more accurate.
+
+The 3D weapon models also include dedicated aiming animations.
+
+The Heavy Sniper additionally activates its scope zoom while sneaking.
+
+Magazine & Reload System
+
+Every weapon has its own magazine.
+
+Your HUD shows:
+
+Current Magazine / Magazine Size | Reserve Ammo
+
+When your magazine reaches zero, the weapon automatically begins reloading if the correct ammunition is available.
+
+Each gun has its ow

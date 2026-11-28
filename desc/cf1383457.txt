@@ -1,0 +1,46 @@
+Ore Spawn Control increases the spawn rate and vein size of vanilla ores in Minecraft Bedrock Edition.
+Choose from multiple versions depending on how much you want to boost ore generation
+
+Available Versions
+
+-
+
+x2Vein Doubles the size of each ore vein.
+
+-
+
+x2Rate Doubles the overall ore spawn rate.
+
+-
+
+x2 Doubles both vein size and spawn rate for maximum abundance.
+
+-
+
+xCoal Makes all ores spawn with the same rate and vein size as Coal
+
+Features
+
+- Works with achievements enabled
+
+- Affects all vanilla ores (Coal, Iron, Copper, Gold, Lapis, Emeral, Red Stone, Diamond, Quarkz, Acient Debris)
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21.x
+
+- Works in both singleplayer and Realms
+
+Credits / Author Info
+
+- Author: Neon Cursor
+
+- YouTube Channel: Channel
+
+- Do not re-upload or modify without permission
+
+NOTE
+
+If you cannot see all the files on the MCPEDL page, please visit CurseForge to download them: Link
+
+IMAGE

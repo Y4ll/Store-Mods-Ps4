@@ -1,0 +1,109 @@
+Vanilla at heart. Breathtaking by design.
+
+Quick Vanilla Shaders upgrades every corner of your world and still feels like the Minecraft you know. It is a Vibrant Visuals add-on (resource pack and behavior pack) made for mobile and low-end devices. It adds depth, atmosphere and life to the world without weighing it down.
+
+FEATURES
+
+Brand-New Ore Textures
+
+Every ore has been redrawn from scratch.
+
+- Natural-looking stone with shaded gem clusters
+
+- Redstone has scattered glowing specks
+
+- Coal has deep black chunks
+
+- Diamond, Emerald and Gold have bright, shimmering edges
+
+- Wider glow halos so ores stand out in dark caves
+
+- Improved Obsidian, Crying Obsidian, Glowstone and Ancient Debris
+
+Living Water
+
+- Oceans have big, deep, rolling waves
+
+- Swamps stay calm and quiet
+
+- Rivers and lakes have gentle waves in between
+
+Golden Sunrise and Sunset
+
+- A warm golden glow rises behind the sun
+
+- Soft, wide sun rays fill the sky
+
+- Everything switches off when you go underground or under cover, so mines and caves stay clean
+
+Rain That Feels Real
+
+- Raindrops splash on the ground
+
+- A light mist floats above the grass
+
+- When the storm ends, a thin mist hugs the ground and slowly fades away over a few minutes
+
+The Nether, Reborn
+
+- A different color for every biome
+
+- Deeper darkness and a heavier atmosphere
+
+- Glowing embers rising through the air
+
+The End, Reimagined
+
+- A twinkling star with a soft glow, still visible at low chunk distances
+
+- Gentle aurora effects, drifting dust particles and shooting stars
+
+- Lighter effects so the End doesnt lag
+
+Built for Performance
+
+Every effect is layered with care. You get the atmosphere without the lag, even on phones.
+
+OPTIONAL TOGGLES
+
+Run these commands in chat to turn off anything that feels heavy on your device:
+
+Command
+What it does
+
+/tag @s add qvs_no_end_fx
+Turns off extra End effects
+
+/tag @s add qvs_no_rain
+Turns off extra rain effects
+
+/tag @s add qvs_no_mist
+Turns off post-rain mist
+
+INSTALLATION
+
+- Delete any older version of Quick Vanilla Shaders (both the Resource and Behavior packs)
+
+- Import the .mcaddon file
+
+- Activate both packs in your world and enable Vibrant Visuals
+
+- Join your world and the version number will show in chat
+
+CREATOR
+
+Baku_Studio
+
+Designed, built and tested with passion by Baku_Studio. Every ore, every wave and every ray of light in this add-on was crafted by hand. If you enjoy it, a like, a comment or a share means a lot and keeps the updates coming.
+
+DISCLAIMER
+
+- All textures are 100% original and are not copies of Minecrafts official textures. They will not look identical to vanilla.
+
+- Performance and visuals may vary with your device and graphics settings.
+
+- This is an unofficial add-on and is not affiliated with, endorsed by or associated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang AB.
+
+- Please do not re-upload or redistribute this add-on without credit. If you feature it in a video or post, please link back to the original page.
+
+Found a bug or have an idea? Leave a comment. Feedback helps shape every update.

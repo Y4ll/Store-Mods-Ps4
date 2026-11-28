@@ -1,0 +1,77 @@
+English
+
+Be reborn in Jura and rise to True Demon Lord. An RPG addon for Minecraft Bedrock inspired by That Time I Got Reincarnated as a Slime. Unofficial fan-made project.
+
+New in 4.0 Ultimate: full English version, a 13th race (Vampire), 260+ skills with Range/Area/Focused modes, real powers for Gluttony, Beelzebuth and Azathoth, structures that adapt to the terrain of any world, your own nation that grows in 5 stages, and much more.
+
+Races and evolution
+
+- 13 races: Slime, Human, Goblin, Ogre, Lizardman, Orc, Monster Wolf, Demon, Spirit, Dragon, Angel, Giant and Vampire. Each one has its own body, stats, starting skill, origin and campaign.
+
+- 26 lineages (2 per race), unlocked by how you play.
+
+- 17 evolution routes named after the characters (Rimuru, Benimaru, Shion, Shuna, Souei, Hakurou, Gobta, Ranga, Gabiru, Geld, Diablo, Hinata, Ifrit, Milim, Dagruel, Feldway, Luminous), with gates, passives and mastery.
+
+- EP, ranks, Naming and the Harvest Festival awakening to Demon Lord.
+
+Powers
+
+- 260+ skills with mastery, cooldowns and a skill slot HUD, including a Legendary branch for 7 races.
+
+- Magic: a grimoire with 70 spells in 19 schools, spell combos and staffs.
+
+- Aura and 23 Aura Arts: a second energy for physical techniques.
+
+- Skill modes: area and aimed skills with magic damage unlock Range, Area and Focused modes as you master them (mastery II, III and IV). Switch with crouch + the slot's Power Button, /tensura:mode or the skill screen.
+
+- Predator and its forms: Gluttony, Beelzebuth and Azathoth now have their own powers and screen: Gluttonous Corrosion, Soul Eater, Isolation and Void Collapse.
+
+- Spirit contracts and ambient magicules.
+
+World
+
+- 76 custom entities: monsters, NPCs, elementals, Jura fauna and mounts, with 18 bosses that have phases and telegraphed attacks.
+
+- Structures for every region: Goblin villages, ruins, lairs, the Sealed Cave, dungeons, the Mother Tree, Dwargon, the Ice Palace and more. They are placed by a script that checks water, slopes and other buildings, so they fit any world you create.
+
+- 12 biomes with music, effects and fog, plus the Demon Realm in the Nether and the Celestial Realm.
+
+- The endless Labyrinth, events, caravans and wandering bosses.
+
+RPG systems
+
+- 239 quests (story, race campaigns, origin, trials, bosses), 32 achievements, 12 titles.
+
+- Your own nation: the Tempest village grows in 5 stages, with residents who work, guards, the Kaijin forge, alchemy, trading and an economy.
+
+- Allies that level up and work for you. Also the Adventurers' Guild, faith, monster cards and daily riddles.
+
+- Multiplayer: parties and guilds, group bond and combined attacks.
+
+- Tree menu (Great Sage Interface), HUD, bestiary, compass to the world's structures and an in-game guide.
+
+Installation
+
+- Open the .mcaddon file with Minecraft Bedrock and wait for the packs to import.
+
+- In your world, enable one behavior pack: Tensura Addon 4.0 Ultimate (English) or Tensura Addon 4.0 Ultimate (Portugues). Never both.
+
+- Enable the Tensura resource pack. Tensura UI is optional: disable it if it conflicts with another interface.
+
+- Back up your world before adding the addon to an existing world.
+
+Compatibility
+
+- Minecraft Bedrock 1.26.50 or newer. Uses the stable Script API (@minecraft/server 2.10.0), so no Beta APIs are needed. This is not a Java mod.
+
+- Available in English and Brazilian Portuguese.
+
+- Unofficial fan project, not affiliated with the owners of Minecraft or Tensura. Code under the MIT license. Credits are in the game (menu Settings Credits) and in CREDITOS.txt.
+
+Help shape the next update
+
+- Which race should get the next evolution? Tell me in the comments: the most requested one goes first.
+
+- Ideas, missing features or bugs: answer the 1-minute form at https://forms.gle/boYfN4MeWCYev9xv8 (no login needed). The link is also inside the game: menu Bugs and suggestions.
+
+- Several features of the 4.0 came from comments here (skill modes, Predator forms, race-specific skills). Keep them

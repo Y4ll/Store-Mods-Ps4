@@ -1,0 +1,118 @@
+Auto Max Enchant Pro
+
+Every tool, weapon and armor piece in your inventory enchanted to MAX level, automatically. No enchanting table. No XP cost. No chat spam. Just play, and your gear takes care of itself.
+
+In a hurry? Read this: Auto max-enchants everything (inventory + armor + offhand), and upgrades weaker enchants NEW God Mode: combine conflicting enchants (all 4 Protections on one piece, Density + Breach on a Mace...) Free villager trades (Hero of the Village V) 8 ready kits 12 quests with rewards Custom Item Builder Full English + interface No experiments / Beta APIs needed
+
+What's New in v6.2.0 "God Mode"
+
+- God Mode (;god) the #1 request from the comments is here: one toggle that lets conflicting enchantments live on the same item
+
+- Feedback particles a subtle sparkle when your gear gets maxed, and a totem burst when you finish a quest (optional, in Settings)
+
+- Sounds toggle every sound of the addon under one switch, next to the new Particles switch
+
+- Welcome hint the first time you join a world, so new players find ;menu right away
+
+- Quest HUD now rotates through all your active quests instead of showing only the first
+
+- Spear support the new Spear and its Lunge enchant are auto-enchanted on 1.21.130+ (ignored safely on older versions)
+
+- Fixes: quest rewards could repeat forever when your inventory was full (fixed), Scan Mode is now honored by the auto-enchanter, and the Archer kit delivers all of its items
+
+Features
+
+Auto Max Enchant
+
+- Enchants your whole inventory, armor and offhand to maximum level and upgrades lower levels instead of skipping them
+
+- Precise per-item tables: a Crossbow never gets Bow enchants, a Mace gets Mace enchants
+
+- Scan modes: Everything / Hotbar + Gear / Held item only
+
+- Speed presets: Fast (2s) Normal (3s) Slow (6s)
+
+- Vanilla conflict rules respected by default (one Protection type, Fortune or Silk Touch...)
+
+God Mode break the rules, on purpose
+
+Toggle it in the menu or with ;god and the conflict rules switch off:
+
+- All 4 Protections (Protection + Fire + Blast + Projectile) on a single armor piece
+
+- Sharpness + Smite + Bane of Arthropods on one sword
+
+- Density + Breach together on a Mace
+
+- Infinity + Mending, Fortune + Silk Touch, Multishot + Piercing...
+
+- Works everywhere: auto-enchant, the Wand, ;enchant, and the Custom Item Builder
+
+XP-Scaled Mode (optional)
+
+Enchant power grows with your XP level through 7 tiers Novice (25%) at level 0 up to Grandmaster (100%) at level 100. Perfect for survival progression.
+
+Free Villager Trades
+
+Permanent Hero of the Village V, refreshed automatically maximum villager discounts, zero effort.
+
+8 Ready-Made Kits
+
+Warrior Miner Archer Explorer Nether Farmer PvP Endgame fully max-enchanted gear sets, each with a bonus storage box.
+
+12 Quests
+
+Mining, hunting and boss quests with item, enchantment and kit rewards. Track up to 3 at once with a rotating progress HUD.
+
+Custom Item Builder
+
+Build your own dream item: 26 base items, name colors, the enchantments you want, and up to 4 hold-effects with custom level and duration. Save, give, duplicate and delete your creations.
+
+Auto Potions
+
+13 effects (Speed, Haste, Strength, Regeneration, Resistance and more) pick exactly which ones you want in Settings.
+
+The AME Wand
+
+Get it with ;wand Use = instant max-enchant, Sneak + Use = open the menu.
+
+Made to be yours
+
+Per-player settings that save in your world: language, scan mode, speed, HUD, particles, sounds, potion selection plus personal lifetime stats (;stats).
+
+Commands
+
+Commands start with ; (also works with ! and . Bedrock reserves / for vanilla commands).
+
+Command
+What it does
+
+;menu
+Open the main menu
+
+;enchant
+Max-enchant right now
+
+;god
+Toggle God Mode (conflicting enchants)
+
+;wand
+Get the AME Wand
+
+;kit
+Browse the 8 kits
+
+;item / ;items
+Custom Item Builder / your saved items
+
+;quest / ;abandon
+Quest board / abandon a quest
+
+;potions
+Re-apply your auto potions
+
+;trade
+Toggle free villager trades
+
+;settings
+Language, scan mode, speed, HUD

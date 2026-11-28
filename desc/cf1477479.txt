@@ -1,0 +1,6 @@
+This shader will enhance your visuals. It is equipped with PBR, ACE tone mapping, white balance temperature, and complex midtones.
+This shader is not dark like other shaders; everything is balanced like in real life.
+At night, everything becomes fairly dark, but at midnight, when the moon is in the center, the sky appears brighter than usual.
+This shader uses a Frisk theme, where you will indirectly feel the Frisk vibe through the visuals.
+
+(All photos can be checked in the media or below)

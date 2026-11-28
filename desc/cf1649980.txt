@@ -1,0 +1,199 @@
+# Ryzen Dynamic Lights
+
+**Carry your own light. Explore the darkness without constantly stopping to place torches.**
+
+Ryzen Dynamic Lights brings immersive, simulated dynamic lighting to Minecraft Bedrock Edition. Hold a torch, lantern, redstone source, or another supported light-producing item and light up the world around you as you move.
+
+Whether you're exploring massive caves, mining deep underground, traveling through dangerous areas at night, or simply building in dark environments, Ryzen Dynamic Lights makes lighting feel much more natural.
+
+No more placing a torch every few blocks just to see where you're going **carry the light with you.**
+
+---
+
+## Features
+
+### Main-Hand Dynamic Lighting
+
+Hold a supported light source in your main hand and a dynamic light follows you as you move.
+
+The lighting automatically updates as you:
+
+- Walk
+
+- Run
+
+- Jump
+
+- Explore caves
+
+- Change dimensions
+
+- Switch items
+
+- Change light sources
+
+The system continuously manages the light so you don't have to manually place or remove anything.
+
+---
+
+### Offhand Dynamic Lighting
+
+Supported light sources can also provide dynamic lighting from the offhand.
+
+When both hands contain supported light sources, Ryzen Dynamic Lights uses its brightness-priority system to determine which source should illuminate the player.
+
+**The brighter source wins.**
+
+This allows you to combine normal gameplay items with a light source without losing your ability to illuminate the environment.
+
+---
+
+## Ryzen Miner Helmets
+
+Ryzen Dynamic Lights includes **5 custom Miner Helmet tiers**:
+
+- Copper Miner Helmet
+
+- Iron Miner Helmet
+
+- Gold Miner Helmet
+
+- Diamond Miner Helmet
+
+- Netherite Miner Helmet
+
+Each helmet provides hands-free illumination, allowing you to explore while keeping both hands available.
+
+The helmets are designed to look like proper Minecraft-style mining equipment and are visibly worn by the player.
+
+### Hands-free cave exploration
+
+Wear your Miner Helmet and keep your hands free for:
+
+- Pickaxes
+
+- Weapons
+
+- Building blocks
+
+- Food
+
+- Tools
+
+- Other items
+
+Your helmet's headlamp provides the light while you work.
+
+---
+
+## Supported Light Sources
+
+Ryzen Dynamic Lights supports a wide range of vanilla Minecraft light-producing objects.
+
+### Torches
+
+- Torch
+
+- Soul Torch
+
+### Lanterns
+
+- Lantern
+
+- Soul Lantern
+
+### Other Light Sources
+
+- End Rod
+
+- Sea Lantern
+
+- Glowstone
+
+- Shroomlight
+
+- Ochre Froglight
+
+- Pearlescent Froglight
+
+- Verdant Froglight
+
+- Campfire
+
+- Soul Campfire
+
+- Glow Lichen
+
+- Glow Berries
+
+- Jack o'Lantern
+
+### Redstone Sources
+
+- Redstone Torch
+
+- Redstone Block
+
+**Redstone Block uses custom dynamic-light behavior because vanilla Minecraft does not normally treat the Redstone Block as a light-emitting source.**
+
+### Custom Sources
+
+- Copper Miner Helmet
+
+- Iron Miner Helmet
+
+- Gold Miner Helmet
+
+- Diamond Miner Helmet
+
+- Netherite Miner Helmet
+
+---
+
+# Smart Brightness System
+
+Not every light source produces the same amount of light.
+
+Ryzen Dynamic Lights uses different brightness levels for supported sources instead of making every item produce identical lighting.
+
+For example:
+
+- Lanterns are brighter than torches.
+
+- Soul lights produce their own lower brightness level.
+
+- Miner Helmets provide hands-free illumination.
+
+- Multiple available sources can be resolved using the configured priority system.
+
+This makes the dynamic lighting feel closer to the actual properties of the items.
+
+---
+
+# In-Game Configuration
+
+Ryzen Dynamic Lights includes an in-game configuration system.
+
+You don't need to open files or manually edit JavaScript configuration.
+
+Use the included Settings item to configure the addon directly from inside your world.
+
+Depending on the available settings, you can control things such as:
+
+- Dynamic lighting master switch
+
+- Main-hand lighting
+
+- Offhand lighting
+
+- Miner Helmet lighting
+
+- Brightness priority
+
+- Other lighting behavior
+
+Changes can be managed directly from the world.
+
+---
+
+# Multiplayer Safe

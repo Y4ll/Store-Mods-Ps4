@@ -1,0 +1,57 @@
+THROWING DISC [ YS ]
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.26+
+
+Throwing Disc [ YS ] adds four craftable throwing rings that fly out, slice through everything in their path, and curve back into your hand like a boomerang. Fast, satisfying and easy to use just right-click and throw.
+
+This addon is built around one idea: ranged combat that never leaves you empty-handed. Your Throwing Disc never leaves your inventory, so it can't be lost.
+
+WHAT'S INSIDE
+
+Throw, Pierce, Return
+
+Right-click to launch the Throwing Disc in a straight line. It cuts through every mob it touches on the way out, then curves back toward you and hits them again on the way home.
+
+Four Tiers, Four Playstyles
+
+Iron Disc balanced damage and range.
+Golden Disc the fastest and longest flight, with lighter damage.
+Diamond Disc heavy damage, and it ricochets off a wall once.
+Netherite Disc the strongest hit, two ricochets, and it sets targets on fire.
+
+Ricochets & Smart Returns
+
+Diamond and Netherite chakrams bounce off walls and fly further with every ricochet. On the way back, the ring slides along surfaces instead of passing through blocks.
+
+Enchant-Friendly
+
+Sharpness, Fire Aspect, Knockback and Unbreaking all work on Throwing Disc, and they can be repaired and renamed at an anvil.
+
+Safe By Design
+
+The item stays in your inventory with a cooldown while the ring is in flight nothing to pick up, nothing to lose, even if you die or reload the world. Tamed pets are never hit, and PvP follows your world's game rule.
+
+CRAFTING
+
+Iron: 4 Iron Ingots around 1 Flint.
+Golden: 4 Gold Ingots around 1 Flint.
+Diamond: 4 Diamonds around 1 Iron Chakram.
+Netherite: Diamond Chakram + Netherite Ingot + Netherite Upgrade Template at a Smithing Table.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.26+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Throwing Disc [ YS ] is an evolving project. Planned updates include new tiers, extra effects, custom sounds and optional balance settings.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Throwing Disc [ YS ] v1.0 Bedrock Edition

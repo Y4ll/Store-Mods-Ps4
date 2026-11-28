@@ -1,0 +1,45 @@
+What is up, bro? Let us be totally honest for a second about vanilla Minecraft survival. The first few days are fun, but once you build a secure base, get some decent armor, and set up a farm, the game just becomes way too safe. You are just chilling in your base, totally relaxed, with zero actual threats.
+
+I was playing on my realm with my friends, and we were literally falling asleep because nothing challenged us anymore. I realized the game needed something unpredictable. Something that forces you to drop whatever you are doing and run for your life.
+
+That is exactly why Novacraft studios created the Nova Doomsday add-on. I did not just want to add stronger zombies or harder bosses. I wanted the actual world to turn against you. This add-on introduces a highly advanced, fully automated natural disaster system that will absolutely destroy your peaceful survival experience. Whether you are mining, building, or exploring, you are never truly safe. When the raid horn blares across the server, you and your friends will genuinely panic.
+
+THE CUSTOM DOOMSDAY PANEL
+
+I absolutely hate add-ons that force you to type long, annoying commands just to change a simple setting. So, I built a completely custom user interface directly into the game. The moment you join the world, the add-on automatically locks a special Doomsday Panel item (which looks like a clock) into your inventory. Do not worry about losing it; it stays with you even if you die.
+
+To open the panel, all you have to do is sneak and use the item. Boom, a clean UI pops up on your screen. This panel is your best friend. It shows you a live, real-time tracker of exactly how many seconds are left until the next disaster strikes.
+
+It also tracks your personal survival stats. But the best part? You have total control over the timer. Through the settings menu, you can use a custom slider to change the time interval between disasters. Want a disaster every five minutes for a hardcore challenge? Set it to 300 seconds. Want them every ten minutes? Set it to 600 seconds. You control the chaos.
+
+THE SEVEN DEADLY DISASTERS
+
+This is where things get absolutely insane. When the timer hits zero, the game randomly selects one of seven brutal disasters. You get a massive on-screen warning, a terrifying sound effect, and then the nightmare begins. Here is what you are up against:
+
+-
+
+Acid Rain: The sky turns dark, and toxic rain starts pouring down. If you are caught outside, you will be continuously poisoned. You have to immediately build a roof over your head or dig into a mountain to survive the duration.
+
+-
+
+Meteor Shower: This one is pure destruction. Massive explosives will literally rain down from the sky around you. You have to keep moving and dodging, or you will get blown to pieces. Do not stand near your wooden house during this!
+
+-
+
+Earthquake: The ground beneath you becomes violently unstable. Your camera will start shaking aggressively, and you will be hit with a heavy slowness effect, making it almost impossible to run away from regular mobs.
+
+-
+
+Toxic Smog: A deadly, invisible gas covers the surface of the world. If you are above Y-level 50, you will be hit with the Wither effect and total blindness. The only way to survive is to abandon the surface and dig deep underground immediately.
+
+-
+
+Solar Flare: The sun becomes deadly. You will be hit with a severe weakness effect, and the heat is so intense that any water blocks near you will instantly evaporate into thin air. Say goodbye to your water buckets!
+
+-
+
+The Blizzard: An extreme freezing event. You will suffer from freezing damage and massive slowness. Worse, any water around you will instantly freeze solid into ice. It is a slow, painful test of endurance.
+
+-
+
+Gravity Anomaly: The laws of physics just stop working. You and your friends will randomly start levitating helplessly into the sky. If you do not have a ceiling above you to hold you down, you better have a water bucket ready for the massive fall damage when the di

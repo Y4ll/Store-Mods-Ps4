@@ -1,0 +1,107 @@
+Potions Reimagined improves and expands Minecraft Bedrocks brewing system in a clean, vanilla-friendly way.
+
+This addon introduces new potions, adds more progression to potions, rebalances existing potions and adds a new Brewing Stand used for large potions without changing how Minecraft fundamentally plays.
+
+Large potions have a bigger impact compared to their smaller version's, but cost more. Large bottles require prismarine shards, giving players more reason to take a dive into the ocean. Infused Bottles require a Heart of the Sea but give you insane potential in return, boosting effect or duration.
+
+The Reinforced Brewing Stand fits seamlessly into late-game progression and uses familiar brewing ingredients and their recipes, closely matching vanilla brewing behavior.
+
+ADDED in 2.7.1:
+
+- Added compatibility for Portal Gun [Rick and Morty Add-On]. It's now possible to brew portal gun fluid in the vanilla brewingstand.
+
+Reinforced Brewing Stand
+
+A look at the Reinforced Brewing Stand placed in-game, featuring a vanilla-inspired design that fits naturally alongside existing blocks. To operate the brewingstand:
+
+- First add fuel, you can add fuel by clicking on the brewingstand with blaze powder.
+
+- Second, insert a large bottle
+
+- Third, add the necessary ingredients to make the potion, add them all in quick succesion to use the queue function, or reinsert the potion every time to fully enjoy the visuals!
+
+- Fourth, make use of your cool new potions!
+
+- (also not unimportant, but sneak-clicking resets the brewingstand, this takes everything out except the fuel)
+
+New potions:
+
+- Blindness (Awkward with Ink Sac)
+
+- Haste (Awkward with Echo Shard, also available as vial)
+
+- Levitation (Awkward with Shulker Shell)
+
+- Mining Fatigue (Haste with Fermented Spider Eye)
+
+- Nausea (Water Breathing with Fermented Spider Eye)
+
+- Experience Bottle Brewing Recipe (Awkward with Infused Residue Dust)
+
+- Catalyzation (Awkward with Wither Rose)
+
+- Recalling (Awkward with Eye of Ender)
+
+Custom potions:
+
+- Catalyzation: this is a new effect that cuts your currect active effect durations in half, this new effect doesn't dissapear on it's own so the only way to get rid of it is to die... or drink some milk. I haven't classified it as a good or bad effect, since it can be usefull by effectively cutting the duration of bad effects in half or do the same for good effects.
+
+- Recalling: the moment the player gets this effect, it remembers the coordinates so when the timer runs out, the player get teleported back to the start. This potion can get upgraded using redstone dust for up to 5 times for more flexibility in the duration.
+
+All Potion buffs/nerfs
+
+Drinkable small:
+
+- Increased duration overall (more than 50%)
+
+- decreased movement penalty while drinking (from 0.35 to 0.5)
+
+Splash small:
+
+- increased throwing range (from 7 blocks to 31 blocks)
+
+- easier to see splash zone
+
+- decreased duration overall
+
+- area of effect is 4 blocks (same as vanilla)
+
+- 25% effect fall of for every block away from impact point (same as vanilla)
+
+Lingering small (reworked):
+
+- duration sits between drinkable and splash
+
+- gives max duration over a period of 20 seconds
+
+- gives 15% of the max duration the first time you enter the circle
+
+- duration timer caps out at the max duration of the potion
+
+- can always be re-entered to get more duration after leaving early
+
+- lingering doesn't dissapear earlier with more entities in range like vanilla does
+
+- increased throwing range (from 7 blocks to 31 blocks)
+
+- stays on the ground for 1 minute
+
+- area of effect is 3 blocks
+
+Drinkable large (new):
+
+- same duration per use as small
+
+- stores 3 uses in a single slot
+
+- higher movement speed penalty compared to small (0.35 same as vanilla potion)
+
+Splash large (new):
+
+- increased area of effect compared to small (6 blocks)
+
+- double the duration of small splash
+
+- slightly shorter throwing distance than small splash (22 blocks)
+
+- less effect fall off compared to small (25% p

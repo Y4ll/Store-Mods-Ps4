@@ -1,0 +1,67 @@
+JakeCCz' Skill Points Addon
+
+So a cool concept that isn't really talked about much is the concept of skill points. Skill points are the points allocated to the player, often when gaining a level, to purchase abilities on the Skill Tree. A skill tree is a hierarchical system in video games that allows players to customize their characters by unlocking new abilities and enhancing existing ones.
+
+so...
+What if Minecraft had them then?
+
+This would be a significant overhaul to how the enchantment and leveling system currently works in Minecraft. It will make players feel more rewarded for the levels they gained and would allow for new players to try out cool skills in the early game, making the game easier and more engaging to play. It's basically a one fix all for the Smithing Table and the Inventory Problem as mojang could push certain effects into this menu, giving players a choice to unlock it once they reach a certain level.
+
+Features
+
+- Skill Points & Skill Tree
+The addon works in a very straight forward manner. Once a player in the world reaches an EXP Level of a multiple of ten. (eg. lvl 10, lvl 20, lvl 30;) They will be prompted with a menu with a list of various skills that you can spend your skill point on to gain a permeant amplifier effect.
+
+- Stackablility
+All skills are stackable and can be picked multiple times to amplify the effect. For the lols there is no limit to how many times you can stack an effect. You can quite literally get to strength 255 and one-tap everything.
+
+- Customization (v1.2 and later)
+Using the command /function skillpoints_config, you can modify the addon's features to your liking via the config GUI. Some of these modifications may include; blacklisting skills, blacklisting players, from accessing their Skill Tree, modifying the level caps for skill upgrades and keeping skills after death.
+
+- Skills
+What would a skill points addon be without it's skills? This addon provides players with a variety of interesting and unique skills to choose from. When accessing the skill tree you are able to select either a custom skills or any in-game status buff that will unlock a unique set of mechanics for the player to interact with. A list of the custom skills present in this addon are featured below.
+
+Custom Skills
+These skill follow a specific progression pattern as shown below.
+
+Double Jump
+- Jump while falling through the air to perform a double jump
+- Amplifier: DoubleJump Count I -> DoubleJump Height I -> DoubleJump Count II -> DoubleJump Height II
+
+Ledge Grab
+- Sneaking next to a wall allows for ledge grabbing
+- Amplifier: Ledge Height I -> Ledge Height II
+
+Stealth
+- Sneaking activates a temporary stealth mode
+- Amplifier: Stealth I -> Stealth II
+
+Sneak Haste
+- Sneaking grants a speed boost
+- Amplifier: Sneak Speed I -> Sneak Speed II
+
+Venomous Touch
+- Inflicts poison on attacked entities
+- Amplifier: Poison -> Fatal Poison -> Wither I -> Wither II
+
+Cripple Touch
+- Inflicts slowness on attacked entities
+- Amplifier: Weakness I -> Slowness II -> Slowness III
+
+Healing Touch
+- Inflicts regeneration on attacked entities, while sneaking (Healing Touch IV and beyond also give the entity a saturation bonus)
+- Amplifier: Regeneration I -> `` -> Regeneration IV & Saturation I
+
+- OP skills (v1.6 and later)
+This is a menu which features a random list of OPskills which each have a chance of appearing in the menu. Their rarity is displayed by their text colour in the menu. Once a skill is selected, there is a random chance that it will also receive an item enchantment as an added bonus. The menu will appear at any level with a 10% chance of appearing once receiving a Skill Upgrade. (A list of all the skills present in this menu and their rarities will be listed below)
+
+White - Common
+Yellow - Uncommon
+Blue - Rare
+Purple - Epic
+
+[Common] Random Stick - 100% Chance (Quite literally is a random stick lol)
+[Common] Shield - 75% Chance
+[Common] Crossbow - 75% Chance
+[Uncommon] Diamond Sword - 65% Chance
+[Uncommon] Di

@@ -1,0 +1,231 @@
+Cute Companions Tiny Friends, Big Adventures!
+
+Bring your Minecraft Bedrock world to life with 12 original, adorable 3D companions! These tiny friends have big shiny eyes, rosy cheeks, unique animations, their own personalities, and useful abilities.
+
+They can follow you, fight hostile monsters, harvest crops, carry tiny weapons, and help you during your adventures. Each species also has an extremely rare giant version.
+
+Make New Friends
+
+Cute Companions uses its own bonding system.
+
+Simply find a wild companion, drop its favorite food on the ground, and watch it run over to eat it. Hearts appear and the companion bonds with the player who dropped the food.
+
+Your companions stay bonded after saving, reloading, and server restarts. Each player can own up to 16 companions.
+
+Giant companions need 3 favorite foods before they become your friend.
+
+The 12 Companions
+
+Companion
+Role
+Special Ability
+
+Mochi
+Melee
+Protective Pounce
+
+Bubblo
+Ranged
+Bubble Burst
+
+Petaloo
+Farmer
+Harvest Helper
+
+Lumi
+Ranged
+Starlight Shot
+
+Nibblet
+Farmer
+Crop Collector
+
+Pufflet
+Support
+Gentle Shield
+
+Hoppi
+Melee
+Super Bounce
+
+Spriggy
+Farmer
+Green Thumb
+
+Frostie
+Ranged
+Frost Puff
+
+Sunny
+Support
+Warm Glow
+
+Duskie
+Melee
+Shadow Dash
+
+Truffle
+Support
+Spore Puff
+
+Each companion has its own favorite food, natural spawn area, abilities, appearance, and gameplay role.
+
+Tiny Fighters
+
+Your companions can protect you from hostile monsters while keeping friendly creatures safe.
+
+- They only attack hostile monsters
+
+- They never attack their owner
+
+- They never attack other companions
+
+- They never attack other players
+
+- They never attack animals or villagers
+
+- Bonded companions cannot be accidentally damaged by their owner
+
+- They avoid creepers instead of running directly into explosions
+
+- Fallen companions drop their weapon and carried items
+
+Farming Helpers
+
+Petaloo, Spriggy, and Nibblet can help you take care of your farm.
+
+Set them to WORK mode and they can find fully grown:
+
+- Wheat
+
+- Carrots
+
+- Potatoes
+
+- Beetroot
+
+- Nether Wart
+
+- Sweet Berry Bushes
+
+They harvest crops without destroying farmland and replant them using seeds from the harvest.
+
+Nibblet can also collect loose crop drops and bring them back to its owner.
+
+Friendship Charm
+
+Craft the Friendship Charm using:
+
+4 Gold Nuggets + Pink Dye
+
+Use it to manage your companions.
+
+Available modes:
+
+- FOLLOW follows you and helps
+
+- GUARD stays nearby and attacks hostile monsters
+
+- STAY waits in place
+
+- WORK farming companions harvest crops
+
+You can also open a companion menu, rename companions, call them to you, change their mode, or take their equipped weapon back.
+
+Miniature Weapons
+
+Cute Companions includes 6 craftable miniature weapons made for your tiny friends:
+
+- Mochi Blade
+
+- Blossom Lance
+
+- Starlight Bow
+
+- Frosty Bow
+
+- Leaf Guardian Sword
+
+- Golden Puff Spear
+
+The weapons are visibly held in their paws and move with their animations.
+
+Different weapons can improve melee attacks, ranged attacks, defense, slowing effects, or special charged attacks.
+
+Rare Giant Companions
+
+Every companion species has an extremely rare giant version.
+
+Giants are:
+
+- Much larger
+
+- Tougher
+
+- Stronger
+
+- Slower
+
+- Equipped with stronger abilities
+
+- Able to guard a wider area
+
+- Surrounded by special golden sparkles
+
+Finding one should feel like a rare and exciting event.
+
+Puffy Paws Jump Boots
+
+Cute Companions also adds the Puffy Paws Jump Boots.
+
+These are adorable plush-style boots with:
+
+- Little ears
+
+- Smiling faces
+
+- Rosy cheeks
+
+- Pink paw prints
+
+- Pastel soles
+
+While wearing them, you receive:
+
+- Jump Boost III
+
+- No fall damage
+
+- Soft bounce sounds
+
+- Pink and white landing particles
+
+Cute Presentation
+
+Every species has its own animation set, including:
+
+- Idle movement
+
+- Blinking
+
+- Ear twitches
+
+- Happy hops
+
+- Walking
+
+- Hopping
+
+- Floating
+
+- Sitting
+
+- Attacking
+
+- Harvesting
+
+- Bonding dances
+
+- Greeting the owner
+
+The add-on also includes around 70 original sounds, including squeaks, coos, 

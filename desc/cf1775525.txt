@@ -1,0 +1,63 @@
+==================== ENGLISH ====================
+
+SHADOW STALKERS
+
+A horror addon where something is always watching. Each stalker hunts you in a different way, so what saves you from one can get you killed by another. If you hide in your house, they will find a way in.
+
+Explore, find the places that were left behind, read what the people who were here wrote, and uncover what really happened.
+
+FEATURES
+
+- Several stalkers, each with its own behavior.
+
+- Hidden structures that tell a story.
+
+- A journal, notes and a radio with recordings to find.
+
+- A companion you can bring back.
+
+- Creatures that chase you around obstacles and into your home.
+
+REQUIREMENTS
+
+- Minecraft Bedrock.
+
+- The Beta APIs experiment must be enabled.
+
+- Multiplayer: use Shared Packs.
+
+- Game texts are in Spanish and english.
+
+Play at night. Do not play alone. Or do.
+
+==================== ESPANOL ====================
+
+SHADOW STALKERS
+
+Un addon de terror donde algo siempre te esta mirando. Cada stalker te caza de una forma distinta, asi que lo que te salva de uno puede hacer que te mate otro. Si te escondes en tu casa, encontraran la forma de entrar.
+
+Explora, encuentra los lugares que quedaron atras, lee lo que escribieron quienes estuvieron aqui y descubre lo que paso de verdad.
+
+CARACTERISTICAS
+
+- Varios stalkers, cada uno con su propio comportamiento.
+
+- Estructuras escondidas que cuentan una historia.
+
+- Un diario, notas y una radio con grabaciones por encontrar.
+
+- Un companero que puedes traer de vuelta.
+
+- Criaturas que te persiguen rodeando obstaculos y hasta dentro de tu casa.
+
+REQUISITOS
+
+- Minecraft Bedrock.
+
+- Hay que activar el experimento de APIs Beta.
+
+- Multijugador: usa Packs Compartidos.
+
+- Los textos del juego estan en espanol y ingles.
+
+Juega de noche. No juegues solo. O si.

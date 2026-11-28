@@ -1,0 +1,56 @@
+AI Players: Companions
+
+Summon AI players that look and act like real players.
+They follow you, fight monsters, and work for you chopping trees, mining, farming, hunting, cooking and even building a small house.
+They can also find work on their own.
+
+No experimental features needed. Achievements stay on.
+
+They look like players
+Player body, animations, 12 skins and random player names above their heads
+They talk in chat like players ("<Name> message"), and the amount is adjustable (or off)
+Armor, weapons and enchantment glints are visible
+
+Jobs
+Chop trees (and build a dirt pillar to reach tall ones), dig tunnels and mine visible ores
+Farm, replant, use bone meal, plant saplings
+Hunt animals (leave some for breeding), cook in a nearby furnace
+Light up dark spots with torches
+Build a small house with furniture (chest, crafting table, furnace) they gather wood themselves if needed
+"Find work on your own": they wander around and pick jobs on their own
+
+Items
+27-slot inventory you can open (sneak + tap)
+Register a storage chest they bring their loot there
+No chest? When their bag is full they craft and place one
+They keep food and potions, and take back what they stored when needed (torches, food, building materials)
+
+Combat & survival
+Swords, axes, bows, shields enchantments work (Sharpness, Smite, Fire Aspect, Power, Flame, Infinity, Protection...)
+They eat food (each food heals differently), drink potions, eat golden apples when in danger
+Safety first: if a monster comes while working, they stop and fight, then go back to work
+At night they go inside a house (option to keep working at night)
+They swim and run like players
+
+Companion Horn
+List of all your companions, call one or everyone
+Orders for everyone: wait, follow, find work, stop
+Revive fallen companions (iron + redstone)
+
+How to start
+Survival: craft the "AI Player Summoner" (1 iron block, 2 gold ingots, 4 redstone)
+Creative: spawn egg in the creative inventory
+A guide book is given the first time you join
+
+Crafting Recipes (Survival)
+All recipes use a crafting table. They appear in the recipe book once you have the first material.
+
+Revive fallen companions with the same name and skin (3 iron ingots + 2 redstone, no crafting)
+
+Settings
+Tap a companion Settings: name, chat amount, auto pickup, night work and more.
+The companion limit per player (default 10, 0 = no limit) is in the behavior pack settings.
+
+Compatibility
+No experimental features
+Multiplayer: each player has their own companions, and only their owner sees their chat

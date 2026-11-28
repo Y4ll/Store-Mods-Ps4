@@ -1,0 +1,183 @@
+3D Guns & Weapons | EL SANDO
+
+Bring realistic 3D firearms, powerful ammunition, and action-packed shooting mechanics to Minecraft Bedrock Edition!
+
+Transform your Minecraft world into an exciting shooting experience with 3D Guns & Weapons, a weapon add-on developed by EL SANDO. Discover detailed 3D gun models, custom shooting animations, realistic sound effects, different ammunition types, reloading mechanics, and powerful projectiles.
+
+Whether you're building a military base, creating a shooting range, surviving against hostile mobs, or enjoying multiplayer battles, this add-on brings a complete firearm system to your Minecraft adventures.
+
+8 Detailed 3D Weapons
+
+Discover eight unique firearms, each featuring its own model, textures, animations, sounds, and shooting characteristics.
+
+-
+
+AK-47: A classic assault rifle designed for intense combat and continuous shooting.
+
+-
+
+M4A1: A modern assault rifle, perfect for tactical gameplay and medium-range engagements.
+
+-
+
+Glock: A compact handgun, ideal for quick encounters and close-range combat.
+
+-
+
+Revolver: A powerful handgun with a distinctive shooting style.
+
+-
+
+SPAS-12: A shotgun designed for close-range combat, featuring multiple projectiles per shot.
+
+-
+
+Thompson: A classic submachine gun, perfect for fast-paced action.
+
+-
+
+DL Q33: A precision-oriented rifle for long-distance engagements.
+
+-
+
+GLX-160: A special weapon featuring explosive ammunition and unique projectile effects.
+
+- AX-50: A powerful bolt-action sniper rifle designed for extreme long-range combat, delivering devastating precision and high damage with every shot.
+
+- MP5: A compact and versatile submachine gun featuring rapid fire, excellent handling, and outstanding performance in close-quarters combat.
+
+- Double Barrel Shotgun: A devastating close-range shotgun capable of unleashing two powerful blasts, making it perfect for intense encounters and eliminating nearby enemies.
+
+- M79 Grenade Launcher: A powerful single-shot grenade launcher designed to fire explosive projectiles, delivering massive area damage and spectacular explosions.
+
+Every weapon has its own firing behavior, ammunition capacity, and reload characteristics.
+
+5 Different Ammunition Types
+
+Weapons require their corresponding ammunition to reload. The add-on includes five ammunition categories:
+
+-
+
+Pistol Ammo: Ammunition for compatible handguns.
+
+-
+
+Assault Rifle Ammo: Designed for assault rifles.
+
+-
+
+Rifle Ammo: Ammunition for compatible precision rifles.
+
+-
+
+Shotgun Ammo: Special ammunition for shotguns.
+
+-
+
+Explosive Ammo: Powerful ammunition designed for explosive projectiles.
+
+Manage your ammunition carefully, prepare before combat, and reload your weapons when necessary.
+
+Reloading System
+
+Enjoy a functional ammunition and reloading system.
+
+Each weapon features:
+
+-
+
+Its own ammunition capacity.
+
+-
+
+An ammunition counter displayed during gameplay.
+
+-
+
+Custom reloading animations.
+
+-
+
+Individual reload sounds.
+
+-
+
+Different reload times.
+
+-
+
+Empty weapon states when ammunition runs out.
+
+-
+
+Ammunition consumption when reloading.
+
+Running out of bullets means you'll need the correct ammunition in your inventory before continuing to fight.
+
+Shooting and Aiming Mechanics
+
+Experience a custom firearm system with multiple shooting characteristics.
+
+Main features:
+
+-
+
+Custom 3D projectiles.
+
+-
+
+Individual shooting speeds and fire rates.
+
+-
+
+Weapon recoil and camera shake.
+
+-
+
+Different accuracy and bullet-spread values.
+
+-
+
+Improved shooting precision while sneaking.
+
+-
+
+Automatic firing behavior for supported weapons.
+
+-
+
+Multiple projectiles for shotgun-style weapons.
+
+-
+
+Custom projectile damage.
+
+Each firearm behaves differently, making weapon selection important depending on the situation.
+
+Visual Effects and Sounds
+
+Make every shot feel powerful with custom effects.
+
+-
+
+Muzzle flash particles when firing.
+
+-
+
+Bullet impact particles.
+
+-
+
+Custom gunshot sounds.
+
+-
+
+Individual reloading sounds.
+
+-
+
+Explosive projectile effects.
+
+-
+
+Camera

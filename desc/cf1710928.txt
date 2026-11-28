@@ -1,0 +1,137 @@
+VeinBreaker: Next-Gen Smart Ore Vein Mining
+
+Tired of mining ores one block at a time? VeinBreaker brings an ultra-smooth, lightweight, and fully customizable vein mining experience to Minecraft Bedrock. Mine entire ore clusters instantly by sneaking with your pickaxe.
+
+Achievement Friendly: no experimental toggles required, so achievements stay fully enabled in your world..
+
+Key Features
+
+- Sneak-to-Mine Simplicity: mine normally whenever you want. Sneak (shift/crouch) to instantly break the entire connected vein.
+
+- Complete Ore Coverage: works with all Overworld and Nether ores, including stone variants, deepslate variants, and Ancient Debris.
+
+- Full Enchantment Synergy: Fortune fully calculates and spawns bonus ore drops per block mined, Silk Touch yields raw ore blocks instead of minerals, and Unbreaking applies vanilla probability reduction to durability consumption.
+
+- Smart Tool Protection: the chain-break stops immediately before your pickaxe reaches 0 durability, never accidentally break your favorite pickaxe.
+
+- Zero-Lag BFS Batching Engine: processes blocks in a micro-tick queue (2 blocks/tick), mining huge 100+ block coal or copper veins with a steady 20 TPS and zero server freezing.
+
+- Direct Drop Teleportation: mined ores and XP orbs teleport directly to the player's break position, no lost ores falling into lava or deep pits.
+
+- Built-In Settings Stick & UI: a convenient in-game menu to toggle vein mining on/off, customize block limits (16 to 512), or restore defaults.
+
+- 100% Addon Compatible: does not use player.json, seamlessly combines with any other behavior pack or custom armor/weapon addon.
+
+How to Use
+
+- Equip any pickaxe that meets the ore's tier requirement.
+
+- Hold sneak (crouch).
+
+- Break one ore block from a vein.
+
+- Watch the entire vein break in a clean chain reaction, with an actionbar counter showing your total ores mined.
+
+Supported Ores & Tier Requirements
+
+VeinBreaker respects vanilla mining progression, you cannot vein-mine diamond with a wooden pickaxe.
+
+Ore Cluster
+Stone Variant
+Deepslate Variant
+Min Pickaxe Tier
+Drop Behavior
+
+Coal
+coal_ore
+deepslate_coal_ore
+Wooden/Gold
+Fortune & Silk Touch
+
+Copper
+copper_ore
+deepslate_copper_ore
+Stone
+Fortune & Silk Touch
+
+Iron
+iron_ore
+deepslate_iron_ore
+Stone
+Fortune & Silk Touch
+
+Lapis Lazuli
+lapis_ore
+deepslate_lapis_ore
+Stone
+Fortune & Silk Touch
+
+Gold
+gold_ore
+deepslate_gold_ore
+Iron
+Fortune & Silk Touch
+
+Redstone
+redstone_ore
+deepslate_redstone_ore
+Iron
+Fortune & Silk Touch
+
+Diamond
+diamond_ore
+deepslate_diamond_ore
+Iron
+Fortune & Silk Touch
+
+Emerald
+emerald_ore
+deepslate_emerald_ore
+Iron
+Fortune & Silk Touch
+
+Nether Quartz
+quartz_ore
+N/A
+Wooden/Gold
+Fortune & Silk Touch
+
+Nether Gold
+nether_gold_ore
+N/A
+Wooden/Gold
+Fortune & Silk Touch
+
+Ancient Debris
+ancient_debris
+N/A
+Diamond/Netherite
+Normal Drop
+
+In-Game Configuration (Settings Stick)
+
+New players automatically receive a VeinBreaker Settings Stick on first join.
+
+Menu options:
+
+- Toggle Vein Mining on or off at any time.
+
+- Block Limit Slider: adjust the maximum blocks processed in a single chain (16 to 512, default 128).
+
+- Reset All Settings: instantly restore all configurations to default.
+
+Lost your stick? Rename any regular Minecraft Stick to "VeinBreaker" using an Anvil, it will automatically transform into a functional Settings Stick.
+
+Installation
+
+- Download the .mcpack/.mcaddon file and open it with Minecraft Bedrock to apply the VeinBreaker Behavior Pack to your World Settings or Realm.
+
+- No experimental toggles required. Note: achievements will still be disabled in this world since this is a non-Marketplace behavior pack.
+
+Compatibility
+
+- Does not use player.json, seamlessly combines with any other behavior pack or custom armor/weapon addon.
+
+- Runs entirely on the Bedrock Script API, tested on Singleplayer, LAN, Realms, and Bedrock Dedicated Servers (BDS).
+
+- No experimental toggles required, though achievements are still disabled in this world since it's a non-Marketplace be

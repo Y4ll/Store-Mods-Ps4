@@ -1,0 +1,14 @@
+The Strongest Gojo Satoru
+
+Become the strongest with Gojo Satoru's extraordinary abilities! This addon transforms one player into Gojo, granting them powerful regeneration, an automatic Infinity Barrier, and devastating repulsion attacks.
+
+Infinity Barrier
+Gojo continuously generates an invisible force that pushes nearby hostile mobs away within a 3-block radius. The barrier activates every tick, making it difficult for mobs to approach him. Gojo also receives Regeneration IV, refreshed every second to maintain his recovery effect.
+
+Infinity Repulsion
+Sneak while attacking a mob to unleash a powerful repulsion shockwave. This ability pushes nearby mobs away within a 6-block radius with tremendous force. The skill has a 5-second cooldown, allowing Gojo to unleash another blast shortly after.
+
+The Chosen One
+Only one player can become Gojo Satoru at a time. If no one holds this power, a new player will be chosen automatically. When multiple players claim this title, the one who has held the power the longest will remain the chosen one.
+
+Become the ultimate force on the battlefield, repel your enemies, and prove why Gojo Satoru stands above the rest!

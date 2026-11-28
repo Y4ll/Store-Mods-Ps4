@@ -1,0 +1,69 @@
+# Ryzen Glowing Ores
+
+**Ores glow. Caves stop hiding them. Nothing else about vanilla changes.**
+
+Ryzen Glowing Ores is a Minecraft Bedrock Add-On that makes every exposed ore block emit a soft light, so you can spot a vein from across a cavern instead of squinting at gray-on-gray in the dark. No vanilla blocks are modified, no new items are added, and no gameplay balance changes ore still drops the same way, breaks with the same tools, and looks like ore. It's just easier to find.
+
+---
+
+## Features
+
+- **19 ore types supported**, every overworld and nether ore plus Ancient Debris: Coal, Iron, Copper, Gold, Redstone, Lapis Lazuli, Emerald, Diamond (each with a Deepslate variant), Nether Gold, Nether Quartz, and Ancient Debris.
+
+- **Custom outlined ore textures** a subtle, brighter 1px outline around each ore's crystals, vanilla pixel-art style, 1616, layered as a resource-pack texture override (original artwork, not an edit of Mojang's files).
+
+- **Real light, not a filter.** Uses Minecraft's own light-block mechanic, so the glow is genuine local illumination, not a screen overlay or shader trick.
+
+- **Only lights ore a player could actually see.** A light is placed exclusively on an ore's exposed face ore fully buried in stone stays dark, exactly as it should, since nobody can see it anyway.
+
+- **Instant reaction.** Mining into a wall and revealing a vein lights it immediately; breaking an ore removes its light immediately.
+
+- **Survives world reload.** Lights placed in a previous session are correctly re-detected, not duplicated or lost.
+
+- **Fully configurable in-game**, no file editing required enable/disable any ore type individually, or adjust its light level from 015, via chat commands.
+
+- **Multiplayer & Realms safe.** Scanning is spread across ticks and shared between nearby players, with load-adaptive throttling so more players online never means more lag.
+
+- **Water-safe.** A light placed in a flooded pocket preserves the water instead of replacing it.
+
+- **Self-healing.** If something else in the world interferes with a placed light (lava, another block, etc.), the addon detects and repairs it automatically.
+
+## Installation
+
+1. Download `Ryzen Glowing Ores.mcaddon` (recommended installs both packs at once), or the two `.mcpack` files individually.
+
+2. Double-click the file(s); Minecraft will open and import them automatically.
+
+3. Open a world's settings, and under **Behavior Packs** and **Resource Packs**, activate **Ryzen Glowing Ores** in both lists.
+
+4. Play no additional setup, no experimental toggles, and no cheats/commands required for the core feature.
+
+**Requirements:** Minecraft Bedrock 1.26.20 or newer. No experimental toggles need to be enabled.
+
+## In-game configuration
+
+Run these with cheats enabled (`/scriptevent` requires the same permission as any other command):
+
+| Command | Effect |
+
+|---|---|
+
+| `/scriptevent ryzen:list` | Shows every ore's current on/off state and light level |
+
+| `/scriptevent ryzen:toggle <ore>` | Enables or disables glow for one ore type (e.g. `ancient_debris`, `diamond`, `deepslate_redstone`) |
+
+| `/scriptevent ryzen:setlevel <ore> <0-15>` | Sets that ore's light level; `0` effectively disables it |
+
+| `/scriptevent ryzen:reset` | Restores every ore to its default configuration |
+
+Ancient Debris is **disabled by default** given its rarity and the intended risk/reward of Nether exploration enable it with `/scriptevent ryzen:toggle ancient_debris` if you'd rather it glow too.
+
+## FAQ
+
+**Does this change how ore looks up close, drops, or mines?**
+
+No. Block behavior, drops, tool requirements, and hardness are all untouched only a nearby invisible light source is added, plus a purely cosmetic outline on the texture.
+
+**Will this lag my world or server?**
+
+It's built specifically to avoid that: scanning work is spread across many game ticks rather than done all at once, results are cached and shared between nearby players, and the scan radius automatically shrinks as more player

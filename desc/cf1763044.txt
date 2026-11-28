@@ -1,0 +1,41 @@
+Grow six new crops, cook 27 dishes, keep happy animals and sell your harvest. Simmerfield turns your farm into a kitchen: chop, stir, cook, and eat for potion effects.
+
+Bedrock 26.50+ No experiments New and existing worlds Single player and servers 8 languages
+
+Grow
+
+Tomato, Onion, Cucumber, Eggplant, Chili Pepper and Strawberry. Seeds drop from grass, and each crop is easier to find in its own biomes. Chili and strawberry bushes give again and again.
+
+Cook
+
+Chop on the Cutting Board, mix on the crafting table, cook in the pot over a campfire or a Kitchen Stove. 27 dishes, and 23 of them give an effect: red heals, blue moves you, yellow helps you dig and fight, green helps you explore.
+
+Build your kitchen
+
+Eight decor blocks (counters, cabinets, a sink, a working stove and more), Recipe Posters for your wall and a placeable Strawberry Cake.
+
+Care for your animals
+
+Fill a Feeding Trough and your pen is well fed: babies grow up sooner, pairs have babies on their own, sheared sheep regrow wool and hens lay a bonus egg. Add a Pen Shelter, a Hay Rack, Hay Bedding and Thatch roofs.
+
+Press milk into cheese, and let a Nesting Box catch your hens' eggs.
+
+Sell at the Market Stall
+
+Sell crops, cheese and dishes for emeralds, no villager needed. A new daily special pays double. Open the stall with an empty hand to sell straight from your bag.
+
+The Kitchen Guide
+
+Every recipe and crop, where to find it, and What can I make? for what's in your bag. Recipes unlock as you find crops. You get the book when you first join.
+
+Better with Reelbrook
+
+Add our fishing add-on Reelbrook: Fishing & Aquariums: its fish dishes cook in your pot and show in your guide. Keep both up to date (Reelbrook 1.0.1 or newer). Each add-on also works alone.
+
+Install: open the .mcaddon, then turn on Simmerfield under Behavior Packs in your world (the resources come along). Updating keeps your worlds: back them up first, just in case.
+
+Something's off? Menus that look like a plain list mean another pack changes the same menu screen: move Simmerfield higher in the world's Resource Packs. More help, every recipe and server commands: docs.wendermods.team/simmerfield. Questions and ideas: leave a comment.
+
+Next: an oven for baked food in 1.3.
+
+Made by Wendermods. All Rights Reserved: play it, stream it, make videos; please don't re-upload. Not affiliated with Mojang or Microsoft.

@@ -1,0 +1,77 @@
+Project Description:
+
+Humanity built an empire of glass and ambition, and when we finally set it all ablaze, we left behind only our mistakes. And those mistakes are hungry. When the end finally came, it didn't arrive with quiet dignity or the swift mercy of a clean extinction. It arrived in the frantic, hollow clicking of infected teeth and the shambling footsteps of people who forgot how to die.
+
+Important Information:
+
+- This Project is 100% achievement compatible.
+
+- No Experiments will need to be activated to play.
+
+- No Player files are used in this project.
+
+- Designed to be played by itself.
+
+- Horror mod, gore included.
+
+- Custom sound effect features.
+
+- Scorched landscape for all biomes.
+
+- New survival systems.
+
+- Custom melee weapons.
+
+- Unique structure generation.
+
+- Vanilla style structures and entities.
+
+- Behaviour & Resource packs are both required for the project to work.
+
+- Compatibility with other add-ons is limited.
+
+Forget trying to play any form of vanilla minecraft with this project. Scorched Earth Protocol changes every aspect of the core game and gives you something fresh and exciting to sink your teeth into. Every Biome in this project has been turned into a desert with scorched skies, survival has never been harder.
+
+Your Action Bar will show you your survival stats with your Thirst, Energy and Blood levels on show you will find it easy to see what is running low.
+
+Your energy will run low as you run but slowly climb back up when walking or standing still.
+
+You will be able to find canned drinks in Abandoned Villages, they will replenish your thirst by a few points but wont fully satisfy.
+
+Plastic can be found in Abandoned Villages and when killing the infected, you smelt it to create Melted Plastic.
+
+Using the Melted Plastic you can craft yourself a Plastic Bottle to collect water in, but you will need to purify it first.
+
+Using a Water Purifying Tablet (found in Abandoned Villages) you can clean your water for you to drink.
+
+Getting attacked by an Infected can make you bleed, if this is to happen you will need to stop the bleeding.
+
+Using a Rag or Plaster will stop the bleeding for a little while but not for long, to fully stop the wound you need to use a Bandage.
+
+Using the Melted Plastic you can craft some Empty Blood Bags.
+
+Your Blood levels will start to rise over time but very slowly. Using an Empty Blood Bag on an Infected Corspe will fill it up but it is not safe to use yet.
+
+Using Potassium Iodide Tablets (Found in Abandoned Villages) you can clean the blood from any infection.
+
+Using a Shears on a Cactus will get you some Cactus Needles, usless except for one thing.
+
+Craft the clean Blood Bag and a Cactus Needle to be able to use the Blood to replenish yours faster.
+
+Structures will generate in clusters with each cluster being completely random so no two are the same, there are two distinct "towns" that will spawn in, the city and the campsite. Each structure will have its own tier of difficulty, some are quick and easy whilst others will need a bit of planning to fully loot.
+
+The City Structures.
+
+The Campsite Structures
+
+Interact with custom blocks to loot them, some will need interacting a few times to fully loot it. Each lootable block will have its own loot table, you will soon figure out which lootable blocks you need most.
+
+The Infected will spawn all over your world, there will be no real rest from the hordes, build a base and gather your supplies to survive.
+
+Guns and Ammunition can be found in Abandoned Villages, shooting the infected in the body, arms or legs will do standard damage, shooting them in the head will kill them dead.
+
+The Lore is as follows:
+
+Long ago, the world of Minecraft was vibrant and balanced. However, as civilization expanded, deep underground mining and over-automation began to destabilize the bedrock layers. Massive extraction projects tapped into ancient, subterranean aquifers to fuel industry.
+
+When these ancient water tables collapsed, the undergroun

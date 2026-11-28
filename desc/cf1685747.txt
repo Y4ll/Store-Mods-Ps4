@@ -1,0 +1,25 @@
+Magic Mace Smash
+
+The Mace already feels powerful this add-on simply gives those hits a more satisfying visual effect.
+
+Features
+
+- Magical smash effect on successful Mace hits
+
+- Works against mobs and other players
+
+Screenshots
+
+Installation
+
+- Download the .mcpack file.
+
+- Open the file with Minecraft Bedrock Edition.
+
+- Activate the pack in your world.
+
+- Equip a Mace.
+
+- Hit a mob or player and watch the magic effect appear.
+
+Support

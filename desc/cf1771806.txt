@@ -1,0 +1,35 @@
+Shooting star mod for mcpe
+
+don't reuse or modify this addon
+
+enable beta api to make this mod work
+
+Shooting Star Mod adds the Stellar Remote, allowing players to unleash powerful orbital attacks through immersive cutscenes. The mod currently features two abilities: Meteor Shower and SS-21, with more destructive powers coming in future updates. Perfect for players who want cinematic and devastating combat in Minecraft.
+
+Shooting Star Mod brings powerful orbital destruction straight to your world! Use the advanced Stellar Remote to call down devastating celestial attacks from the sky. Watch cinematic cutscenes play before each strike as massive energy rains down upon your targets.
+
+Current abilities include:
+
+Meteor Shower - Summon waves of meteors that bombard the battlefield with explosive force.
+
+SS-21 - Deploy a powerful orbital strike capable of dealing massive destruction.
+
+- SS-01 Railgun: a red laser marks the ground, then an 18-second countdown. You climb to an orbital railgun, it fires at tick 314, and the beam lands at 352. The beam cuts the whole column of the world down to the void.
+
+- SS-03 Gungnir: an ember mark, then Jupiters accelerator ring wakes, the needle spins seven laps and is released. It strikes in silence at tick 322. A shock ring planes the land flat into a molten crater with telemetry rings and a crosshair burned in, and the needle stays standing. The boom reaches you only after the ring has passed, which I confirmed at about tick 383 for a listener roughly 210 blocks away.
+
+- SS-04 Seven Stars: the Big Dipper is laid on the ground using the real star positions. The stars land one at a time (ticks 290, 306 and so on), each leaving a crater sized to its brightness and a glowing core. Then the lines of the figure burn in as trenches and the constellation detonates.
+
+- tesseract
+
+- ss-06 Gravitia
+
+- Gravitia dimension
+
+- Luna
+
+- halley-comet strike
+
+this skills are still work in progress and making skills even better
+
+More abilities and weapons are planned for future updates!

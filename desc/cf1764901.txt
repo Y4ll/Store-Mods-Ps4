@@ -1,0 +1,66 @@
+RARE MOBS DROP OP ITEMS [ YS ] Every Boss Is A Jackpot
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21+
+
+Rare Mobs Drop OP Items [ YS ] makes the toughest mobs in Minecraft worth fighting. Take down the Ender Dragon or the Wither and walk away with a mountain of enchanted Netherite gear, a Beacon and rare treasures. Even smaller threats like the Iron Golem, Piglin and Breeze can drop enchanted gear and valuable blocks.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: every boss fight should end with a real reward.
+
+WHAT'S INSIDE
+
+Boss Loot
+
+The Ender Dragon and the Wither drop 8 to 12 OP rewards every time they die. The Ender Dragon always drops the Dragon Egg, and the Wither always drops a Beacon on top of its Nether Stars.
+
+Enchanted Tools & Armor
+
+Rare mobs can drop enchanted Diamond gear, Bows, Crossbows and Tridents. Bosses drop fully enchanted Netherite Swords, Pickaxes, Axes, Shovels, Hoes and armor pieces, plus Maces and Elytra. All gear comes pre-enchanted at level 30, so there is no enchanting table and no XP grinding.
+
+Valuable Materials
+
+Expect Netherite Ingots, Netherite Scrap, Ancient Debris, Netherite, Diamond, Emerald and Gold Blocks, Enchanted Golden Apples, Totems of Undying, Bottles o' Enchanting, Ender Pearls and Firework Rockets.
+
+Legendary Treasures
+
+The rarest drops are Nether Stars, Beacons, Conduits, Hearts of the Sea, End Crystals, Heavy Cores, Echo Shards and Netherite Upgrade Smithing Templates. Bosses have the best chance at them.
+
+MOB TIERS
+
+Boss Tier: Ender Dragon, Wither
+8 to 12 OP rewards per kill, mostly Netherite gear and materials, with legendary items as the rare jackpot. The Dragon Egg and a Beacon are guaranteed.
+
+Rare Tier: Iron Golem, Piglin, Vex, Breeze, Bogged, Skeleton Horse, Zombie Horse
+1 to 2 OP rewards per kill. Mostly enchanted Diamond gear, valuable blocks, Netherite materials, Golden Apples and Totems. Elytra, Beacons, Heavy Cores and End Crystals can appear rarely.
+
+HOW IT WORKS
+
+1) Works On 9 Mobs: Ender Dragon, Wither, Iron Golem, Piglin, Vex, Breeze, Bogged, Skeleton Horse and Zombie Horse.
+
+2) Normal Drops Kept: You still get the usual drops like Iron Ingots, Breeze Rods, Bones and Nether Stars, and the OP loot comes on top.
+
+3) Pre-Enchanted Gear: Tools and armor drop with strong enchantments already applied.
+
+4) Zero Setup: No commands, no configuration. Add it to any world and start fighting.
+
+5) Lightweight: No scripts, no extra entities, no resource pack and no performance overhead.
+
+6) Works Alongside Other Mods: Covers different mobs than Mobs Drop OP Items [ YS ] and Animals Drop OP Items [ YS ], so you can use them together.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Rare Mobs Drop OP Items [ YS ] is an evolving project. Future updates are planned to add more mobs, new loot tiers and more rare drops.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Rare Mobs Drop OP Items [ YS ] v1.0 Bedrock Edition

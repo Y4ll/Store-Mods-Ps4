@@ -1,0 +1,66 @@
+CROPS DROP OP ITEMS [ YS ] Every Harvest Is A Jackpot
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21.60+
+
+Crops Drop OP Items [ YS ] turns your farm into a treasure field. Harvest a fully grown wheat plant and you might find a maxed-out enchanted Diamond Pickaxe. Cut down a ripe Nether Wart and you could get Netherite gear, an Elytra or even a Nether Star.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: every harvest should be worth the wait.
+
+WHAT'S INSIDE
+
+Lucky Harvests
+
+Every fully grown crop you harvest has a chance to drop an extra OP reward on top of its normal drops. When you get lucky, a "Lucky Harvest!" message shows on your screen so you never miss a drop.
+
+Fully Enchanted Tools & Armor
+
+Gear drops with strong enchantments already applied, such as Sharpness V, Efficiency V, Fortune III, Protection IV, Unbreaking III and Mending. You can find Diamond and Netherite tools and armor, Bows, Crossbows, Shields, Fishing Rods, Shears, Tridents, Maces and Elytra.
+
+Valuable Materials
+
+Expect Diamonds, Emeralds, Diamond, Emerald, Gold and Iron Blocks, Golden Apples, Enchanted Golden Apples, Bottles o' Enchanting, Ender Pearls, Firework Rockets, Wind Charges, Netherite Ingots and Totems of Undying.
+
+Legendary Treasures
+
+The rare crops can drop Netherite Scrap, Ancient Debris, Netherite Blocks, Nether Stars, Beacons, Conduits, Hearts of the Sea, End Crystals, Heavy Cores, Echo Shards and even the Dragon Egg.
+
+CROP TIERS
+
+Basic Crops: Wheat, Carrots, Potatoes, Beetroot
+10% chance per fully grown crop. Mostly enchanted Diamond gear, Diamonds, Emeralds, valuable blocks and Golden Apples. Netherite Ingots, Totems and Echo Shards can appear rarely.
+
+Rich Crops: Nether Wart, Cocoa Beans, Sweet Berry Bush, Pitcher Plant
+20% chance per fully grown crop. Enchanted Netherite gear, Tridents, Maces, Elytra, Netherite materials and Totems, with legendary items as the rare jackpot.
+
+HOW IT WORKS
+
+1) Fully Grown Only: Only ripe crops give OP loot. Breaking seedlings or half-grown plants gives nothing extra, so farming stays fair and replanting cannot be abused.
+
+2) Works On 8 Crops: Wheat, Carrots, Potatoes, Beetroot, Nether Wart, Cocoa Beans, Sweet Berry Bush and Pitcher Plant.
+
+3) Normal Drops Kept: Your usual crop drops are not changed. The OP loot is an extra bonus on top.
+
+4) Pre-Enchanted Gear: No enchanting table and no XP grinding needed.
+
+5) Zero Setup: No commands and no configuration. Add it to a world and start farming.
+
+6) Good To Know: The drops only trigger when a player breaks the crop. Crops harvested by water, pistons or explosions give no OP loot.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21.60+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Crops Drop OP Items [ YS ] is an evolving project. Future updates are planned to add more crops, new loot tiers and more rare drops.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Crops Drop OP Items [ YS ] v1.0 Bedrock Edition

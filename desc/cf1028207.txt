@@ -1,0 +1,45 @@
+The ancient blade is crafted by the greatest smiths in Aeron. Wield the power of the Lightning Blade and Strike your enemies to the ground! Unleash your almighty power and leap high onto the sky to seize the land of the mortals which truly belongs to you!
+
+Passive
+
+-Electrifying Sword [Damage]
+
+-Upon hitting enemies, summons electricity that will target and damage nearest enemies
+
+Basic Atk
+
+-Lightning Bolt [Damage]
+
+-Strikes lightning to nearby enemies that deals great damage
+
+Skill 1
+
+-Lightning Zap [Damage|Restraints][by MoonlightAbsol/GIRITUNA]
+
+-Zap enemies in front of you and deal slowness
+
+Skill 2
+
+-Lightning Blitz [Chaser|Area][by user-ct70l1nz4f]
+
+-Grants quick lightning speed and leaves a trail of lots of lightning bolts
+
+Skill 3
+
+-Volt Strike [Damage|Area][by MoonlightAbsol/GIRITUNA]
+
+-Leap on the air and strike the ground, striking consecutive strong lightning bolts in a small area
+
+Ultimate
+
+-Heavenly Strike [Damage|Area]
+
+-Leap high on the air and strike the ground, striking consecutive greater lightning bolts in a really large area
+
+Download BOTH RP and BP!
+
+TURN ON BETA API's AND UPCOMING CREATOR FEATURES EXPERIMENTS!
+
+To acquire magic in SURVIVAL, when you first load the world, you will be given an option to choose a magic (for this, it's just Lightning). Once you've chosen, it will occupy your first 5 slots in your hot bar. (same goes for everyone in the world)
+
+There is also a mana system in this add-on. Your mana recovers slowly through time and the maximum is 100.

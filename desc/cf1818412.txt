@@ -1,0 +1,146 @@
+Infinity Gauntlet
+
+Minecraft Bedrock Add-on
+
+Snap the stones into the Gauntlet one by one and wield their power.
+
+Infinity Gauntlet adds a fully 3D golden gauntlet and six glowing Infinity Stones. Hold a stone in your off hand and use the Gauntlet: a cinematic camera turns to you, the stone is pulled into its socket, the clamps close and the power surges up your arm. Every stone you set in gives the Gauntlet a new set of powers. Everything is made in a Minecraft pixel art style.
+
+Bedrock 26.60+ No experiments needed Achievement friendly Mobile, PC and Console
+
+Features
+
+-
+
+3D Gauntlet with six sockets, held in first and third person, the stones glow even in the dark
+
+-
+
+-
+
+-
+
+Cinematic insertion for every stone: camera cut, suction, clamps, power running up the arm, screen flash
+
+-
+
+-
+
+-
+
+Stone wheel: sneak and the open gauntlet appears on screen; look at a stone to pick it, stand up to choose
+
+-
+
+-
+
+- Stone bar next to the hotbar shows which stones are set and which one is in use
+
+- Supports YTAUN Skill Buttons (on-screen skill buttons for mobile)
+
+Power Stone
+
+Passive
+
+Input: Hold the Gauntlet
+
+Strength I + Resistance I.
+
+Power Surge
+
+Input: Tap use
+
+10 s of Strength III, Resistance II and Speed II. Your next 3 punches send anything flying, even golems and Wardens, and smash through up to 3 walls.
+
+Pull the Moon
+
+Input: Hold use
+
+Every mob and player nearby freezes and every camera turns to you. You reach for the sky and haul it down: 64 huge fragments rain like meteors over a 36 x 36 area, leave craters, white smoke clouds and dust. Auto-aims at the biggest crowd of hostile mobs in front of you.
+
+Space Stone
+
+Space Portal
+
+Input: Tap use
+
+Type where to go: a player, a mob or boss, a block, a structure (village, ancient city, mansion, monument, fortress...), a biome, coordinates (~ works) or spawn, in English or Vietnamese. A 3D portal opens in front of you; players, mobs, dropped items and arrows that cross it arrive right next to the target.
+
+- Names that match several things show a list to choose from.
+
+- Far structures are located from the world seed and checked before the portal lets anyone through: it never drops you somewhere random.
+
+- Biomes: you land well inside the biome; cave biomes (Deep Dark, Lush Caves, Dripstone Caves) put you down in the cave.
+
+Mind Stone
+
+Mind Control
+
+Input: Tap a mob
+
+Up to 8 mobs obey you: they follow you or stand guard (tap again to switch) and fight only what attacks you or what you attack. Bosses rarely obey.
+
+Enlighten
+
+Input: Tap your mob with an item in your off hand
+
+The mob takes the whole stack and uses it in battle (a weapon in your off hand works on any mob).
+
+Hand over
+
+Input: Sneak + tap your own mob
+
+Give it the item in your main hand (its old item comes back to you).
+
+Mind Beam
+
+Input: Hold use
+
+A golden beam from your fist: 36% of the target's max health every half second, burns through blocks.
+
+Mobs can use any item
+
+Swords and axes, spears (and they ride your controlled horses), bows and crossbows, snowballs, eggs, fire charges, splash potions, ender pearls, TNT, food and golden apples, totems, shields, flint and steel, lava buckets and blocks to pillar up, bridge gaps or wall themselves in. A controlled Warden fires its Sonic Boom at your enemies. Mobs without hands carry the item in 3D in their own way.
+
+Auto-target
+
+Missing the mob with your crosshair? The Gauntlet picks the closest mob in front of you.
+
+Coming Soon
+
+The Time, Reality and Soul stones can already be set into the Gauntlet. Their powers are coming in a future update!
+
+YTAUN Skill Buttons
+
+Stone
+Button 1
+Button 2
+Button 3
+Button 4
+Button 5
+
+Space
+Space Portal
+
+Mind
+Mind Control
+Enlighten
+Mind Beam (on / off)
+
+Power
+Power Surge
+
+Pull the Moon
+
+All six
+Space Portal
+Mind Control
+Mind Beam
+Power Surge
+Pull the Moon
+
+How to Get It
+
+- Creative inventory: Equipment (Infinity Gauntlet) and Items (the six stones)
+
+- Commands: /give @s ytig:infinity_gauntlet and /give @s ytig:power_stone (also space_stone, mind_st

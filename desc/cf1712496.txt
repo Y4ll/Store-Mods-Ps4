@@ -1,0 +1,88 @@
+OP VILLAGERS [ YS ] The Ultimate Trading Overhaul
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21+
+
+OP Villagers [ YS ] turns every single villager profession into the most powerful trader in your world. Forget grinding for gear, enchanting tables, and endless mining every villager now hands you legendary loot for a handful of common items.
+
+This is a lightweight, fully data-driven trade overhaul built for Bedrock Edition, designed around one idea: the best gear in the game should be a trade away, not a hundred-hour grind.
+
+WHAT'S INSIDE
+
+Farmer
+
+Wheat seeds turn into emeralds instantly. Trade up to golden food, Enchanted Golden Apples, and a fully enchanted Netherite Hoe.
+
+Armorer
+
+Iron ingots buy emeralds, emeralds buy a fully enchanted Netherite Helmet and Chestplate, plus an enchanted Shield.
+
+Leatherworker
+
+Leather becomes emeralds. Trade for Netherite Leggings and Boots enchanted with Soul Speed III, Swift Sneak III, and Depth Strider III.
+
+Weaponsmith
+
+Get a fully enchanted Netherite Sword (Sharpness V, Looting III, Fire Aspect II) and Netherite Axe both with Mending and Unbreaking III.
+
+Toolsmith
+
+Netherite Pickaxe (Efficiency V, Fortune III) and Netherite Shovel, fully enchanted and ready for instant mining.
+
+Fisherman
+
+String buys emeralds. Trade up to an enchanted Trident (Channeling, Impaling V, Loyalty III) and a maxed-out Fishing Rod, plus Hearts of the Sea.
+
+Fletcher
+
+Sticks become emeralds. Unlock a Bow with Infinity and Power V, and a Crossbow with Multishot and Piercing IV.
+
+Cartographer
+
+Paper turns into emeralds. Trade for an enchanted Elytra, Shulker Boxes, and Ender Pearls in bulk.
+
+Cleric
+
+Rotten Flesh buys emeralds. Trade up to a Totem of Undying, splash potions, Enchanted Golden Apples, and stacks of XP bottles.
+
+Mason
+
+Stone becomes emeralds. Trade up to a fully functional Beacon and blocks of diamond.
+
+Shepherd
+
+Wool buys emeralds. Trade for Diamond Horse Armor, Saddles, Leads, and an enchanted pair of Shears.
+
+Butcher
+
+Raw beef becomes emeralds. Trade up to stacks of cooked meat and Golden Apples to keep your hunger bar maxed forever.
+
+HOW IT WORKS
+
+1) Pure Data-Driven Trades: Built entirely on Bedrock's economy_trades system no scripts, no experimental toggles, no performance overhead.
+
+2) All 12 Professions Covered: Farmer, Armorer, Leatherworker, Weaponsmith, Toolsmith, Fisherman, Fletcher, Cartographer, Cleric, Mason, Shepherd, and Butcher all get their own unique OP trade set.
+
+3) Pre-Enchanted Gear: Every weapon, tool, and armor piece comes with its enchantments already applied no enchanting table, no anvil, no XP grinding.
+
+4) Zero Setup: No commands, no configuration drop it into any world and every villager is instantly upgraded.
+
+5) Multiplayer Ready: Trades work consistently across singleplayer, Realms, and multiplayer servers.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+OP Villagers [ YS ] is an evolving project. Future updates are planned to add Wandering Trader support, new gear tiers, and optional balance settings for a more controlled OP experience.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio OP Villagers [ YS ] v1.0 Bedrock Edition

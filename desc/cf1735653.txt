@@ -1,0 +1,23 @@
+All the information you need to use this Add-On is listed below!
+
+Requirements
+
+- The Education Edition slider (found in settings under cheats) must be turned on in order for this Add-On to work!
+
+How to use this Add-On
+
+- Once you obtain a Nether Star you are given a new recipe! Look in the recipe book to find what you need to craft an item which, when worn, lets you become the Doctor Doom! When you are the Vision you are able to fly like in creative mode and are given some items that let you do the following:
+
+- Hood: Can be right-clicked to take off / put on your hood.
+
+- Krackle Blast: Can be right-clicked to turn on and off a damaging laser of sorts!
+
+- Forcefield: Can be right-clicked to turn on and off. When on, close-range arrows are dissolved.
+
+- Construct: Can be right-clicked to spawn in Doom's Castle.
+
+- Telekinesis: Can be right-clicked to lift up blocks / mobs and right-clicked again to throw them.
+
+- Doom Bot: Can be right-clicked to spawn in Doom Bots. Doom Bots attack mobs but they will prioritize mobs that you hit (left-click). Sneak + right-click to dismiss the Doom Bots.
+
+- There are also two special interactions when you get nearby Vindicators and Evokers...

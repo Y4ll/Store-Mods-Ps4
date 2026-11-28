@@ -1,0 +1,61 @@
+Haunted Harvest Halloween Horror
+
+Blood Moon invasions Cursed villagers Night predators A ritual boss
+
+The village is no longer safe. The sun sinks behind the fields. A familiar villager begins to shake. A howl rises beyond the housesand the thing standing beside you is no longer human.
+
+Listen for heavy footsteps. Watch the pale resident at the edge of the village. If laughter carries through the fog, the harvest has already turned against you.
+
+Haunted Harvest brings a Halloween survival experience to Minecraft Bedrock: transforming village residents, hostile creatures, sinister sound effects, Blood Moon assaults, resource drops, craftable equipment and a ritual boss.
+
+By CROMOS.GG Current release: 0.3.2 Alpha
+
+What waits in the darkness?
+
+- A village with secrets: special residents reveal monstrous forms after nightfall.
+
+- Predators with distinct identities: a fast werewolf, a life-stealing vampire and a slow machete-carrying stalker.
+
+- A Blood Moon survival event: ambience, fog, spirits and creatures approaching the villagers.
+
+- A reason to fight back: collect monster materials, craft useful equipment and prepare the Pumpkin King ritual.
+
+Two villagers. Two terrible secrets.
+
+Groups of at least three nearby vanilla villagers may attract two special residents. These residents are added alongside the existing villagers; your original villagers are not replaced.
+
+- Cursed Villager: a scarred resident in a green robe. At night, an eight-second sequence of pain cries and shaking reveals its werewolf form. At dawn, it returns to human form.
+
+- Pale Villager: a suspicious resident in a plum robe. Its three-second night transformation reveals a vampire that restores 2 health points with successful melee hits.
+
+Transformations preserve the resident's position, name and health. These special villagers do not have trading menus in this Alpha.
+
+Predators after dark
+
+Werewolf: a fast pursuer with sharp stained fangs, curved claws and a separate emissive eye layer. It reacts with a rage pose when it detects a visible nearby survival player, villager or iron golem. Idle nighttime howls lift its head toward the approximate lunar direction. Howl audio is configured for a maximum distance of 96 blocks; actual audibility depends on the game, distance and loaded areas.
+
+Vampire: a pale, cloaked hunter with whispers, hostile hisses and life-stealing melee hits. Its fangs become a crafting resource when defeated.
+
+Jason: a large, slow stalker carrying a machete. An original, finite horror cue plays for nearby listeners. One cooldown per player keeps multiple nearby Jasons from stacking the cue.
+
+Meet the haunted harvest
+
+- Living Pumpkin: a hostile walking pumpkin that supplies Halloween Candy.
+
+- Cursed Scarecrow: a weathered, stitched creature with amber emissive eyes. Defeat it for Cursed Straw.
+
+- Restless Spirit: a flying enemy that supplies Ectoplasm. It has collision and cannot pass through walls.
+
+- Nightmare Clown: a sinister event creature with a ruffled collar, burgundy costume and macabre laughter. It may appear during Blood Moon encounters and village assaults.
+
+- Halloween Bat: an ambient flying creature. It has no attack AI and no drops.
+
+The Blood Moon event
+
+The event is scheduled every four in-game days, beginning with the first scheduled night. In loaded Overworld areas, it adds ominous ambience, command-driven fog, dedicated spirit waves and village assaults. Pumpkins, scarecrows, vampires and spirits can approach villagers; Jason or a Nightmare Clown may also join.
+
+The red moon texture is a permanent visual theme. A red moon by itself does not mean an invasion is active. The event's title, ambience, fog and increased encounters follow the Blood Moon schedule.
+
+Spawning checks suitable ground and local population limits. Walls, iron doors and terrain can obstruct attackers. The event does not affect the Nether or the End.
+
+Explore the harvest: small abandoned shacks may appear on suitable flat, empty natural ground as yo

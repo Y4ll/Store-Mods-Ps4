@@ -1,0 +1,9 @@
+I think many have already watched the new horror movie, the main antagonist of which is an orange unicorn named Buddy. When creating this addon, I was inspired by this horror movie.
+
+So far this is just a test version of the addon in which only a unicorn is added, if you like the addition, then in the next versions I will add a new world with Buddy, weapons and much more.
+
+ABOUT THE ADDON
+
+As you already know, the only thing this addon adds is the unicorn Buddy. He is negative towards the player and the villagers. He has 200 health and 8 attack units. When the player or another mob is 12 blocks away, Buddy throws his axe and deals 12 attack units, then returns for the axe, picks it up, and starts chasing the player again.
+
+For now, that's all this addon adds, I hope you like it.

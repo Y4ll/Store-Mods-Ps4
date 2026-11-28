@@ -1,0 +1,29 @@
+Step into the world of Demon Slayers in Minecraft Bedrock Edition! This add-on brings action-packed elemental Breathing Styles, custom 3D Nichirin swords, traditional Haori outfits, custom particle VFX, and dangerous demons to your survival world.
+
+### Key Features
+
+* **Breathing Styles & Scripted Combat:** Master the powers of Flame, Water, Thunder, and Moon with custom Script API mechanics. Unleash iconic dragon slash attacks including the **Fire Dragon** and **Water Dragon** entities.
+
+* **3D Nichirin Blades:** Wield custom-modeled **Flame Blade**, **Thunder Blade**, and **Water Blade** with custom player animations and slash sound effects.
+
+* **Custom Slayer Outfits:** Equip complete elemental armor sets featuring **Haori Chestplates**, **Hakama Leggings**, and **Waraji Boots** for Flame, Water, and Thunder styles.
+
+* **Fierce Demons & Boss Fights:** Battle naturally spawning demons and terrifying bosses with custom loot tables:
+
+* **Demon** & **Blood Demon** (Natural Spawns)
+
+* **Oni Brute** (Heavy Hitter, Natural Spawn)
+
+* **Upper Moon Demon** (Elite Boss)
+
+* **Demon King** (Ultimate Boss Challenge)
+
+* **Cinematic VFX & Audio:** Includes 17+ custom particle effects (fire bursts, water streams, thunder bolts, blood drops, moon glow) and 19 custom sound effects (thunder blink, dragon roars, water waves, demon regeneration).
+
+### Setup Requirements
+
+* Enable both the **Behavior Pack** and **Resource Pack** in your world settings.
+
+- Turn on **Beta APIs** under Experimental Toggles so all breathing skills and script
+
+- s work properly.

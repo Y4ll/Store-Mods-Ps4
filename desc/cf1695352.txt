@@ -1,0 +1,92 @@
+AppleSkin - Bedrock Edition
+
+AppleSkin is a vanilla-friendly mod originally created for Java Edition. This project is an unofficial Bedrock Edition port that brings AppleSkin's food HUD improvements to Bedrock: see your saturation, exhaustion and exactly how much hunger, saturation and health any food will restore before you eat it.
+
+Credits & Original Project
+
+This addon is an unofficial port. It is not made, endorsed or supported by the original author. All credit for the original idea, design and mechanics goes to squeek502.
+
+- Original project: AppleSkin by squeek502 (CurseForge)
+
+- Original source code: github.com/squeek502/AppleSkin
+
+- Original author: squeek502
+
+- Bedrock port: developed by Lilium Studio.
+
+Please report bugs of this port to Lilium Studio, not to the original AppleSkin author.
+
+License
+
+The original AppleSkin is released under The Unlicense (public domain), which allows anyone to use, modify, port and redistribute it, with no restrictions. This port follows that license:
+
+- The only asset taken from the original mod is its saturation overlay icon sheet (icons.png), which is covered by the same public-domain license.
+
+- All the code is new: nothing from the Java source was copied; the mechanics were rewritten in JavaScript for Bedrock.
+
+- The hunger and heart icons used in the HUD are Bedrock's own vanilla textures.
+
+How This Port Differs From the Original
+
+AppleSkin is a Java Edition mod (Forge/Fabric/NeoForge). This is a Bedrock Edition addon written from scratch, so it works very differently under the hood and has some differences in behavior:
+
+Original AppleSkin (Java)
+This port (Bedrock)
+
+Platform
+Java Edition mod, needs a mod loader
+Bedrock Edition addon (behavior + resource pack), no mod loader or experiments
+
+Implementation
+Java code that hooks into the game's rendering
+Rewritten from scratch with the Script API (@minecraft/server) and JSON UI
+
+Health estimate
+Uses Java's regeneration rules
+Recalculated for Bedrock's regeneration rules (1 saturation point per half heart)
+
+Settings
+Client config file / config screen
+Per-player commands (/lsas:appleskin, /lsas:flashalpha, /lsas:appleskinreset), saved per player
+
+Icon shake animation
+Overlays shake together with vanilla icons
+Overlays stay static (Bedrock doesn't expose the shake to addons)
+
+See Bedrock Limitations below for the full list of things that can't work exactly like the original.
+
+Features
+
+- Saturation Overlay: Shows your current saturation level as a golden outline over the hunger bar.
+
+- Exhaustion Underlay: Displays your food exhaustion as a progress bar behind the hunger bar, so you know when your next hunger or saturation point will drain.
+
+- Hunger & Saturation Preview: While holding food, the hunger and saturation it would restore flash on your HUD.
+
+- Estimated Health Restored: While holding food, the hearts you would regenerate flash on the health bar, calculated with Bedrock's regeneration rules (1 saturation point per half heart), including golden apple regeneration.
+
+- Food Values in Tooltips: Hunger and saturation icons are added to the lore of food items.
+
+- Rotten Food Indicator: Foods with harmful effects (rotten flesh, spider eye, raw chicken, etc.) show green hunger icons.
+
+- Custom Food Support: Any addon item using the minecraft:food component is detected automatically.
+
+- Per-Player Settings: Every player can configure their own HUD with commands, just like AppleSkin's client config:
+
+- /lsas:appleskin [setting] [true|false]: list or toggle any overlay.
+
+- /lsas:flashalpha [0.0-1.0]: max opacity of the flashing icons.
+
+- /lsas:appleskinreset: restore default settings.
+
+- /lsas:foodstats: show your exact hunger, saturation and exhaustion values.
+
+Feature Showcase
+
+Addon Specifications (Bedrock)
+
+This port has been optimized for the best possible compatibility and performance:
+
+- No Experiments: Does not require any experimental toggles; it only uses the stable @minecraft/server 2.9.0 Script API.
+
+- Compatible Version: 

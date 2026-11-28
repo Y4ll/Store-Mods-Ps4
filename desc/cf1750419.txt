@@ -1,0 +1,37 @@
+Bring Crock Pot from Dont Starve into Minecraft
+
+Port Permission
+
+The Java Edition of the Crock Pot mod uses a split license: the code is under the MIT License, while the assets are under CC BY-NC-SA 4.0.
+
+These licenses allow me to port it to Bedrock Edition.
+
+Special thanks to si_hen for creating this excellent mod
+
+Here is the original project link: Crock Pot - Minecraft Mods - CurseForge
+
+Introduction
+
+The Crock Pot mod brings the beloved Crock Pot from Don't Starve into Minecraft.
+
+Designed to capture the essence of Don't Starves cooking system, this mod blends seamlessly with Minecrafts mechanics, ensuring a natural and immersive experience. It stays true to the original while adapting to Minecrafts world, making cooking both familiar and fun!
+
+Crock Pot
+
+The Crock Pot is a functional block that lets you cook hearty, satisfying meals from simple ingredients. With four ingredient slots, youll need to carefully choose what you add, as the final dish depends on the recipe. When cooking a dish, the food categories of the ingredients are considered. Most recipes require a balanced mix from specific categories, while others have strict ingredient requirements. Experiment with different combinations to uncover a variety of delicious creations!
+
+Dishes
+
+The Crock Pot lets you cook over 60 different dishes, each carefully redesigned to fit seamlessly into Minecraft while staying true to their original properties from Don't Starve. Plus, every dish can be placed in the world, letting you decorate your kitchen or showcase your culinary creations to friends!
+
+Effects
+
+This mod introduces unique effects to various dishes. Some enhance your swimming speed, others provide immunity to the Wither effect, and there are plenty more to uncover.
+
+Crops
+
+This mod brings many fascinating crops, bringing a new level of farming fun to Minecraft. Breaking grass now has a chance to drop Unknown Seeds, but you wont know what theyll grow into until you plant them. Nurture them with care, and watch as they sprout into a variety of unique crops!
+
+More Features
+
+Feed the Parrot in the Birdcage to collect their eggs, use Powcake to lure small roadside animals, and share shimmering golden treats to trade for better items from Piglins. The mod also offers a variety of unique mechanics, waiting for you to discover!

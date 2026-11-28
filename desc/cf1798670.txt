@@ -1,0 +1,40 @@
+Classic Mutants Extended
+
+Classic Mutants Extended brings an expanded collection of mutant creatures to Minecraft: Bedrock Edition, combining the familiar look of classic Minecraft with powerful enemies, unusual abilities, friendly defenders, and new ways to create your own battles, and perfect integration for my main mod Classic Reborn PE, a mod that completely transforms your Minecraft world back to the days before Microsoft bought the game! (Classic Reborn is not a beta nostalgia mod, it is made to transform your game to versions around 1.6.4 but includes many scrapped features, old loved manics, and a complete overhaul of what the game could of been with Notch reimagined!)
+
+Classic textures, recognizable colors, traditional spawn eggs, classic models, and familiar faces help give the addon its nostalgic identity doubling as a amazing "Classic Reborn PE" extension! That classic approach also carries into the gameplay: old zombie mutants use deliberately simple pursuit behavior, including the white enderman glitch as a mutant, the Minecraft earth melon golem, the April fools happy creeper as a mutant variant, Zombie Pigmen return as powerful mutants, and the Nether Reactor becomes the centerpiece of a dangerous boss.
+
+Each creature has its own role. Some overwhelm you with reinforcements some with minions, some disguise themselves or create illusions, and others become more dangerous as the fight continues. Several friendly mutants can help defend your world, while mutation and enhancement potions let you discover what familiar mobs can become.
+
+Find any glitches or a mutant attack seems broken? Please leave a comment and I'll get back to you under 24 hours! I will also take any great ideas you have so feel free to ask!
+
+What makes this addon unique?
+
+A consistent classic style: Familiar Minecraft textures and mob designs carry through the mutants, their reinforcements, and their colorful spawn eggs.
+
+Distinct combat abilities: Fight against sword guards, growing rage, lightning tridents, nether reactor core power, giant fangs, teleporting archers, aerial grabs, and more.
+
+Battles with changing phases: Certain mutants revive, summon allies, become invisible, or unlock new abilities as the encounter develops.
+
+Specail toggles: A Mutant toggle book to make Mutants either Spawn naturally or not at all including a survival friendly mode toggle to heavily nerf the mutants so battling them doesn't require a full set of Diamond gear!
+
+Colorful variants: Another special toggle in the mutant toggle book so you can change the colors of the mutants from red, blue, yellow, green, or purple allowing you to better tell the difference between which mutant you are routing for! This also allows mutants to be set on teams, mutants with one of the five colors will not attack each other! If you don't want to toggle color variations then you can also use colored dye on the mutant to change its color! Colored mutants also change the colors of their minions depending on the color of the mutant!
+
+Mutation and enhancement: Transform compatible mobs into mutants, then upgrade selected mutants into even more powerful forms.
+
+Optional Classic Reborn integration: Additional Classic Reborn creatures connect directly to their own mutant counterparts.
+
+Meet The Mutants!
+
+Zombies
+
+Mutant Zombie
+A hulking undead brawler that pounds the ground, knocks enemies back with powerful roars, and calls in zombie reinforcements. It can rise again after being knocked down, so burning its fallen body can be the key to keeping it down.
+
+Mutant Zombie Villager
+The infected counterpart to the Mutant Villager brings heavy attacks, ground slams, reinforcements, and repeated revivals. Like the Mutant Zombie, its fallen body can be finished with fire.
+
+Old Mutant Zombie
+A throwback to simpler Minecraft behavior. It pursues its target directly, hops over small obstacles, and delivers powerful mutant blows, giving it a deliberately straightforward and reckless fighting style.
+
+O

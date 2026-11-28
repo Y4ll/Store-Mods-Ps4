@@ -1,0 +1,29 @@
+Falling Trees Add-On
+
+Make tree chopping more exciting in Minecraft Bedrock Edition!
+
+The Falling Trees Add-On brings a fun twist to gathering wood. Instead of ordinary tree chopping, trees can fall down for a more immersive survival experience.
+
+Features
+
+- Falling tree effect
+
+- More satisfying wood chopping
+
+- Makes gathering wood more enjoyable
+
+- Designed for Minecraft Bedrock Edition
+
+- Perfect for survival worlds
+
+Installation
+
+1. Download the ".mcaddon" file.
+
+2. Open the file with Minecraft.
+
+3. Activate the required Behavior Pack in your world settings.
+
+4. Enter your world and test the add-on.
+
+Note: Features depend on the actual add-on implementation and supported Minecraft version.

@@ -1,0 +1,45 @@
+Minecraft But Backwards
+
+Wake up in The End and play Minecraft the wrong way around.
+
+You spawn on a far-off outer End island. Beat the dragon, then discover the exit portal isn't an exit: it drops you into the Nether. Find your way to the Overworld and get a single tree log to win.
+
+The Challenge
+
+- Wake up on an outer End island
+
+- Get your first Ender Pearl
+
+- Defeat the Ender Dragon
+
+- Enter the exit portal (it leads to the Nether)
+
+- Reach the Overworld
+
+- Get a tree log
+
+Features
+
+- Milestone announcements: Pocket-Sized, Roll the Credits, Twist in the Tale, Finally, a Tree
+
+- Auto respawn points: set in the End, then the Nether, as you progress
+
+- Multiplayer: progress is tracked per player
+
+Installation
+
+- Open Minecraft_But_Backwards.mcpack to import it
+
+- Create a new world
+
+- Activate the Minecraft But Backwards behavior pack
+
+Requires: Minecraft Bedrock 1.21.100+
+
+Notes
+
+- Use a fresh world; players are sent to The End on first join
+
+- The first spawn may take a few seconds while chunks load
+
+- Bedrock has no custom advancements, so milestones appear as chat messages and sounds

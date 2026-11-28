@@ -1,0 +1,153 @@
+Dynamic WanderCam v1.1.0
+
+Give Minecraft Bedrock a more immersive, RPG-style camera!
+
+Explore your world with a smooth over-the-shoulder camera, switch to first person when building or using tools, and let the camera automatically adjust when riding, aiming, or moving through tight spaces.
+
+Dynamic WanderCam also includes smarter aim assist, Smart Lock-On, customizable pixel crosshairs, and plenty of camera options to make exploring and combat feel more natural.
+
+Achievement Friendly
+
+Play with achievements enabled! Dynamic WanderCam doesn't disable achievements and doesn't require Experimental Features.
+
+Features
+
+- RPG-style over-the-shoulder camera with adjustable distance
+
+- 5 camera views with automatic switching
+
+- Left and right shoulder camera positions
+
+- Automatic shoulder swapping when obstructed
+
+- Camera collision and automatic first person in tight spaces
+
+- First-person Building Mode and individual Tool Modes
+
+- Bow, crossbow, spyglass, and mount support
+
+- Native Minecraft Aim Assist and Smart Lock-On
+
+- Improved targeting through plants, leaves, and thin blocks
+
+- Custom crosshair with 5 styles and 20 sizes
+
+- Color-coded lock-on reticle
+
+- Performance settings for different devices
+
+- Per-player settings and customization
+
+Controls
+
+Action
+Result
+
+Interact with WanderCam Settings
+Switch camera views
+
+Sneak + Interact
+Open settings
+
+Sneak in Shoulder View
+Zoom closer
+
+Draw a bow / hold loaded crossbow
+Zoom in
+
+Use a spyglass
+Switch to first person
+
+Mount a rideable entity
+Switch to Mount View
+
+Sneak + Use Pickaxe
+Enter Mining Mode
+
+Sneak + Use Axe
+Enter Gather Mode
+
+Sneak + Use Shovel
+Enter Shovel Mode
+
+Sneak + Use the same tool again
+Turn off its Tool Mode
+
+Swap Shoulder button
+Change camera side
+
+Camera Views
+
+Choose from 5 different views:
+
+- First Person
+
+- Third Person (Back)
+
+- Third Person (Front)
+
+- Wander Shoulder (Default)
+
+- Mount View
+
+Switch between them using the settings item or choose your preferred view from the settings menu.
+
+You can also enable Shoulder and First Person Only to switch between just those two views. This also works with mounts and while sitting on cushions.
+
+Your camera automatically adjusts to obstacles, nearby walls, and your surroundings without getting in the way of other first-person features.
+
+WanderCam Settings Item
+
+You'll receive the settings item when you first join a world.
+
+Crafting Recipe: Stick + Any Planks + Stick, in a single row.
+
+You can also enable the respawn item option in Camera settings to get another one after dying.
+
+Settings
+
+Sneak + Interact with the settings item to open the menu.
+
+- Building Mode: Switch to first person for precise building.
+
+- Camera & Zoom: Customize camera views, distance, and zoom.
+
+- Camera Behavior: Control automatic camera features.
+
+- Aim Assist: Choose your aim mode and targeting options.
+
+- Crosshair: Customize style, size, opacity, and offset.
+
+- Performance: Choose between Performance, Moderate, and Max.
+
+- How to Use: Quick guides for each major feature.
+
+- Reset: Restore default settings.
+
+The menu now has cleaner layouts, individual icons, and shorter pages for easier navigation, especially on mobile.
+
+Building Mode & Tool Modes
+
+Need a closer look while building or gathering resources?
+
+Building Mode switches you to first person for more precise block placement and works with any item.
+
+There are also individual Tool Modes:
+
+- Mining Mode: Sneak + use a pickaxe.
+
+- Gather Mode: Sneak + use an axe.
+
+- Shovel Mode: Sneak + use a shovel.
+
+Each tool remembers its own mode. Switching to another item returns your normal camera view, and using the same tool again restores its first-person mode.
+
+Sneak + use the tool again to turn its mode off.
+
+Automatic Camera Features
+
+The camera adjusts to what you're doing, so you don't have to keep switching views yourself.
+
+- Auto Mount View: Automatically switches to Mount View when riding.
+
+- Camera Collision: Moves the camera closer when walls, trees, or buildings get in the way.

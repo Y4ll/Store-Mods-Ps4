@@ -1,0 +1,81 @@
+DIWALI MAHOTSAV
+
+Created by AdvanceEconomy (TRP) | The Ultimate Indian Festival Experience for Minecraft!
+
+Celebrate the Festival of Lights in Minecraft with authentic 3D fireworks, multi-stage blast choreographies, royal architectural palace decor, hand-crafted rangoli art, and traditional Diwali sweets!
+
+Current Releases:
+
+- Bedrock Edition (.mcaddon): v2.0 (The VIP God Edition) Minecraft 1.20.80 1.21.x+ (Mobile / Windows 10 & 11 / Consoles / Servers & Realms)
+
+- Java Edition (Multi-Loader .jar / Vanilla Packs): v4.0 (The Ultimate Edition) Minecraft 1.16.5 1.21.11+ (NeoForge, Forge, Fabric, Quilt, Paper & Vanilla)
+
+KEY FEATURES
+
+14 Unique Multi-Stage 3D Firecrackers (No Boring One-Shots!)
+
+- Classic Sutli Bum: 3-jump fuse -> sonic boom + 8 bouncing shrapnel bombs + 4 compass aftershocks!
+
+- Deluxe Laxmi Bomb: Splits into 6 mini-bombs in a rapid hexagonal chain blast + lotus ring!
+
+- Hydro-Green Atom Bomb: Swelling core with orbiting electron rings, EMP dome & a 12-block nuclear mushroom cloud!
+
+- Black Cobra Tablet: Slithering 3D S-curve snake that summons the Giant 3.8-Block Crimson King Cobra Boss with a terrifying multi-layered monster roar!
+
+- Royal Anaar & Matka Anaar: 5-stage golden spark fountains up to 6.5m with crackling popcorn floor effects!
+
+- Zameen Chakri & Surya Chakra Wheel: Figure-8 ground drift splitting into 3 sub-chakris, plus standing 12-ray solar turbines!
+
+- Mayur 5-Nozzle Peacock Fountain: Unfolds an 8-meter holographic peacock tail with sweeping wing dances & crackling feather-eye orbs!
+
+- Mirchi Ladi (1000-Wala): 70 rapid-fire zig-zag snaps, 14 jumping pods, and 5 heavy thumping booms!
+
+- Aasmani Sky Rocket & 24-Shot Skyshot: 2-stage booster rockets with parachute flares, corkscrew whistlers & mortar cakes!
+
+- 100-Wala Maharaja Finale Battery: 5-act royal stadium show featuring W-wipers, X-cross duels, and a 16-shell sky crown finale!
+
+4 Royal VIP Relics
+
+- Shahi Hand-Cannon (Katta): Aim into the sky and fire high-velocity 3D aerial firework shells!
+
+- Wireless Redstone Detonator: Simultaneously ignites all placed crackers within 40 blocks!
+
+- Sacred Lakshmi Puja Aarti Thali: Ring temple bells, perform Aarti, and gain Hero of the Village, Luck II & Regen!
+
+- Patakha Peti Gift Hamper: Unbox surprise assortments of royal crackers, hanging lanterns & sweets!
+
+10 Animated 3D Royal Decorations (Light Level 15)
+
+- 5-Tier Temple Deepstambh: 2.6m carved stone pillar tower with 20 spiraling Diya flames.
+
+- Royal Mangal Gajraj: 3D caparisoned temple elephant statue holding a glowing lotus lamp.
+
+- Rotating 3D Surya Wall Chakra: 16-ray solar sun and lotus mandala wall backdrop.
+
+- Festive Shahi Dhol Drum: Plays authentic Dhol beats and makes nearby Villagers & mobs dance!
+
+- Flying Akash Kandil: Light it with any igniter to launch it into the night sky as a floating Kongming lantern!
+
+- 3-Block Toran & Fairy Jhalar: Doorway floral archway with bells and animated rainbow fairy lights.
+
+- Lotus Urli Bowl & Lakshmi Paduka: Hammered brass water bowl with orbiting Diyas, and sacred lotus footprint shrine.
+
+- Palace Kundan Chandelier (Jhoomar): Counter-rotating dual-rotor palace crystal chandelier.
+
+Rangoli System & Traditional Mithai
+
+- 6 Vibrant Powders & 3x3 Chalni: White, Saffron, Crimson, Blue, Emerald & Sparkle Star. Sift instant 3x3 solid and checkered floor patterns.
+
+- 3x3 Mandala Blueprints: Floral Mandala and Royal Peacock tapestries that unroll flush on any surface without breaking terrain.
+
+- Traditional Mithai: Silver Kaju Katli (Speed II), Motichoor Ladoo (Jump Boost II), Crispy Gujiya (Health + Regen), and the full Mithai Thali Feast!
+
+INSTANT INVENTORY COMMANDS & SHAHI BHANDAR
+
+Java Edition (v4.0) Commands (No OP Required in Survival):
+
+- /trigger diwali_kit or /trigger diwali_all Delivers all 52 items directly to inventory + spawns filled 3-Container Big Chests!
+
+- /trigger diwali_crackers Grants all 14 Crackers + Lighters, Hand-Cannon & Detonator (19 items).
+
+- /trigger diwali_decor Grants all 10 

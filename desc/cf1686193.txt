@@ -1,0 +1,55 @@
+The Dygers PVP resource pack for Minecraft PE (Bedrock) collects the most popular PvP packs in a single file. It features a redesigned interface with a HUD menu, minimalist control buttons, a circular quick access bar, highlighting of invisible players, and optimizations for stable FPS in combat.
+
+Features of the Dygers PVP resource pack
+
+This pack is designed for playing on Anarchy and griefer servers, where quick reactions and a clear screen are essential. All packs within are pre-selected to avoid conflicts, eliminating the need to manually arrange the resource order in Minecraft PE (Bedrock). Experimental features are not required.
+
+The pack is approximately 15 MB in size. It can be activated with a single button in the "Global Resources" section and works both in a single-player world and on any server in Minecraft PE (Bedrock).
+
+Interface and Controls
+
+Standard menus and buttons have been replaced with cleaner and more informative ones. The start screen, world loading screen, inventory, chests, trading, and settings have been updatedthe appearance is now closer to Java Edition while remaining touchscreen-friendly in Minecraft PE (Bedrock).
+
+HUD Menu and Toggles
+
+The HUD button at the top of the screen opens a panel with toggles: coordinates and chunks, player list, night vision, chat display, and other small features. All can be enabled directly during gameplay, without having to go into settings.
+
+Control Buttons
+
+Bulky gray buttons have been replaced with translucent elements with thin outlines. They are clearly visible against any background without obstructing your viewthis is noticeable in both PvP and while building in Minecraft PE (Bedrock).
+
+Circular Quick Access Bar
+
+The hotbar has been transformed into a circular item wheel that can be moved to any part of the screen. To move, hold the three dots in the center of the bar, and holding it again opens the bar itself in Minecraft PE (Bedrock).
+
+Combat Improvements
+
+The second part of the build includes visual tweaks that directly impact the outcome of combat in Minecraft PE (Bedrock). Unnecessary effects have been removed, and relevant information has been highlighted.
+
+Low Flame and Short Swords
+
+The flame height has been significantly reduced, making enemies visible even when you're on fire. Swords have been made shorter, giving you a wider field of view and making it easier to control the distance to your enemy in Minecraft PE (Bedrock).
+
+Highlighting for Invisibility and Effects
+
+Players under the influence of an invisibility potion begin to emit noticeable yellow particles, while other potionsregeneration, speed, and othersare each colored differently. This allows you to see both the player's position and the effects they are currently under in Minecraft PE (Bedrock).
+
+Highlighted Ores and FPS
+
+All ores now have a bright outline and are visible even in the dark from a distance, making high-end gear crafting faster. Textures have been optimized, and the number of rain particles has been reduced, resulting in more stable FPS on low-end phones in Minecraft PE (Bedrock).
+
+Build Settings
+
+The pack has its own menu: click the gear next to Dygers PVP in the global resources. There, you can access the Sunny Skybox slider to select the sky and the Ultimate Survival block with separate Health and Damage toggles. These settings can be changed at any time, so you can tailor the pack to your Minecraft PE (Bedrock) playstyle.
+
+This build includes all the best resource packs at once:
+
+Deesse UI Pack
+
+Atomic Ultimate PVP
+
+Minimalistic Controllers
+
+Invisibility Hider
+
+Circular Hotbar

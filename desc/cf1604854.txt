@@ -1,0 +1,15 @@
+Available Dynamic Weather Events
+
+1. Thunderstorm
+Summons random lightning strikes around your area, making storms much more dangerous.
+
+2. Acid Rain
+Turns normal rain into toxic rain that damages anyone caught outside.
+
+Dynamic Weather Events do not occur every day. When a weather event is triggered, it will only remain active from late afternoon until nighttime.
+
+This project is still under development, so please understand if you encounter bugs or if the number of Dynamic Weather Events is still limited.
+
+( Disclaimer: some images is be made by AI )
+
+JOIN DISCORD

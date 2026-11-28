@@ -1,0 +1,27 @@
+Snaplash adds a long-range rope whip. Hit a mob and it flies through the air with realistic, physics-driven movement.
+
+Features
+
+Long-reach whip: 10 blocks of range, with a 3D whip in your hand and an animated arm in first and third person.
+
+Real mob physics: mobs tumble, bounce off blocks and the ground, and knock into each other like dominoes.
+
+3-hit combo: each lash pushes the mob a different way: left, right, then up.
+
+Custom sound and effects: a lash sound with a crack and spark at the tip.
+
+Crouch to pull: crouch while lashing to yank a mob toward you.
+
+Works on 18 mobs: zombies, skeletons, piglins, illagers, creepers, iron golems, pigs, cows and more. Other mobs get a simple knockback flight.
+
+Settings panel: type /anzuconfiguration in chat, then close the chat. The panel lets you:
+
+Set knockback power from 10% to 250%.
+
+Pick the attack pattern: 3-hit combo, one direction, left and right, or random.
+
+Choose the mob physics: full physics, plain knockback, or none.
+
+Each player has their own settings.
+
+Requirements: Minecraft Bedrock 1.26.0 or newer. Activate both the behavior pack and the resource pack.

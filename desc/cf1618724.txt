@@ -1,0 +1,57 @@
+Creamy Sound PvP 7 Variants
+
+Take your PvP combat feedback to an entirely new level of crispiness!
+
+Creamy Sound PvP is the ultimate sound overhaul resource pack for Minecraft Bedrock Edition PvP players. Designed to eliminate dull vanilla combat audio, this pack replaces hit markers, bow shots, crit strikes, block breaks, and kill feedback with ultra-satisfying, punchy, and "creamy" sound effects. Give yourself that extra dopamine rush during high-stakes Bridge, Bedwars, Skywars, or PotPvP fights!
+
+Features 7 unique sound variants packed into a single menupick your favorite sound profile using the in-game settings slider and dominate the arena!
+
+Features
+
+-
+
+7 Crispy Sound Profiles: Choose from 7 distinct sound variationsranging from smooth mechanical clicks, heavy punchy crits, soft ASMR hits, to sharp pop feedback!
+
+-
+
+Satisfying Combat Audio: Overhauled sound effects for critical hits, normal hits, arrow hits/ding, shield blocks, and weapon swings.
+
+-
+
+Responsive PvP Feedback: Instant, delay-free sound triggers that make combo-ing opponents feel smooth and effortless.
+
+-
+
+Easy In-Game Swapping: Just click the Gear Icon () in your resource pack settings and slide to pick 1 of the 7 sound variants!
+
+-
+
+Server & Realm Friendly: Works seamlessly on Hive, Cubecraft, Lifeboat, Realms, and local PvP worlds.
+
+-
+
+100% Lag-Free: Encoded natively for Bedrock (.ogg / .fsb) to guarantee zero audio lag or frame drops on mobile, PC, or console.
+
+How to Use & Pick Variants
+
+-
+
+Download & Import: Download the .mcpack file and open it to auto-import into Minecraft Bedrock.
+
+-
+
+Activate: Go to Settings > Global Resources and activate Creamy Sound PvP.
+
+-
+
+Select Sound Profile: Click on Creamy Sound PvP in your active list, click the Gear Icon (), slide the wheel to choose your preferred sound variant, and confirm! (Note: Set your "Sound" volume in Minecraft Audio Settings to 100% for the best crispy feedback!)
+
+Credits & Usage Policy
+
+-
+
+Pack Creator: Created completely by me! Built specifically for Bedrock PvP enthusiasts who love clean audio feedback.
+
+-
+
+Feedback: Have an idea for a new sound variant? Leave a comment on CurseForge to let me know!

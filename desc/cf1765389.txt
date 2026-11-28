@@ -1,0 +1,113 @@
+The Green Lantern TLS
+
+_by The Legends Studius_
+
+JOIN THE COMMUNITY Share your screenshots, report bugs and suggest new constructs on our Discord server!
+
+Discord: https://discord.gg/CwVNXCDPXC
+
+Changelog The Green Lantern TLS
+
+v1.0.1 Green Lantern Shield: Balance and Damage Feedback
+
+Portugues
+
+Corrigido
+
+O golpe corpo a corpo do Warden nao mata mais o jogador de uma vez com o escudo cheio. O escudo so devolvia a vida depois do golpe, entao um dano muito alto matava antes da cura.
+
+Alterado
+
+Resistencia dinamica: com o escudo ativo, a Resistencia do traje sobe de acordo com a energia restante.
+
+Escudo acima de 50%: Resistencia IV (80% de reducao).
+
+Escudo entre 25% e 50%: pelo menos Resistencia III.
+
+Escudo abaixo de 25%: Resistencia normal do traje.
+
+Warden a ate 20 blocos e escudo restante: Resistencia IV sempre.
+
+O desgaste do escudo agora e calculado sobre o dano sem a Resistencia extra, para a protecao maior nao "esconder" o dano recebido.
+
+O custo do escudo agora depende do atacante:
+
+Mobs comuns (zumbi, esqueleto, aranha, drowned, husk, stray, bogged, slime, phantom, pillager e outros): custo 0,3. Contra 3 zumbis o escudo dura cerca de 3 vezes mais.
+
+Warden: custo 1,0. Um golpe consome a maior parte do escudo cheio, e o segundo quebra.
+
+Wither, Ender Dragon, Elder Guardian e Ravager: custo 1,3.
+
+Piglin Brute, Vindicator, Zoglin e Evoker: custo 1,2.
+
+Outro jogador com anel ativo (golpes e constructos): custo 1,5.
+
+O desgaste visual do traje (rasgos) tambem foi reduzido contra mobs comuns.
+
+Tecnico
+
+Versao dos packs (BP e RP) atualizada para 1.0.1.
+
+shield.js: nova funcao shieldResist e classificacao de atacantes.
+
+main.js: a Resistencia passiva agora e controlada pelo escudo.
+
+English
+
+Fixed
+
+The Warden's melee attack no longer kills the player in one hit at full shield. The shield only restored health after the hit, so very high damage killed before the heal could happen.
+
+Changed
+
+Dynamic Resistance: while the shield is active, the suit's Resistance scales with the remaining shield energy.
+
+Shield above 50%: Resistance IV (80% reduction).
+
+Shield between 25% and 50%: at least Resistance III.
+
+Shield below 25%: the suit's normal Resistance.
+
+Warden within 20 blocks and shield remaining: always Resistance IV.
+
+Shield drain is now calculated from the damage before the extra Resistance, so the stronger protection does not hide incoming damage.
+
+Shield cost now depends on the attacker:
+
+Common mobs (zombie, skeleton, spider, drowned, husk, stray, bogged, slime, phantom, pillager and others): cost 0.3. Against 3 zombies the shield lasts about 3 times longer.
+
+Warden: cost 1.0. One hit uses most of a full shield, and the second breaks it.
+
+Wither, Ender Dragon, Elder Guardian and Ravager: cost 1.3.
+
+Piglin Brute, Vindicator, Zoglin and Evoker: cost 1.2.
+
+Another player with an active ring (hits and constructs): cost 1.5.
+
+Suit tear wear is also reduced against common mobs.
+
+Technical
+
+Pack versions (BP and RP) bumped to 1.0.1.
+
+shield.js: new shieldResist function and attacker classification.
+
+main.js: passive Resistance is now controlled by the shield.
+
+"In the brightest curseforge
+
+In the blackest mcpedl
+
+This addon shall not escape my sight
+
+Let those people who worship other Green lanterns addon's light
+
+Beware of this PEAK LANTERNS LIGHT"
+
+ABOUT THE ADDON
+
+The Green Lantern TLS brings the full Green Lantern fantasy to Minecraft Bedrock. You are not handed the power: you earn it. A meteor crashes from the sky, a dying alien hands you a power ring, and from that moment your willpower becomes your weapon.
+
+Create giant energy constructs out of pure green light, put on a full-body suit, take off into the sky and tear through the terrain around you. But the ring runs on your willpower: every construct and every second of flight drains its battery. Use it wisely, because when the charge and your health run low, the suit starts to fail.
+
+Everything was built from scratch for this addon: the cinematic origin story, the construc

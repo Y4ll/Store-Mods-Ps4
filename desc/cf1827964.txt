@@ -1,0 +1,79 @@
+A-perion's Minimap draws a live, round map of the world around you in the corner of your screen. It follows you as you move, can turn with you, and reaches well beyond your simulation distance by preloading the terrain ahead of time.
+
+Features
+
+- Live terrain map with the game's own map colour for every block (add-on blocks included), hill shading, water depth, snow and tree canopies
+
+- Round or square map, in three sizes (small, medium, large), top right or bottom left of the screen
+
+- Six zoom levels: 2:1, 1:1, 1:2, 1:4, 1:8 and 1:16 blocks per map cell
+
+- Rotates with your view or stays north-up, with N / E / S / W markers either way
+
+- Preloads distant terrain so a zoomed-out map fills in all the way to its edge, up to about 512 blocks away, even outside your simulation distance
+
+- Nether support (experimental): maps the cave or room you are in instead of the bedrock roof. Jumping does not change it; the map switches only when you move into another space above or below. The Nether view is still unstable; see the notes below
+
+- Mob and player markers (off by default): hostile mobs are red dots, other mobs green dots, and other players arrows that point the way they face, like on a vanilla map
+
+- Optional coordinates and zoom readout under the map
+
+- Lightweight mode (on by default): the map is not redrawn while nothing on it changes, and it steps back while the server is lagging (fewer preload areas, less scanning, fewer redraws), then returns to normal. While the game runs smoothly, nothing you see changes. Operators can turn it off in the settings
+
+- Combine dropped items (off by default, separate from the map): identical items that have settled in one spot are combined into full stacks, so farm and mob-trap piles stop dragging the world down. Nothing is lost; moving items and unstackable items are left alone. Operators can turn it on in the settings
+
+- Per-player settings, saved in the world
+
+How to use
+
+When you first join, a short message in chat explains the commands. Everything works without cheats.
+
+Command
+What it does
+
+/mm:map
+Opens the settings screen
+
+/mm:map in
+Zooms in
+
+/mm:map out
+Zooms out
+
+/mm:map on / /mm:map off
+Shows or hides the map
+
+/mm:map lag
+Lag check: server TPS, this add-on's own cost, and (for operators) the chunks with the most entities, with coordinates and a tip. It only reports; nothing is changed
+
+A-perion's Minimap Tool (optional): craft it from a compass + paper on a crafting table, or take it from the creative inventory (Equipment). Use it to cycle the zoom; sneak and use it to open the settings.
+
+Default settings
+
+Large, round, 1:2 zoom, rotates with your view, top right, mob and player markers off, coordinates off, preloading on, lightweight mode on. Change any of them with /mm:map.
+
+On phones and low-memory devices the map starts lighter: standard quality, medium size and north-up (preloading stays on). This only sets the starting point; anything you change yourself is kept.
+
+Requirements
+
+- The Beta APIs experiment must be on. The map reads each block's exact map colour through a beta Script API.
+
+- Turning on Beta APIs cannot be undone for a world, and beta features can break with game updates. Back up existing worlds before enabling it.
+
+- Both the behavior pack and the resource pack are needed; importing the .mcaddon installs both.
+
+Installation
+
+- Open A-perions_Minimap-1.0.0-beta.mcaddon. Minecraft imports both the behavior pack and the resource pack.
+
+- In your world's settings, turn on Beta APIs under Experiments.
+
+- Activate A-perion's Minimap under Behavior Packs. The resource pack is added with it.
+
+Compatibility and limitations
+
+- Tested on Minecraft Bedrock 26.60 (Windows) in single player. The pack requires 1.26.60 or newer.
+
+- The Nether view is still unstable. In complex terrain the map may show the wrong layer or switch height unexpectedly. Nether maps are not preloaded or saved, so only the area near you is shown.
+
+- The map is sent through the subtitle channel, and a

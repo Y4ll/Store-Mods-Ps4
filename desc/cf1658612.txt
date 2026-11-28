@@ -1,0 +1,71 @@
+Massive Update! Because the packs are getting large, they are now split into a RESOURCE pack and a BEHAVIOR pack, be sure to download and import them both.
+
+The 4 of us are working to get out as many features as possible that actually work -- please let us know if you see issues on our discord. ty!
+
+Iron Road
+
+A railway that owns everything it uses. Its own track blocks, its own locomotives, its own movement engine. No vanilla rails anywhere in it, and not a reskinned minecart in sight - nineteen engines in three kinds of power, eleven kinds of wagon, 113 craftable items, 34 blocks and 60 entities.
+
+Iron Road Minecraft Bedrock 1.26.30 or newer no experimental toggles ten languages
+
+The track is the interesting part
+
+Six rails, and the metal you make one from is the speed it carries. A train can never pass the line speed of the block she is standing on, so track is the ceiling and the engine is what reaches it.
+
+Rail
+Recipe
+Line speed
+Makes
+Runs flat out on it
+
+Timber
+3 sticks over 2 planks
+4 b/s
+8
+the Colliery Engine
+
+Copper
+3 copper ingots over 2 planks
+8 b/s
+8
+the Yard Shunter, the Saddle Tank and the Tunnel Box Cab
+
+Iron
+3 iron ingots over 2 planks
+13 b/s
+8
+the Rocket, the Long-boiler Goods and the Eight-Coupled Goods
+
+Gold
+3 gold ingots over 2 planks
+18 b/s
+8
+the Single-Driver Express, the Mixed-Traffic Tank, the Branch Railcar, the Type 2 and the Bipolar
+
+Diamond
+3 diamonds over 2 planks
+22 b/s
+6
+the Edwardian Express, the Streamlined Pacific, the Type 4, the Express Co-Co and the Center-Cab Streamliner
+
+Netherite
+3 netherite ingots over 2 planks
+30 b/s
+12
+the Wedge-Nose Express and the Modern Sprinter - with room for something faster
+
+Each rail is a real line speed - 5, 25, 50, 75 and 100 mph, then netherite above them all - worked out on the same scale the engines are rated on, so an engine is never held back by the rail made for her class. Lay copper and a shunter is wasting nothing; lay diamond and an A4 runs at a hundred miles an hour. Netherite is the only rail the two modern electrics reach their own 125 mph on,.
+
+The metal is the rail and the wood is the sleepers. Eight woods on any of the six, so forty-eight rails you can hold - and the wood is a state rather than a block, so a cherry netherite rail is still a netherite rail and still runs at 30. Hold planks and click a rail to re-stain it; sneak-click and the color runs the length of the line, around the curves and up the banks. Glowstone dust lights a rail, and a glow ink sac gives a dimmer glow.
+
+Turns take forty-five degrees at a time
+
+A quarter turn is two bends with a diagonal between them, so a corner takes two blocks and the line cuts across it the way a real one does - ninety degrees in a single block is a radius no railway on earth has been built to. The bend leaves the block square and arrives at the corner at forty-five, so it meets a straight without a kink and a diagonal without a jolt. Two diagonals crossing make a diamond.
+
+You lay it the way you already lay track. Put the next rail down diagonally from the railhead and the pack bends both ends to meet; put one down square beside it, the old corner gesture, and it comes down on the diagonal for you.
+
+- Hills build themselves. Lay a rail a block up and one along, and the three blocks behind the step become a 1-in-3 bank. There is no ramp block to place and nothing new to learn. And a bank is felt: a train works harder up it, and one too heavy for the gradient says so, naming the drawbar she wants against the drawbar she has.
+
+- A line in the air is a bridge you can walk along - flat track and every slice of a bank are solid - and where one goes down over nothing, a trestle grows under it, down to the first thing that will hold it, up to 64 blocks. Lift the rail and the bent comes up with it.
+
+- Click the railhead with a rail in your hand to carry the line on a block at a time in the direction you are facing; hold the button and it runs out ahead of you. It steps past what is already laid, climbs a 

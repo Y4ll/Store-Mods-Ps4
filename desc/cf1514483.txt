@@ -1,0 +1,51 @@
+These are the most recent Updates for the Meta Core Addon/Custom Heropacks Testing
+
+Meta Core is a foundation for building superhero and villain (or any other characters) packs in Minecraft Bedrock. It handles the complicated background systems so you can focus on making suits and powers from movies, anime, or your own original ideas.
+
+Think of it as the "engine" for your hero projectit provides the tools, and you decide what to build with them.
+
+Whats Included:
+
+-
+
+Nano-Tech Systems: Set up suits that "deploy" onto the player with smooth animations.
+
+-
+
+Suit Storage: Use items like rings to store and swap your armor instantly.
+
+-
+
+Injection System: A modular way to give players powers through serums or chemical shots.
+
+-
+
+Pre-Built Abilities: Access a library of ready-to-use powers (like energy beams or flight) without needing to write any code.
+
+-
+
+Plenty More to : Access a library of ready-to-use powers (like energy beams or flight) without needing to write any code.
+
+For Creators & Coders:
+
+-
+
+Beginner Friendly: If you aren't a coder, you can just use the abilities already included in the core.
+
+-
+
+Scripting Support: If you know Molang or the Script API, you can use Meta Core as a base to plug in your own custom-coded powers.
+
+-
+
+Modular Design: You don't have to use everything. Pick and choose the systems (like just the nano-tech or just the injections) that fit your specific pack.
+
+Essentially, if you want to make a "SuperHero Addon" but don't want to spend weeks coding the basic physics and UI/Ability systems from scratch, Meta Core does that work for you.
+
+Join the Discord to learn how to create your own superheros or characters for movies, tv, animes, etc.
+
+Tap - YouTube
+
+https://discord.gg/Yr7Dbwc5f5
+
+Send me suggestions of what you want to see added :)

@@ -1,0 +1,27 @@
+Shiny Glowing Ores by UniqueStudio gives every ore in Minecraft Bedrock a radiant glowing outline and gleaming, sparkling gems. Mining and cave exploring become easier, and your world looks stunning while you do it.
+
+Features
+
+- Choose your style in the pack settings: glowing outline or no outline, both are available!
+
+- Nether gold, quartz and ancient debris included
+
+- Animated Outline Glow: a coloured light flows around every ore.
+
+- Pulse Outline Glow: the outline breathes and glows in each ores colour.
+
+- Chase outline glow : A white light races around every ore's glowing outline.
+
+- Easy to spot in dark caves
+
+Requirements
+
+- Minecraft Bedrock 1.21.120 or newer
+
+How to install
+
+- Download the pack and open the .mcpack file, or rename the .zip to .mcpack.
+
+- Minecraft will import it automatically.
+
+- Go to Settings > Global Resources and activate Shiny Glowing Ores.

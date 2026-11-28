@@ -1,0 +1,87 @@
+Magic Wands
+
+Bring powerful magic to your Minecraft Bedrock world with 13 unique craftable magic wands.
+
+Magic Wands adds a complete collection of offensive, defensive, support, and movement-based spells. Start with a simple Normal Wand, then upgrade it into different elemental and advanced magic paths using vanilla materials.
+
+Every wand has its own ability, visual effects, and playstyle from simple knockback and healing to massive meteor strikes, giant thunder lances, black holes, and wind-powered flight.
+
+13 Magic Wands
+
+Normal Wand
+Release a magical shockwave that damages and knocks enemies away.
+
+Fire Wand
+Launch an explosive fire projectile that can ignite and destroy terrain.
+
+Meteorite Wand
+Call down a massive meteor from the sky, causing a devastating explosion on impact.
+
+Ice Wand
+Freeze enemies and transform exposed terrain and water into ice.
+
+Ice Blade Wand
+Summon a formation of 24 floating ice blades, then launch them toward your target.
+
+Lightning Wand
+Call down multiple lightning strikes across the targeted area.
+
+Thunder Lance Wand
+Summon a giant thunder lance and launch it forward for heavy damage and an explosive impact.
+
+Wind Wand
+Enhance movement with Speed, Jump Boost, and Slow Falling.
+
+Lord of the Wind Wand
+Unleash advanced wind magic with powerful aerial movement and a protective wind barrier.
+
+Dark Wand
+Create a gravity core that pulls enemies toward its center and damages those caught too close.
+
+Void Wand
+Generate a large black hole that pulls in nearby entities and consumes surrounding terrain.
+
+Healing Wand
+Grant Regeneration to nearby players.
+
+Divine Healing Wand
+Summon a divine gate that fully restores nearby players' health and hunger, removes several negative effects, and grants powerful Absorption.
+
+Survival-Friendly Progression
+
+All 13 wands can be crafted in Survival Mode.
+
+The Normal Wand serves as the starting point. From there, it can be upgraded into Fire, Ice, Lightning, Wind, Dark, and Healing magic.
+
+Each of these paths also leads to a more powerful advanced wand:
+
+Fire Meteorite
+Ice Ice Blade
+Lightning Thunder Lance
+Wind Lord of the Wind
+Dark Void
+Healing Divine Healing
+
+This lets you gradually expand your collection as you progress through a Survival world.
+
+Large-Scale Magic Effects
+
+The advanced spells are designed to feel much larger than ordinary Minecraft attacks.
+
+Meteorites fall from the sky, Ice Blades form around the caster before being launched, Thunder Lances materialize as giant magical weapons, and the Void Wand creates a growing black hole capable of consuming the surrounding area.
+
+Custom particles, animations, entities, and sound effects are used throughout the add-on to give each type of magic its own visual identity.
+
+Important
+
+Some offensive spells can destroy blocks and alter terrain, including the Fire Wand, Meteorite Wand, Ice Wand, Ice Blade Wand, and Void Wand.
+
+Be careful when using powerful magic near buildings or important areas.
+
+Compatibility
+
+Designed for Minecraft Bedrock Edition.
+
+Minimum engine version: 1.26.30
+
+The add-on includes both Japanese and English localization, automatically following Minecraft's selected language.

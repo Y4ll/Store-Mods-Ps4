@@ -1,0 +1,74 @@
+LEAVES DROP OP ITEMS [ YS ] Every Leaf Hides OP Loot!
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21+
+
+What if breaking a single leaf could give you diamonds, Netherite, enchanted weapons, rare items, or even an Elytra? Leaves Drop OP Items [ YS ] transforms ordinary tree leaves into a source of incredibly powerful and unpredictable loot!
+
+Forget hours of mining, dangerous adventures, and endless grinding. Simply break leaves and discover a massive collection of random rewards, powerful equipment, rare treasures, and special surprises. Every leaf could be your next big jackpot!
+
+Built for players who love OP survival challenges, lucky-block-style rewards, and unpredictable Minecraft gameplay, this addon makes even the simplest tree worth exploring.
+
+WHAT'S INSIDE
+
+1. Random OP Loot
+
+Break supported leaves and receive 24 additional random rewards. Discover diamonds, emeralds, gold, iron, Netherite ingots, Nether Stars, Ender Pearls, and many other valuable resources.
+
+2. Powerful Enchanted Gear
+
+Your next leaf might reward you with a sword, pickaxe, axe, bow, crossbow, trident, or mace. Eligible weapons, tools, and armor pieces can arrive with powerful enchantments such as Sharpness V, Efficiency V, Fortune III, Protection IV, Unbreaking III, and Mending.
+
+3. Rare Armor & Legendary Treasures
+
+Get lucky and discover Diamond or Netherite equipment, Elytra, Totems of Undying, enchanted golden apples, saddles, horse armor, shulker shells, and other rare rewards.
+
+4. Blocks & Building Materials
+
+Collect building blocks, decorative materials, colored wool, concrete, terracotta, glass, wood sets, stone variants, redstone components, and many useful crafting materials without the usual resource grind.
+
+5. Rare Collectibles & Special Items
+
+Search for music discs, armor trim templates, pottery sherds, mob spawn eggs, utility items, and many more surprises hidden inside the loot pool.
+
+6. Diamond Rain Event
+
+A lucky leaf can trigger a spectacular Diamond Rain event! Watch diamonds fall from above and collect the bonus loot. This special event has a 5% trigger chance when a supported leaf is broken.
+
+7. Rainbow Sheep Surprise
+
+You might encounter a colourful surprise while collecting leaves! A rare event can spawn a rainbow sheep, bringing a little extra fun to your survival world. The event has a 3% trigger chance when a supported leaf is broken.
+
+8. Multiple Tree Types Supported
+
+Break supported Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Pale Oak, Azalea, and Flowering Azalea leaves to discover random rewards.
+
+HOW IT WORKS
+
+1) Break Leaves: Find a supported tree and start breaking its leaves. No special tool is required by the addon.
+
+2) Collect Random Rewards: Each supported leaf broken can generate 24 bonus loot items selected from a large reward pool.
+
+3) Discover Enchanted Equipment: Eligible weapons, tools, and armor can receive useful enchantments automatically.
+
+4) Trigger Lucky Events: Keep breaking leaves for a chance to activate Diamond Rain or summon a rainbow sheep.
+
+5) Build Your Ultimate Survival World: Use your rewards to gather resources, upgrade your equipment, and progress much faster than in ordinary survival gameplay.
+
+COMPATIBILITY
+
+Minecraft Bedrock Edition 1.21+ target
+Survival & Creative Worlds
+Multiple Supported Leaf Types
+Random OP Loot System
+Enchanted Equipment Rewards
+Rare Loot & Special Events
+Behavior Pack with Script API
+Multiplayer compatibility should be tested with your target version
+
+Note: This addon uses the Minecraft Script API. Compatibility may depend on your Minecraft version and the API version available in that version. Actual multiplayer and gameplay behavior should be tested before release.
+
+FUTURE UPDATES
+
+Leaves Drop OP Items [ YS ] is designed to grow with future updates. Potential additions include new legendary loot tiers, more rare events, custom reward messages, expanded item pools, additional gameplay surprises, and further compatibility improvements.
+
+Have an id

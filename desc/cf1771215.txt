@@ -1,0 +1,73 @@
+Improved levers
+
+Version 1.2.2!
+
+All textures have been reworked. All textures and resourses in the addon is now copyrighted to Improved Levers.
+
+The textures were inspired by various mods from another game. I'd especially like to highlight the 'Create' mod by @simibubi and the 'Infinity Buttons' mod by @LarsMans, which inspired the visuals for some of the levers and buttons. And also, inspired by other mods for another game.
+
+Added:
+
+- Analog lever
+
+- Breaker switch (16 colors)
+
+- Throttle lever (16 colors)
+
+- Small hand lever
+
+- Frankenstein switch (All woods)
+
+- Cord switch (All woods)
+
+- TNT detonator (All woods)
+
+- Suspicious bookshelf
+
+- Desk bells (All woods)
+
+Switchs:
+
+- All woods
+
+- All colors
+
+Suspicious lanterns:
+
+- Suspicious lantern
+
+- Suspicious soul lantern
+
+- Suspicious copper lantern
+
+- Suspicious exposed copper lantern
+
+- Suspicious weathered copper lantern
+
+- Suspicious oxidized copper lantern
+
+- Suspicious waxed copper lantern
+
+- Suspicious waxed exposed copper lantern
+
+- Suspicious waxed weathered copper lantern
+
+- Suspicious waxed oxidized copper lantern
+
+Red buttons:
+
+- Red button (16 colors)
+
+Rubber ducky:
+
+- Rubber ducky classic
+
+- Rubber ducky mickey mouse
+
+- Rubber ducky hello kitty
+
+- Rubber ducky emo
+
+- Rubber ducky wild
+
+- Rubber ducky cyberpunk

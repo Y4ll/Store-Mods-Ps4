@@ -1,0 +1,88 @@
+Check out the Discord - discord.gg/7vmBNZGHdM - featuring dev logs, events, support, looking for players, and an active community
+
+Ready your enchanted rods! Strap on your diamond helms! And get ready to do Battle - a mini game originally developed for the long-discontinued console editions, now ported to Bedrock
+
+Lobby
+
+You can explore the lobby while you're waiting for the game to start! It contains many easter eggs as well - definitely explore it for a while to see if you find anything interesting
+
+In the lobby, you can vote for a map to play. Interact with the map in your hotbar, and a map voting menu will open.
+
+Once you've selected the map, use the red dye textured ready item to start the game.
+
+You can choose to download different world download flavours which have map packs pre-installed - Default includes 3 maps, Season Pass includes 15 maps, and Complete includes all 21 maps.
+
+Map / Map Pack
+Default
+Season Pass
+Complete
+
+Map Pack 0
+
+Map Pack 1
+
+Map Pack 2
+
+Map Pack 3
+
+Map Pack 4
+
+Fallout Map Pack
+
+Festive
+
+Halloween
+
+Valley
+
+World & Download Sizes
+
+Size Information
+Default
+Season Pass
+Complete
+
+World Size
+(Host)
+75 MB
+95 MB
+125 MB
+
+Download Size
+(Joining Players)
+40 MB
+60 MB
+90 MB
+
+Map Count
+3
+15
+21
+
+Custom Maps
+
+You can also download custom maps in the Alpha downloads section on CurseForge.
+
+Pictured left is Catalyst, a custom map by me. Pictured right is Jukebox, a custom map by Droid282. Both are downloadable & playable now.
+
+Pictured above are 3 maps from the MineSpy Custom Map Pack by Christien Chapman. It includes a total of 10 maps.
+
+Map Loading / Gameplay
+
+While the map loads, you will see this new LCE-like loading screen. It will tell you, before the game starts, what map you'll be playing
+
+Once the game has started, you will spawn inside the map. Your goal? Become the last man standing. You will find chests throughout the map that offer a vast variety of loot to help you dominate.
+
+You can also click the chests in your inventory while in a chest menu to quickly Take Everything. This sadly may not work for touchscreen players. It also features armor auto-equip, automatically equipping the best armor (by MOST amount of armor points)
+
+It also features close replicas for arrow physics, hunger & regeneration, 100% accurate chest generation.
+
+Settings
+
+Battle's settings menu offers many options that allow you to customise the selected item set, round length, lives, round count, and much more
+
+Hunger is customisable as well, but must be changed through the behaviour packs menu. Disable the currently selected Hunger behaviour pack and enable another one in the Available menu.
+
+DISCLAIMER
+
+Console Aspects seems to cause issues in the latest update. It is recommended, for now, to hold off using it.

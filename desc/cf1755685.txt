@@ -1,0 +1,63 @@
+Fathom Health Bar
+
+See the health. Master the fight!
+
+Fathom Health Bar is a Minecraft Bedrock Edition resource pack that adds floating health indicators above mobs and players, helping you see their remaining health during combat. With a clean pixel-art design, colour-coded health bars, and multiple display modes, it makes battles easier to follow while keeping the Minecraft look.
+
+Features
+
+Floating Health Bars
+
+View health indicators above supported mobs and players to understand their remaining health at a glance.
+
+Colour-Coded Health
+
+Different health levels use different colours, helping you quickly identify healthy and weakened entities.
+
+Smooth Damage Trail
+
+A trailing health indicator helps show recent damage and makes changes in health easier to recognise.
+
+4 Selectable Modes
+
+Choose the display option that suits your gameplay:
+
+- Mobs + Players Always Visible
+
+- Mobs Only Always Visible
+
+- Mobs + Players Only When Damaged
+
+- Mobs Only Only When Damaged
+
+Perfect For
+
+- Survival and exploration
+
+- PvE combat and mob battles
+
+- PvP gameplay
+
+- Players who want clearer combat information
+
+Pack Information
+
+- Pack Name: Fathom Health Bar
+
+- Edition: Minecraft Bedrock / PE
+
+- Type: Resource Pack
+
+- Minimum Bedrock Version: 1.21.80
+
+- Display Options: 4 selectable modes
+
+Dive Into Better Combat!
+
+Make enemy health easier to read and get a clearer view of every fight with Fathom Health Bar.
+
+Enjoy the pack? Leave a comment or share your feedback to help improve future updates!
+
+Created by The_Zahin_GAMER
+
+Join our community: https://discord.gg/QC4QCkzjDf

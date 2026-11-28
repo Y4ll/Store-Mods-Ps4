@@ -1,0 +1,31 @@
+Sneak with an axe and break the lowest log of a natural tree. The trunk pivots at the stump and gathers speed, carrying its branches and leaves with it. A wall or another trunk can catch the tree partway down. Walk to where the wood lands to collect it.
+
+From birch to cherry
+
+GaleFells full edition covers oak, birch, spruce, jungle, acacia, dark oak, mangrove, cherry and pale oak. The falling model keeps the shape of the tree you cut, from the fork of a cherry to the crown of a giant 22 spruce. It handles up to 192 logs including the original cut. Uneven branches can pull a tree toward its heavier side, and a falling trunk can hit and push mobs in its path. The Standard edition covers the same nine woods with a 64-log limit.
+
+Felling in survival
+
+- Aim the fall by choosing which side of the trunk you cut from. The stump stays fixed as you move away.
+
+- Logs and leaf drops land with the tree. Silk Touch collects leaf blocks. Optional replanting uses a matching sapling from that trees own drops when the stump is clear and the soil can support it.
+
+- Your axe wears as it cuts the additional logs. Unbreaking applies. Player-placed leaves stay in place, and leaves shared with a neighboring crown are left for normal decay.
+
+CurseForge download Lite 1.1.5
+
+The attached file fells oak, birch and spruce, including azalea trees, tall birches and pines. It supports up to 32 connected logs beyond the one you cut. Giant 22 trunks and other woods use the ordinary block break.
+
+Open the .mcaddon with Minecraft Bedrock 26.50 or later, activate the behavior pack and its resource pack in your world, then sneak and chop with an axe. Existing worlds work with experiments off.
+
+- /galefell_lite:replant on opts you into replanting. It starts off for each player.
+
+- /galefell_lite:hints off mutes your tree-felling tips. Use on to restore them.
+
+- /galefell_lite:leaves auto follows each viewers graphics mode. World operators can choose fancy for cutout leaves or fast for opaque leaves.
+
+Tieng Viet. Ban tai o ay chat uoc soi, bach duong va van sam. Cam riu, ngoi xuong roi chat khuc go o goc. Ban co the bat trong lai bang lenh o tren.
+
+Both films were recorded in survival in Minecraft Bedrock 26.65 for Windows. Each fall plays at its original speed.
+
+TDGL Add-on Lab Creator updates on Patreon

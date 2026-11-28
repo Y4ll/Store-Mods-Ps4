@@ -1,0 +1,147 @@
+IMMORTALITY
+
+Minecraft But, You Can't Die.
+
+I Dare You To Die.
+
+About
+
+Immortality is a lightweight Minecraft Bedrock addon that automatically protects every player from the most common causes of death.
+
+Whether you're fighting the Ender Dragon, swimming in lava, or exploring dangerous caves, Immortality keeps you alive at all times.
+
+Health Restoration
+
+Instantly restores your health to the maximum whenever you take damage.
+
+Never worry about losing hearts.
+
+Perfect for survival and boss fights.
+
+Fire Protection
+
+Automatically extinguishes fire.
+
+Lava Protection
+
+Fire Protection
+
+Campfire Protection
+
+Harmful Effect Protection
+
+Automatically removes dangerous effects.
+
+Poison
+
+Fatal Poison
+
+Wither
+
+Instant Damage
+
+Stay protected from deadly status effects every second.
+
+Infinite Hunger
+
+Continuously grants Saturation.
+
+Never Starve
+
+Hunger Always Full
+
+Sprint Forever
+
+Continuous Protection
+
+NOTE
+
+Every second the addon automatically checks every player and applies protection.
+
+Restore Health
+
+Extinguish Fire
+
+Remove Harmful Effects
+
+Restore Hunger
+
+No commands.
+
+No setup.
+
+Just install and play.
+
+Features
+
+- Instant Health Recovery
+
+- Automatic Fire Protection
+
+- Removes Harmful Effects
+
+- Infinite Hunger
+
+- Multiplayer Compatible
+
+- Mobile Friendly
+
+- Lightweight
+
+- Optimized Performance
+
+Perfect For
+
+Survival Worlds
+
+Ender Dragon
+
+Nether Exploration
+
+Boss Battles
+
+Multiplayer Servers
+
+YouTube Challenges
+
+Testing Worlds
+
+Pack Information
+
+Property
+Value
+
+Author
+PrabhatPie
+
+Pack
+Immortality
+
+Version
+1.0.0
+
+Edition
+Minecraft Bedrock
+
+License
+ARR (All Rights Reserved)
+
+[!WARNING]
+
+License
+
+This addon is protected under ARR (All Rights Reserved).
+
+Do NOT redistribute.
+
+Do NOT modify and re-upload.
+
+Do NOT claim this work as your own.
+
+Share only the official download page.
+
+Can You Actually Die?
+
+I Dare You To Try.
+
+Good Luck!

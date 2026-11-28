@@ -1,0 +1,64 @@
+ANIMALS DROP OP ITEMS [ YS ] Every Animal Is A Jackpot
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21+
+
+Animals Drop OP Items [ YS ] turns every peaceful animal in your world into a loot box. Kill a cow and walk away with enchanted Netherite armor. Hunt a chicken and you might get an Elytra, a Mace or a Nether Star. Even fish and squid can drop treasure.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: every animal should feel like a treasure.
+
+WHAT'S INSIDE
+
+One Animal = One OP Drop
+
+Every animal you kill gives one random OP reward, on top of its normal drop. The reward pool has 38 items, including Netherite, Diamond, Emerald and Gold Blocks, Enchanted Golden Apples, Totems of Undying, Bottles o' Enchanting, Firework Rockets and Wind Charges.
+
+Enchanted Tools & Armor
+
+Animals can drop enchanted Netherite Swords, Pickaxes, Axes, Shovels, Hoes and full armor pieces. You can also find enchanted Tridents, Maces, Bows, Crossbows, Fishing Rods and Turtle Helmets. All gear comes pre-enchanted at level 30, so there is no enchanting table and no XP grinding.
+
+Netherite Materials
+
+Look out for Netherite Ingots, Netherite Scrap, Netherite Blocks, Diamond Blocks and Netherite Upgrade Smithing Templates. Enchanted Books are in the pool too.
+
+Legendary Treasures
+
+The rarest drops are Elytra, Nether Stars, Beacons, Conduits, Hearts of the Sea, End Crystals, Heavy Cores and even the Dragon Egg. They are rare, so every kill is worth a try.
+
+SUPPORTED ANIMALS
+
+Farm Animals: Cow, Pig, Sheep, Chicken, Mooshroom, Horse, Donkey, Mule, Llama, Trader Llama, Rabbit
+
+Wild Animals: Wolf, Fox, Cat, Ocelot, Panda, Polar Bear, Parrot, Bat, Camel, Goat, Axolotl, Frog, Sniffer, Armadillo, Strider, Snow Golem
+
+Water Animals: Cod, Salmon, Pufferfish, Tropical Fish, Squid, Glow Squid, Dolphin, Turtle
+
+HOW IT WORKS
+
+1) Works On 35 Animals: Farm animals, wild animals and water animals are all supported.
+
+2) Normal Drops Kept: You still get the usual drops like Leather, Beef, Feathers or Ink Sacs, and the OP loot comes on top.
+
+3) Pre-Enchanted Gear: Tools and armor drop with strong enchantments already applied.
+
+4) Zero Setup: No commands, no configuration. Add it to any world and start hunting.
+
+5) Lightweight: No scripts, no extra entities, no resource pack and no performance overhead.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Animals Drop OP Items [ YS ] is an evolving project. Future updates are planned to add new loot tiers and more rare drops.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Animals Drop OP Items [ YS ] v1.0 Bedrock Edition

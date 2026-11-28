@@ -1,0 +1,33 @@
+It doesn't follow a script. It studies you.
+
+It Learns adds three entities The Vigil, The Vacant and Static that watch how you react to everything they do and quietly build a picture of you: what makes you freeze, what makes you run, where you feel safe, what you do every day, what you type when you're frightened. Then they use it. Nothing it does to you is ever repeated exactly.
+
+It learns you. Every scare is measured: did you stop, turn, run, stop mining? It remembers what worked, in which places, at what time, and keeps finding new variations of it. It notices when you're faking it, when you cheat, and when you've had enough.
+
+It stalks. Flat, paper-thin figures wrap their long fingers around tree trunks, corners, window sills and cliff edges and peek out at you. Stare at one for three seconds and it's gone. Get too close to one behind cover and it's gone. It only moves when you look away.
+
+It talks. Whispered voices that only ever come from one of them never out of nowhere. It knows the whole English dictionary, slang and Greek, so it actually understands what you type, and it learns how much talking you'll put up with.
+
+It writes about you. New pages appear in your journal that you didn't write: clinical notes on your habits, your fears, your routine.
+
+It takes things. Drop an item and leave it, and one day it's back on your bed, at your door, in a line leading to you.
+
+It copies you. A blocky player with your name over its head, holding your item, walking the path you walked a minute ago. Your friend, somewhere your friend isn't.
+
+It goes quiet. One day, nothing happens at all. Then night falls.
+
+It sings (NEW). When you're alone, deep in a huge cave, or lying in bed, a children's song starts somewhere in the dark a music box running down, a toy piano out of tune, a child humming, a child singing every word with something much lower singing a beat behind, a warped old tape. It fades in, fades out, never loops and never sounds the same twice. The more it sings to you, the more often the words come out wrong.
+
+It hands out achievements. They look and sound exactly like the real thing, they pop up a few seconds after something happens to you, and they're always about what just happened.
+
+Plus: games it makes you play, graphic kills, words and crosses written in the sky, a full-screen kill screen that always clears when you respawn and three utilities that have nothing to do with horror: Vein Miner, Tree Capitator and Dynamic Lights.
+
+Pacing is built in: heavier scenes wait until you've played 20 minutes, games until 30, the worst until an hour. Everything graphic or intrusive (gore, sky scares, possession, conversations, lullabies, jumpscares) can be switched off in the journal's settings.
+
+Requirements: Minecraft Bedrock 1.21.90 or newer. Works in single player and multiplayer every player is learned separately.
+
+Some events are scripted such as minigames, 2 stalking positions and songs. But the entities determine how corrupt they want to make minigames, how to change their poses and how to destroy the peace of songs based on what they learned from you.
+
+-No Beta API's Needed
+
+@JunieClientDev

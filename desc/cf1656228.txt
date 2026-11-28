@@ -1,0 +1,94 @@
+TRANSPARENT GLASS UI
+
+A Cleaner, Sleeker Minecraft Interface
+
+Created & Developed by Baku
+Minecraft Bedrock Edition / MCPE
+
+About This Texture Pack
+
+Transform your Minecraft interface with Transparent Glass UI, a lightweight resource pack designed to give your inventory, crafting interface, and hotbar a modern, semi-transparent glass appearance.
+
+Instead of traditional opaque interface panels, enjoy a cleaner design that lets you see more of your Minecraft world while managing items, crafting equipment, and exploring.
+
+Key Features
+
+- Transparent Inventory: Semi-transparent inventory panels with a sleek glass-inspired design.
+
+- Transparent Crafting UI: Cleaner crafting windows with visible slot outlines.
+
+- Custom Hotbar: Transparent hotbar textures with a clear selected-slot indicator.
+
+- Glass-Style Interface: Dark translucent panels, subtle borders, and a modern appearance.
+
+- World Visibility: See your surroundings through supported interface backgrounds.
+
+- Improved Slot Appearance: Redesigned item slots and UI elements for a consistent visual theme.
+
+- Lightweight Design: Resource-pack-based visual changes without additional gameplay mechanics.
+
+- Mobile Friendly: Designed for Minecraft Bedrock Edition and MCPE.
+
+Pack Information
+
+- Pack Name: Transparent Glass UI
+
+- Creator: Baku
+
+- Version: 3.1
+
+- Edition: Minecraft Bedrock / MCPE
+
+- Category: Resource Pack / GUI
+
+- Recommended UI Profile: Classic
+
+- Gameplay Changes: None
+
+Installation Guide
+
+- Download the Transparent Glass UI .mcpack file.
+
+- Open the downloaded file using Minecraft.
+
+- Wait for the resource pack to import.
+
+- Open Minecraft Settings Global Resources.
+
+- Find Transparent Glass UI and activate it.
+
+- Place it above conflicting UI resource packs.
+
+- Restart Minecraft if the old interface is still visible.
+
+Version 3.1 Highlights
+
+- Updated transparent inventory backgrounds.
+
+- Refined crafting interface transparency.
+
+- Custom hotbar textures and selection outline.
+
+- Improved interface borders and slot styling.
+
+- Added a custom square pack logo.
+
+- Updated pack identity and branding.
+
+Compatibility Notes
+
+Transparent Glass UI is designed for Minecraft Bedrock Edition using the Classic UI profile. Appearance may vary depending on the Minecraft version, device, and other active resource packs. Some newer interface screens may use different UI rendering systems.
+
+Official Creator Credits
+
+Project: Transparent Glass UI
+Created by: Baku
+Resource Pack Development: Baku
+Design & Branding: Baku
+Published by: Baku
+
+2026 Baku. All Rights Reserved.
+
+SEE MORE. PLAY CLEANER.
+
+Upgrade your Minecraft experience with Transparent Glass UI by Baku!

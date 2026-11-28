@@ -1,0 +1,55 @@
+One block. A massive 100-block blast radius. Pure chaos! Meet 100K TNT, a custom 3D TNT add-on for Minecraft Bedrock Edition, designed for players who want to create enormous craters and unleash devastating explosions.
+
+Key Features
+
+- Custom 3D TNT block and visible primed TNT model.
+
+- Requested 100-block spherical blast radius.
+
+- Ignite with flint and steel or compatible redstone activation.
+
+- Approximately 2-second fuse with fuse sound and visible primed model.
+
+- Spherical block cleanup across all directions.
+
+- Scheduled processing designed to spread work across game ticks.
+
+- Custom textures, models, and resource pack.
+
+- Built for Minecraft Bedrock Edition 1.21.80 and later compatible versions; compatibility beyond the minimum version is not guaranteed without testing.
+
+How to Use
+
+- Import the .mcaddon file into Minecraft Bedrock Edition.
+
+- Activate both the 100K TNT Behavior Pack and Resource Pack in your world.
+
+- Obtain and place the custom TNT block.
+
+- Ignite it with flint and steel or use a supported redstone trigger.
+
+- Move well away and allow the fuse to finish.
+
+- The add-on starts its explosion effects and spherical block-processing operation.
+
+Explosion and Performance
+
+The add-on requests a 100-block spherical radius. The theoretical sphere contains approximately 4.19 million block positions, so complete removal is not guaranteed. Results depend on loaded chunks, world boundaries, protected blocks, runtime limits, device performance, and Minecraft behavior. Large explosions can cause severe lag, freezing, or crashes. Always test in a disposable world and back up important worlds first.
+
+Compatibility
+
+- Edition: Minecraft Bedrock Edition
+
+- Minimum declared engine version: 1.21.80
+
+- Behavior Pack and Resource Pack: version 1.1.0
+
+- Script dependency: @minecraft/server 1.10.0
+
+- Compatibility with later game versions and different devices should be tested before use.
+
+Creator and Permissions
+
+Created by lifeigniter.
+
+Please respect the creator's work. Do not reupload, repost, redistribute, copy, or claim this add-on or its assets as your own without prior written permission from lifeigniter. Keep the original creator credit intact. Any authorized redistribution must follow the creator's stated permission terms and applicable licenses. No affiliation with or endorsement by Mojang or Microsoft is implied.

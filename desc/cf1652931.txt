@@ -1,0 +1,179 @@
+\\\\\\\*\\\\\\\*The Deep Dragon Ascension\\\\\\\*\\\\\\\* is an end-game technology addon inspired by the famous Java mod \\\\\\\*Draconic Evolution\\\\\\\*, where your goal is to progress through item tiers and become as strong as possible.
+
+\\\\> This is a beta of the addon, so it may contain bugs.
+
+\\\\## Features
+
+\\\\- Advanced batteries
+
+\\\\- Tiered tools
+
+\\\\- And much more
+
+\\\\## Compatibility
+
+This addon is compatible with the \\\\\\\*\\\\\\\*UtilityCraft\\\\\\\*\\\\\\\* addon. Check it out here:
+
+https://www.curseforge.com/minecraft-bedrock/addons/utilitycraft
+
+\\\\## Energy Cost Table
+
+||
+
+DRACONIC TIER
+
+Item | Energy
+
+\\-----------------------------------------|--------
+
+Wyvern Infusion Core | 50 MDE
+
+WYVERN TIER
+
+Item | Energy
+
+\\-----------------------------------------|--------
+
+Wyvern Core | 10 MDE
+
+Wyvern Energy Core | 10 MDE
+
+Wyvern Battery (item) | 10 MDE
+
+Wyvern Battery (block) | 30 MDE
+
+Awakened Draconium Block | 15 MDE
+
+Awakened Infusion Core | 50 MDE
+
+Wyvern Sword | 120 MDE
+
+Wyvern Axe | 120 MDE
+
+Wyvern Pickaxe | 120 MDE
+
+Wyvern Shovel | 120 MDE
+
+Wyvern Hoe | 120 MDE
+
+Wyvern Chestplate | 120 MDE
+
+AWAKENED TIER
+
+Item | Energy
+
+\\-----------------------------------------|--------
+
+Awakened Core | 20 MDE
+
+Awakened Energy Core | 20 MDE
+
+Awakened Battery (item) | 20 MDE
+
+Awakened Battery (block) | 60 MDE
+
+Chaotic Infusion Core | 100 MDE
+
+Dragon Egg | 15 MDE
+
+Chaos Big Crystal | 50 MDE
+
+Awakened Staff of Power | 300 MDE
+
+Awakened Sword | 240 MDE
+
+Awakened Axe | 240 MDE
+
+Awakened Pickaxe | 240 MDE
+
+Awakened Shovel | 240 MDE
+
+Awakened Hoe | 240 MDE
+
+Awakened Chestplate | 240 MDE
+
+CHAOTIC TIER
+
+Item | Energy
+
+\\-----------------------------------------|--------
+
+Chaotic Core | 40 MDE
+
+Chaotic Energy Core | 40 MDE
+
+Chaos Battery (item) | 40 MDE
+
+Chaos Battery (block) | 120 MDE
+
+Final Module | 120 MDE
+
+Chaotic Sword | 480 MDE
+
+Chaotic Axe | 480 MDE
+
+Chaotic Pickaxe | 480 MDE
+
+Chaotic Shovel | 480 MDE
+
+Chaotic Hoe | 480 MDE
+
+Chaotic Chestplate | 480 MDE
+
+Chaotic Staff of Power | 600 MDE
+
+God Katana | 700 MDE
+
+||
+
+\\\\## Update Log Beta 0.2
+
+||
+
+\\\\# THE DEEP DRAGON ASCENSION UPDATE LOG BETA 0.3
+
+\\\\## WHAT'S NEW
+
+\\\\### Farming System with UtilityCraft
+
+You can now automatically farm Wyvern resources using UtilityCraft's machines! Here's what each one does:
+
+\\\\- \\\\\\\*\\\\\\\*Press\\\\\\\*\\\\\\\* Combines 4 Wyvern chunks and turns them into Wyvern Ore
+
+\\\\- \\\\\\\*\\\\\\\*Crusher\\\\\\\*\\\\\\\* Crushing a Wyvern Ore gives you a Raw Wyvern
+
+\\\\- \\\\\\\*\\\\\\\*Incinerator\\\\\\\*\\\\\\\* Melts Raw Wyvern into a Wyvern Ingot
+
+\\\\- \\\\\\\*\\\\\\\*Sieve/Auto Sieve\\\\\\\*\\\\\\\* Sieving Gravel, Crushed Deepslate, Crushed Netherrack, or Crushed Endstone gives you a chance to find Wyvern chunks for free, no mining required!
+
+\\\\### Full translation
+
+The addon now has translations in English, Portuguese, and Spanish!
+
+\\\\## WHAT CHANGED
+
+\\\\### New crafting system: Infusion Core
+
+The Infusion Cores (Draconic/Wyvern/Awakened/Chaotic) are new and come with a brand new crafting system! Instead of the old way, it now opens a custom interface that matches the addon's style. It also has its own recipe book, showing all the fusion recipes available for each core type.
+
+Each craft costs a certain amount of energy (MDE), which varies depending on the item you're making:
+
+\\\\- Draconic Infusion Core 50 MDE
+
+\\\\- Wyvern tier crafts 10 to 120 MDE
+
+\\\\- Awakened tier crafts 20 to 240 MDE
+
+\\\\- Chaotic tier crafts 40 to 700 MDE
+
+\\\\\\\*\\\\\\\*How to open it:\\\\\\\*\\\\\\\*
+
+1\\\\. Build the Infusion Core block you want to use
+
+2\\\\. Place 8 Injectors around it (up to 4 blocks away)
+
+\\\\> Each core requires a minimum Injector tier: weaker Injectors won't unlock higher-tier cores, but a stronger Injector always works for any lower-tier core
+
+3\\\\. Press the interact button on the core if any Injectors are missing, an on-screen warning tells you how many are missing and which types are valid
+
+4\\\\. With the

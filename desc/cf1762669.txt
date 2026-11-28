@@ -1,0 +1,39 @@
+LesRaisins Tactical Equipments Port (Bedrock Edition)
+
+Welcome to the unofficial Bedrock Edition port of the popular Java mod! This Add-On acts as a perfect spiritual port, bringing high-quality close-quarters tactical gear, defensive items, and utility throwables right into your Bedrock worlds.
+
+Legal & Asset Disclaimer (Anti-Trespassing Policy)
+
+To respect the original creators and comply with CurseForge guidelines, this add-on contains zero ported, extracted, or stolen assets from the original Java mod:
+
+Code: Built from scratch using Bedrock's behavior JSON templates and custom JavaScript/TypeScript Scripting APIs.
+
+Assets: Every 3D block model, item sprite texture, and rigging animation was custom-built by hand from a blank canvas inside Blockbench using real-world tactical gear references.
+
+Inspired by the original Java mod [TACZ] LesRaisins Tactical Equipements by xjqsh and LeComte.
+
+project link: https://www.curseforge.com/minecraft/mc-mods/tacz-lesraisins-tactical-equipements/files/6566681
+
+Melee Weapons (With unique custom-built visual logic!)
+
+NO PLAYER.JSON!
+
+- Balisong (Butterfly Knife): Features fluid, custom drawing and inspecting animations.
+
+- Tactical Dagger & Karambit: High-speed physical sweep attacks designed for CQC.
+
+- Baseball Bat: Deals heavier impact knockback to clear distances.
+
+Tactical Throwables (Custom Projectile Physics)
+
+M67 Fragmentation Grenade: High-impact explosive radius.
+
+RGN Impact Grenade: Explodes instantly upon block contact.
+
+Smoke Grenade: Spawns a localized cloud to mask your movement.
+
+Flash Grenade: Inflicts blindness and disorientation status effects on nearby targets.
+
+Defensive Gear
+
+The Flash Shield (Riot Shield): Directional incoming damage mitigation when held and actively used to block.

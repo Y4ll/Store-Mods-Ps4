@@ -1,0 +1,59 @@
+Better Ore Generation
+
+More Ores Better Exploration Vanilla-Friendly
+
+Where To Find The Ores
+
+Ore
+Best Place / Environment
+Recommended Y
+
+Diamond
+Deep caves with dark Deepslate
+Y -50
+
+Redstone
+Deep caves with dark Deepslate
+Y -50
+
+Lapis Lazuli
+Lower underground caves
+Y -30
+
+Gold
+Badlands / Mesa
+Y 60
+
+Copper
+Dripstone Caves
+Y 30
+
+Iron
+High mountains / Windswept Hills
+Y 150
+
+Coal
+High mountains / Windswept Hills
+Y 150
+
+Emerald
+High mountains / Windswept Hills
+Y 150
+
+Nether Gold
+Nether Wastes
+Y 40
+
+Quartz
+Nether Wastes
+Y 40
+
+Ancient Debris
+Deep Nether terrain
+Y 15
+
+Targeted Ore Generation
+
+Different ores are improved in specific biomes, caves, dimensions and Y levels.
+
+Explore the right environment reach the recommended Y level find more resources.

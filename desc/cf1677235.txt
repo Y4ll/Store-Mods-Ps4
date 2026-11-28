@@ -1,0 +1,147 @@
+Hiton FPS v2
+
+By ZxDyaz (@ZxDyaz)
+
+A FPS / PvP focused resource pack for Minecraft Bedrock.
+
+Fully reworked from v1: lighter, cleaner, and controlled through clear subpacks.
+
+PERFORMANCE
+
+- Much lighter pack (fewer files, less unused texture weight)
+
+- Shadow killer (lower shadow cost)
+
+- Soft upscaling (smoother feel; not overly aggressive)
+
+- 190+ particles can be disabled (smoke, spells, sculk, trial, and more)
+
+- Reduced ambient audio (weather, portal, Nether moods, etc.) without touching combat sounds
+
+- Better grass (simpler terrain drawing)
+
+- Normal visible fog; Ultra FPS uses 2-chunk style fog (same approach as Hiton Chunks)
+
+//////////
+
+SUBPACKS
+
+//////////
+
+- Ultra FPS: about 2 chunk fog, particles OFF, XP hidden, no clouds/sun
+
+- Max FPS: particles OFF, XP hidden, no clouds/sun
+
+- Particles OFF: particles only
+
+- Particles ON: vanilla particles
+
+- XP Hide: hide XP orbs only (still collectible)
+
+- No Clouds/Sun: remove clouds and sun
+
+- Particles + XP: particles OFF + XP hidden
+
+///////
+
+Note: v1 used chunk subpacks (0.5 to 4). In v2, strong distance control is handled by Ultra FPS (2-chunk fog).
+
+TEXTURES
+
+/////////
+
+v1 had hundreds of block textures and many items (heavy pack).
+
+//////
+
+v2 keeps only what matters:
+
+////
+
+- Flat / nearly static water and lava
+
+- Optimized tree leaves
+
+- Tools and swords (no copper)
+
+- Bow + drawing stages
+
+- Apples, normal arrow, XP bottle
+
+- Worn armor (models/armor)
+
+- No mob textures or filler item textures
+
+SKY AND ATMOSPHERE
+
+//
+
+- Clouds and sun can be removed (Max / Ultra / No Clouds-Sun)
+
+- Normal fog on other modes
+
+- Ultra FPS: short fixed fog (about 20 to 34 blocks)
+
+ANIMATIONS
+
+//
+
+- Water and lava stabilized (flipbook nearly frozen)
+
+- Fewer heavy particle animations when using OFF / Max / Ultra modes
+
+REMOVED FROM V1
+
+//
+
+- Chunk-only subpacks (0.5 / 1 / 2 / 3 / 4)
+
+- Heavy start screen / extra UI bulk
+
+- Hundreds of block and item textures that did not help FPS
+
+- Heavy all-in-one approach, now pure modular FPS
+
+HOW TO USE
+
+////
+
+1. Enable Hiton FPS v2
+
+/////
+
+2. Choose a subpack:
+
+- PvP / max FPS: Ultra FPS or Max FPS
+
+- Particles only: Particles OFF
+
+/////
+
+3. Set your in-game graphics as you like
+
+CREDITS
+
+//////////
+
+- Pack: HITON
+
+///////
+
+- Author: ZxDyaz (@ZxDyaz)
+
+///////
+
+- HITON original project, not affiliated with other optimizers
+
+////////
+
+NOTES
+
+- Works well layered with other packs (textures, PvP UI, etc.)
+
+- Hidden XP orbs are st
+
+ill collectible
+
+- Bedrock cannot hard-lock real render distance; Ultra FPS uses fixed fog for the 2-chunk effect

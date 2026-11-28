@@ -1,0 +1,13 @@
+Summaries
+
+There are 6 variants of hammers, each hammer durability are 80% of the pickaxe durability. A single durability will lose each block mined, not 9 durability closed for a single destroy
+
+Wooden - Stone hammer can only destroy their supported blocks
+
+Iron hammer and stronger can destroy much more blocks
+
+Enchantments also supported (Fortune, Silk touch etc.)
+
+Crafting recipes
+
+No experimental toggle needed!

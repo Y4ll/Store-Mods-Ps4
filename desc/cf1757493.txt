@@ -1,0 +1,101 @@
+Enchantment Outlines
+
+Enchanted items now have a bright glowing outline.
+See right away which tools, weapons and armor are enchanted,
+in your hand, on other players and in your inventory.
+
+What Gets An Outline
+
+- Swords, axes, pickaxes, shovels and hoes (wood to netherite)
+
+- Spears, mace, trident, bow and crossbow
+
+- Shield, shears, brush, fishing rod, flint and steel
+
+- Worn armor: helmet, chestplate, leggings, boots and elytra
+
+- Enchanted books
+
+Animated RGB Style
+
+Pick RGB (Animated) in the settings and the outline keeps changing colour like a rainbow.
+
+Here is how it looks on different tools in your hand:
+
+Outline Colours
+
+Choose the colour you like in the settings:
+
+- Purple (default)
+
+- RGB (Animated)
+
+- Blue
+
+- Violet
+
+- Aqua
+
+- Green
+
+- Orange
+
+- Red
+
+- White
+
+- Yellow
+
+- Pink
+
+White outline:
+
+Inventory
+
+Your player in the inventory shows the outline too.
+
+Pack Settings
+
+Click the gear icon next to the pack in Global Resources to open the settings.
+
+- Outline Thickness - make the outline thinner or thicker, from 50% to 400%. Default: 100%
+
+- Outline Colour - pick any colour from the list above. Default: Purple
+
+- Glint Colour - the colour of the enchantment shine: Vanilla, RGB (Animated), Purple (default), Blue, Violet, Aqua, Green, Orange, Red, White, Yellow, Pink
+
+- Glint Strength - how strong the enchantment shine is, from 0% (off) to 200%. Default: 150%
+
+- 3D Mace - turn on a 3D model for the mace. Default: Off
+
+Compatibility
+
+Compatible with:
+
+Actions & Stuff
+
+Using Actions & Stuff? Put Enchantment Outlines above Actions & Stuff in Global Resources.
+
+Then click the gear icon on Enchantment Outlines and pick the subpack that matches your Actions & Stuff subpack. If the two do not match, you may see bugs.
+
+Note: Pick the same subpack as the Actions & Stuff version you use:
+
+- Using Vanilla Experience? Pick Actions & Stuff: Vanilla Experience
+
+- Using Custom Experience? Pick Actions & Stuff: Custom Experience
+
+- Using Full Experience? Pick Actions & Stuff: Full Experience
+
+Xnova Remastered
+
+Using Xnova Remastered? Put Enchantment Outlines above Xnova Remastered in Global Resources, then open the Enchantment Outlines settings (gear icon) and keep the subpack on Xnova Remastered. This makes the outline fit the Xnova item models.
+
+Not using Actions & Stuff or Xnova? Keep the subpack on Default.
+
+Credits
+
+Actions & Stuff
+
+The idea for this pack came from the enchantment outlines in Actions & Stuff
+
+Having any issues with my mods or found a bug? Or maybe you have an idea for a mod that you would like me to make? Join my Discord server and let me know! I'm active there regularly and would love to hear your feedback, suggestions, and ideas.

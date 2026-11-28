@@ -1,0 +1,70 @@
+COSMIC DESTRUCTION v1.7
+
+Seven cosmic weapons for Minecraft Bedrock. Each one has its own cutscene, its own crater and its own way of destroying the world. Hold the use button to aim and release to fire. A cinematic cutscene plays, the sky changes, and the world breaks. Built for mobile and works in survival.
+
+THE WEAPONS
+
+Worldbreaker: A planet drops from the sky and lands half-buried in the ground. It rumbles and leaks fire during an anime-style blackout. Then it shatters into jagged, tumbling rock chunks with lava veins, and a wide dome crater opens.
+
+Void Singularity: A black hole with a glowing accretion disk glides along the ground, pulls everything in and tears the terrain apart. It ends in a messy, ragged crater.
+
+Atomic Spark: A white-hot spark detonates with a full mushroom cloud: flared stem, wide ash cap, fiery underside and dust ring. It leaves a radiation phase behind.
+
+Starfall Judgment: A magic circle ignites in the sky, spins and grows, with a storm vortex and lightning. After a warning and a blackout, a spinning beam fires from the center of the ring. It slowly widens and bores a deep shaft. A final explosion widens the crater, then the beam slides back up and the ring fades.
+
+Reality Collapse: Huge dimensional cracks form far away and high up at cloud level, like the sky is shattering. Lightning crosses the sky, the void swells, and the whole world flashes. It ends in a big fractured crater with long fissures.
+
+Eclipse: Hold to charge. It has three formations: a quick shot, a vortex, and the ultimate black-hole blast with its own cinematic.
+
+Heavens Light: An orbital strike from a space stage, with a beam of light that carves a crater through the ground.
+
+HOW IT PLAYS
+
+- Hold the use button to show a target ring, release to fire.
+
+- Eclipse shows its ring while you charge, and the ring changes with the formation: quick shot (a line and a small ring), vortex (a swirling ring), ultimate (a big target).
+
+- Crouch + use any Cosmic item to open the settings menu.
+
+- If your game doesn't report hold events, tapping fires instead.
+
+- Cutscenes hide the HUD and take over the camera, with speed lines, white and black flashes, and an anime blackout before each impact. The caster is locked in place during the cutscene.
+
+- Every weapon shows an animated 3D particle effect in your hand, and the flat item is hidden.
+
+- Craters form instantly, each with its own shape. The impact site is kept loaded and retried if a chunk isn't ready, so craters don't end up half-formed.
+
+SETTINGS
+
+Item Settings (one page per weapon, same options for all seven): cooldown, damage, crater size, particle amount, cutscene length.
+Weapon extras: Eclipse has charge speed. Heavens Light has beam color, space stage, title and aura.
+
+Server Config: explosion size, sound, screen shake, radiation seconds, black hole seconds, block damage, player damage, graphics quality, camera mode, performance mode.
+
+My Settings: per-player screen shake, camera effects, HUD and sound.
+
+CRAFTING (SURVIVAL)
+
+All weapons are made on a crafting table. No nether star or netherite is needed. The same recipes are in the menu under "How to craft (Recipes)".
+
+Worldbreaker: Magma Block, Diamond, Obsidian, Blaze Rod
+Void Singularity: Obsidian, Ender Pearl, Diamond, Eye of Ender
+Atomic Spark: TNT, Redstone Block, Diamond, Gold Block
+Starfall Judgment: Amethyst Shard, End Rod, Diamond, Emerald Block
+Reality Collapse: Crying Obsidian, Eye of Ender, Diamond, Ender Chest
+Eclipse: Coal Block, Obsidian, Diamond, Eye of Ender
+Heavens Light: Nether Quartz, Gold Ingot, Diamond, Lightning Rod
+
+COMMANDS
+
+/scriptevent cosmic:give <weapon or="" all="">
+/scriptevent cosmic:menu
+/scriptevent cosmic:cooldown
+/scriptevent cosmic:cleanup (emergency cleanup, also /function cosmic/cleanup)
+/scriptevent cosmic:diag (self-test)</weapon>
+
+INSTALLATION
+
+- Remove any older Cosmic Destruction packs from your world first. Minecraft ignores re-imports that share a version number.
+
+- Import CosmicDestructi

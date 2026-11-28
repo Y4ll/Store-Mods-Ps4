@@ -1,0 +1,65 @@
+Newb X Horizon
+
+Is a newb shader variant with some feature enhancement to improve the visual look of the game.
+
+This shader won't work without a 3rd party apps or tools, please read the Compatibility section below.
+
+This is not a Vibrant Visual (VV) Pack, it won't work if you have both vv pack and this shader activated.
+
+Features
+
+- Vanilla Clouds with aurora
+
+- White and orange end sky effect
+
+- ACES Tonemapping
+
+Subpacks
+
+Newb X Horizon provide 5 subpacks that you can use :
+
+- Chunk Anim : Chunk rise from bottom when loaded.
+
+- Multilayer Clouds : Add extra cloud layer.
+
+- No Wave : Disable plant and water wave effect.
+
+- No Fog : Disable fog effect.
+
+- No Fog and Wave : Disable fog and wave effects.
+
+In-game configuration
+
+This is a recommendation for in-game configuration to use when using this shader for a better results however, you can use your own configuration if you wish
+
+- Brightness : 50%
+
+- Graphic Mode : Fancy
+
+- Beautiful Sky : On
+
+Compatibility
+
+Newb X Horizon is only works with MB Loader (Android), Wyvern Loader (Windows), and Minecraft with Hynis IPA (iOS).
+
+Having trouble installing the shader? Go to the Discord server to get support.
+
+Feedbacks and Bug Reports
+
+Have some ideas, want to suggesst a new feature, or find some bugs? Join the official Newb Shader discord server and go to Newb X Horizon (feedback).
+
+Redistribution
+
+You're allowed to modify this pack for personal use only. If you're going to showcase my shader please use this site or my variant thread link.
+
+Special Thanks and Credits
+
+- Original shader forked from newb-x-mcbe by devendrn
+
+- All the Newb X Horizon testers
+
+- And everyone who have download and using my variant.
+
+Disclaimer
+
+This project is not affiliated with Mojang Studios or Microsoft.

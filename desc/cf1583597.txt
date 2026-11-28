@@ -1,0 +1,39 @@
+Bosya's PlayerStats HUD RPG Inspired UI v1.2.4
+
+PlayerStats HUD refreshes the default Bedrock interface with a clean, RPG-inspired design. Your health, armor, hunger, experience, and level are organized into a compact player panel, making important survival information easier to see while you play.
+
+Key Features
+
+- Compact RPG Panel: Neatly organizes vital player stats in an immersive HUD layout..
+
+- Subpacks Included: Features a subpack menu allowing you to choose between "Show Avatar" and "Hide Avatar".
+
+How to Apply
+
+- Download the .mcpack file.
+
+- Open the file to import it into Minecraft.
+
+- Go to Settings Global Resources and activate PlayerStats HUD.
+
+- Tap the Gear Icon () on the pack to select your desired avatar variant.
+
+Rules & Permissions:
+
+You Are Allowed To:
+
+- Showcase my work in videos/streams if you give proper credit (e.g., link to the official CurseForge page).
+
+- Edit files for personal use only.
+
+You Are Not Allowed To:
+
+- Distribute through monetized links (AdFly, Linkvertise, dll.).
+
+- Re-upload, edit, or re-share my projects on other websites or third-party apps without permission.
+
+- Use direct download links (Mediafire, Google Drive, dll.) when sharing.
+
+CurseForge: bosya's Projects MCPEDL: bosya's Profile
+
+Telegram: @bosya_craft Group Support: Donate on Ko-fi

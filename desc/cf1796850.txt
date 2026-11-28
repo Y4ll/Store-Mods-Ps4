@@ -1,0 +1,68 @@
+CARRY ON EVERYTHING
+
+Pick it up. Carry it. Put it down anywhere.
+
+Made by yogamerz Minecraft Bedrock / Pocket Edition 1.21.80+
+
+What is this?
+
+Ever wanted to move a loaded chest without emptying it? Or carry your pet cow across the map?
+Carry On Everything lets you lift almost any block and almost any creature with your bare hands, walk with it, and set it down somewhere else. Nothing breaks, nothing drops, nothing is lost.
+
+How to use
+
+Pick up
+Sneak + right-click a block or a mob with an EMPTY hand.
+
+Put down
+Right-click any block. It is placed on the face you click.
+
+While carrying
+You move slower (heavier things slow you more)
+You cannot punch, mine, drop or stash the item
+Doors, chests and other interactions are locked until you put it down
+
+What can you carry?
+
+Blocks: almost everything!
+Chests keep ALL their items
+Furnaces keep their progress
+Signs keep their text
+Spawners keep their mob
+Doors, beds, tall plants and double chests are carried as one piece
+
+Cannot be carried: Bedrock, air, water, lava, fire, portals, command blocks, structure blocks, barrier, light / border / allow / deny blocks.
+
+Mobs: every animal and monster!
+Keeps its name, health, variant, age, armor, saddle and trades
+Each mob has its own size, so the game checks that it fits (a Ghast needs 4 free blocks of height)
+
+Cannot be carried: Ender Dragon, Wither, Warden, Elder Guardian and players.
+
+Safe by design
+
+Nothing is lost and nothing is duplicated. If a placement fails, you simply keep carrying it
+Your carry survives logging out, changing dimensions and restarting the world
+If you die, what you carry is put down where you died
+
+Known limitations
+
+The item in your hand is a wooden crate model, not the real shape of the block or mob
+Blocks keep their original direction when placed (they do not rotate toward you)
+Pet ownership is not checked: any player can pick up any allowed mob
+Back up your world before using any add-on
+
+Credits
+
+Author / Creator: yogamerz
+Code, textures, model and pack icons: 100% original, made from scratch for this add-on.
+
+Disclaimer
+
+NOT an official Minecraft product. Not approved by or associated with Mojang Studios or Microsoft.
+Minecraft is a trademark of Mojang Synergies AB.
+Do not re-upload or redistribute this add-on, or claim it as your own. Please share the original download link instead.
+You may showcase it in videos and streams. Credit yogamerz and link back to this page.
+Provided "as is", without warranty. Use at your own risk.
+
+Enjoying it? Leave a like, a comment or a rating. It really helps!

@@ -1,0 +1,69 @@
+English
+
+More Bosses adds large bosses to Minecraft Bedrock. Each one has its own model, animations, unique attacks, an entrance cutscene, fight and victory music, a death scene and unique loot (weapons and items with special abilities).
+
+Bosses and how to summon them:
+
+Slime King: Summoning Table -> Suspicious Stone. At half health it splits and only the one wearing the crown takes damage. Drops the Slime King's Crown (3x jump and no fall damage).
+
+Redstone Golem: Tremor Generator. Drops the Golem Core (red beam).
+
+Jungle Guardian: lives in the Ancient Temple (jungles only), found with the Vine Compass. Drops the Vine Hook.
+
+Shapeshifter Enderman: Shapeshifter's Eye on the outer End islands. 5 phases. Drops the Void Pearl (teleport, dodge and void pulse).
+
+Skeleton King: Skeleton King's Tomb + 3 bones. Drops the Skeleton King's Sword (summons guardian skeletons).
+
+Blaze King: Blaze King Orb in the Nether. Drops Panel Fragments -> Igneous Amulet (fire dash).
+
+Yeti: Frozen Horn during a snowstorm. Drops Yeti Fangs -> Fang Necklace (immune to slowness).
+
+Pillager Sovereign: Raider's Horn. Summons reinforcements. Drops the Raider's Cleaver (bleeding and Slash).
+
+Piglin Sovereign: Golden Idol, Nether only. Drops the Piglin Mace (fire and Stomp).
+
+Twisted Warden: give an Echo Shard to a Warden (right click) and it transforms. Soul blasts, soul vomit, swipes, spin and sculk tentacles. Drops the Resonant Heart (freezes enemies for 5 s).
+
+Espanol
+
+More Bosses anade jefes de gran tamano a Minecraft Bedrock. Cada uno tiene su modelo, animaciones, ataques propios, cinematica de entrada, musica de pelea y de final, una escena al morir y un botin unico (armas y objetos con habilidades especiales).
+
+Jefes e invocacion:
+
+Rey Slime: Mesa de invocacion -> Piedra sospechosa. A la mitad de vida se divide y solo recibe dano el que tiene la corona. Suelta la Corona del Rey Slime (salto x3 y sin dano de caida).
+
+Golem de redstone: Generador de temblores. Suelta el Nucleo del golem (rayo rojo).
+
+Guardian de la jungla: vive en el Templo antiguo (solo en junglas) con la Brujula de lianas. Suelta el Gancho de lianas.
+
+Enderman Cambiaformas: Ojo del Cambiaformas en las islas exteriores del End. 5 fases. Suelta la Perla del vacio (teletransporte, esquive y pulso del vacio).
+
+Rey Esqueleto: Tumba del Rey Esqueleto + 3 huesos. Suelta la Espada del Rey Esqueleto (invoca esqueletos guardianes).
+
+Rey Blaze: Orbe del Rey Blaze en el Nether. Suelta Fragmentos de panel -> Amuleto igneo (embestida de fuego).
+
+Yeti: Cuerno helado durante una tormenta de nieve. Suelta Colmillos de yeti -> Collar de colmillo (inmune a la lentitud).
+
+Soberano Saqueador: Cuerno del saqueador. Invoca refuerzos. Suelta el Cuchillo del saqueador (sangrado y Tajo).
+
+Piglin Soberano: Idolo dorado, solo en el Nether. Suelta el Mazo del piglin (fuego y Pisoton).
+
+Twisted Warden: da un Fragmento de eco a un Warden (clic derecho) y se transforma. Rafaga de almas, vomito, manotazos, giro y tentaculos de sculk. Suelta el Corazon Resonante (congela enemigos 5 s).
+
+Portugues
+
+More Bosses adiciona chefes enormes ao Minecraft Bedrock. Cada um tem seu modelo, animacoes, ataques proprios, cinematica de entrada, musica de luta e de vitoria, uma cena de morte e itens unicos (armas e objetos com habilidades especiais).
+
+Chefes e como invoca-los:
+
+Rei Slime: Mesa de invocacao -> Pedra suspeita. Na metade da vida ele se divide e so o que tem a coroa recebe dano. Solta a Coroa do Rei Slime (pulo x3 e sem dano de queda).
+
+Golem de redstone: Gerador de tremores. Solta o Nucleo do golem (raio vermelho).
+
+Guardiao da selva: vive no Templo antigo (so em selvas), encontrado com a Bussola de cipos. Solta o Gancho de cipos.
+
+Enderman Metamorfo: Olho do Metamorfo nas ilhas externas do End. 5 fases. Solta a Perola do vazio (teletransporte, esquiva e pulso do vazio).
+
+Rei Esqueleto: Tumulo do Rei Esqueleto + 3 ossos. Solta a Espada do Rei Esqueleto (invoca esqueletos guardioes).
+
+Rei Blaze: Orbe do Rei Blaze no Nether

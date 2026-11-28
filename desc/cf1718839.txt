@@ -1,0 +1,55 @@
+Creepymickey.jar An add-on that implements Mickey, but not as we know him...
+
+Mickey is covered in blood and his clothes are worn out.
+
+This first variant of Mickey appears in the first 10 minutes of real life
+
+This mod already includes geckolib
+
+Mickey dweller
+
+This variant of Mickey is already deformed; it has the shape of an arachnid body.
+
+This variant of Mickey will appear on the second visit
+
+soon geckolib...
+
+Scary Mickey
+
+Now we move on to the latest Mickey variant
+
+This Mickey Mouse is a creep; you never know when he'll catch you.
+
+He stalks you and watches you from afar
+
+You never know when he'll attack you.
+
+soon geckolib...
+
+New events
+
+It adds 2 new events which are
+
+1. Mickey hide
+
+2. Mickey hunter
+
+New dimension in Creepymickey.jar
+
+This add-on now adds a new dimension. You might be wondering how to enter. It's easy: in the Mickey Hunter event, if Mickey kills you, upon respawning he'll take you to a Bedrock dimension where a timer will appear that says HIDE. When 60 seconds have passed, Mickey will search for you. If he finds you, Mickey will kill you.
+
+Commands for the 2 new events in Creepymickey.jar
+
+/mickey:hide
+
+/mickey:hunter
+
+Now, for the mod to work, you must activate the ritual.
+
+Credits to the original creator of the Java mod
+
+voidstriker404
+
+original mod
+
+https://www.curseforge.com/minecraft/mc-mods/creepy-mickey

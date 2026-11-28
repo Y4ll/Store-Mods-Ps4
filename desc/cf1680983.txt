@@ -1,0 +1,114 @@
+HALF-HEART
+IMMORTALITY
+
+Take the hit. Keep the run.
+
+v1.3.0 Bedrock 26.40+ No Cheats Needed Achievement-Friendly Hardcore Ready
+
+ABOUT
+
+Half-Heart Immortality (HHI) stops your health from ever dropping below half a heart. Mobs, lava, fall damage, explosions... you'll survive all of it with exactly one HP left.
+
+Operators (including the world owner in singleplayer) are protected by default, and operators decide who else gets it. Every command works without cheats, even in Hardcore, so your world keeps its achievements.
+
+Inspired by bo_bo0's Immortality Mod for Java Edition. I used it a lot on Java and couldn't find anything quite like it for Bedrock, so I made my own.
+
+WHAT'S NEW IN 1.3.0
+
+Challenge Cooldown
+Use /hhi:cooldown <seconds> so you're only saved once in a while. Die again during the cooldown and it's over. Off by default.
+Per-Player Cooldown
+Give one player their own cooldown with /hhi:cooldown <seconds> <player>. Perfect for handicaps in a group or a harder run for yourself.
+
+Scoreboard Support
+Map makers can set per-player cooldowns from command blocks with the hhi_cooldown scoreboard objective.
+Fairer Protection
+Hits that wouldn't kill you now work exactly like vanilla, and golden apple hearts are used up properly before protection steps in.
+
+SHOWCASE
+
+See the mod in action and how its mechanics work in-game.
+
+Totem of Undying Still Pops
+
+Survives Fire and Lava
+
+Survives Any Fall
+
+FEATURES
+
+Half-heart protection fatal damage is blocked and your health stays at exactly half a heart.
+
+Multiplayer ready works on servers, Realms and LAN, with operators in full control of who is protected.
+
+Achievement-friendly no cheats needed for any command, including in Hardcore.
+
+Totem-friendly holding a Totem of Undying in your main hand or off hand? It pops as usual.
+
+Optional cooldown turn HHI into a challenge: saved once, then vulnerable for a while. Set it for the whole world or per player.
+
+Admin control kept /kill and the void still work like vanilla.
+
+Lightweight behavior pack only. No textures, sounds or resource pack, and no Beta APIs.
+
+29 languages players see operator notifications in their own language.
+
+COMMANDS
+
+All commands work without cheats. Type /hhi:commands in game to see the ones you can use.
+
+Command
+Access
+What it does
+
+/hhi:commands
+Everyone
+Lists the commands you can use
+
+/hhi:status [player]
+Everyone
+Shows who has immortality and why
+
+/hhi:self <true|false>
+Operators
+Turns your own immortality on or off
+
+/hhi:immortality <true|false> [player]
+Operators
+Turns immortality on or off for a player or selector
+
+/hhi:reset [player]
+Operators
+Makes players follow the world default and world cooldown again
+
+/hhi:default [operators|everyone|nobody]
+Operators
+Shows or changes who has immortality by default
+
+/hhi:cooldown [seconds]
+Operators
+Shows or sets the world cooldown (0 = off)
+
+/hhi:cooldown <seconds> <player>
+Operators
+Sets a player's own cooldown, which beats the world cooldown
+
+NOTE: Bedrock's command list also shows shorter versions without the hhi: prefix (like /immortality). This is normal engine behavior, not a bug.
+
+GOOD TO KNOW
+
+- By default only operators are protected. Want every player protected? Have an operator run /hhi:default everyone.
+
+- Hardcore follows the same rules as every other game mode: operators are protected by default, and operators decide for everyone else.
+
+- /kill still works on purpose, so admins can easily reset players who get stuck or bugged out.
+
+- The void still kills on purpose, so nobody gets softlocked falling forever, especially in Hardcore.
+
+- Only player health is affected. Achievements, mob health and world mechanics stay vanilla.
+
+- The cooldown only starts after a save. Hits in the same moment as the save (like an explosion plus fall damage) are still blocked.
+
+- The time left on a cooldown resets when the world is closed. Cooldown settings are kept.
+
+- Map makers: /scoreboard players set <player> hhi_cooldown <seconds> works too, but /scoreboard needs cheats. /h

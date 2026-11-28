@@ -1,0 +1,21 @@
+All the information you need to use this Add-On is listed below!
+
+Requirements
+
+- The Education Edition slider (found in settings under cheats) must be turned on in order for this Add-On to work!
+
+How to use this Add-On
+
+- Once you obtain an Iron Block you are given a new recipe! Look in the recipe book to find what you need to craft an item which, when worn, lets you become Ultron! When you are Ultron you are able to fly like in creative mode (sprint while mid-air to change your flight animation!) and are given some items that let you do the following:
+
+- Call Sentries: This can be right-clicked to summon 2 drones at a time. You can keep summoning drones to build a small army that will fight against other mobs. Sneak + right-click to dismiss the drones / make them retreat.
+
+- Mind Hop: This can be right-clicked to hop from one Ultron Drone to the next!
+
+- Pointed Lasers: Right-click to fire damaging lasers from your hands. If this lags too much you can switch between the lite version with the command: /scriptevent ultron:laser toggle
+
+- Chitauri Gravity Device: Right-click to lift up blocks and mobs. Right-click again to throw them. Blocks become kind of like projectiles when thrown.
+
+- Redstone Hack: Right-click to activate certain redstone devices like buttons (it briefly swaps it for a redstone block then returns it to normal) and Redstone Lamps. Sneak + right-click for a pulse that activates these things in a radius which also can be used to open Iron Doors.
+
+- Nanite Swarm: Right-click to transform into a swarm of nanites! Right-click again to change back.

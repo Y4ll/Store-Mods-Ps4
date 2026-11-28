@@ -1,0 +1,72 @@
+Turbo Garage
+
+Turn your Minecraft Bedrock world into your own personal garage with Turbo Garage!
+
+This add-on adds 8 fully drivable 3D vehicles, each with its own style, speed, seats and special features. Build your vehicle, repaint it, repair it, use Nitro and explore your world in a completely new way.
+
+8 Drivable Vehicles
+
+Choose from:
+
+Turbo Kart Compact and fast, 1 seat
+Dirt Bike Lightweight off-road vehicle, 1 seat
+Dune Buggy Great for exploration, 2 seats
+Roadster The fastest car in the add-on, 2 seats
+Pickup Truck 4 seats, including two passengers on the open truck bed
+Monster Truck Powerful off-road vehicle that can climb two-block walls
+Battle Tank Heavy vehicle for 2 players that can fire Tank Shells
+Helicopter Flying vehicle for 2 players with Heli Rockets
+
+Customize Your Ride
+
+Every vehicle can be repainted using 16 different Minecraft dyes.
+
+Simply use a dye on your vehicle and give your garage its own style.
+
+Nitro & Vehicle Gear
+
+Use a Nitro Canister to activate around 3 seconds of turbo speed.
+
+You can also use:
+
+Repair Kit Restores 40% of vehicle health
+Mechanic's Wrench Pick up vehicles or honk while driving
+Tank Shells Ammunition for the Battle Tank
+Heli Rockets Ammunition for the Helicopter
+
+Explosive vehicle weapons do not destroy blocks by default unless block damage is enabled in the settings.
+
+How to Play
+
+First craft an Engine and Wheels, then use them to craft your vehicle.
+
+Right-click the ground with the vehicle item to place it.
+
+Right-click the vehicle to enter and sneak to exit.
+
+The Helicopter uses Jump to fly upward and Sneak to descend.
+
+Extra Features
+
+Speedometer with km/h, health and Nitro
+Unique engine sounds for each vehicle
+Exhaust smoke and dust effects
+Damage smoke and fire
+Animated spinning wheels
+Animated helicopter rotor
+Glowing vehicle lights
+Vehicle collision damage against hostile mobs
+Optional PvP and mob collision settings
+Garage Manual with recipes, vehicle stats and settings
+
+New players receive a Garage Manual, and it can also be crafted using a book, iron ingot and redstone.
+
+Requirements
+
+Minecraft Bedrock 1.26.50+
+No Experimental Toggles required
+Behavior Pack + Resource Pack included in one .mcaddon
+
+Turbo Garage v1.0.0 is the first release. Vehicle speeds and seat positions may still need some tuning, so feedback is welcome!
+
+Build your garage, customize your ride and hit the road with Turbo Garage!

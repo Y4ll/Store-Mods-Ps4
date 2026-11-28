@@ -1,0 +1,36 @@
+FramBoost FPS booster
+
+This Pack Boosts your fps by changing textures slightly, no behevior pack. Meaning you can activate it in global resources!
+
+Please do not post comments on mcpedl please post comments Here on curseforge
+
+INCLUDES
+
+- Removed all fog in every biome
+
+- Lowerd the fire texture for better pvp and less lag
+
+- Better full grass with optimization!
+
+- 160 particles were removed, potion particles stayed, but were heavily trimmed
+
+- 50 flibpook texture were removed
+
+- Some blocks got refined textures
+
+- Rendering in general was heavily optimized
+
+WHAT IS ADDS
+
+- Best for low-end devices
+
+- Good with older hard ware such as your RAM and GPU
+
+- Doesn't heat up you devcie afetr pvp, and long play sessions
+
+- Less lag spikes and little shuttering
+
+- In general, less lag and smoother gamplay
+
+On MCPEDL
+On Curseforge

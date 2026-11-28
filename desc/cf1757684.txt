@@ -1,0 +1,109 @@
+Want to host a powerful and reliable Minecraft or Hytale server?
+Get started with Godlike [click here]
+
+You start normal. Then every minute you get a little bigger. And then a little more. And it just keeps going. Before you know it you're a giant stomping through forests and crushing everything under your feet. That's the whole idea.
+
+It's a survival challenge where your size goes up by one level every 60 seconds. There are 50 levels total. You get bigger, your hitbox grows with you, you gain buffs to keep up with the scaling, and the world starts to feel very, very small.
+
+How Growth Works
+
+A global timer counts down (shown on your actionbar). When it hits zero, every online player goes up one size level. Your model scales up, your collision box adjusts to match, and you get a level-up notification on screen. At level 50 you hit the max at 3.25x your normal size.
+
+Everything saves. If you leave and come back, your size level is restored. If the server restarts, the timer picks up where it left off. Die and respawn? Still big, unless an operator turns on a death penalty with /grow:deathpenalty.
+
+Survival Buffs
+
+Being huge would be miserable without some help. As you grow, you unlock effects that scale with your level so you can actually survive at that size.
+
+Buff
+Unlocks At
+What It Does
+
+Speed
+Level 2
+Keeps your movement feeling normal as you scale up
+
+Jump Boost
+Level 2
+Lets you still jump up blocks properly
+
+Health Boost
+Level 2
+Extra hearts that scale with your size
+
+Resistance
+Level 10
+Reduces damage so you don't die from every fall
+
+Strength
+Level 15
+Hit like a giant should
+
+Haste
+Level 20
+Mine faster to keep up with the pace
+
+These buffs won't overwrite potions or beacons you already have active. If you drink a stronger potion, it stays until it runs out, then the growth buff kicks back in on the next refresh.
+
+Giant Effects
+
+Once you pass level 5, things start feeling different. The bigger you get, the more the world reacts to you.
+
+Heavy Footsteps play iron golem step sounds as you walk. Gets deeper and louder as you grow. At level 30+ you leave dust particles behind.
+
+Landing Impacts with custom thud sounds that go from a light tap to a full colossal slam. Comes with screenshake and explosion particles at higher levels.
+
+Shockwaves on landing that push nearby mobs away and deal stomp damage. Radius goes up to 8 blocks at level 40+.
+
+Block Crushing destroys plants and crops underfoot at level 6+, leaves at level 16+, and ice at level 30+. You can sneak to avoid it.
+
+Commands
+
+Native Bedrock custom commands. No chat prefixes, just type them like normal slash commands.
+
+Command
+What it does
+
+/grow:reset [targets]
+Reset to level 1 and restart the timer (operator, cheats)
+
+/grow:timer <seconds>
+Change how often growth happens (operator, cheats)
+
+/grow:deathpenalty <none|shrink|reset> [levels]
+Choose what happens to your size when you die: keep it (none, default), lose some levels (shrink, 5 by default), or go back to level 1 (reset) (operator, cheats)
+
+/grow:hud <true|false>
+Toggle the actionbar timer display (operator)
+
+/grow:fov <true|false>
+Toggle Fov Changes as player grows
+
+/grow:status [targets]
+See current level, countdown, and active buffs (anyone)
+
+/grow:help
+Shows all commands in chat (anyone)
+
+Requirements
+
+Minecraft Bedrock Edition 1.26.10 or later
+Both Resource Pack and Behavior Pack need to be active
+Works in Singleplayer and Multiplayer
+No experimental toggles needed
+
+Installation
+
+1. Download the .mcaddon file and open it, Minecraft imports both packs automatically
+
+2. Apply both packs to your world
+
+3. Load in. Growth starts on its own, no setup needed
+
+The resource pack adds custom landing sounds for the giant impacts. The behavior pack handles everything else. Works on existing worlds too.
+
+Good To Know
+
+Milestone levels (every 5th level) get announced to the whole server. Level 50 gets a special celebration message.
+
+The growth timer, your size level, HUD setting, and death penalty all persist across 

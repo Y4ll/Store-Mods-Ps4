@@ -1,0 +1,62 @@
+TREE CAPITATOR PRO [ YS ] One Chop, Whole Tree
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21.60+
+
+Tree Capitator Pro [ YS ] lets you fell a whole tree with a single chop. Hold sneak, swing any axe at a log, and the entire tree comes down, log after log, from the crown to the trunk. No more chopping one block at a time.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: collecting wood should be fast, safe and fun.
+
+WHAT'S INSIDE
+
+Fell Trees In One Chop
+
+Hold sneak and break any log with an axe. The whole tree is removed in quick steps from the top down, so the tree shrinks from its crown. Every log drops its normal items, just like when you chop it by hand.
+
+Smart Tree Detection
+
+The addon only fells real trees. A pile of logs needs natural leaves hugging it to count as a tree, so your log cabins, towers and builds are never destroyed by accident.
+
+Tool Protection
+
+Each log you fell uses up a little durability, and Unbreaking works as usual. Your axe will never break on a tree. If it is running low, it only fells as many logs as it can handle, starting from the bottom, and a message tells you when it is too worn.
+
+Logs Counter
+
+When the tree is down, the action bar shows how many logs you felled.
+
+SUPPORTED TREES
+
+Overworld: Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove and Cherry
+Nether: Crimson and Warped stems
+Branches that grow diagonally, like on Acacia and Dark Oak, are felled too. Stripped logs are never touched, because they are made by players.
+
+HOW IT WORKS
+
+1) Sneak + Axe: Hold sneak and chop a log with any axe, from wooden to Netherite. Normal chopping without sneaking works as always.
+
+2) Safety Limit: Up to 200 logs are felled per chop, so giant trees cannot freeze your game.
+
+3) Leaves: Leaves are not removed by the addon. They decay on their own after the logs are gone, just like in vanilla Minecraft.
+
+4) Zero Setup: No commands, no resource pack and no configuration. Add it to a world and start chopping.
+
+5) Good To Know: If two trees of the same wood type touch each other, they can come down together. The addon does not work in Creative mode.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21.60+
+Works in Survival Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Tree Capitator Pro [ YS ] is an evolving project. Future updates are planned to add leaf clearing, an in-game settings menu and more options.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Tree Capitator Pro [ YS ] v1.0 Bedrock Edition

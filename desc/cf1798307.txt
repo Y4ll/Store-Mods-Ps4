@@ -1,0 +1,51 @@
+Turn familiar Minecraft materials into an army of unique guardians. More Vanilla Golems adds 56 material-built golems to Minecraft Bedrock, with 56 distinct powers across five families: wood, stone, metal, natural and realm.
+
+From Bamboo and Cherry to Amethyst, Magma and Netherite, each material brings its own appearance, stats, repair item and ability. Choose a fast protector, a sturdy defender or a support golem to suit your world.
+
+Bring them to life
+
+- Craft an Artisan Golem Core using a carved pumpkin in the center, copper ingots on its four sides and redstone in the four corners.
+
+- Build a T shape with four matching blocks of the material listed in the Golem Catalog.
+
+- Place the core above the middle of the T. The structure becomes your golem and bonds to its creator.
+
+The catalog identifies the exact block for every variant. Materials unavailable in normal Survival, such as bedrock, require Creative access.
+
+Different materials, different powers
+
+These golems do more than change color. Their abilities activate during combat and have their own cooldowns and effects.
+
+- Amethyst: Resonant Chime sends a weakening projectile at enemies.
+
+- Magma: Magma Fault creates a burning fault line.
+
+- Bamboo: Bamboo Flurry gives this mobile protector its own fighting style.
+
+- Hay: Harvest Aura brings crop support into battle.
+
+Explore the full roster in the in-game catalog, including Overworld, Nether and End materials, crystals, metals and woods.
+
+Keep your guardians fighting
+
+Interact with a damaged golem while holding its listed repair material. For example, use bamboo for Bamboo Golems, amethyst shards for Amethyst Golems and wheat for Hay Golems. A bonded golem can only be repaired by its creator.
+
+More than a fighter
+
+The Hay Golem's combat ability encourages nearby crops to grow. Successful growth restores health to the golem and its creator, giving this guardian a useful support role around your farm.
+
+Your golem handbook
+
+Craft the Golem Catalog with one book, one copper ingot and one redstone dust. Browse each golem's construction block, health, damage, ability and repair material without leaving your world.
+
+Installation
+
+Both downloads are required:
+
+- More Vanilla Golems 1.0.0 - Behavior Pack (BP) contains the gameplay and scripts.
+
+- More Vanilla Golems 1.0.0 - Resource Pack (RP) contains the models, textures, animations, interface and effects.
+
+Import both .mcpack files into Minecraft Bedrock, then activate both packs in the same world's settings. Use matching pack versions. The manifests require Minecraft Bedrock 1.21.90 or newer; this download is for Bedrock Edition.
+
+Created by Iced Fox Studios.

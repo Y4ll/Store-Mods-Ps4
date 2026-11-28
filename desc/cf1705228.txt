@@ -1,0 +1,51 @@
+Chinese Furniture Addon
+
+Decorate your worlds with an elegant oriental style! This addon adds a variety of decorative and functional furniture inspired by traditional Chinese architecture, perfectly integrated with the Vanilla Bedrock experience.
+
+Bring your Minecraft worlds to life with an authentic and beautifully crafted collection of oriental furniture! Whether you are building a peaceful temple, a vibrant dojo, or a cozy traditional home, the Chinese Furniture Addon provides everything you need to create the perfect atmosphere.
+
+Fully Functional Seating
+
+Take a rest! Our custom invisible entity system ensures that you sit at the perfect height on every single piece of furniture.
+
+Includes: Sofas, Chinese Chairs, Small Chairs, Single Chairs, and Floor Cushions.
+
+How to use: Just interact with the seat and your character will comfortably sit down!
+
+Smart Modular Furniture
+
+Say goodbye to cluttered crafting menus with endless furniture variations. We use an intelligent block-connection system!
+
+Includes: Sofas and Chinese Chairs.
+
+How to use: Place them side-by-side! The furniture will automatically detect its neighbors and change its 3D model to connect seamlessly, allowing you to build long continuous couches or custom corner setups.
+
+Working Storage
+
+Decoration meets utility. Keep your items safe inside beautiful traditional cabinets.
+
+Includes: Cupboards, Cupboard Closets, and Shelves.
+
+How to use: Interact with them with an empty hand to open their inventory, just like a regular chest.
+
+Interactive Dynamic Lighting
+
+Set the mood with beautiful light sources that you can control.
+
+Includes: Ceiling Lamps, Chandeliers, Road Lamps, Lanterns, and Standing Lamps.
+
+How to use: They glow warmly by default. Interact with them to toggle the light on and off!
+
+Quality of Life: Hitbox Dynamics
+
+Tired of invisible entities stopping you from breaking your furniture in Survival mode? We fixed that!
+
+The Problem: Custom seats and storage use invisible entities, which can block you from mining the furniture block.
+
+The Solution: Simply sneak (Shift) or hold any tool (Axe, Pickaxe, Shovel, or Sword) in your hand! The invisible hitboxes will instantly shrink out of the way, allowing you to easily break or build around the furniture without any annoyance.
+
+Join the Community
+
+Found a bug? Have a suggestion? Got an idea for a new project? Join our Discord community and share your thoughts, feedback, bug reports, or anything else you need. Your ideas help shape future projects and improve existing ones!
+
+Join our Discord

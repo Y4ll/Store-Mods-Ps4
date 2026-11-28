@@ -1,0 +1,99 @@
+Better SmokeSprint
+
+By MYLOVEEE
+
+Make every sprint stand out with Better SmokeSprint, a Minecraft Bedrock resource pack featuring customizable smoke trails and unique particle effects.
+
+Features
+
+-
+
+Multiple Smoke Trails Choose from various smoke and particle styles.
+
+-
+
+Customizable Settings Adjust smoke size, lifetime, density, and color options.
+
+-
+
+Dynamic Sprint Effects Add distinctive particle effects while sprinting.
+
+-
+
+Animation Compatibility Dedicated profiles for selected animation packs.
+
+-
+
+Vanilla Support Includes a profile for players without additional animation packs.
+
+-
+
+Standalone Resource Pack No separate Behavior Pack required.
+
+Compatibility Profiles
+
+Includes compatibility profiles for:
+
+-
+
+Action & Stuff 1.13
+
+-
+
+Just Animation 1.4
+
+-
+
+Xnova Remastered 1.2
+
+-
+
+ReWave 1.575
+
+-
+
+Vanilla / Default
+
+Compatibility may vary depending on animation pack versions and resource pack loading order.
+
+Installation
+
+-
+
+Download the .mcpack file.
+
+-
+
+Open it with Minecraft Bedrock Edition.
+
+-
+
+Activate Better SmokeSprint in your world's Resource Packs.
+
+-
+
+Select the appropriate compatibility profile.
+
+-
+
+Enjoy your customized sprint smoke effects!
+
+Compatibility Notice
+
+Better SmokeSprint is designed for Minecraft Bedrock Edition. Third-party animation packs may receive updates that affect compatibility. Not every animation pack or combination is guaranteed to work.
+
+OFFICIAL REVIEW & REDISTRIBUTION POLICY
+
+Any review, showcase, repost, or redistribution of Better SmokeSprint must include a direct link to its official CurseForge or MCPEDL page.
+
+Creator attribution must be preserved. Do not claim ownership of this pack or redistribute it without proper credit.
+
+Unauthorized redistribution may result in a formal takedown request.
+
+Credits
+
+Pack: Better SmokeSprint
+Creator: MYLOVEEE
+Platform: Minecraft Bedrock Edition
+
+Thank you for supporting Better SmokeSprint. Enjoy your sprint and make every trail stand out!

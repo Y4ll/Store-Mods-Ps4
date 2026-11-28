@@ -1,0 +1,61 @@
+About
+
+Kill a mob. Its entire species evolves. Forever. Every kill pushes that mob type closer to the next tier, unlocking random new abilities like blinking, homing arrows, lightning strikes, or meteor calls for every mob of that species in your world.
+
+100% Achievement Friendly zero experimental toggles required. Turn any survival world into a reactive challenge where even passive mobs fight back.
+
+Showcase
+
+Whats New in v2.0.0
+
+- 100% Achievement Friendly: Zero experimental toggles required just enable the pack and play.
+
+- Evolution Tome & /evo:menu + Bestiary: Open the Evolution Tome anytime to browse the categorized Bestiary, track species kills, and toggle individual abilities.
+
+- Tier Nameplates, Auras & Tier 4+ Apex Variants: Evolved mobs now display tier indicators, particle auras, and deadly Apex Variants at Tier 4 and above.
+
+- Faster Combat Response: Snappier combat loop makes mob movement, dodges, and ability triggers feel sharper in battle.
+
+- Massive Stability & Fairness Fixes: Tamed pets are safe from evolving, boats/minecarts never evolve, explosions no longer grief blocks, and Moo Blast, Soul Drain, speed multipliers, arrows, teleports, and heal-on-hit now work cleanly.
+
+74 Abilities Across 6 Tiers
+
+GroupHighlights
+
+MovementBlink, Leap, Double Jump, Wall Climb, Dash Attack, Phase Dodge
+
+CombatHoming Arrows, Triple Shot, Lightning Strike, Poison Touch, Life Steal, Explosive Death
+
+SurvivalShadow Clone, Second Wind, Regeneration, Healing Pulse, Camouflage
+
+Utility & ChaosPack Call, Hunter, Loot Boost, Gravity Well, Meteor Call, Time Warp, Soul Drain
+
+Passive MobsRam Charge, Moo Blast, Egg Bomb, Kamikaze, Stampede, Vengeful Spirit
+
+Villagers, iron golems, and tamed pets stay safe by default, and passive mobs use a 2x kill threshold with an anti-farm cooldown.
+
+How to Use
+
+- Download the .mcpack file, open it with Minecraft, and enable Mob Evolution BE on your world (no experimental toggles needed).
+
+- Spawn in with your Evolution Tome (or run /evo:menu) to adjust speed (0.5x / 1x / 2x), toggle abilities, or check the Bestiary.
+
+- Hunt mobs to trigger evolutions watch the kill tracker and prepare for Tier 4+ Apex Variants!
+
+Join Our Discord Community!
+
+Want to join discussions, share your opinions, suggest new ideas, report bugs, or see sneak peeks of upcoming projects? Come hang out with us on our Discord server everyone is welcome!
+
+Join the HumanlyInfinite Discord Server
+
+More by HumanlyInfinite
+
+- Universal Enchantments Stack incompatible enchantments like Mending + Infinity on any item!
+
+- Fullbright Night Vision Toggle crystal-clear cave and night vision without potions!
+
+- Radiant X-Ray Spot diamonds, ancient debris, and ores instantly!
+
+- XP = OP Every XP level grants stacking powers, perks, and auto-enchanted gear!
+
+Enjoying the challenge? Leave a comment or rating thank you! 2026 HumanlyInfinite.

@@ -1,0 +1,35 @@
+Godzilla VS Kong: Titan Takeover Addon
+
+Have you ever wanted Godzilla, Kong, and other giant Titans? Then this addon is perfect for you. Based on the movie Godzilla x Kong: The New Empire, this addon brings the iconic monsters straight into your world. These massive creatures can be friendly or extremely hostile depending on the Titan. Each one has unique abilities, powerful attacks, and awesome animations that make every encounter feel intense and exciting.
+
+The Creatures:
+
+Godzilla
+
+Kong
+
+Shimo
+
+Skar King
+
+Mothra
+
+Godzilla
+
+Health: 9500
+
+Kong
+
+Health: 9500
+
+Shimo
+
+Health: 9900
+
+Skar King
+
+Health: 9300
+
+Mothra
+
+Health: 5800

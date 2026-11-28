@@ -1,0 +1,45 @@
+OneShot Firearms
+
+Bring extreme combat to Minecraft Bedrock with OneShot Firearms!
+
+This add-on adds 5 powerful weapons where every successful hit can instantly eliminate the target.
+
+5 Deadly Weapons
+
+Reaper's Scythe
+
+A massive melee weapon with Soul Harvest, killing enemies around you and healing you for every soul collected.
+
+Void Katana
+
+Strike enemies instantly or use Phantom Dash to rush forward and eliminate everything in your path.
+
+The Judge
+
+A powerful 6-shot revolver with fast and accurate hitscan shots.
+
+Deadeye
+
+A deadly bolt-action sniper with 300-block range and zoom while sneaking.
+
+Hellbringer
+
+A devastating rocket launcher that fires explosive projectiles capable of wiping out groups of enemies.
+
+Features
+
+Custom 3D weapon models
+Unique particles and effects
+Custom sounds
+Reload system
+Special melee abilities
+Sniper zoom
+Rocket explosions
+PvP & PvE support
+No Experimental Toggles required
+
+Compatibility
+
+Both the Behavior Pack and Resource Pack must be enabled.
+
+Choose your weapon carefully in OneShot Firearms, one hit is all it takes.

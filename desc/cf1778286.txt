@@ -1,0 +1,135 @@
+THOR PROJECT
+
+Become the God of Thunder in Minecraft!
+
+Enter the world of Asgard and experience what it means to wield the power of Thor! Thor Project transforms your Minecraft world into an epic superhero adventure filled with legendary weapons, powerful abilities, lightning attacks, flight, Asgardian progression, and a dangerous boss encounter.
+
+IMPORTANT: THIS ADD-ON IS STILL IN BETA!
+
+Some features may not work perfectly, and bugs, balance changes, and improvements are still possible. Your feedback is appreciated as development continues.
+
+MJOLNIR THE HAMMER OF THOR
+
+Mjolnir is the legendary weapon at the center of this add-on.
+
+- Worthiness System: Not everyone can wield Mjolnir. You must be worthy to carry it. Creative mode is treated as worthy.
+
+- Hammer Throw: Launch Mjolnir toward enemies and watch it return to your hand.
+
+- Hammer Recall: Use the Call Mjolnir item to summon your hammer back after leaving it somewhere.
+
+- Lightning: Call powerful lightning strikes down on targets.
+
+- Combat Combos: Perform a three-hit attack sequence with different animations and knockback effects.
+
+- Uppercut: Launch yourself and your enemy into the air.
+
+- Ground Slam: Jump high and strike the ground to create a devastating shockwave.
+
+- Flight: Charge and spin Mjolnir to take off and fly through the world.
+
+- Lightning Effects: Enjoy custom particles, sounds, and powerful visual effects.
+
+Be careful: if you are not worthy, Mjolnir will reject you!
+
+ODIN FORCE
+
+Unlock the power of Odin Force as you advance through Thors progression system.
+
+This powerful ability gives you access to:
+
+- A devastating lightning beam.
+
+- Extended flight.
+
+- Increased damage.
+
+- Additional health.
+
+- Powerful lightning attacks.
+
+- Thunder Lash, which can launch enemies away.
+
+Odin Force becomes stronger as you progress through the Thor levels.
+
+STORMBREAKER THE KINGS WEAPON
+
+Stormbreaker is another legendary weapon included in Thor Project.
+
+It has its own combat mechanics and special abilities:
+
+- Lightning Combos: Attack enemies with powerful strikes that chain lightning to nearby targets.
+
+- Lightning Beam: Fire a powerful beam of lightning.
+
+- Stormbreaker Throw: Throw the axe at enemies. It can bounce between multiple targets before returning.
+
+- Stormbreaker Slam: Create a massive impact with lightning raining down around you.
+
+- Bifrost Travel: Open a Bifrost menu and travel to another player, world spawn, your bed, or a saved location.
+
+- Flight: Fly freely using Stormbreaker, with faster movement when sprinting.
+
+Stormbreaker has its own unique combat style, making it different from Mjolnir.
+
+IMPORTANT: Stormbreaker has a crafting recipe using Pure Uru Ingots, Pure Magic Ingots, Mjolnir, and a stick. However, because this add-on is still in beta, you may need to obtain Stormbreaker directly from Creative Mode if crafting or item acquisition does not work correctly.
+
+THE DESTROYER BOSS ENCOUNTER
+
+Prepare yourself for one of the most dangerous enemies in the add-on.
+
+The Destroyer is a massive armored boss with:
+
+- 400 health points.
+
+- Powerful melee attacks.
+
+- Ground-stomping shockwaves.
+
+- Devastating energy beams.
+
+- Explosive attacks.
+
+- Grab attacks.
+
+- Powerful jumps and landing shockwaves.
+
+- Block-destroying attacks.
+
+- Bifrost teleportation.
+
+The Destroyer has special AI behavior and can hunt players carrying Thor-related weapons. It can even travel between dimensions to pursue its target.
+
+This is not an ordinary Minecraft enemy. Prepare yourself before challenging it!
+
+THORS ARMOR
+
+Become the God of Thunder with a complete custom armor set:
+
+- Thors Winged Helm.
+
+- Thors Armor and Cape.
+
+- Thors Leggings.
+
+- Thors Boots.
+
+The armor provides powerful protection and durability, helping you survive the most dangerous encounters.
+
+THOR MASTERY SIX POWER LEVELS
+
+Progress through six different Thor ranks using experience levels:
+
+- Thunder Initiate
+
+- Asgardian Warrior
+
+- Odinson
+
+- God of Thunder
+
+- Thunder King
+
+- Lord of Asgard
+
+- All-F

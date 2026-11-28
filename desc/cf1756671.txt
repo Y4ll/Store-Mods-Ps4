@@ -1,0 +1,83 @@
+IMPERIUM
+
+IMPERIUM combines Compound V, Infinity Craft, and Rise of Viltrum into one Minecraft Bedrock add-on. Discover superpowers, build laboratories, collect the Infinity Stones, and rise through the ranks of the Viltrumite Empire.
+
+Your world becomes home to Vought outposts, crashed meteors, abandoned laboratories, powerful bosses, and hostile Viltrumites. Explore these threats alone or share a world where players can follow different paths: train a permanent superpower, develop technology to fight Supes, hunt cosmic artifacts, or pursue the rank of Emperor.
+
+COMPOUND V https://www.curseforge.com/minecraft-bedrock/addons/compound-v
+
+Compound V introduces 66 powers, a laboratory research system, mastery progression, weapons, and enemies inspired by The Boys.
+
+Accept Voughts offer to awaken a random permanent power. Each power has its own controls, costs, weaknesses, and combat style. Use your Mastery Ledger to follow ordered challenges and unlock new moves as you train.
+
+- Fly with powers such as Skybound, Aerial, Shock Fist, and The Patriot
+
+- Discover super speed, laser vision, time manipulation, portals, blood weapons, and gravity control
+
+- Adapt to dangerous powers and curses, including Aquagenic, Photosensitivity, Rotten Touch, and Explosive Death
+
+- Develop your abilities through mastery challenges, rather than starting with every move unlocked
+
+RESEARCH AND LABORATORIES
+
+Build a working laboratory to research and manufacture your own serums.
+
+Find blueprints in Vought outposts, learn them at a Research Bench, and craft equipment at an Engineering Bench. Your laboratory processes blood and biological samples through several machines, with monitored experiments and contamination affecting your work.
+
+- Gene Analyzer
+
+- Chemical Mixer
+
+- Centrifuge
+
+- Culture Incubator
+
+- Serum Synthesiser
+
+- Lab Sink for washing your hands and reducing contamination risks
+
+Build a pig pen to carry out Experimental V trials, then work towards producing Compound V, Temp V, Targeted V, V1, Purge V, and V Gas.
+
+Targeted V allows you to copy another players exact power, giving multiplayer laboratories another reason to collect and study samples.
+
+RADIATION AND MUTATIONS
+
+Exposure to uranium builds your Irradiation meter. Fill it and you risk death or gain a mutation.
+
+One possible mutation is Hulk, a transformation triggered by Rage. Hulk has a dedicated hotbar and smash abilities, adding another route to superhuman strength beyond Compound V.
+
+WEAPONS AND TECHNOLOGY
+
+Stay human and develop equipment to fight powered enemies.
+
+- Use the Glock 17, Desert Eagle, AK-47, M16, and Remington 870
+
+- Manufacture uranium ammunition that cripples Supes
+
+- Craft Hazmat gear and Power Dampening Cuffs
+
+- Build the Tek Suit, featuring flight, weapons, and a solar charging grid
+
+- Develop the Supe Virus, capable of wiping out Supes
+
+Explore Vought outposts, encounter scientists and powered mobs, and fight 11 bosses, including The Patriot, The Soldier, The Butcherer, and Golden Boy. Collect Goody Bags containing full costume sets and encounter Patreon Supes roaming the world.
+
+INFINITY CRAFT https://www.curseforge.com/minecraft-bedrock/addons/infinity-craft
+
+Infinity Craft adds a survival quest built around the six Infinity Stones, their artifacts, and the equipment needed to wield them.
+
+None of the Stones can be crafted. By default, each Stone has only one natural source per world, making them rare shared objectives in multiplayer. Players can cooperate to collect them, trade for missing Stones, or compete over who controls them.
+
+THE SIX INFINITY STONES
+
+Each Stone has its own location, encounter, or trial.
+
+- Space Stone: investigate a crashed meteor. Its Space Rift opens the way to Morag and Vormir
+
+- Time Stone: survive the Ancient Clock Tower ritual while fighting waves of Time Guardians
+
+- Reality Stone: defeat The Distorted during the Blood Moon
+
+- Power Stone: complete the Morag Vaults five-wave trial
+
+- Soul Stone: travel to Vormir and make the

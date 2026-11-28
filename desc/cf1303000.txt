@@ -1,0 +1,16 @@
+The No-Brainers Pack
+
+A simple add-on to completely remove AI from all mobs for Minecraft bedrock edition.
+
+Installation:
+1. Download the pack.
+2. Double-click on the file to open it in Minecraft.
+3. Open your world options.
+4. Activate the No-Brainers Pack under the Behavior Pack section.
+5. Play in your world.
+
+Note: When you use this pack in your survival world, it will disable the ability to earn achievements.
+
+Join Discord Server: https://discord.gg/DkX3d2Xm
+
+An add-on by: 0x4a4b

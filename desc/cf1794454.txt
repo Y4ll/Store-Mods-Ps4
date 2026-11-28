@@ -1,0 +1,25 @@
+Physics Realistic : Ultra Realistic Physics
+
+Realistic physics for Minecraft Bedrock: liquids, loose materials and mobs that behave like the real thing.
+
+Features
+
+- Realistic water and lava: made of real particles that flow, splash, stick together and react to explosions. Works with RTX/PBR.
+
+- Realistic sand, gravel and snow: pour them, watch the grains fall and slide, and they pack back into blocks. Each material has its own texture and sound.
+
+- Snowballs: a thrown snowball bursts into snow particles on impact, and they pile up.
+
+- Ragdoll: when a mob dies, its body falls apart into jointed limbs that collapse with real physics. Hand-built for the zombie, cow, pig, chicken, villager and iron golem, and automatic for about 80 other mobs. You can push the bodies, hit them, and blast them with TNT. The Ender Dragon and Wither are excluded.
+
+- Explosions: TNT throws water, lava, sand, gravel, snow and ragdolls.
+
+- Settings menu: open it with /sr:menu. You can change the number of particles, speed, grain size, view distance and ragdoll options. It is translated into 24 languages.
+
+Commands
+
+/sr:menu, /sr:clear, /sr:drop, /sr:droplava
+
+Notes
+
+Particles are entities, so very large amounts can slow down weak devices. Use the performance options in the menu. Requires Minecraft Bedrock 1.21.90 or newer.

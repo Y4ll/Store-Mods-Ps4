@@ -1,0 +1,21 @@
+Whats up guys Racing Raftaar here back again with another crazy bedrock addon. So you guys probably watch a lot of those Lifesteal SMP videos on youtube right. It is a super popular trend where if you kill someone you steal their heart and if you die you lose a heart. I always wanted to play something like that with my friends on our bedrock realm but I realised that a pure PvP lifesteal gets very toxic very fast. Sometimes you just want to play survival and fight mobs instead of constantly fighting your friends. So I decided to make my own custom version of it. I created the RR Heart Stealer addon. In this addon you dont have to kill players to get hearts (though you can now toggle PvP Lifesteal ON if you want!). Instead you actually have to grind survival mode and hunt monsters to slowly build up your health and become immortal.
+
+How The Heart Drops Work
+
+So I completely changed the loot system in the game using custom scripts. Now when you kill hostile mobs there is a random chance they will drop a custom glowing Heart Container item (and you can even craft one using Gold Blocks, Redstone Blocks, and a Golden Apple!). The drop chances are actually balanced based on how hard the mob is. If you are just killing normal zombies, spiders, or creepers at night you only have a 5 percent chance to get a Heart Container. But if you go to the nether and hunt blazes or piglin brutes the chance goes up to 12 to 20 percent. And if you are crazy enough to fight the big bosses like the Wither or the Ender Dragon you get a 100 percent guaranteed Heart Container drop. Even the Warden gives a 50 percent drop chance. So the game actually rewards you for taking risks and fighting dangerous mobs instead of just staying in your house all day.
+
+Consuming Hearts And Getting OP
+
+When you finally get a Heart Container from a mob drop or crafting, using it is super easy. You just hold it in your hand and right click or tap the screen. The Heart Container will be consumed and you will hear a loud totem sound. Instantly your maximum health will increase by 2 full hearts permanently (hearts move in 2-heart steps so every single container visibly adds real hearts on your bar). You can grind all the way up to 50 full hearts (100 HP 5 full rows of hearts!) to become an absolute god on your server. I also built a smart milk-proof heart engine so drinking milk or respawning never breaks your bonus hearts.
+
+The Death Penalty & Last Stand System
+
+But obviously I had to make the game challenging too. You cant just get max hearts and never worry about anything. I added a real death penalty with a built-in Grace Period for new players. Once your grace period ends, every time you die in the game whether you fall in lava, get blown up by a creeper, or fall in the void, you will permanently lose 2 max hearts. The game plays a scary bass sound and tells you that death takes its toll. When you drop to 4 hearts or less you enter Last Stand mode! Dont worry though, you cant drop down to zero and get banned. The script protects you with a floor of 2 hearts so you can always fight your way back up.
+
+New in v3.0.0 Withdraw Hearts, PvP Toggle & Leaderboard
+
+Sneak and use a Compass anytime to open the interactive Heart Stealer menu! You can check your personal stats, view the live Server Leaderboard (Top 5 players by Max Hearts), and even Withdraw 2 Hearts back into a physical Heart Container item to gift or trade with your friends on a Realm. Server operators can also open the Settings panel to customize Starting Hearts, Maximum Hearts (20 to 50), Drop Rate Multiplier, Grace Period, Death Penalty, Milestone Announcements, and the new Optional PvP Heart Stealing mode.
+
+Milestones And Server Announcements
+
+I know you guys love to flex your stats on multiplayer servers so I added a milestone system into the code. When you reach 10 or 15 hearts the game gives you a personal message saying you are getting stronger. But when you hit massive milestones like 20, 30, or 50 hearts, t

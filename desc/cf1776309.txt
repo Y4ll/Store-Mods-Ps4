@@ -1,0 +1,33 @@
+BladeX Better Shield
+
+Improves Minecraft Bedrock's shield mechanics and makes them work more like they should, making them more similar to Minecraft Java.
+
+What does it do?
+
+- Blocks normal attacks without giving the attacker knockback.
+
+- Blocks mace attacks.
+
+- Supports the Stun Slam technique.
+
+- Adds custom shield mechanics and animations.
+
+Details
+
+- 0.25 seconds to activate the shield (by crouching).
+
+- Different shield-holding animation when Better Shield is enabled.
+
+- No modifications to make Stun Slamming easier (it's gonna be hard).
+
+- Admins can enable or disable the addon using "/bs:settings".
+
+Compatibility
+
+- No Beta APIs or experimental toggles required.
+
+- Compatible with BladeX PvP Practice Map: https://www.curseforge.com/minecraft-bedrock/maps/bladex-pvp-practice-map
+
+Any bugs or suggestions?
+
+Join the Discord: https://discord.gg/dXbY7JGZAU

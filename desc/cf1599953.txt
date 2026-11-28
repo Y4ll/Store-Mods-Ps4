@@ -1,0 +1,91 @@
+LUMINA SWORD Light of the Chosen
+
+Weapon addon by YTAUN Minecraft Bedrock
+
+Lumina Sword is a radiant blade forged from the fusion of a fallen star's core and netherite steel, wielding 4 combat skills triggered entirely through player actions no commands or extra items required.
+
+SKILLS
+
+Radiant Nova
+
+Input: Hold the sword continuously for 15 seconds, standing still
+
+Focus light energy for 15 uninterrupted seconds without jumping. Once charged, the blade erupts into a radiant explosion around the wielder dealing area damage along with Blindness and Weakness to all nearby entities.
+
+Effect: 8 damage 6 block radius Blindness 5s Weakness 5s Slowness 3s
+
+Lumina Ward
+
+Input: Crouch (sneak) continuously for 3 seconds while holding
+
+Hold the crouch stance for 3 seconds and the blade responds, forming a protective aura of light around the wielder granting Absorption II, Resistance II, Regeneration, and Glowing for 10 seconds. Light particles continuously swirl around the body for the entire duration.
+
+Effect: Absorption II Resistance II Regeneration Glowing Duration 10s
+
+Ascension Strike
+
+Input: Charge reaches 15s Jump (timed activation)
+
+If the 15-second charge threshold is reached at the exact moment the wielder jumps, the blade launches them into the air, then slams down a strike of light at the landing point sending a shockwave that knocks back all nearby entities.
+
+Effect: 10 damage 5 block radius Knockback Aerial slam
+
+Solar Requiem
+
+Input: Right-click
+
+The ultimate skill of the Lumina Sword. It first channels light energy for 0.5 seconds, then unleashes a piercing beam of light 22 blocks long, burning and weakening everything in its path. Immediately after, five pillars of light rain down like a meteor shower around the impact point, ending in a central explosion of light that clears the area. The wielder is rewarded with Speed II and Strength II upon successful cast.
+
+Effect: 18 damage (beam) 9 damage 5 (meteors) 12 damage (final blast) Ignite Weakness III Slowness III Nausea II Self-buff Speed + Strength 8s cooldown
+
+HOW IT WORKS
+
+Holding the sword continuously for 15 seconds while standing still automatically triggers Radiant Nova. If the wielder is jumping exactly when that 15-second threshold is reached, the skill becomes Ascension Strike instead. Lumina Ward triggers independently when crouching continuously for 3 seconds while holding the sword. Solar Requiem requires no charging at all it activates instantly via right-click but has its own separate 8-second cooldown. All skills share a 2-second buffer cooldown after activation before the charge system resets.
+
+Holding without crouching:
+
+Charge reaches 15s, standing still Radiant Nova
+
+Charge reaches 15s + Jump at the right moment Ascension Strike
+
+Crouching while holding:
+
+Crouch held for 3s Lumina Ward
+
+Right-click (anytime, no charge needed):
+
+Instant Solar Requiem
+
+CRAFTING RECIPE
+
+Craft at a crafting table using the following pattern:
+
+- 4 White Wool blocks in the four corners
+
+- 1 Nether Star in the center of the top row
+
+- 1 Netherite Sword in the center of the middle row
+
+- 1 Diamond Block in the center of the bottom row
+
+Durability: 1200 Base damage: 10 Repairable with another Lumina Sword
+
+INSTALLATION
+
+1. Download the `.mcaddon` file and open it Minecraft will import it automatically.
+
+2. Go to World Settings Activate the Behavior Pack.
+
+3. Enable Beta APIs under Experiments.
+
+CREDITS
+
+Development & scripting: YTAUN
+
+Original modpack: Chaotic World
+
+Contact / bug reports / feedback: letu157751157@gmail.com
+
+Thanks to the CurseForge community for the support throughout development. All feedback is welcome via the contact email above.
+
+Ytaun Addon Lumina Sword Minecraft Bedrock

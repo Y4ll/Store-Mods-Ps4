@@ -1,0 +1,86 @@
+Developed by Clouddspiderr
+
+-------------
+
+bum_Bloodmoon! introduces an atmospheric new challenge to your world!
+This mod adds a new event called a Blood Moon which occurs during every full moon. During a Blood Moon, numerous hostile monsters will spawn under the ominous glow of a red moon!
+
+The monsters that spawn will not only be more numerous, but some monsters that otherwise don't usually spawn at night will appear! It's very difficult to survive a Blood Moon if you're unprepared, and will make you and your players pay more attention to the cycles of the moon when preparing nighttime adventures!
+
+When a Blood Moon rises, a message will display in chat saying "The Blood Moon rises..".
+As a red fog descends on the overworld and the moon rises, monsters and ghouls will creep about! Once dawn begins to creep over the land, another message will display in chat as the monsters and ghouls vanish..
+"The Blood Moon fades.."
+
+This mod is fully stable and does not require any experimental toggles.
+
+This mod works on realms and servers.
+
+Developers:
+
+- Clouddspiderr & BUMTEAM
+
+YOU ARE ALLOWED TO USE THIS MOD..
+
+1. In Private/Undistributed Modpacks!
+2. On Servers!
+3. On Youtube!
+4. To Learn From!
+
+... AS LONG AS YOU GIVE CREDIT!! (- is that so much to ask? c: -)
+
+YOU ARE NOT ALLOWED TO USE THIS MOD..
+
+1. In Publicly Redistributed Modpacks.
+2. On Other Websites.
+3. To Profit/Make Money.
+4. As Your Own.
+
+JOIN THE BUMBLE DISCORD!
+
+--:: 4/12/2025 ::--
+
+Howdy, bums!
+
+It's nice to speak to you again. Have you been well? I hope so.
+Seems the world is going crazy these days.
+I hope you're keeping true to yourself and finding peace amongst it all.
+Make the best of every moment, won't you?
+After all, the next moment isn't promised.
+
+Anyways, this has been a long awaited and requested update!
+It's been three years since bum_Bloodmoon! was last updated, and it was broken and depreciated by Minecraft updates a long time ago. BUT, I've rebuilt the mod to utilize scripting API and stable features, so it should be future-proof now! *crosses fingers*
+
+I sincerely hope you enjoy it!
+
+--: 4/16/2025 :--
+
+Uploaded a quick hotfix to patch the issue with Blood Moon mobs dropping their loot when despawned at the end of a Blood Moon. Much more balanced and no longer exploitable!
+
+--: 4/23/2025 :--
+
+Uploaded another small update!
+This one makes it so you cannot sleep during a Blood Moon!
+There's no escaping the Blood Moon's beckoning..
+
+Stay Wonderful.
+
+<3
+
+Try using this mod with bum_Crops!
+
+Please leave any ideas, suggestions, or complaints below!
+Your criticism helps us grow!
+
+until next time...
+
+Stay safe and keep on blockin'.
+
+<3 BUMTEAM
+
+You should join us in the BUMBLE Discord - We're friendly!
+
+It's a helpful community of friendly bums where you can get early access to BUMBLE content, test INDEV builds, and mingle with your fellow bums!
+
+BUMBLE content will ALWAYS be 100% free. NEVER behind sketchy ad-walls.
+
+Do you enjoy bumble content? Consider donating some pocket change!

@@ -1,0 +1,47 @@
+Check this video
+
+https://youtu.be/l6pcF2yGbqI
+
+New Machine
+
+Earth Generator (25 FE): Produces earth blocks for endless sieving.
+
+Ocean Extractor (70 FE): Generates ocean resources and rare treasures.
+
+End Extractor (150 FE): Produces End resources and rare shulker shells.
+
+Extra Features.
+
+Enjoy animated machine parts, energy particles, charging indicators, a Chunk Loader, and an End Cake for dimension travel.
+
+Start Small.
+
+Use Crooks, Crushing Hammers, Sieves, Barrels, and Crucibles to turn simple materials into useful resources, water, and lava.
+
+Power Setup.
+
+Place a Power Distributor within 15 blocks of generators and machines. Use Solar Panels or fuel your generators. Power connects wirelessly without cables.
+
+Level 2 increases range to 50 blocks and stores 250,000 FE
+
+Generate Power.
+
+Choose solar, wind, coal, lava, or organic fuel. Power Distributors connect nearby machines wirelessly. The Level 2 distributor reaches 50 blocks and stores 250,000 FE.
+
+Automate Your Base
+
+Collect ores, cobblestone, wood, fishing loot, Nether resources, and monster drops using dedicated machines.
+
+Automatic Farming.
+
+The Auto Farmer harvests, replants, and helps crops grow. Adjust its working area from 33 to 1111.
+
+Transport And Storage.
+
+Move items with directional Transfer Plates, collect drops using Advanced Hoppers, and organize resources inside the 260-slot Storage Core.
+
+Guided Progression.
+
+Complete 39 quests across Basics, Power, and Machines. The custom Quest Book includes instructions, saved progress, and advancement pop-ups.
+
+Your feedback is very important please report bugs or share ideas to help improve the addon

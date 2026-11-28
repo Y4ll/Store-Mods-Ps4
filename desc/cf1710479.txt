@@ -1,0 +1,53 @@
+Mekanism Fissile is an unofficial Minecraft Bedrock addon inspired by Mekanism, bringing advanced machinery, energy systems, chemical processing, automation, nuclear technology, and other Mekanism-inspired features to newer versions of Minecraft Bedrock.
+
+This addon was originally created by Ramcor14Player and is currently maintained and updated by nyx77. The project aims to preserve and improve the original addon while fixing compatibility issues, adding missing functionality, improving machines, recipes, textures, and gameplay systems.
+
+Features include:
+
+Advanced Mekanism-inspired machines
+
+Energy generation and processing
+
+Chemical processing systems
+
+Fissile Fuel production
+
+Nuclear-related machinery
+
+Gas-Burning Generator
+
+Pressurized Reaction Chamber
+
+Electrolytic Separator
+
+Chemical Infuser
+
+Chemical Oxidizer
+
+Chemical Dissolution Chamber
+
+Isotopic Centrifuge
+
+Atomic Disassembler with multiple modes
+
+MekaSuit and Hazmat Suit
+
+Metallurgic Infuser and alloy progression
+
+HDPE production and processing
+
+Advanced automation and resource processing
+
+The addon is designed for Minecraft Bedrock and is an independent community project. It is not an official port or official product of Mekanism, and it is not affiliated with or endorsed by the original Mekanism development team.
+
+Credits:
+
+Original Bedrock addon: Ramcor14Player
+
+Current maintainer and updater: nyx77
+
+Mekanism and its contributors: Aidan C. Brady, thommy101, thiakil, pupnewfster, dizzyd, unpairedbracket, CyanideX, Ridanisaurus, Cheapshot, Archadia, micdoodle, Bluexin, and JaSpr.
+
+Mekanism is an open-source project released under the MIT License. This addon does not claim ownership of Mekanism or its original content. Applicable copyright notices and license terms should be respected.
+
+Please support and credit the original creators whenever possible.

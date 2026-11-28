@@ -1,0 +1,61 @@
+Frost Magic
+
+Frost Magic is now obtainable through crafting
+
+Passive
+
+-Chilly Atmosphere[Hindrance]
+
+-Entities near you will be slowed down drastically.
+
+Basic Attack
+
+-Glacier Shot[Damage]
+
+-Shoots a glacier that does 25 damage
+
+Skill 1
+
+-Freeze[Hindrance]
+
+-Freezes and traps maximum of 3 entities within 8 block radius in a box of ice, slowly dealing damage to those who's trapped
+
+Skill 2
+
+-Ice Ball Barrage[MultiShot|Summoning]
+
+-Summons an entity that shoots ice balls rapidly
+
+Skill 3
+
+-Glacier Rain[Area|Hindrance]
+
+-Target 1 entity, once hit, he'll be frozen in place and it will rain glaciers on him and on other entities within range of the area slowing other enemies within radius down
+
+Ultimate
+
+-Blizzard[Area|Damage|Hindrance]
+
+-Cast frost spikes to your opponents dealing damage and slow enemies within the skill's wide radius
+
+Frost Crystal
+
+Recipes
+
+Broken Wand
+
+Frost Wand
+
+Glacier Shot
+
+Frost Field
+
+Ice Ball Barrage
+
+Glacier Rain
+
+Blizzard
+
+TURN ON BETA API'S and UPCOMING CREATOR FEATURES EXPERIMENTS!
+
+Some updates are found here

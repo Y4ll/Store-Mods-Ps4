@@ -1,0 +1,42 @@
+Make your pale deserts more dangerous than ever before! This addon adds a relentless Sand Worm mini-boss to your world. If you make too much noise in the dunes, you will have to face off against this subterranean beast.
+
+How to find them?
+
+Sand worms spawn day and night as you traverse the desert. You'll hear them when they start hunting you.
+
+Basic Behavior
+
+The sand worm can sense any disturbance in the desert and will move towards that location, and it will attack if the target gets too close.
+
+If the fight gets too hard, you can use TNT to stun the sand worm.
+
+You can also avoid the sand worm by crossing the desert on your camel.
+
+Just make sure not to get too close!!!!!!
+
+UPDATE 1.1.3:
+
+Added Spawn Settings
+
+Now you can craft a special item to configure how you want the sand worm to spawn
+
+- Iron Ingot - 1
+
+- Sand - 1
+
+You can use this new item to open Spawn Settings, Which you can configure as you wish
+
+Only Player with Operator Permission can Access this UI.
+
+- You can Enable or disable Sand Worm
+
+- DIsable Spawning of new Sand Worm
+
+- and much more ..
+
+You can also configure Sand Worm Health
+
+Credits & Special Thanks
+
+DaL4y for Texture Work
+Check out other work at https://x.com/DaL4ydobeballin

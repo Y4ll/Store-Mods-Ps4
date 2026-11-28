@@ -1,0 +1,43 @@
+Nordic Operations is a Nordic-inspired tactical building and survival add-on for Minecraft Bedrock.
+
+You can build reinforced fortifications, prepare your position and use a growing collection of fictional, game-first field equipment inspired from swedish weaponry.
+
+The mod is still under development so there are still a lot of things missing and bugs.
+
+Arsenal
+
+Karbin 5
+
+Marksman 4
+
+Support Gun 58
+
+Pistol 88
+
+Granatgevar 84
+
+Pansarskott 4
+
+Nordic Operations is designed for playing in creative builds, survival worlds and agreed PvP sessions.
+
+-
+
+Installation
+
+-
+
+Download the .mcaddon file.
+
+-
+
+Open it with Minecraft Bedrock.
+
+-
+
+Activate Nordic Operations in your world.
+
+-
+
+Open Creative Mode and start building.
+
+Nordic Operations uses fictional game equipment inspired by Nordic military aesthetics. It is not a real-world weapon simulator and is not affiliated with Mojang, Microsoft, or any real-world military organisation.

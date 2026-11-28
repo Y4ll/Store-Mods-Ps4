@@ -1,0 +1,55 @@
+About
+
+Wings adds Terraria-style wing accessories to Minecraft Bedrock.
+
+Equip Angel Wings through the Accessory Pouch to gain short flight, slow gliding, and fall damage protection without using armor slots or keeping the item in your hotbar.
+
+This version includes Angel Wings.
+
+Features
+
+- Adds Angel Wings as a Terraria-inspired accessory
+
+- Equip it through the Accessory Pouch system
+
+- Grants short upward flight while equipped
+
+- Lets you glide down slowly after flight
+
+- Negates fall damage while equipped
+
+- Shows remaining flight time and a smoothly updating charge bar above the hotbar
+
+- Leaves normal Creative flight controls unaffected
+
+- Does not use armor slots
+
+- Does not need to stay in the hotbar
+
+- Built for survival progression with a craftable recipe
+
+How to use
+
+Craft or obtain the Accessory Pouch and Angel Wings, then open the pouch and equip the wings.
+
+Once equipped, jump and hold jump while airborne for up to two seconds of upward flight. Keep holding jump after the charge runs out to glide down slowly. Release jump or sneak to stop gliding. Land to recharge the wings.
+
+Open the Accessory Pouch with the pouch item or /accessories. For the optional reactive menu, use /accessories-ddui.
+
+Crafting
+
+Recipes use the ingredients and quantities shown below. The Accessory Pouch recipe is included for equipping accessories.
+
+Angel Wings
+
+Accessory Pouch
+
+Notes
+
+The current version includes Angel Wings only. Wing flight, gliding, and the flight display are disabled in Creative mode.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.60 or newer
+
+- Terraria Accessories Core (already built-in)

@@ -1,0 +1,5 @@
+- Keybind UI v5 MultiTouch created by Lleafzx
+
+Is a Minecraft Bedrock resource pack that gives players full control over their onscreen slotbar button layout. It supports multifinger touch input for mobile players, letting you freely reposition and customize your hotbar slot buttons to any location on the screen that fits your playstyle.
+
+This pack includes two builtin HUD presets. Custom HUD Editor mode lets you design and preview your unique custom slotbar arrangement. Default HUD preset is made for using your finished finalized HUD layout. Once you adjust your HUD ingame, you can capture a screenshot and copy your custom configuration values from the subpack ui global_variable.json file to save your custom setup. It weighs only 0.03 MB so it is lightweight and adds minimal file size alongside other active resource packs such as the Voltrin Optimization pack.

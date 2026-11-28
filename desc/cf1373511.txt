@@ -1,0 +1,26 @@
+(no player.json)
+(no experimental)
+
+(join discord for feedback)
+
+Activation Requirements
+
+First, activate Saitama mode using:
+/tag @s add opm
+
+Skill Activation Guide
+
+Normal Punch Damage - Automatically activates when attacking an entity with a normal punch while the [opm] tag is active.
+Normal Punch Cooldown - Automatically applies after using Normal Punch. The player must wait 8 ticks before using another special punch.
+Serious Punch - Activate by sneaking (holding Shift) while attacking an entity.
+Serious Punch AoE - Automatically activates with Serious Punch, hitting all entities within a 7-block radius.
+Serious Punch Damage - Automatically activates with Serious Punch, dealing 30 damage to the primary target and 15 damage to nearby entities.
+Serious Punch Launch - Automatically activates with Serious Punch, launching the primary target into the air.
+Serious Punch Cooldown - Automatically applies after using Serious Punch. The player must wait 60 ticks before using another special punch.
+
+Then use the following controls:
+
+Attack = Normal Punch
+Sneak + Attack = Serious Punch
+
+note: Normal Punch cooldown is 0.4 seconds, while Serious Punch cooldown is 3 seconds.

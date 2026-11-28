@@ -1,0 +1,162 @@
+Copycat Shapes
+
+- 16 Block(height 1-16)
+
+- Phantom Block
+
+- 16 Vertical Block(width 1-15)
+
+- Bridge
+
+- 7 Column
+
+- 7 Horizontal Column
+
+- Bars
+
+- Fence
+
+- Pillar
+
+- Wall
+
+- Button
+
+- Pressure Plate
+
+- Trapdoor
+
+- Parallelepiped
+
+It needs to be active: https://vatonage.com/mods/create-add-on
+
+Materials
+
+*minecraft:stone
+*minecraft:dirt
+*minecraft:grass_block
+*minecraft:cobblestone
+*minecraft:oak_planks
+*minecraft:spruce_planks
+*minecraft:birch_planks
+*minecraft:jungle_planks
+*minecraft:acacia_planks
+*minecraft:dark_oak_planks
+*minecraft:mangrove_planks
+*minecraft:cherry_planks
+*minecraft:sand
+*minecraft:red_sand
+*minecraft:gravel
+*minecraft:granite
+*minecraft:polished_granite
+*minecraft:diorite
+*minecraft:polished_diorite
+*minecraft:andesite
+*minecraft:polished_andesite
+*minecraft:deepslate
+*minecraft:cobbled_deepslate
+*minecraft:polished_deepslate
+*minecraft:deepslate_bricks
+*minecraft:deepslate_tiles
+*minecraft:calcite
+*minecraft:tuff
+*minecraft:clay
+*minecraft:mud
+*minecraft:packed_mud
+*minecraft:mud_bricks
+*minecraft:snow
+*minecraft:ice
+*minecraft:packed_ice
+*minecraft:blue_ice
+*minecraft:coal_block
+*minecraft:iron_block
+*minecraft:gold_block
+*minecraft:diamond_block
+*minecraft:emerald_block
+*minecraft:lapis_block
+*minecraft:redstone_block
+*minecraft:raw_iron_block
+*minecraft:raw_gold_block
+*minecraft:raw_copper_block
+*minecraft:copper_block
+*minecraft:quartz_block
+*minecraft:smooth_quartz
+*minecraft:quartz_bricks
+*minecraft:blackstone
+*minecraft:polished_blackstone
+*minecraft:polished_blackstone_bricks
+*minecraft:nether_brick
+*minecraft:red_nether_brick
+*minecraft:prismarine
+*minecraft:dark_prismarine
+*minecraft:sea_lantern
+*minecraft:purpur_block
+*minecraft:end_bricks
+*minecraft:pale_oak_planks
+*minecraft:bamboo_planks
+*minecraft:crimson_planks
+*minecraft:warped_planks
+*minecraft:brick_block
+*minecraft:bricks
+*minecraft:stonebrick
+*minecraft:stone_bricks
+*minecraft:resin_bricks
+*minecraft:resin_block
+*create:cut_andesite
+*create:polished_cut_andesite
+*create:cut_andesite_bricks
+*create:small_andesite_bricks
+*create:cut_calcite
+*create:polished_cut_calcite
+*create:cut_calcite_bricks
+*create:small_calcite_bricks
+*create:cut_deepslate
+*create:polished_cut_deepslate
+*create:cut_deepslate_bricks
+*create:small_deepslate_bricks
+*create:cut_diorite
+*create:polished_cut_diorite
+*create:cut_diorite_bricks
+*create:small_diorite_bricks
+*create:cut_dripstone
+*create:polished_cut_dripstone
+*create:cut_dripstone_bricks
+*create:small_dripstone_bricks
+*create:cut_granite
+*create:polished_cut_granite
+*create:cut_granite_bricks
+*create:small_granite_bricks
+*create:cut_tuff
+*create:polished_cut_tuff
+*create:cut_tuff_bricks
+*create:small_tuff_bricks
+*create:rose_quartz_block
+*create:rose_quartz_tiles
+*create:small_rose_quartz_tiles
+*create:industrial_iron_block
+*create:weathered_iron_block
+*create:asurine
+*create:veridium
+*create:ochrum
+*create:limestone
+*create:crimsite
+*create:cut_asurine
+*create:polished_cut_asurine
+*create:cut_asurine_bricks
+*create:small_asurine_bricks
+*create:cut_veridium
+*create:polished_cut_veridium
+*create:cut_veridium_bricks
+*create:small_veridium_bricks
+*create:cut_ochrum
+*create:polished_cut_ochrum
+*create:cut_ochrum_bricks
+*create:small_ochrum_bricks
+*create:cut_limestone
+*create:polished_cut_limestone
+*create:cut_limestone_bricks
+*create:small_limestone_bricks
+*create:cut_crimsite
+*create:polished_cut_crimsite
+*create:cut_crimsite_bricks
+*create:small_crimsite_bricks

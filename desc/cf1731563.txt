@@ -1,0 +1,83 @@
+TC Inventory Pets
+
+Bring Your Hotbar to Life Combat, Movement, Survival & Storage
+
+Quick Navigation: What's New | Features | Pet Abilities | Crafting Recipes | Netherite Upgrades | How to Use | Safety | Compatibility | Support
+
+Bring your hotbar to life with TC Inventory Pets! Keep pet items in your hotbar for passive abilities, hold a pet and use it to activate its skill, and feed it the right supplies to restore energy.
+
+Choose from 34 pet species for combat, movement, survival and storage. Fly and hover with Dragon, unleash Warden's Sonic Boom, command the legendary Wither and its skeletons, collect dropped items with Allay, light caves with Mole, travel Overworld Nether with Portal, cross lava with Magma, sort your whole inventory with Copper Golem, or carry a Chest Pet with its own persistent inventory.
+
+What's New in v2.3.0
+
+Auras
+
+- Added skill-bound auras for 14 species, with 18 shapes, two visual layers and a 12-second maximum duration.
+
+- Auras are visual-only, with no gameplay impact. Passive skills only trigger brief pulses.
+
+- Replaced legacy particle emitters with the new aura system.
+
+New Species & Balance
+
+- Added Goat, Strider, Mooshroom and Vex, bringing the total to 34 species / 68 items.
+
+- Added unique skills and Netherite variants.
+
+- Updated rarity, recipes, loot weights and EN/VI lore. Existing drop odds shift by less than 2%.
+
+Features
+
+- 34 pet species with distinct abilities and food supplies.
+
+- Five rarity tiers: Common, Uncommon, Rare, Epic and Legendary.
+
+- Pet Shrine structure with 24 themed variants, chest loot and mob-drop sources for finding every species.
+
+- Base pets have 100 energy; Netherite variants have 500 energy and distinctive icons.
+
+- Normal smithing-table upgrades, including Chest Pet.
+
+- Chest Pet storage: 27 slots, expanding to 81 slots after its Netherite upgrade.
+
+- Automatic feeding, manual feeding and per-species cooldowns.
+
+- Passive buff levels stack across different species: III + II = V; duplicate pets and repeated casts of the same species do not stack.
+
+- English and Vietnamese names, lore, menus and messages.
+
+- Per-player queued action-bar notices.
+
+- Two Creative groups in the Equipment tab: base pets and Netherite variants are kept separate.
+
+- No Beta APIs or experimental toggles required.
+
+Meet the Pets
+
+Build your hotbar around your playstyle: explore faster, survive dangerous encounters, support your team or unleash powerful attacks.
+
+All 34 Pets Abilities & Food
+
+PetRarityPassive / BenefitActive SkillFood
+
+SheepCommonImmune to freezing damage.Absorption II for 8 seconds, refreshed once after 4 seconds.Wheat
+
+RabbitCommonJump Boost II on dry ground.Three midair hops within 4 seconds, with fall protection.Carrot
+
+SquidCommonWater Breathing underwater.Underwater escape burst with nearby knockback, an ink cloud and brief Invisibility.Raw Cod
+
+ChickenUncommonImmune to fall damage.Throws an egg that deals direct damage and creates a Slowness III + Weakness zone.Wheat Seeds
+
+CowUncommonAutomatically removes survival debuffs, spending energy per effect removed.Grants Absorption and restores hunger and saturation to you and nearby tagged teammates.Wheat
+
+CatUncommonAn invisible cat supports native Creeper and Phantom avoidance.A frontal hiss pushes targets, applies Weakness and grants Speed III for 10 seconds.Raw Cod
+
+Chest PetUncommonPersistent personal storage: 27 slots, or 81 with Netherite. Craft-only.Opens storage for free, even when asleep.Iron Nugget
+
+MoleUncommonAutomatically places a torch in darkness.Lights up a 20x5x20 area with torches.Coal
+
+BeeRareMelee hits have a 25% chance to apply Poison I.Empowers the next hit with extra damage, Poison II and a short Speed boost.Dandelion
+
+WolfRareSummoned wolves follow and defend their owner using native tamed-wolf AI.Summons 3 wolves for 12 seconds; 4 at half health or less, or 6 at half a heart or less.Raw Beef
+
+AxolotlRareCrossing below 30% health grants brief Resistance II and Regeneration I.Underwater Regenerati

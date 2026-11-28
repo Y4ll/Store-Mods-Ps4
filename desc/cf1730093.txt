@@ -1,0 +1,71 @@
+Grave & Death Point
+
+Never lose your items again! When you die, a grave appears where you fell and keeps your inventory, armor, offhand and all your XP. Hold the Grave Key to see how far, which way and how high it is.
+
+Watch the video: https://youtu.be/YiuMa2IOQ-s
+
+What it does
+
+- Die, and your items, armor and full XP are stored in a grave. Nothing is lost.
+
+- Hit the grave to get everything back in the same slots, or tap it to look inside first.
+
+- The Grave Key points to your newest grave: Grave 46m - - - - @ - - - - up 12
+
+Features
+
+- Grave list use the key to see all uncollected graves (up to 100) and point it to any of them.
+
+- Safe graves can't be damaged, burned or pushed. Dying in the End void builds a small obsidian platform under your grave.
+
+- Multiplayer friendly only the owner can open their grave (players with the tag dpg_admin can open any).
+
+- English & Japanese
+
+How it works (important)
+
+To move your items into the grave, this add-on turns the keepInventory gamerule ON the first time the world loads.
+
+- If keepInventory was already ON, graves stay OFF so your setting is respected. Turn them on with /scriptevent dpg:enable.
+
+- Before removing the add-on, run /scriptevent dpg:disable to restore keepInventory.
+
+Command (cheats required)
+What it does
+
+/scriptevent dpg:enable
+Turn graves ON
+
+/scriptevent dpg:disable
+Turn graves OFF, restore keepInventory
+
+/scriptevent dpg:status
+Show the current status
+
+/scriptevent dpg:key
+Get a Grave Key if you lost it
+
+Better together
+
+Dying with great gear hurts. Keep it safe:
+
+- OP Gear Upgrader upgrade your sword to +10 without fear of losing it.
+
+- Mobs Drop OP Loot OP loot from every mob, and a grave to keep it.
+
+- Mob Levels stronger mobs mean more deaths. You'll need the grave.
+
+Compatibility
+
+- No experimental features required
+
+- Minecraft Bedrock 1.21.90 or later (tested on 26.52, Windows)
+
+- Single player and multiplayer
+
+- Doesn't replace any vanilla entity or item. Other add-ons that change keepInventory or death behavior may conflict.
+
+Install: open the .mcaddon file, then activate Grave & Death Point under Behavior Packs in your world settings (the Resource Pack is added automatically).
+
+Feel free to use this add-on in videos and streams (a link is appreciated). Re-uploading to other sites is not allowed.
+Bug reports: please leave a comment with your Minecraft version and device.

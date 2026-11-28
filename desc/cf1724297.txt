@@ -1,0 +1,183 @@
+Kaleidoscope Orchard (Unoffical)
+
+Requires Minecraft Version 26.3+
+
+This add-on is an unofficial Bedrock port of Kaleidoscope Orchard, originally created for Minecraft Java Edition.
+
+The original mod is licensed under the MIT License, which permits modification, adaptation, and redistribution of the project, including ports to other platforms, provided the license terms are followed.
+
+Kaleidoscope Orchard (Unofficial) is an unofficial Bedrock port of the Java Edition mod Kaleidoscope Orchard.
+
+This add-on expands the Kaleidoscope series with new fruits, fruit trees, crops, jams, cakes, ingredients, juices, wines, and other orchard-themed content. Many features integrate directly with Kaleidoscope Cookery and Kaleidoscope Tavern, including cooking, chopping, pressing, brewing, bottle placement, drink quality, storage, farming, and the shared in-game Guidebook.
+
+Grow fruit trees and crops, harvest new ingredients, prepare fruit-based foods and desserts, press fruit into liquids, and brew a variety of wines using the existing Kaleidoscope systems.
+
+For recipes, farming information, fruit-tree mechanics, brewing instructions, and other features, check the Orchard section of the in-game Guidebook.
+
+REQUIRED DEPENDENCY and PACK ORDER
+
+You need Kaleidoscope Cookery and Kaleidoscope Tavern for this add-on to work correctly.
+
+- Download Kaleidoscope Cookery (Unofficial) HERE.
+
+- Download Kaleidoscope Tavern (Unoffical) HERE.
+
+Please put Kaleidoscope Orchard Food ABOVE Kaleidoscope Cookery and Tavern for best results!
+
+**YOU MAY HAVE TO CREATE THE WORLD, THEN LEAVE AND GO BACK TO WORLD SETTINGS TO GET THIS ORDER TO WORK CORRECTLY**
+
+Guidebook:
+
+The Kaleidoscope Orchard Guidebook is contained within the Kaleidoscope Cookery and Tavern Guidebooks.
+
+All the new blocks and items:
+
+Click spoiler below to see a list of all foods and blocks added:
+
+- Blueberry
+
+- Strawberry
+
+- Kiwi
+
+- Lemon
+
+- Orange
+
+- Blueberry Bush
+
+- Strawberry Plant
+
+- Fruit Tree Sapling
+
+- Orange Sapling
+
+- Lemon Sapling
+
+- Kiwi Sapling
+
+- Apple Leaves
+
+- Orange Leaves
+
+- Lemon Leaves
+
+- Kiwi Leaves
+
+- Fruit Tree Leaves
+
+- Fruit Tree Log
+
+- Fruit Tree Wood
+
+- Apple Slice
+
+- Cake Base
+
+- Chocolate
+
+- Piece of Chocolate
+
+- Kiwi Slice
+
+- Lemon Slice
+
+- Orange Slice
+
+- Blueberry Jam
+
+- Glow Berry Jam
+
+- Grape Jam
+
+- Kiwi Jam
+
+- Lemon Jam
+
+- Orange Jam
+
+- Strawberry Jam
+
+- Sweet Berry Jam
+
+- Watermelon Jam
+
+- Blueberry Cake
+
+- Chocolate Cake
+
+- Glow Berry Cake
+
+- Grape Cake
+
+- Kiwi Cake
+
+- Lemon Cake
+
+- Orange Cake
+
+- Strawberry Cake
+
+- Sweet Berry Cake
+
+- Watermelon Cake
+
+- Cake Slice
+
+- Blueberry Cake Slice
+
+- Chocolate Cake Slice
+
+- Glow Berry Cake Slice
+
+- Grape Cake Slice
+
+- Kiwi Cake Slice
+
+- Lemon Cake Slice
+
+- Orange Cake Slice
+
+- Strawberry Cake Slice
+
+- Sweet Berry Cake Slice
+
+- Watermelon Cake Slice
+
+- Hot Cocoa
+
+- Blueberry Wine
+
+- Glow Honey Wine
+
+- Kiwi Wine
+
+- Orange Wine
+
+- Strawberry Wine
+
+- Blueberry Bucket
+
+- Kiwi Bucket
+
+- Lemon Bucket
+
+- Orange Bucket
+
+- Strawberry Bucket
+
+- Watermelon Bucket
+
+- Chocolate Block
+
+Additional Thanks to:
+
+[if you translate the mod more accurately than has been done your name will go here!]
+
+No Player.json - Achievement Friendly - Realm Friendly
+
+DISCORD SERVER: Loyallay's Discord Server
+
+Please delete the old version from your device before installing any update version
+
+Check out my profile for other Add-ons, Texture Packs, Worlds, and Skin Packs!

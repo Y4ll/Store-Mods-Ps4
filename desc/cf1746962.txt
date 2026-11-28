@@ -1,0 +1,81 @@
+ALL NATURAL DISASTERS ADD-ON
+
+Get ready for the ultimate survival challenge! All Natural Disasters brings cataclysmic atmospheric, geological, and cosmic events directly to your Minecraft Bedrock world.
+
+Patreon early access https://www.patreon.com/posts/176366746?utm_campaign=postshare_creator&utm_content=android_share
+
+100% Mobile Optimized: Enjoy massive tsunamis, earthquakes, and 820+ disaster variations with zero lag and smooth FPS, even on low-end mobile devices!
+
+With 1015 unique natural disasters currently implemented and fully optimized for high performance, every session will test your survival skills!
+
+The mod is fully optimized
+
+Featured Disasters Included:
+
+Microburst: Devastating downward wind gusts that slam players directly into the ground!
+
+Sandstorm: Blinding desert storms that impair vision and deal continuous damage.
+
+Mega Blizzard: Sudden freezing waves causing slowness, frost effects, and severe cold damage.
+
+Hailstorm: Heavy ice projectiles raining down from above with high physical impact.
+
+Solar Rays: Intense solar radiation that ignites blocks and players exposed to direct sunlight.
+
+Ball Lightning: Floating electric spheres that track players and explode on contact.
+
+Boiling Rain: Scalding rain vapor that burns players who stay outdoors.
+
+...AND MUCH MORE!
+
+Important Settings, Performance & Guide:
+
+Smart Cooldown System: To prevent lag and keep your game running smoothly, only one natural disaster can be active at a time. There is a built-in cooldown between events so your world stays stable!
+
+Optimized for All Devices: Fully tailored for everything from low-end phones to high-end devices! You can configure the performance quality (Low, Medium, High) inside the settings menu or via the pinned inventory item. (Low quality is strongly recommended for low-end mobile devices).
+
+Test Mode Option: Want to experiment and test things out? Enable Test Mode through the inventory settings item to receive testing tools and trigger disasters at will. Prefer a pure, raw survival experience? Just turn Test Mode off to play completely item-free!
+
+Structural Warning (Make a Backup!): These disasters cause massive, devastating destruction to terrain and buildings. Always create a backup copy of your world before playing so you don't lose your hard-earned bases and builds!
+
+they are not necessary
+
+What's Next?
+
+We are constantly expanding! More disasters are being added in every update as we charge toward our final goal of 1500 TOTAL DISASTERS! Stay tuned for upcoming patches with even more chaotic mechanics, environmental shifts, an
+
+d cosmic anomalies.
+
+Each disaster has its own quality and visual effects.
+
+V5.0 Player Control & Stability Update
+
+Take full control of the chaos! All options live in the Settings item.
+
+DISASTER FREQUENCY
+
+Pick how often automatic disasters strike from a list: every 30 seconds, 1 minute, 1 min 30 s, 2.5 min (default), 5 min, 10 min, 30 min, or manual only.
+
+BLOCK DAMAGE TOGGLE
+
+Turn block destruction ON or OFF with one button. Disasters still happen, but with no block breaking explosions, craters, tornadoes, earthquakes, hurricanes, sinkholes, acid rain and black holes will leave your world intact.
+
+SAFE ZONES
+
+Protect your base! Set a safe circle (radius 32 / 64 / 128 / 256) around any point you choose. Disasters cannot break blocks inside it.
+
+AUTOMATIC DEBRIS CLEANUP
+
+After a disaster, loose building blocks lying on the ground are removed after 510 seconds to prevent lag. Tools, weapons and food are never touched. Can be switched off.
+
+PERFORMANCE
+
+Only one massive event runs at a time (no crashes from stacked disasters). Craters and block effects are processed gradually, and particle counts scale with the Low / Medium / High quality setting.
+
+REALISTIC DAMAGE
+
+Every disaster now hurts animals and mobs too near and far so the whole world feels the chaos, not just you.
+
+INTERSTELLAR COLLISIONS (NEW!)
+
+Planets crash into each other in the sky right where you are looking! Real planet bo

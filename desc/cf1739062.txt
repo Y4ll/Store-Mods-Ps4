@@ -1,0 +1,55 @@
+Block & Image Video Player
+
+Watch videos in Minecraft Bedrock made of real blocks, or as smooth 30 fps textures (image mode), with synced sound. Flat screens, walk-around 3D holograms, and a trompe-l'oeil dancer that is repainted for your eye as you move. New in v6.41: the Video Screen block place it, use it and pick a video; no commands needed, and up to 16 screens can play their own videos. No cheats and no experimental toggles needed. Converting your own video is free and runs in your browser.
+
+This download is the showcase with 5 demo clips (an original animated short, three 3D holograms and a dancing trompe-l'oeil figure). To play your own video, convert it first with the free web converter or Windows app (see below) it is not an in-game video player for files on your device.
+
+Recorded in game (Windows 11): the source clip, block mode and image mode side by side.
+
+Try the showcase (3 minutes)
+
+- Open the .mcaddon with Minecraft (on a phone: tap it and choose Open with Minecraft; see the install guides on this page).
+
+- Use a new test world (superflat works best) and turn on both the Behavior Pack and the Resource Pack (same name). Cheats can stay off. When you join, the add-on prints these steps in the chat.
+
+- Stand on flat, open ground, face where you want the screen, and type /badapple:setup wall. The screen stands up in front of you like a TV. Blocks in that area are replaced.
+
+- Type /badapple:start.
+
+- To pause, seek, change the volume or switch videos, open the remote with /badapple:remote (or use a compass if you have one).
+
+Or skip the commands: use a Video Screen block (new in v6.41).
+
+- In the creative inventory, open the Items tab and take a Video Screen. Place it on open ground, facing the way you want the screen to face.
+
+- Use the block (right-click on PC, long-press on a phone, the Use button on a controller) and choose a video. The screen stands up above the block and starts playing.
+
+- Use the block again to pause, stop, seek, switch videos, or change the volume, loop and size (1 to 4 for flat videos). Breaking the block removes its screen.
+
+Up to 16 Video Screens can be placed and 4 can play at the same time, each with its own video, position and volume. A Video Screen never replaces blocks: if something is in the way, it doesn't place the screen and tells you where. Tested in game on a Windows 11 PC; phones, consoles and multiplayer sound are not tested yet.
+
+Needs Minecraft Bedrock 1.26.10 (shown as 26.10 on MCPEDL) or newer. For 1.21.80 to 1.26.0, make your add-on in the web converter with Minecraft version: 1.21.80 to 1.26.0, or use v6.31.0 from GitHub. Both need cheats and use /scriptevent badapple:setup.
+
+The commands are for the world's operators (the host in single player). When other players are in the world (a Realm, a server or a multiplayer world), the remote (compass or clock) can only be used by operators, and a Video Screen can only be used by the player who placed it and by operators. Playing alone, nothing changes.
+
+Showcase videos (switch with /badapple:play <id> or Choose from the list in the remote; /badapple:list shows the IDs):
+
+ID
+What it is
+
+screen
+An original 15-second animated short with music on a 12872 screen: sunset, fireworks, a rainbow and an orange cat
+
+walk
+A walking silhouette inflated into a rounded 3D figure
+
+waves
+A colourful wave landscape as a 3D relief (brightness = depth)
+
+bounce
+A MagicaVoxel animation of a striped ball bouncing on a floor
+
+dancer
+A trompe-l'oeil dancing girl on a floor and back wall that plays the animated short. She keeps dancing as you walk or fly around
+
+Where things appear: setup wall stands a flat screen up 3 blocks in front of you. Plain /badapple:setup lays it flat at your feet (spreading east and north), so look down at it from above. 3D holograms stand 2 blocks north of you. The dancer stage is about 118 51 blocks with an 84-block-high back wall, north of you watch from in front of it or above the floor. The screen replaces blocks in i

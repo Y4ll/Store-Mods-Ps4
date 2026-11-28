@@ -1,0 +1,14 @@
+Features
+
+Shows player hitboxes in real time
+
+Clean and accurate hitbox visualization
+
+Useful for aim training and practice
+
+Multiplayer friendly
+
+Designed to maintain stable FPS
+
+Performance
+This pack is designed to be extremely lightweight and FPS friendly. It only displays hitbox visuals and does not include heavy textures, particles, shaders, or unnecessary effects.

@@ -1,0 +1,59 @@
+Have you ever wanted to show genuine love to your faithful dogs, cute cats, friendly villagers, or even your friends in Minecraft?
+
+BETTER PAT PAT ADDON by GURJAR brings the iconic viral PetPet Meme Animation straight into Minecraft Bedrock Edition! Built with smooth 60 FPS animated flipbook particles, true 3D head-tracking, and frame-locked studio squeak audio, this is the most polished petting experience available for Bedrock & Pocket Edition.
+
+KEY FEATURES
+
+1. Iconic Animated PetPet Hand
+
+Watch the classic animated hand float right on top of any creature's head, squishing and patting them with super smooth bounciness!
+
+2. Dynamic Head Sizing & Precision Tracking
+
+No awkward floating hands! The hand automatically adapts to the exact size of the mob:
+
+- Small Animals (Cats, Chickens, Rabbits, Parrots, Frogs) Cute Mini Hand (0.45 scale)
+
+- Medium Animals (Dogs, Wolves, Pigs, Sheep, Foxes) Balanced Hand (0.70 scale)
+
+- Large Creatures (Cows, Horses, Villagers, Players, Iron Golems) Full-Sized Hand (0.95 scale)
+
+3. Frame-Locked Studio Audio
+
+Every pat is accompanied by a custom, frame-accurate squeak & squish sound effect (.ogg). The audio starts the millisecond you click, peaks right when the hand squishes down, and stops cleanly when the animation ends.
+
+4. Gentle Healing & Love Hearts
+
+Petting an injured pet or passive mob gently restores 1 Health Point (half a heart)! Bursting pink hearts float above their head every time you show them affection.
+
+5. Full Multiplayer Support
+
+Sneak and pet your friends in multiplayer or on Realms! They will hear the cute chime and receive a sweet screen notification:
+
+[YourName] patted you!
+
+HOW TO USE (CONTROLS)
+
+- Empty your main hand (hands-free).
+
+- Sneak (Crouch) in front of any mob or player.
+
+- Tap / Attack (Mobile) or Right-Click (PC) on the mob's head!
+
+- Enjoy the wholesome patting animation and squeaky sound!
+
+Note: If you hold food or tools, normal gameplay actions (breeding, shearing, trading) remain completely unaffected.
+
+TERMS OF USE & COPYRIGHT NOTICE
+
+- Author / Creator: GURJAR
+
+- Original Content: All scripts, sound mappings, and flipbook particle alignments are original works created by GURJAR.
+
+- DO NOT re-upload this addon to any other website, app, or launcher without direct permission from the creator.
+
+- DO NOT modify, steal, or claim any code or assets from this addon as your own.
+
+- You are welcome to showcase or review this addon in YouTube videos, TikToks, or Reels, provided you credit GURJAR and link back to this official CurseForge / MCPEDL page!
+
+Support the creator by leaving a rating and sharing your feedback! Happy Patting!

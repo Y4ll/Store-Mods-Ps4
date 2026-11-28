@@ -1,0 +1,37 @@
+About:
+Are you tired of Minecraft's boring look and low performance? Enhanced Tweaks is a Minecraft optimization resource pack to enhance your game experience. It allows Minecraft to run faster and look better, with full support for better textures and many configuration options.
+
+Features:
+- Java Parity
+- Short Shield
+- Low Fire
+- No Fog
+- No Particles & Flipbooks (Animated Blocks) to increase FPS
+- No Screen Overlay (Pumpkin Blur, Spyglass Scope etc...)
+- Visible Locked Trade Items
+Note:
+- If you are using another resource or texture pack, make sure you are activating the pack above the resource or texture pack
+- Make sure you download the latest version for a better experience
+
+Java Parity (Java animations, models, and textures)
+Short Shield (makes shield lower than default shield)
+
+No Particles & Flipbooks (Animated Blocks) to increase FPS
+
+No Fog (makes water, lava, and nether fog clear)
+
+Low Fire (makes fire lower than default fire)
+
+No Screen Overlay (Pumpkin Blur, Spyglass Scope etc...)
+
+Visible Locked Trade Items (makes the locked items visible while trading)
+
+Credits:
+- FeRaSs1454 (@ferass1454 on Discord) - Creator of the pack
+- AgentMindStorm (@agentms) - Java Edition Textures Features
+- Ambient (@ambiennt on Discord) - Particles + Flipbook Disabler
+AgentMindStorm YouTube Channel
+Ambient YouTube Channel
+Particles + Flipbook Disabler (By @ambiennt)
+
+Join our Discord for more support [Discord]

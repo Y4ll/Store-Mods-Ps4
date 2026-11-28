@@ -1,0 +1,64 @@
+MOBS DROP OP ITEMS [ YS ] Every Kill Is A Jackpot
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21+
+
+Mobs Drop OP Items [ YS ] turns every hostile mob into a walking loot box. Kill a zombie and walk away with diamonds, netherite or enchanted golden apples. Take down the tougher mobs and you might get a fully enchanted Netherite armor piece, an Elytra, a Mace or a Nether Star.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: every fight should be worth winning.
+
+WHAT'S INSIDE
+
+One Kill = One OP Drop
+
+Every hostile mob you kill gives one random OP reward, on top of its normal drops. Rewards include Diamonds, Emeralds, Gold, Iron, Golden Apples, Bottles o' Enchanting, Ender Pearls, Arrows and cooked food.
+
+Enchanted Weapons & Armor
+
+Mobs can drop enchanted Diamond Swords, Pickaxes, Axes and full armor pieces, plus Bows, Crossbows and Shields. All gear comes pre-enchanted, so there is no enchanting table and no XP grinding.
+
+Netherite Loot From Strong Mobs
+
+Tough mobs drop much better loot: Netherite Ingots, enchanted Netherite Swords, Pickaxes, Axes and full armor pieces, plus Tridents, Enchanted Golden Apples and Totems of Undying.
+
+Legendary Treasures
+
+The rarest drops are Elytra, Mace, Netherite Blocks, Nether Stars and Beacons. Strong mobs are your best chance at them.
+
+MOB TIERS
+
+Normal Mobs: Zombie, Husk, Drowned, Skeleton, Stray, Creeper, Spider, Cave Spider, Slime, Magma Cube, Witch, Phantom, Pillager, Vindicator, Silverfish, Endermite, Zombified Piglin, Hoglin, Zoglin
+About 73% supplies, 23% enchanted Diamond gear and Diamond Blocks, 4% Netherite Ingots, Enchanted Golden Apples and Totems.
+
+Strong Mobs: Enderman, Blaze, Ghast, Wither Skeleton, Evoker, Ravager, Guardian, Elder Guardian, Piglin Brute, Shulker, Warden
+About 34% high-value supplies, 56% Netherite gear, Tridents, Enchanted Golden Apples and Totems, 10% legendary items.
+
+HOW IT WORKS
+
+1) Works On Hostile Mobs: 30 hostile mobs are supported. Passive mobs like cows and pigs, the Ender Dragon and the Wither keep their vanilla drops.
+
+2) Basic Drops Kept: Mobs still drop their usual items like bones, gunpowder and rotten flesh, and the OP loot comes on top.
+
+3) Pre-Enchanted Gear: Weapons, tools and armor drop with strong enchantments already applied.
+
+4) Zero Setup: No commands, no configuration. Add it to any world and start fighting.
+
+5) Lightweight: No scripts, no extra entities, no resource pack and no performance overhead.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Mobs Drop OP Items [ YS ] is an evolving project. Future updates are planned to add new loot tiers and more rare drops.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Mobs Drop OP Items [ YS ] v1.0 Bedrock Edition

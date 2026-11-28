@@ -1,0 +1,7 @@
+This is just a test version of my physics engine. It is only the first version. All the features that haven't been added yet will be implemented in future updates.
+
+To create a physical area or block using a stick, tap the first block, then the second, and finally tap the screen while crouching.
+To revert the structure back into ordinary blocks, crouch and tap the structure with the stick.
+To control the structure, tap it with a slimeball. To freeze the structure, hit it while controlling it with the slimeball.
+
+Discord - https://discord.gg/suYtxE6zcp

@@ -1,0 +1,33 @@
+More Tools & Weapons
+
+Diamonds and netherite arent the only options anymore! More Tools adds 10 complete tool & armor sets to Minecraft Bedrock, all designed to look and feel like vanilla gear.
+
+Features
+
+90 new items:
+Each set includes a sword, axe, pickaxe, shovel and hoe, plus a helmet, chestplate, leggings and boots.
+
+Vanilla look:
+All textures are based on the original diamond gear, recolored to match each material. Prismarine and Sculk even use their block patterns.
+
+Every material plays differently:
+Fast but fragile, slow but nearly unbreakable, or a perfect enchanting base
+
+Works like vanilla:
+The hoe tills farmland, the shovel makes paths, and the axe strips logs
+Durability, Unbreaking, enchanting and anvil repair all work as usual
+Mining levels are respected: a pickaxe thats too weak breaks the block but drops nothing
+
+Crafting
+All items use the vanilla tool and armor recipes, with the following materials:
+Emerald, Echo SHard, Obsidian, Amethyst Shard, Prismarine Shard, Quartz, Block of Lapis, Block of Redstone, Ice and Slimeball
+
+Languages
+English, German and Spanish
+
+Compatibility
+Minecraft Bedrock 1.21.90 or newer
+Achievements stay enabled
+No experimental toggles needed
+
+Made by TryzzMC. Feel free to leave feedback or ideas for new materials in the comments!

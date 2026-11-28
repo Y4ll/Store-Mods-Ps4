@@ -1,0 +1,29 @@
+Yo! What is up, Minecraft survival legends? Voxelbro is back, and today we need to have a serious talk about the state of horror in this game. Have you ever noticed that almost every single horror add-on or map out there relies on the exact same cheap tricks? It is always some ridiculous, badly modeled monster chasing you at the speed of light, combined with a deafening jump scare sound that just ruins your ears. That is not real horror.
+
+That is just annoying. I got completely sick of playing survival horror mods that felt like cheap arcade games. I wanted something that actually messes with your head. I wanted that chilling feeling of paranoia when you are playing alone in your room at 3 AM and you feel like someone is watching your screen from the dark corner of your bedroom. That is exactly why I spent nights coding and designing "The Stalker". This is not just a monster mod. This is a complete psychological horror experience built directly into your vanilla survival world.
+
+What Exactly Is The Stalker?
+
+Listen to me very carefully before you install this pack. The Stalker is not a physical mob that you can just hit with a diamond sword and kill. You cannot outrun it, you cannot trap it in a boat, and you absolutely cannot fight it. It is a cursed presence that permanently attaches itself to your character the second you load into the world.
+
+It watches how you play, it waits for you to make a mistake, and it strikes when you feel the most vulnerable. I designed this add-on to manipulate your senses and make you question your own sanity while playing. You will hear things that are not there. You will see things in the corner of your eye. Your safe, cozy survival world will slowly turn into a nightmare of paranoia.
+
+The Stalker Radio (Your Only Lifeline)
+
+The moment you spawn in, you will notice a strange new item in your inventory called the Stalker Radio. Do not try to throw it away into lava or drop it on the ground, because it is permanently bound to your soul. If you try to get rid of it, the curse just forces it right back into your inventory. This radio is your main command center.
+
+Just use it in your hand, and a custom user interface will pop up on your screen. This menu tracks your absolute deepest fears. It shows you exactly how many times you have been jump-scared or targeted by the entity.
+
+It also tracks the total number of in-game days you have managed to survive without losing your mind. I built a fully functional leaderboard system directly into this radio. So, if you are playing on a realm with your friends, you can instantly check who the ultimate survivor is and who is just hiding in their dirt hut all day.
+
+The Deep Dark Paranoia (Y-Level 50)
+
+Everybody knows that mining in Minecraft can get a bit boring after a while. Well, not anymore. I completely overhauled the atmosphere of the underground. Once you dig down below Y-level 50, you are entering The Stalker's domain.
+
+The lower you go, the more the psychological manipulation kicks in. I programmed a highly dynamic background system that randomly triggers terrifying events while you are distracted. Imagine you are strip-mining for diamonds, and suddenly, you hear the distinct sound of stone footsteps right behind your character.
+
+You spin around, and there is absolutely nothing there. If you stay in the dark too long, the entity will whisper directly into your ears, and your screen will be engulfed in pitch-black darkness. And if you are really unlucky? You will get hit with a blinding flash, a terrifying roar, and a massive text on your screen screaming "BEHIND YOU". I am not going to lie, I tested this feature myself in a dark room and it genuinely made my heart drop.
+
+The Adrenaline Heartbeat System
+
+To make the combat and survival aspect even more stressful, I implemented a custom health-tracking mechanic. We have all been in that situation where a creeper blows up behind us, or a skeleton snipes us into a ravine, leaving us on two or three hearts.

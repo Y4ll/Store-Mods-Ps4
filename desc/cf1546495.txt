@@ -1,0 +1,25 @@
+English:
+
+Random Drops completely changes the normal Minecraft survival experience by replacing every block drop with random loot. Instead of getting the original block drops, breaking any block can give you common materials, resources, tools, armor, food, or even extremely rare OP items. The addon uses a balanced probability system where common items like dirt, wood, cobblestone, flowers, seeds, and basic materials appear much more often, helping survival progression feel natural. Valuable resources such as iron, gold, redstone, and diamonds have lower chances, while powerful items like tools, weapons, armor, golden apples, and Totems of Undying are ultra rare. Every block becomes unpredictable, making mining, exploring, and surviving more chaotic, fun, and challenging.
+
+Espanol:
+
+Random Drops cambia completamente la experiencia normal de supervivencia en Minecraft reemplazando todos los drops de bloques por loot aleatorio. En lugar de obtener los drops originales, romper cualquier bloque puede darte materiales comunes, recursos, herramientas, armaduras, comida o incluso objetos OP extremadamente raros. El addon utiliza un sistema de probabilidades balanceado donde los objetos comunes como tierra, madera, piedra, flores, semillas y materiales basicos aparecen mucho mas seguido, ayudando a que la progresion survival se sienta natural. Recursos valiosos como hierro, oro, redstone y diamantes tienen menores probabilidades, mientras que objetos poderosos como herramientas, armas, armaduras, manzanas doradas y totems de inmortalidad son ultra raros. Cada bloque se vuelve impredecible, haciendo la mineria, exploracion y supervivencia mucho mas caoticas, divertidas y desafiantes.
+
+English: Installation Guide
+
+1. Download and import the addon into Minecraft Bedrock Edition.
+2. Create or edit a world.
+3. Activate the Behavior Pack.
+4. Go to Experiments.
+5. Enable only Beta APIs.
+6. Enter the world and start breaking blocks to receive random drops.
+
+Espanol: Guia de instalacion
+
+1. Descarga e importa el addon en Minecraft Bedrock Edition.
+2. Crea o edita un mundo.
+3. Activa el Behavior Pack.
+4. Ve a Experimentos.
+5. Activa unicamente Beta APIs.
+6. Entra al mundo y comienza a romper bloques para obtener drops aleatorios.

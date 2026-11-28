@@ -1,0 +1,108 @@
+GURJAR'S BETTER LEAVES
+
+BUSHY FLUFFY ALIVE
+
+Give every tree in your world a thick, natural, 3D canopy
+
+11 Leaf Types | 4 Layouts Each | 3 Densities | Auto Convert
+
+Tired of flat, boring leaf blocks?
+Gurjar's Better Leaves adds real 3D leaf pieces that stick out of every leaf block, turning thin forests into thick, layered, natural canopies. It uses the game's own leaf textures, so everything still feels like Minecraft.
+
+FEATURES
+
+Feature
+What it does
+
+Bushy 3D Leaves
+Extra leaf pieces stick out on every side of each leaf block
+
+4 Layouts Per Leaf
+Every leaf type has 4 different shapes, so trees never look copy-pasted
+
+Real Minecraft Textures
+Uses the game's own leaf textures with crisp, pixel-perfect pixels
+
+3 Density Modes
+Lite, Standard or Dense, you choose the balance of looks and FPS
+
+Auto Bushify
+Turns nearby vanilla leaves into bushy leaves as you explore
+
+Vanilla-Style Drops
+Saplings, sticks and apples still drop. Shears or Silk Touch give the block itself
+
+Natural Decay
+Natural leaves fade after you cut the tree. Leaves you place stay forever
+
+11 LEAF TYPES
+
+Oak Spruce Birch Jungle Acacia Dark Oak
+Mangrove Azalea Flowering Azalea Cherry Pale Oak
+
+CHOOSE YOUR DENSITY
+
+Mode
+Extra leaf pieces per block
+Best for
+
+Lite
+12
+Phones & low-end devices
+
+Standard (default)
+18
+The perfect balance
+
+Dense
+30
+Screenshots & strong devices
+
+Change it any time in the Resource Pack settings of your world.
+
+AUTO BUSHIFY
+
+Walk around and watch your forests grow thicker, all by themselves! Control it with these commands (cheats must be on):
+
+Command
+What it does
+
+/scriptevent gbl:bushify on
+Turn auto-convert ON
+
+/scriptevent gbl:bushify off
+Turn auto-convert OFF
+
+/scriptevent gbl:bushify status
+Show the current status
+
+/scriptevent gbl:bushify revert
+Turn nearby bushy leaves back into vanilla leaves
+
+WHAT'S INSIDE
+
+- Gurjar's Better Leaves - Resources
+
+- Gurjar's Better Leaves - Blocks
+
+- Gurjar's Better Leaves - Auto Bushify
+
+GOOD TO KNOW
+
+- For Minecraft Bedrock / Pocket Edition 1.21.80+ (Auto Bushify needs 1.21.100+)
+
+- Auto Bushify swaps vanilla leaves for new blocks, so back up your world first. Use the revert command to undo.
+
+- Lagging? Choose Lite density or switch auto-convert off.
+
+- You can place bushy leaves yourself from the Nature tab of the creative inventory.
+
+CREDITS
+
+Created by GURJAR
+
+DISCLAIMER
+
+This is an unofficial fan-made add-on. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. Minecraft is a trademark of Mojang AB / Microsoft. Please do not re-upload or redistribute this add-on without permission, and always link back to this original page.
+
+If you enjoy it, please leave a like and a comment. It really helps!

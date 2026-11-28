@@ -1,0 +1,50 @@
+Kawasaki Bikes: Rideable Motorcycles for Minecraft Bedrock
+
+Ride two Kawasaki bikes in Minecraft: the classic KX 1991 dirt bike and the Ninja ZX-6R sport bike. Both are detailed 3D models with their original textures.
+
+Features
+
+Two rideable bikes: Kawasaki KX 1991 and Kawasaki Ninja ZX-6R
+
+Real engine exhaust sound that plays while you ride
+
+Spinning wheels as the bike moves
+
+Iron nut health icons instead of hearts while riding
+
+Jump with Space
+
+Spawn eggs for both bikes
+
+Custom pack icon
+
+ducati panigale v4
+
+Royal Enfield Bikes
+
+How to use
+
+- Install the add-on and turn on both the Behavior Pack and the Resource Pack in your world.
+
+- Get the spawn eggs from the Creative inventory, or run:
+
+- /summon kx:kx_1991 for the KX
+
+- /summon kx:zx6r_ninja for the Ninja ZX-6R
+
+- Right-click a bike to get on.
+
+- Steer with your camera, move with W, and press Space to jump.
+
+Notes
+
+The iron nut health icons are used for every rideable mob, so horses, donkeys and pigs will show them too while the pack is on.
+
+Engine sound plays only while you're moving.
+
+Both bikes use the same exhaust sound.
+
+Credits
+3D models, textures and sound belong to their original creators.
+
+If you tell me where the models and sound came from, I'll fill in the credits line. If you're not allowed to republish them, fix that before you publish.

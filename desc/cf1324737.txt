@@ -1,0 +1,11 @@
+Support me: https://coff.ee/ponky
+
+This pack makes your shield render as semi-transparent, without affecting the item texture. This prevents the shield from blocking half of your screen when crouching:
+
+NEW:
+
+Improved subpacks! You can now choose your desired transparency, and the pack is now compatible with my Low Shield Pack meaning you can combine transparency with a lower shield and smoother animations!
+
+And, as an added bonus, your fancy skin will no longer be covered by the ugly shield texture:
+
+This pack is also coded for compatibility with Actions & Stuff!

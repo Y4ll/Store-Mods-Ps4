@@ -1,0 +1,23 @@
+Tornado: Survival Challenge brings unpredictable tornado disasters to Minecraft. While playing normally, a tornado can randomly appear without warning, completely changing your survival experience.
+
+Every tornado is unpredictable. The disaster can appear with different levels of intensity, ranging from a smaller tornado to an extremely powerful event.
+
+Features
+
+- Random tornado events
+
+- Different tornado magnitudes
+
+- Normal and extremely powerful variants
+
+- Entities can be caught and lifted into the air
+
+- Custom tornado particles and animations
+
+- Atmospheric storm effects
+
+- Automatic events during normal gameplay
+
+- Designed for Survival worlds
+
+You never know when a tornado will appear or how powerful it will be.

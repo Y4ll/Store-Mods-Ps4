@@ -1,0 +1,55 @@
+GLOWING ORES [ YS ] Every Ore Lights Up The Dark
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21.80+
+
+Glowing Ores [ YS ] makes every ore in your world shine, so you can spot diamonds, emeralds and ancient debris from across a dark cave. No more squinting at stone, just follow the glow.
+
+This is a lightweight resource pack built for Bedrock Edition, designed around one idea: mining should be easy to read and fun to look at.
+
+VIBRANT VISUALS IS NEEDED
+
+The glow effect only works with Vibrant Visuals turned on (or RTX on supported devices). Without it, the ores will look normal and will not glow. To turn it on, go to Settings Video and enable Vibrant Visuals, then activate this pack in your world.
+
+WHAT'S INSIDE
+
+Glowing Overworld Ores
+
+Coal, Iron, Copper, Gold, Redstone, Lapis, Diamond and Emerald ores all glow, in both their stone and deepslate versions.
+
+Glowing Nether Ores
+
+Nether Gold Ore, Nether Quartz Ore and Ancient Debris glow too, so Nether mining is just as easy.
+
+Only The Ore Glows
+
+Only the ore parts of each block light up, not the stone around them. Gem ores like Diamond and Emerald are shinier, while Coal stays matte.
+
+HOW IT WORKS
+
+1) Turn On Vibrant Visuals: Enable it in Video settings. This is required for the glow.
+
+2) Activate The Pack: Add the pack to your world's resource packs.
+
+3) Start Mining: Go into a cave and follow the glow.
+
+4) Lightweight: Only block textures, with no scripts and no extra entities.
+
+5) Good To Know: The ore textures are custom-made, so they look a little different from the vanilla ores.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21.80+
+Needs Vibrant Visuals (or RTX) for the glow
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+Lightweight & Optimized
+
+FUTURE UPDATES
+
+Glowing Ores [ YS ] is an evolving project. Future updates are planned to add more glow styles and options.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Glowing Ores [ YS ] v1.0 Bedrock Edition

@@ -1,0 +1,55 @@
+Reze Animated UI Pack
+
+Give your Minecraft Bedrock interface a Reze Arc makeover. Featuring animated backgrounds, custom title artwork and looping menu music, this pack brings a rainy, cinematic anime atmosphere to Minecraft.
+
+Features
+
+- Animated UI: Reze-themed animation brings the menus to life.
+
+- Custom Title Artwork: A Minecraft title screen inspired by Chainsaw Man: Reze Arc.
+
+- Custom Menu Music: A custom track that loops in the menus.
+
+- Rainy Visual Theme: Cinematic visuals inspired by Reze's atmosphere.
+
+- Bedrock Integration: Installs through Minecraft's resource-pack system.
+
+Screenshots
+
+Animated Background
+
+In-Game Shot
+
+Menu Interface
+
+How It Works
+
+The pack uses Minecraft Bedrock resource-pack files to customize the interface. UI JSON definitions control layouts, textures provide the artwork, animation frames create movement, and audio assets handle the custom menu music.
+
+The focus is on the interface and atmosphere, not changing the core gameplay.
+
+Installation
+
+- Download the .mcpack file.
+
+- Open it and wait for Minecraft to import it.
+
+- Go to Settings > Global Resources > My Packs.
+
+- Activate the pack and move it above conflicting UI packs.
+
+- Return to the main menu to see the changes.
+
+Pack Information
+
+- Edition: Minecraft Bedrock
+
+- Target Version: 26.52
+
+- Type: UI, Visual and Audio Resource Pack
+
+- Creator: Falcon X Noob
+
+- Inspired by: Chainsaw Man: Reze Arc
+
+This is an unofficial fan-made project and is not affiliated with Mojang, Microsoft or the creators of Chainsaw Man.

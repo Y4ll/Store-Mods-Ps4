@@ -1,0 +1,27 @@
+Make your Bedrock first-person arm look like Java Edition. In vanilla Minecraft PE the hand is a short stub. This pack moves the first-person arm farther into view so you see more of the forearm while you walk, swing, and hold items.
+
+What it does
+
+Longer first-person arm, similar to Java
+
+Works while idle, walking, and attacking
+
+Includes map and crossbow poses
+
+Soft, faint block-break cracks
+
+Brighter block outline (may not show on every device)
+
+Grass, path, and similar blocks use the top texture on the sides
+
+How to install
+
+Download the addon
+
+Open it with Minecraft Bedrock/Pocket
+
+Turn it on in Settings Global Resources, or in the worlds resource packs
+
+Turn on the outline selection from settings.
+
+Join our community: https://discord.gg/QC4QCkzjDf

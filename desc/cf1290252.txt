@@ -1,0 +1,54 @@
+Lucky Block Flat World!
+
+Break Lucky Blocks to get random items or blocks
+
+Project made with: Xyla
+
+(Discord: xylabun)
+
+An infinite world with 3 layers of lucky blocks
+
+You can select loot table and Lucky Block texture
+
+To do it, use config icon in pack included to this world
+
+Hide yourself from the monsters at night!
+
+ADDITIONAL PACK FOR VIBRANT VISUALS
+
+Add this pack to the world for more video experience!
+
+INSTALATION GUIDE
+
+1. Download both: Base map and dependence pack
+2. Import those 2 files to your Minecraft
+3. Activate dependence pack to the map
+4. Map is ready to play
+
+Dependence pack versions info:
+
+[1.2.3]
+
+1 - Base map version
+
+2 - General update
+
+3 - Small fixes/Beta-API update
+
+FAQ
+Q: Why are those files separated?
+A: Thanks to this solution, you no longer need to download new map loosing your progress.
+Q: What will happen if I don't add dependence pack to the world?
+A: If you enter the world without dependence pack activated, the world will be corupted which can not be fixed.
+Q: What if my current dependence pack seems outdated?
+A: As long as you have even outdated pack activated during your gameplay, it's fine(in coruption the world meaning). All you need to do is to download updated pack and replace it with the old one.
+Q: How can I know which dependence pack should I download?
+A: Math both: first number of the pack with main map version and supported minecraft version to your current app version.
+Q: Is Beta-API necessary?
+A: Yes. This pack contains specified components that are only included to Beta version.
+
+You can support me here:
+
+Additional message: The presented images require a specific texture pack which is not included for this world
+
+#LuckyBlock #MadeInPoland

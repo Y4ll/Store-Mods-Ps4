@@ -1,0 +1,131 @@
+Give your Pokemon a whole new look!
+
+Customize your Pokemon with unique skins, alternate appearances, special models, and more!
+
+Features
+
+- Custom Pokemon skins and alternate textures.
+
+- Shiny variants for selected skins.
+
+- Special Mega Evolution and Gigantamax appearances.
+
+- Custom models and geometries for selected skins.
+
+- Dedicated Skin Applicators.
+
+- An interactive Skin Shop with multiple pages.
+
+- Special wild Pokemon that can appear with unique skins!
+
+Items and How to Use Them
+
+Skin Book:
+
+The Skin Book is used to unlock and access the Skin Shop.
+
+How to unlock the shop:
+
+1. Find a Game Corner NPC.
+
+2. Interact with the NPC while holding a Skin Book.
+
+3. The NPC will be replaced by a Skin Shop stand.
+
+4. The Skin Book is consumed during this process.
+
+How to open the shop:
+
+- Hold a Skin Book.
+
+- Hit the Skin Shop stand.
+
+- The Skin Shop menu will open.
+
+- The book is not consumed when opening the menu.
+
+Skin Applicators
+
+Each skin has its own dedicated Skin Applicator.
+
+- Every applicator corresponds to a specific skin.
+
+- Use the applicator on the appropriate Pokemon to apply its skin.
+
+- Applicators have different colors and appearances to help distinguish them.
+
+How to Obtain Skins
+
+There are different ways to discover and obtain skins:
+
+1. Skin Shop
+
+- Find the designated Game Corner NPC.
+
+- Unlock the shop using a Skin Book on him.
+
+- Open the shop by hitting the Skin Shop NPC while holding the book.
+
+- Browse the available skins and obtain their applicators through the shop.
+
+2. Special Wild Pokemon
+
+- Wild Pokemon can sometimes spawn with a special skin.
+
+- Defeat these special Pokemon to obtain their corresponding skin reward.
+
+- Keep exploring to discover Pokemon with rare appearances!
+
+Skin Shop Menu
+
+The Skin Shop allows you to browse the available skins.
+
+Inside the menu, you can:
+
+- Browse Pokemon skins.
+
+- View their names and descriptions.
+
+- Check the available options.
+
+- Obtain skin applicators.
+
+- Navigate through multiple pages.
+
+The shop displays up to 15 skins per page.
+
+Skin Testing
+
+In Creative Mode, you can access the skin testing menu:
+
+1. Enter Creative Mode.
+
+2. Hold a Skin Applicator.
+
+3. Sneak (crouch).
+
+4. Use the Skin Applicator while sneaking.
+
+5. The Skin Testing Menu will open.
+
+This menu lets you access the skin testing features without using the normal shop process.
+
+More Content Coming!
+
+New Pokemon skins, alternate appearances, and custom models may be added in future updates.
+
+Make your Pokemon unique and give them the appearance you like best!
+
+SKINS:
+
+Here I'll show you how some of the skins included in this add-on would look on certain Pokemon. Discover them all! :
+
+Credits:
+
+This add-on requires the SERP Pokedrock add-on to function, as it is only an add-on for the aforementioned add-on.
+
+SERP Pokedrock Link: https://www.curseforge.com/members/zacekelserpentin/projects
+
+The order in which the add-ons should be placed is found on our Discord server, specifically in this channel:
+
+My Discord Channel: https://discord.gg/yJ2mYMHVuW

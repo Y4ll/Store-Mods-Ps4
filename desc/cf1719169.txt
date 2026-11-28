@@ -1,0 +1,53 @@
+ZENXVEDA ESSENTIALS v1.8.0
+
+The Ultimate All-in-One Survival & PvP Quality-of-Life Suite for Minecraft Bedrock!
+
+Why Clutter Your Game with 10 Different Add-ons?
+
+Tired of juggling separate packs for Vein Mining, Tree Felling, Dynamic Lights, Auto-Totem, F3 Coordinates, and Java Regeneration? ZenXveda Essentials v1.8.0 bridges the gap between Bedrock and Java Edition by unifying all 14 essential survival and PvP mechanics into one seamless, ultra-optimized, and fully customizable .mcaddon. Built from the ground up on modern Script API loops with zero command overhead, guaranteed 60+ FPS, and an authentic in-game Minecraft settings menu!
+
+Packed With 14 Game-Changing Modules
+
+1. Asynchronous VeinMiner & TreeCapitator Engine
+
+Never waste another minute tediously chopping 2x2 giant jungle trees or mining massive ore veins block-by-block. ZenXveda Essentials features a state-of-the-art multi-tick mining engine that prevents client lag:
+
+- Asynchronous Multi-Tick Slicing: Powered by modern generator jobs, breaking massive Pale Oak trees, 30-block tall spruces, or 40-block iron veins executes seamlessly without stutter or watchdog crashes.
+
+- Built-in Tool Break Protection: Never accidentally shatter your God Pickaxe! Mining instantly halts whenever your held tool reaches critical durability (damage >= max - 1) and alerts your actionbar.
+
+- Drop Magnet Teleportation: Automatically teleports all mined ores, logs, and apple drops directly to your feetno more items burning in underground lava or stuck in canopies!
+
+- Smart Leaf Decay & Species Matching: Chopping a tree destroys only connected leaves matching that exact wood species. Full support for Pale Oak, Mangrove, Nether Fungi, and classic woods.
+
+Preview: Sneak-breaking an ore cluster or tree trunk triggers smooth asynchronous harvesting.
+
+2. Submersible Dynamic Handheld & Offhand Lighting
+
+Illuminate pitch-black ravines, ancient cities, and deep caves without wasting coal! Simply hold any light-emitting item in your main hand or offhand to cast real-time, radiant light:
+
+- Dynamic Light Scaling: Torches, Lanterns, Sea Lanterns, and Lava Buckets emit full Level 15 light. Froglights and End Rods emit Level 14. Glow Berries emit Level 12. Amethyst and Redstone Torches emit soft ambient illumination.
+
+- Full Underwater & Waterlogged Support: Submerging in ocean trenches or aquifers keeps glowing with complete waterlogged block retentionno air pocket glitches or broken water flow!
+
+- Quick Offhand Torch Swap: Sneak and use an offhand torch to swap or light your path effortlessly while keeping your main hand equipped with a sword or pickaxe.
+
+Preview: Holding a torch or lantern dynamically casts real-time lighting even while exploring underwater.
+
+3. Smart 0-Tick Auto-Totem & Java Regeneration
+
+Designed specifically for intense survival, hardcore worlds, and competitive Bedrock PvP:
+
+- Instant 0-Tick Totem Refill: The split second your Totem of Undying pops, a replacement totem from your inventory is automatically transferred directly into your offhand slot. Never die to inventory lag again!
+
+- Smart Shield-Pause Logic: Actively blocking with a shield will never be overridden by auto-totem, ensuring complete combat freedom in duels.
+
+- True Java Health Saturation: Eliminates Bedrock's frustrating 4-second healing delay. When your hunger bar is full, high-saturation food (Golden Apples, Steaks, Porkchops) triggers rapid Java-style health restoration with authentic golden HUD heart animations.
+
+4. Authentic Java F3 Debug Screen & Live Durability HUD
+
+Get all critical technical data on your screen without intrusive third-party overlays:
+
+- Full F3 Debug Menu: Displays real-time FPS counter, exact player coordinates (X/Y/Z), yaw/pitch facing direction, light levels, active biome, and chunk sub-coordinates.
+
+- Live Equipment Durability: Inspect the exact remaining uses of your armor, tools, and weapons rendered right on your HUD. Switch between Numeric Count or Percentage (%) directly from

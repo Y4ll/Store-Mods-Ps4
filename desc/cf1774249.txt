@@ -1,0 +1,81 @@
+RB AI Players
+
+Add AI companions to your Minecraft Bedrock world. Invite your favorite helpers who follow you, fight beside you, gather resources, craft, smelt, farm, sleep, store items in chests, and share what they find, all without you micromanaging them.
+
+By RigidBlock.
+
+Quick start
+
+You only need one command: /rb_aip:menu.
+
+- Create or open a world and add the RB AI Players behavior pack and resource pack.
+
+- Load the world. Cheats are not required.
+
+- Type /rb_aip:menu in chat and send it. The menu opens as soon as chat closes.
+
+- Tap Invite, then pick a name. After a short delay, your companion joins you and starts following.
+
+Everything else, from telling a companion to stay put to sending it home, is in the menu. To jump straight to one companion's controls, sneak and interact with it (see The menu).
+
+The menu
+
+Run /rb_aip:menu any time. It stays up to date while it is open.
+
+Shortcut: sneak and interact with one of your own companions to open its Companion screen directly, with no command and no chat. A plain interact still opens the companion's inventory. A companion that belongs to another player keeps its normal interaction, so only its owner can open its menu this way.
+
+Main screen
+
+- Your companions, each with a live status line such as "Following, healthy".
+
+- Invite a new companion.
+
+- Teleport all of your companions to you.
+
+- Storage settings for chests.
+
+- Admin (operators only).
+
+Companion screen (tap a companion in the menu, or sneak and interact with it in the world)
+
+- Health, hunger, what it is doing right now, and how far away it is.
+
+- Follow toggle. With follow off, the companion stays and works around where it is.
+
+- Teleport to me.
+
+- Send home. Asks you to confirm. Their inventory is saved.
+
+Storage screen
+
+- Mark, exclude, or clear the chest or barrel you are looking at (see Chests and storage).
+
+- Storage mode toggle: use marked chests only, or any nearby chest.
+
+Admin screen (operators only)
+
+- Turn companion chat reports on or off for everyone.
+
+- Turn diagnostic logging on or off, per category.
+
+Menu tips
+
+- The menu cannot open while chat is open. If you run the command and nothing appears right away, wait a moment. It opens as soon as chat closes.
+
+- To mark a chest, look at the chest first, then run /rb_aip:menu and open Storage. A menu cannot be aimed, so it uses the chest you were looking at when it opened.
+
+Features
+
+Companions look and behave like real players: they have an inventory, hunger, health, worn armor, a held tool, and animations such as sneaking, sprinting, using items, drawing a bow, and sleeping.
+
+- Follow and guard. They stay with you, path around obstacles, take detours around ravines and hills, and can ride your boat. A companion defends you when you are attacked.
+
+- Combat. They fight hostile mobs with melee, bows, and shields. They back away from creepers, kite with a bow, stage against groups, and pillar up to fight outnumbered when it is safe. They flee at low health and heal with food or healing items.
+
+- Gathering. They chop logs (and replant saplings, picking up the dropped ones), mine stone and ore, strip mine, fish, and hunt animals for food. They also harvest mature crops, ripe melons, and sweet berries, and till dirt beside water to plant seeds when food is short.
+
+- Exploring. With nothing else to do, a companion wanders to new areas to look for logs, stone, ore, or animals it needs. It stays within a limited range of you (or of where it started, with follow off), avoids night and low health, and bridges, digs, or tunnels past terrain that blocks the way.
+
+- Crafting and smelting. They place a crafting table when needed, craft tools, armor, torches, chests, and beds, and cook or smelt at a furnace. They pick up a dropped table or furnace afterwards.
+
+- Survival instincts. They eat when hungry, equip the best armor, merge worn duplicate gear, place torches in the dark, escape pits and hazards (lava, fire, powder snow, water), and keep health regenerating. Th

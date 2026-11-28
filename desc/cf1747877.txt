@@ -1,0 +1,35 @@
+Cyanora Shader brings bright cyan skies, soft glowing light and a calm, vibrant atmosphere to Minecraft Bedrock. Every biome gets its own look, backed by custom lighting, color grading, fog, water and PBR ores.
+
+Features
+
+- Bright days: Clear cyan skies and soft, glowing sunlight.
+
+- Bright cyan skies with soft, glowing sunlight and a calm, vibrant mood
+
+- Rich color grading for deeper contrast and lively colors in every biome
+
+- Darker nights with a soft, gentle moon glow
+
+Feature
+
+- Cyan Dawn Glow: warm sun-to-cyan horizon gradients at sunrise and sunset.
+
+- Soft Volumetric Fog: light god-ray haze that drifts through forests and valleys.
+
+- Crystal Water: rippling caustics and clear, turquoise water.
+
+- Dynamic Soft Shadows: smooth, high-resolution shadows from every block.
+
+- Vibrant Color Grading: boosted contrast and saturation for punchy, calm colors.
+
+Installation
+
+- Open the downloaded .mcpack file to import it into Minecraft.
+
+- Activate Cyanora Shader under Settings Global Resources.
+
+- Turn on Vibrant Visuals in Settings Video and load into your world.
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21.80 or later

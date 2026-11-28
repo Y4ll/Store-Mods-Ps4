@@ -1,0 +1,23 @@
+HORIZONS+
+
+HORIZONS+ is a visual enhancement resource pack for Minecraft Bedrock, designed to refresh the game's skies, atmosphere, and natural environment.
+
+Features
+
+- Custom Overworld sky featuring auroras, galaxy visuals, and rainbows.
+
+- Biome-specific fog and atmospheric colors.
+
+- Custom water colors and transparency.
+
+- Updated sun, moon, weather, and shooting-star textures.
+
+- Enhanced rain effects, including splashes, puddles, and wind wisps.
+
+- Falling-leaf particles for multiple tree types.
+
+- Updated vegetation, foliage, flowers, crops, and plant textures.
+
+Compatibility: Minecraft Bedrock 1.26.0+
+
+Credits: ARGEE

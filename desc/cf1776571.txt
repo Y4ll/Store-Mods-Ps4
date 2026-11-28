@@ -1,0 +1,52 @@
+BETA API MUST BE ENABLED IN EXPERIMENTAL SETTINGS WHEN CREATING WORLD
+
+# The Shooting Star (Temu)
+
+**One scratched-up remote. One red button. A satellite on the other end.**
+
+The Shooting Star (Temu) brings orbital strikes, cosmic weapons and full cinematic cutscenes to Minecraft Bedrock. Pick a skill from the remote, aim at the ground, and watch the sky answer.
+
+## Skills
+
+- **SS-01 Railgun**: a red orbital beam punches a deep crater straight down from the sky.
+- **SS-02 Meridian**: everything it hits is taken into a world cut into giant squares, stretching endlessly down to the void.
+- **SS-03 Gungnir**: a spear flung all the way from Jupiter.
+- **SS-04 Seven Stars**: seven craters land in the shape of the Big Dipper.
+- **SS-05 Tesseract**: lifts the ground into the air.
+- **SS-06 Gravitia**: banishes the land, and anyone caught in it, to Imaginary Space, an endless void of glowing boxes.
+- **SS-21 Quasar**: a relativistic jet carves out a spiral crater.
+- **TON 618**: the largest black hole known falls to Earth and pulls everything in.
+- **SA-01 Halley**: a comet ploughs a frozen trench across the land.
+
+## Cinematic cutscenes
+
+Every strike can play its own film before it hits, with sound.
+
+- Turn cutscenes on or off in the remote.
+- **Play for everyone**: nearby players watch the cutscene with you.
+- Double-tap the remote during a cutscene to skip it, just for you.
+- Choose the cutscene frame rate in Settings: 10, 15, 20 or 30 FPS.
+
+## Other dimensions
+
+Meridian and Gravitia send players into their own dimensions. The only way back is the Stellar Remote: open it and tap **Leave dimension now**.
+
+## Settings
+
+Change zone shape, damage, radius, camera shake, Meridian square size, cutscene FPS and performance options, all from inside the remote.
+
+## How to use
+
+1. Get the **Stellar Remote** from the creative inventory.
+2. Use it to open the menu and pick a skill.
+3. Aim at the ground and use the remote to lock the target.
+4. Press **Fire** and enjoy the show.
+
+## Requirements
+
+- Minecraft Bedrock Edition (latest version)
+- **Beta APIs** experiment turned ON (needed for the Meridian and Gravitia dimensions)
+
+Works on mobile, tablets, consoles and PC.
+
+everything including sounds models textures were made from scratch for bedrock

@@ -1,0 +1,35 @@
+This addon adds new Necromancer mobs which spawn at night on land, in the ocean, or in the Nether. There are three types of necromancer and two types of new undead. They are based off Minecraft Dungeons.
+
+Mobs
+
+Sunken Skeleton
+
+Sunken Skeletons are skeletons with coral growing on them. They spawn in coral oceans or when summoned by a Drowned Necromancer. They shoot powerful diamond harpoons which travel through water. There are 3 levels of strength. Level 1 has 10 hearts. Level 2 has 17 hearts. Level 3 has 30 hearts.
+
+Drowned Sailor
+
+Drowned Sailors are drowned who wear armor or are covered in sea grass. They spawn anywhere in the ocean and when summoned by a Drowned Necromancer. They can ride zombie nautilus but only when summoned by a Drowned Necromancer. They can also weild tridents and frequently do when summoned. Like with the sunken skeletons, there are 3 levels. Level 1 has 10 hearts. Level 2 has 17 hearts. Level 3 has 30 hearts.
+
+Skeleton Necromancer
+
+Skeleton Necromancers are tall skeletons with cloaks and a staff. They spawn on land at night and attack the player by shooting damaging orbs or by summoning zombies and skeletons. They have 25 hearts and drop 35 experience.
+
+Drowned Necromancer
+
+Drowned Necromancers and drowned with a gold crown and a staff. They spawn in Coral Oceans at anytime during the day and attack the player using damaging orbs or by summoning drowned, sunken skeletons, drowned sailors, or drowned riding zombie nautilus. This mob is considered a mini-boss and has a boss bar.
+
+Withered Necromancer
+
+Withered Necromancers appear to be a wither skeleton form of the skeleton necromancer. They summon wither skeletons and shoot orange orbs which inflict withering on it's target. They can drop wither skeleton skulls. They can be found in Soul Sand Valleys.
+
+Other
+
+Discord link
+
+Experiments
+
+None are required
+
+Compatibility
+
+Should be compatible with any other addon.

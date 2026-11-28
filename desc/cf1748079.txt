@@ -1,0 +1,75 @@
+X-Ray + Glowing Ores
+
+Make mining easier with X-Ray + Glowing Ores by FleetMc Studio! This lightweight Minecraft Bedrock resource pack makes common blocks invisible, helping you spot valuable ores throughout the Overworld, Nether, and End. It also features outlined ores designed to glow with Vibrant Visuals.
+
+X-Ray Vision
+
+Common underground blocks become invisible, giving you a clearer view of caves, terrain, and hidden resources. Spend less time digging through stone and more time searching for valuable ores.
+
+Glowing Ore Outlines
+
+Ores feature outlined textures that can glow with Vibrant Visuals, making them easier to recognize against surrounding blocks.
+
+Supported Dimensions
+
+- Overworld: Find ores through invisible stone, deepslate, dirt, and other common blocks.
+
+- Nether: Spot resources through invisible netherrack, basalt, blackstone, and other blocks.
+
+- End: See through End Stone to explore the terrain more easily.
+
+Recommended Settings
+
+- Turn off Smooth Lighting in your video settings for a clearer X-Ray view.
+
+- Use a Night Vision Potion to improve visibility in dark areas.
+
+- Alternatively, try my Night Vision++ resource pack for better visibility.
+
+- Vibrant Visuals is optional and can enhance the glowing ore appearance.
+
+Features
+
+- Lightweight X-Ray resource pack.
+
+- Hides common blocks across all three dimensions.
+
+- Glowing-style outlined ore textures.
+
+- Designed to enhance ore visibility.
+
+- Includes regular and deepslate ore textures.
+
+- Helps locate valuable resources more easily.
+
+- Resource pack with no additional gameplay mechanics.
+
+How to Install
+
+- Download the X-Ray + Glowing Ores resource pack.
+
+- Open the downloaded .mcpack file with Minecraft to import it.
+
+- For a world, open World Settings Resource Packs My Packs and activate it.
+
+- For global use, open Settings Global Resources My Packs and activate it.
+
+- Adjust your video settings as recommended above for the best viewing experience.
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21.120+
+
+Created by FleetMc Studio
+
+Support FleetMc Studio
+
+If you enjoy this resource pack and would like to support future Minecraft Bedrock projects, consider supporting FleetMc Studio on Ko-fi. I'm currently saving for a new laptop so I can create bigger, higher-quality addons, maps, and texture packs with faster updates and more features. Every contribution helps bring future projects to life.
+
+Report a Bug
+
+Also, give your rating by scrolling down
+
+Giveaway
+
+Win $5 Gift Card Giveaway

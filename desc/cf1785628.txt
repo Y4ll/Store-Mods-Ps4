@@ -1,0 +1,37 @@
+Giant Tsunami Summon
+
+Call a massive tsunami down on your world. This add-on adds a 22-block-wide giant wave that rolls across the land, smashes through blocks, floods the ground behind it, and pushes and damages anything in its path.
+
+Features
+
+Giant Wave: a huge animated wave with its own custom model, textures, splash and mist particles, and a roar sound.
+
+Tide Horn: a glowing, enchanted-looking horn that summons the wave. It has a 30-second cooldown.
+
+Two ways to summon: Use the horn to make the wave appear about 45 blocks in front of you, heading straight at you. Sneak and use the horn to make it rise behind you and chase you in the direction you're looking.
+
+Destruction: the wave breaks blocks in its path and scrapes up soft ground like dirt, sand and gravel. It respects the mobgriefing gamerule, so it won't destroy anything if mob griefing is off.
+
+Flooding: it leaves temporary water behind as it passes.
+
+Knockback and damage: it throws players and mobs around and does damage over time.
+
+Auto-despawn: the wave removes itself when no player is nearby.
+
+Spawn egg: the wave can also be spawned with a spawn egg or the /summon command.
+
+Recipe: Tide Horn (crafting table)
+
+[Prismarine Shard]
+[Prismarine Shard] [Heart of the Sea] [Prismarine Shard]
+[Nautilus Shell]
+
+Requirements
+
+Minecraft Bedrock 1.21.60 or newer
+
+Enable the Beta APIs toggle in your world settings if the script doesn't run
+
+Both packs (Resource Pack and Behavior Pack) must be active on the world
+
+Tip: Run! The wave moves at about 9 blocks per second. Building on high ground is your best defense.

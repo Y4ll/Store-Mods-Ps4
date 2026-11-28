@@ -1,0 +1,227 @@
+Every Kill Makes Me STRONGER!
+
+Every kill makes you stronger. Every level unlocks new powers. How powerful can you become?
+
+What if every mob you defeat made you permanently stronger?
+
+In this addon, every successful kill rewards you with Power. Collect enough Power to level up, unlock powerful abilities, and transform yourself into an unstoppable survivor!
+
+Start as a Rookie, fight your way through increasingly dangerous creatures, and eventually reach the legendary GODLIKE rank.
+
+Your journey to ultimate power begins with your first kill!
+
+FEATURES
+
+1. Power Progression System
+
+Every eligible creature you defeat grants Power.
+
+Different enemies reward different amounts:
+
+Enemy Type
+Power Reward
+
+Normal Mobs
++1 Power
+
+Elite Mobs
++5 Power
+
+Wither
++25 Power
+
+Ender Dragon
++25 Power
+
+Every 5 Power = 1 Level Up!
+
+Your progression is capped at 250 Power and Level 50.
+
+2. Unlock Powerful Abilities
+
+As your Power Level increases, you gradually unlock new status effects.
+
+Ability
+Unlock Level
+Maximum Level
+
+Speed
+Level 3
+V
+
+Strength
+Level 5
+V
+
+Jump Boost
+Level 8
+III
+
+Health Boost
+Level 10
+III
+
+Fire Resistance
+Level 18
+I
+
+Resistance
+Level 20
+II
+
+Regeneration
+Level 25
+II
+
+Abilities automatically improve at higher Power Levels.
+
+The more you fight, the stronger you become!
+
+3. Rank System
+
+Your Power Level determines your current rank.
+
+Power Level
+Rank
+
+04
+ROOKIE
+
+59
+AWAKENED
+
+1019
+WARRIOR
+
+2029
+CHAMPION
+
+3039
+ELITE
+
+4049
+LEGEND
+
+50
+GODLIKE
+
+Can you reach GODLIKE?
+
+4. Kill Rewards
+
+Every successful kill gives you a short burst of Regeneration I.
+
+This gives you a small recovery bonus after combat and encourages an aggressive survival playstyle.
+
+5. Live Power Display
+
+Keep track of your progression without opening complicated menus.
+
+The addon displays:
+
+- Current Power Level.
+
+- Power gained from your latest kill.
+
+- Total number of kills.
+
+- Progress toward your next level.
+
+- Your current rank.
+
+You will also receive a notification whenever you reach a new Power Level!
+
+6. Persistent Progression
+
+Your Power and kill statistics are saved individually.
+
+- Your progress survives death.
+
+- Your progression is retained when leaving and rejoining the world.
+
+- Previously unlocked abilities are restored when you respawn.
+
+No need to start your progression over after every death!
+
+7. Multiple Ways to Earn Power
+
+Defeat enemies through direct combat or use projectiles whose player ownership is recognized by the Script API.
+
+Your kills count toward your personal progression when the game identifies you as the killer.
+
+PROGRESSION GOALS
+
+Your ultimate objective is to reach the maximum Power Level.
+
+Milestone
+Requirement
+
+First Awakening
+Level 5
+
+Become a Warrior
+Level 10
+
+Become a Champion
+Level 20
+
+Become an Elite
+Level 30
+
+Become a Legend
+Level 40
+
+Reach GODLIKE
+Level 50
+
+250 Power. 50 Levels. One ultimate survivor.
+
+HOW TO PLAY
+
+- Install the addon and activate its Behavior Pack.
+
+- Enter your survival world.
+
+- Start defeating mobs to earn Power.
+
+- Collect Power and unlock new levels.
+
+- Gain powerful abilities as you progress.
+
+- Defeat elite enemies and bosses for massive rewards.
+
+- Reach Level 50 and become GODLIKE!
+
+THE ULTIMATE CHALLENGE
+
+Can you reach Level 50 without giving up?
+
+Can you defeat the Wither and Ender Dragon to gain massive amounts of Power?
+
+Can you become the strongest player in your world?
+
+Every Kill Makes Me STRONGER!
+
+COMPATIBILITY
+
+- Minecraft Edition: Bedrock Edition
+
+- Minimum Version: 1.21.0
+
+- Script API: @minecraft/server 1.11.0
+
+- Required Pack: Behavior Pack
+
+- Experimental Features: No Beta APIs required.
+
+IMPORTANT NOTES
+
+- This addon uses the Minecraft Script API.
+
+- Power progression is capped at Level 50.
+
+- Some projectile kills may not count if the game does not expose their player ownership.
+
+- External Behavior Packs using Script API can disable achievements in the affected world. Achievements cannot be guaranteed while this addon is active.
+
+Tip: Create a separate survival world to enjoy the add

@@ -1,0 +1,93 @@
+Lunar Client BE [MCPE / PC] Crystalline Edition
+
+The Definitive Esports PvP & Aesthetic Client for Minecraft Bedrock Edition (1.20 - 1.21+)
+
+Welcome to Lunar Client BE [Crystalline Edition] an all-in-one competitive PvP client and visual overhaul built 100% natively from scratch for Minecraft Bedrock Edition (Windows 10/11 PC, Android/MCPE, iOS, and Consoles).
+
+Forget sloppy Java ports and recycled textures. Lunar Client BE delivers a unified, high-performance aesthetic: deep obsidian bases, razor-sharp crystalline geometry, and luminous ice-blue accents designed specifically for competitive combat and seamless FPS.
+
+Key Highlights at a Glance
+
+- 100% Original Crystalline PvP Combat Items No copied assets; completely bespoke weapons, tools, and gear.
+
+- Low-Profile Lunar Shield & Low-Fire Overlay Maximize combat screen clearance and peripheral vision.
+
+- Celestial Moon Spirit Totem Custom idol with glowing cyan eyes and crystalline star burst effects.
+
+- Modern Centered Esports Hub Sleek main menu, dark glass containers, and responsive UI controls.
+
+- 4 Built-in Subpacks Switch between Competitive, Balanced, Minimalist, and Performance modes with a single click.
+
+- Zero Lag & Server Safe 100% compatible with The Hive, CubeCraft, NetherGames, and Zeqa.
+
+1. Complete Combat & Item Overhaul
+
+Every single combat item has been re-engineered for maximum competitive clarity and elegance:
+
+Bespoke Diagonal PvP Swords
+
+- Shorter, cleaner PvP silhouette designed for fluid combo tracking and fast target acquisition.
+
+- Unique material identity:
+
+- Wood: Sleek carved timber blade with dark grip.
+
+- Stone: Rugged, honed slate edges with chipped accents.
+
+- Iron: Polished mirror-silver geometry with clean glint.
+
+- Gold: Regal warm gold blade with subtle crystalline luster.
+
+- Diamond: Signature Lunar cyan crystal blade with ice-blue guard.
+
+- Netherite: Dark graphite core with silver-forged edge lines.
+
+- Star-gem quillons, octagonal pommels, and razor apex tips on every blade.
+
+24 Crystalline Tools & Mace
+
+- Axes, Pickaxes, Shovels, and Hoes featuring forged pommel caps, silver ferrules, and reinforced hafts.
+
+- 1.21 Heavy Core Crystalline Mace with devastating visual weight and ice-blue impact accents.
+
+Custom Crystalline Lunar Shield
+
+- Dark obsidian face framed by a 1px glowing ice-blue rim and centered crescent moon emblem.
+
+- Low-Profile Combat Model: Repositioned in first-person view to eliminate the obstructive vanilla shield block while preserving 100% blocking clarity.
+
+Celestial Moon Spirit Totem
+
+- Unique celestial idol featuring glowing cyan eyes, crescent chest motif, and ethereal crystalline wings.
+
+- Elegant cyan-white particle burst on activation instead of screen-blinding yellow clutter.
+
+Clean Low-Fire Overlay
+
+- Combat-focused low-fire design: upper 60% of the screen remains completely crystal clear.
+
+- Low corner flame lick with deep orange/red base and subtle blue-hot highlights. Full soul fire support included.
+
+High-Readability Utility & Projectiles
+
+- Golden Apple & Enchanted Apple: 3D faceted gold gloss with crystalline cyan leaf.
+
+- Ender Pearl: Dark cosmic core with luminous cyan refraction ring.
+
+- Fishing Rod: Graphite and silver cast rod with ultra-clean line visibility.
+
+- Projectiles: Aerodynamic faceted snowballs, polished eggs, and clean arrow indicators.
+
+- Potion Flasks: Hexagonal crystal vials with instant color-coded identification.
+
+- Armor Icons: 20 polished, uniform armor icons across Leather, Iron, Gold, Diamond, and Netherite.
+
+- Crit & Hit Particles: 4-point ice-blue star sparks for crisp hit confirmation.
+
+2. Esports Client Interface & Translucent HUD
+
+- Centered Esports Main Menu: Modernized start screen featuring the prominent circular crescent moon emblem, Play Game hero button, and direct access to vanilla Settings.
+
+- Midnight Glass Containers: Translucent inventory, crafting table, chest, furnace, and brewing stand interfaces so you never get snuck up on while looting.
+
+- Clean Crosshair O

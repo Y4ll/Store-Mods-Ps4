@@ -1,0 +1,60 @@
+AI Player Plus The Ultimate Smart Survival Companion Add-On
+
+Created by: GURJAR
+Supported Versions: Minecraft Bedrock Edition / MCPE 1.20.80+ | 1.21+ | 1.26+ (Mobile, Windows 10/11, Console)
+Experimental Toggles Required: None! (Works in 100% Standard Survival Worlds)
+
+Overview
+
+Tired of playing solo survival all alone? AI Player Plus (created by GURJAR) brings a fully autonomous, intelligent AI Player Companion directly into your Minecraft Bedrock world!
+
+Featuring an iconic Cyan Slime Gamer in a Creeper Hoodie & Pro Headset, your AI Player+ behaves like a real multiplayer teammate fighting hostile monsters alongside you, chopping down trees, mining stone and rare ores, harvesting crops, lighting up dark caves with torches, building instant shelters, healing you during boss fights, and storing items inside a 27-slot backpack with a built-in Auto-Crafter!
+
+High-Tech "AI+" Handheld Controller (24+ Working Commands!)
+
+The moment you join any world, you automatically receive the custom AI Player+ Controller (gurjar:ai_remote) in your inventory!
+Simply Right-Click (PC) or Long-Press / Tap Screen (Mobile) while holding the AI+ Controller to automatically spawn your AI Player+ and open the 24-Option Command Dashboard!
+
+1. Personalization & Custom Naming
+
+- >> 01. Spawn / Teleport AI Player+ To Me: Instantly spawns your AI Player+ or teleports them straight to your location.
+
+- >> 02. Rename AI Player+ (Any Custom Name): Open the custom rename menu and type any name you want for your AI Player! Their overhead floating nametag and live chat messages update immediately.
+
+2. Dynamic Combat: Bare Hands vs. 3D Sword System
+
+- >> 03. Give Held Sword / Weapon / Tool: Hand your AI Player any Sword, Axe, or Pickaxe!
+
+- Bare Hands Mode (Default): Fights with bare fists (4 Attack Damage) and no sword in hand.
+
+- Equipped Weapon Mode: The moment you give them a Sword or Weapon, a real 3D Sword visibly appears in their right hand and their attack power upgrades automatically (Wooden: 7 DMG | Stone: 8 DMG | Gold: 9 DMG | Iron: 10 DMG | Diamond: 14 DMG | Netherite: 18 DMG)!
+
+- >> 04. Switch to Bare Hands (Unequip Weapon): Instantly switch back to unarmed combat at any time.
+
+- >> 05. Attack Nearest Zombie / Monster Now: Command your AI Player+ to immediately charge and eliminate the nearest hostile mob within 16 blocks.
+
+- >> 06. Auto-Combat Defense Toggle [ON / OFF]: Actively guards you against Zombies, Husks, Drowned, Skeletons, Creepers, Spiders, Pillagers, Vindicators, Witches, Endermen, Piglins, Blazes, and Wardens! Plus, hostile Zombies and Monsters naturally aggro and fight your AI Player+ just like a real player.
+
+3. Smart Movement & Navigation Modes
+
+- >> 07. Follow & Wander Naturally Near Me: Follows you across the world, sprints to catch up, jumps over obstacles, and swims across water.
+
+- >> 08. Stay Here / Guard Spot (Sit Pose): Holds position and guards your base while in a sitting pose.
+
+- >> 09. Patrol & Explore Surrounding Area: Roams and scouts the surrounding area while staying near you.
+
+- >> 10. Fly / Hover Mode [Toggle ON / OFF]: Activates levitation/hover flight mode with cloud particles so your AI Player+ can cross ravines and cliffs easily.
+
+- >> 11. Speed II & Parkour Boost [Toggle ON / OFF]: Grants permanent Speed II + Jump Boost to your AI Player+ for ultra-fast travel.
+
+4. Autonomous Survival & Resource Tasks
+
+- >> 12. Task: Chop Nearby Wood Logs (x12): Scans for nearby trees, breaks up to 12 wood logs, and stores them inside the AI Backpack.
+
+- >> 13. Task: Mine Stone & Coal (x16): Mines nearby Stone, Cobblestone, Deepslate, and Coal Ore into the backpack.
+
+- >> 14. Task: Find & Mine Iron/Gold/Diamond: Scans for nearby Iron, Gold, Copper, Lapis, Redstone, Emerald, and Diamond Ores, mines them, and auto-smelts raw ores into ingots!
+
+- >> 15. Task: Farm & Replant Mature Crops: Harvests mature Wheat, Carrots, Potatoes, and Beetroots and automatically replants the seeds!
+
+- >> 16. Task: Clear Tall Grass, Flowers & Land: Cl

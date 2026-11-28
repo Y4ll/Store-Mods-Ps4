@@ -1,0 +1,93 @@
+Halloween Horror
+
+THE DARKNESS IS WATCHING.
+
+Halloween Horror transforms Minecraft Bedrock into a much darker survival experience filled with disturbing creatures, unpredictable encounters, haunted structures, creepy sounds, and a flashlight that can become your most important tool. The add-on includes nine custom horror entities, including The Halloween King boss, haunted cabins and graveyards, a horror event director, 79 custom-created sounds, and an in-game settings system
+
+Survivor's Flashlight
+
+Every player automatically receives the Survivor's Flashlight. If it disappears from your inventory, the add-on gives it back, including after death, respawning, dimension changes, or /clear. Each multiplayer player gets their own flashlight.
+
+Use the flashlight to illuminate the darkness and defend yourself against many of the creatures.
+
+- Use / Right-click: turn the flashlight on or off
+
+- Sneak + Use: open the settings menu
+
+- Unlimited use no batteries required
+
+- Custom 3D model with glowing lens
+
+- Particle-based beam and temporary invisible light blocks
+
+- Creatures can react differently when caught in the beam
+
+Nine Horror Creatures
+
+The darkness is populated by custom entities with their own models, textures, animations, behaviors, loot, and reactions to light.
+
+Smiling Horror
+
+A towering creature with extremely long arms, black eyes, and a huge smile. It may watch from a distance before slowly approaching or suddenly sprint toward you when you look away. Keep the flashlight on its face long enough and it may flee.
+
+Crawling Nightmare
+
+A fast creature that moves on all fours and can leap toward the player. Light forces it to retreat temporarily, but it may return even more aggressively.T
+
+Weeping Ghost
+
+A floating, semi-transparent ghost. You may hear it crying somewhere in the darkness before the crying suddenly stops. Shortly afterwards, the hunt begins. Sustained flashlight exposure can drive it away.
+
+Window Watcher
+
+A harmless black figure with bright eyes that simply watches you. It can appear near haunted cabins or between distant trees and disappears when approached, stared at, or illuminated.
+
+Faceless Stalker
+
+A tall faceless figure that only moves while nobody is looking at it. Keep it in sight and use your flashlight carefully.
+
+Cursed Doll
+
+A cracked porcelain doll carrying a knife. It can remain dormant inside haunted cabins until you get too close. The flashlight can freeze it temporarily, but it eventually becomes immune for a short time.
+
+Shadow Beast
+
+A fast four-legged monster with red eyes, horns, spikes, and fangs. Light can scare it away, but sometimes it hides just outside the beam before attacking again.
+
+Pumpkin Reaper
+
+A powerful pumpkin-headed creature carrying a scythe. It appears during special Harvest Nights and cannot simply be stopped by the flashlight light only slows it temporarily.
+
+The Halloween King
+
+The main boss: a gigantic skeletal king with a pumpkin crown, glowing heart, cloak, and lantern staff.
+
+The Halloween King Boss Fight
+
+The Halloween King has multiple phases and uses the flashlight as part of the fight mechanics.
+
+During the battle he can:
+
+- Perform a powerful Ground Slam
+
+- Summon Cursed Dolls
+
+- Create a Shadow Veil that absorbs damage
+
+- Teleport behind the player
+
+- Summon Shadow Beasts during the final phase
+
+Shining your flashlight into his face can interrupt certain attacks. During the Shadow Veil phase, sustained light can burn away the shield and expose his glowing heart, causing attacks to deal double damage for a short time. Light alone cannot defeat him.
+
+Horror Events
+
+The add-on contains a director system that creates rare encounters in dark places such as nighttime areas, caves, forests, and buildings. The frequency depends on your selected intensity. I Made project with AI.
+
+Possible events include:
+
+- A creature appearing behind you
+
+- Footsteps directly behind you with nothing there when you turn around
+
+- A Smiling Horror appearing at the edge of your v

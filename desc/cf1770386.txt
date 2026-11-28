@@ -1,0 +1,33 @@
+Never guess a mobs health again. Look at any mob and its exact health appears above it with a heart icon, while floating numbers pop up for every hit you land and every heal it gets.
+
+Features
+
+- Exact health shown above any mob you look at
+
+- Floating red -damage numbers on every hit
+
+- Floating green +heal numbers when a mob recovers
+
+- Health stays visible for a few seconds after a hit
+
+- Works from up to 24 blocks away
+
+- Custom heart icon
+
+- Works for each player in multiplayer
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.80 or newer
+
+- Both packs must be imported (the Resource Pack is linked to the Behavior Pack and activates with it)
+
+Installation
+
+- Download and import both packs into Minecraft
+
+- Create a new world or edit an existing one
+
+- Activate Health Bars | Damage Indicators under Behavior Packs
+
+- Load into your world and look at any mob

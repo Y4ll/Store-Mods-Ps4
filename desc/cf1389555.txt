@@ -1,0 +1,12 @@
+Flowering Crops are:
+-- Beetroots
+-- Carrots
+-- Potatoes
+-- Wheat texture is already changed when it becomes full grown by default.
+
+This pack was originally made by LadyTwilight for Java Edition and was ported by me to Bedrock Edition.
+
+For the original Java Version:
+Twilight's Flowering Crops | LadyTwilights's Profile (Now BlossomWisteria)
+
+Owner's Permission:

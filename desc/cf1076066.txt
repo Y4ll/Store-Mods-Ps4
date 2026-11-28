@@ -1,0 +1,35 @@
+Firstly: There is a legacy version of Rocks+, the version from 1.16-1.19 and the Modern one created using latest features in 1.21!
+
+Rocks+ : Legacy Version, with over 130 structures!
+
+Rocks+ Modern: Revamped and Renewed but with less structures right now
+
+Both Version work on 1.21 and will work 1.21 beyond!!
+
+No toggles are needed for this addon, just activate the behavior pack and thats it!
+
+If you would like to use this in an addonpack/modpack please ask!
+
+Rocks+ Modern
+
+Adds about 5 structures/patterned generations that have 5-12 variants of each! You will see different sized rocks based on its rock size. Larger rocks are significantly rarer.
+
+Rocks+ Modern Currently just adds structures that are not invasive to progress but adds that extra touch to your world.
+
+Rocks+ Legacy (V7)
+
+THIS VERSION STILL WORKS in >1.21
+
+This addon adds a whole load of new rock based structures with varying features! Adds structures to all biomes and dimensions! (Has quirks of 1.16-1.19 based structures!)
+
+V1-V4 adds rocks specific to forests, Arid areas, snowy based areas, and underwater!
+
+V5 adds rocks to the Nether/End!!!
+
+V6 adds anomalies and Underground Caverns! Super Rare.
+
+Also multiple misc, structures that are stone based.
+
+Rocks+ Legacy has Subpack options!
+
+Rocks+ Legacy was made using: Structure Feature Maker from Download/Tutorial (Machine Builder)

@@ -1,0 +1,34 @@
+Gear Holster
+
+Your character carries what you carry. Gear Holster shows the weapons and tools from your hotbar on your players back, adding detail and realism to every adventure.
+
+Gear Holster looks good from every angle. The trident, bow and sword stay neatly crossed over your back as you turn or move. Each weapon sits at its own angle, so nothing clips or overlaps, and your character looks properly geared up in any outfit, from plain clothes to full armor.
+
+Gear Holster works with armor. Your trident, bow and sword stay visible on your back over full diamond armor and other sets. They sit neatly on top without clipping through the armor, so you can see which weapons youre carrying in any outfit.
+
+Gear Holster now shows your spear on your back, with a long shaft and a solid 3D head that looks good from every angle. It crosses over your bow and sword without overlapping, and it takes the tridents spot when you arent carrying a trident.
+
+Your pickaxe rides on your back while it's in your hotbar.
+It rests diagonally across your shoulders, so your tools stay in view and out of the way.
+
+Spear Features
+
+- 7 tiers for swords, axes and pickaxes: Wood, stone, copper, iron, gold, diamond and netherite, each with its own colors.
+
+- Solid 3D model: The long shaft and full head look good from every angle.
+
+- Trident first: The trident keeps the back slot, and the spear takes it when you have no trident or its in your hand.
+
+- Smart hiding: The spear hides when you hold it, and the sword and axe move to your hip.
+
+Note: Weapons on your back only show in third person (F5).
+
+Installation
+
+- Download the pack and open the .mcpack file. Minecraft imports it automatically.
+
+- Go to Settings > Global Resources and activate Gear Holster.
+
+- Choose your priority option under the packs settings.
+
+- Start a world and put weapons in your hotbar.

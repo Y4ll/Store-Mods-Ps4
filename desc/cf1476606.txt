@@ -1,0 +1,8 @@
+No Particle FPS disables every in-game particle effect rendered by Minecraft's engine smoke, explosions, splash effects, and more cutting GPU/CPU load and unlocking a major performance boost, especially on low-end devices and mobile.
+
+Why use this pack?
+
+Significantly higher, more stable FPS
+Smoother gameplay with zero particle-related lag
+Great for low-spec phones, tablets, and older PCs
+Lightweight no impact on world files or gameplay mechanics

@@ -1,0 +1,19 @@
+Every time you enter the cave, sounds will echo
+
+Inspired by Sound Physics Remastered
+
+When in small caves, the small spaces will have a slight echo
+
+When in large caves with big space, the sound will be louder
+
+Note:Small caves or those too close to the ground will not have an echo
+
+Comment if you find a bug
+
+Turn on BETA APIS
+
+NOTE: Do NOT reupload, redistribute, or publicly modify this addon without explicit permission
+
+Private modifications for personal use are allowed
+
+PLEASE GIVE FEEDBACK IN THE COMMENT

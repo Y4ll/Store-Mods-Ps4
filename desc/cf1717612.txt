@@ -1,0 +1,41 @@
+V1.2.1 only supports Bedrock version 1.26.40+. V1.3.0 needs Bedrock 1.26.60. If you're on an older version, turn on all experiments, like the Beta API, to make it work. If you want to report any problem, join my Discord. Will be coming to Minecraft Java soon. Also, I'll fix the hand flotation in 1st person in MCPE in the next update.
+
+DO NOT STEAL, RE-UPLOAD, OR PORT THIS ADDON!
+
+This project is built entirely from scratch using custom code, advanced scripts, unique 3D models, custom animations, and curated sound effects. Transforming, recoding, or porting any of these assets to Minecraft Java Edition or Bedrock without my explicit permission is a direct violation of copyright law. I am actively monitoring major modding platforms. Creators who copy-paste, decompile, or steal my custom assets and code will be reported and taken down immediately.
+
+Case Example: The user karadayi directly plagiarized and illegally ported my entire custom framework, including my source code, Bedrock animation systems, 3D assets, and full audio library (.ogg files) into their Java mod Divine Adaptation Cursed Domains. Their project has been officially investigated and taken down.
+
+Respect original creators. If you want to use my assets for a showcase or a separate project, ask first. Unauthorized stealing, obfuscating, or re-uploading my work will result in immediate DMCA takedown reports.
+
+Official downloads are only here and on my MCPEDL page (mcpedl.com/user/xvoidkittyx). The full license is inside the pack (LICENSE.txt).
+
+Inspired by Eight-Handled Sword Divergent Sila Divine General Mahoraga from Jujutsu Kaisen. Whatever hurts you once will never hurt you the same way again.
+
+Wheel of Adaptation adds the wheel, a sword bound to it, your own bare-hand fighting style and a set of Mahoraga armor. Get hit by the same thing enough and the wheel spins, until that thing can't hurt you anymore. Everything comes with custom 3D models, animations, particles, sounds and a HUD.Credits: Bedrock Edition add-on (Behavior Pack + Resource Pack); enable both. Commands: /woa:mode (operators) and /woa:shake on|off (everyone).
+
+- 3 modes. Attack, Balance and Defense, switched with the new Mode Switcher. Each mode has its own strength and its own cost.
+
+- Bound items. You only craft the wheel now. Wear it and you get the Sword, the Mode Switcher and the Mahoraga armor.
+
+- Bare hands and new moves. Punch, Guard and Teleport Kick with bare hands, Air Blast for the Sword, and Dash in every mode.
+
+- 8 tiers by lore. Everything is rated from 1 Turn to 8 Turns by how complex it is, and plain hits adapt by type (blunt, slash, pierce, bite, sting).
+
+- Void adaptation and rewards. Adapt to the void, and get Breath of the Nautilus, Fire Resistance, Night Vision or a food bar that never runs out from full adaptations.
+
+- New HUD. Progress bar with percent and spins, a full list on the Mode Switcher, a version watermark and camera shake (/woa:shake off if you get motion sick).
+
+Full list in the Changelog tab. Heads up: v1.3.0 is English only, I removed the translations for now.
+
+Since I'm working on this mod alone, updates might take some time. Thanks for all the support!
+
+Worn on your head, the wheel floats above you and watches everything that hurts you.
+
+- Adapts to damage. Mobs, projectiles, weapons, other players, the environment (fire, lava, explosions, the void and so on) and harmful effects each count as their own phenomenon.
+
+- Analysis. The first hit starts the analysis and the wheel fills over time. Every hit of the same thing speeds it up (one hit per second counts). Walk away and it pauses after a minute, but the progress is saved.
+
+- Spins. Every time the wheel fills it spins once. Each spin lowers the damage from that thing and heals part of your missing health.
+
+- 8 tiers by lore. Simple things need 1 spin (falls, cactus, Nausea, Poison), harder ones more (fire, lava and lightning 2, explosions 3, the void 6, the Warden and the Wither 7). 8 is kept for world-lev

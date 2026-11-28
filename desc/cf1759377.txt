@@ -1,0 +1,79 @@
+BEDROCK DYNAMIC LIGHTS
+
+THE MOST ADVANCED DYNAMIC LIGHTING ADD-ON EVER MADE FOR BEDROCK
+
+HOLD IT. DROP IT. THROW IT. SET IT ON FIRE. IT GLOWS.
+
+You're deep in a cave with a stack of torches. Place one, walk on, place another, walk on... Or just hold one, and the darkness pulls back around you wherever you go.
+
+Bedrock Dynamic Lights lights the world around everything that glows: the torch in your hand, the lantern you dropped, the blaze across the fortress, the creeper about to blow, in colour with Vibrant Visuals. And it never touches a single block you placed.
+
+COLOURED LIGHT. FINALLY.
+
+Turn on Vibrant Visuals and every light glows its true colour:
+
+- SOUL TORCHES light the cave icy blue
+
+- REDSTONE TORCHES bathe it in red
+
+- COPPER TORCHES AND LANTERNS glow green
+
+- TORCHES, LANTERNS AND FIRE cast a warm orange
+
+- AMETHYST, ENCHANTING TABLES, CRYING OBSIDIAN in purple, SEA LANTERNS in pale blue, FROGLIGHTS in their own colours
+
+No Vibrant Visuals? Everything still lights up, in classic white light.
+
+EVERYTHING THAT GLOWS, GLOWS
+
+- IN YOUR HANDS either hand, the brighter one wins. Every vanilla light at its real level: a torch is 14, a soul torch 10, a redstone torch 7. We measured every block in the game to get them right
+
+- ON THE GROUND drop a lantern and it lights where it lands. Throw it and the light flies with it
+
+- GLOWING MOBS blazes, magma cubes, glow squid, allays, vexes and end crystals light up their surroundings. The warden's glow beats with its heart
+
+- ANYTHING ON FIRE burning zombies, burning players, flaming arrows lighting their path through the night
+
+- MOBS HOLDING LIGHTS give an armor stand a lantern and it's a lamp post. A zombie that grabs your torch carries it right to you
+
+- FIREBALLS AND FIREWORKS ghast fireballs light up the Nether as they fly at you
+
+- TICKING TIME BOMBS lit TNT and creepers about to explode pulse white, faster and faster...
+
+- FLASHES explosions, lightning strikes and fireworks light up everything around them for a moment
+
+- UNDERWATER glowstone, sea lanterns and lanterns keep shining underwater. Torches go out with a sizzle and a puff of steam (or let every light work underwater, if you prefer)
+
+IT KEEPS UP WITH YOU
+
+Other dynamic light add-ons light where you were. This one lights where you're going. Sprint, gallop on a horse, ride a minecart, fly with an elytra: the light stays with you, not behind you. No flicker. No trail of light left behind.
+
+IT LEARNS YOUR OTHER ADD-ONS
+
+Got an add-on with its own glowing crystals, lamps or lanterns? Place one somewhere dark, and Dynamic Lights measures its light on the spot. From then on it glows in your hand and on the ground, like any vanilla light.
+
+No setup. No config files. No waiting for an update. Your world builds its own collection as you play. Admins can check every learned light and correct any of them.
+
+BOTH HANDS
+
+Sneak and use a light (or tap sneak twice, your choice) to swap it into your off hand, and take it back the same way. Glowstone, sea lanterns, froglights and other glowing blocks are held properly in the off hand, not stuck at the edge of the screen. The brighter hand lights the way.
+
+YOUR WORLD IS SAFE
+
+Some dynamic light add-ons delete light blocks they didn't place, wiping out builders' hidden lighting. Some can delete a block you placed where your light was. Some swap your torches for fakes or rewrite your items.
+
+Not this one. It only ever places its own invisible light blocks, only into empty air or water, and only ever removes its own. If anything is left behind after a crash, it cleans itself up within two seconds.
+
+BUILT FOR SERVERS
+
+- Light by day costs nothing. Outdoors in daylight, no light blocks at all. They come on by themselves at dusk
+
+- Standing still costs nothing. Blocks only change when a light moves
+
+- No scanning the world. Dropped items and mobs are tracked as they come and go
+
+- Limits you control how far from players things glow, and how many at once
+
+ONE COMMAND. TOTAL CONTROL.
+
+Type /my

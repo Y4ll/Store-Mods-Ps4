@@ -1,0 +1,7 @@
+I created a small add-on featuring the popular horror character Buddy.
+
+Add-on Features:
+
+The only thing this add-on introduces is the horror character Buddy from a popular horror movie. The mob is hostile toward the player; it has 250 health, deals 5 damage, and inflicts a slowness effect upon striking. If you manage to kill it, it drops an iron axe.
+
+That is all this add-on adds; I hope you enjoy it.

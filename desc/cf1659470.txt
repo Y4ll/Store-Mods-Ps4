@@ -1,0 +1,73 @@
+APEX Autos Realistas el addon de autos No 1 de Minecraft Bedrock
+
+No 1 de Bedrock: asi se ve el mejor addon de autos de Minecraft
+
+APEX llego al numero 1. Y no es casualidad. No es un addon de autos: es un garaje, una comisaria, un taller, una gasolinera, un puerto, un autodromo y un concesionario, todo junto, dentro de tu Minecraft Bedrock.
+
+44 vehiculos que se manejan de verdad. Choques que los destrozan. Explosiones que se oyen a lo lejos. Mega explosiones que hacen temblar el mundo. Un yate que cae como una bomba nuclear. Patrullas con sirena. Militares blindados con una ametralladora M2 .50 de verdad. Llaves con dueno. Gruas. Y una pista de carreras en medio de un bosque que se construye sola frente a tus ojos.
+
+Todo con modelos 3D reales a escala 1:1, interior completo, reflejos, lluvia que moja la pintura y faros que iluminan la noche. Otros addons traen autos de juguete. APEX trae autos de verdad. Por eso es el numero 1.
+
+Made with AI (please read)
+
+APEX: Realistic Cars is made with the help of artificial intelligence (Claude, by Anthropic). We say it up front so nobody is misled.
+
+Made with AI: the addon code (driving, physics, menus, effects), the model conversions and fixes, textures and paint, some sounds (like the M2 shot), the APEX Guide texts and this description.
+
+Made by the team: the idea and direction, choosing every vehicle, model and sound, testing every version in-game on PS4 and Android phones, finding bugs and deciding what stays.
+
+Koenigsegg Agera: modeled by the team with AI help in Blender.
+
+Other authors: their original models and sounds are not AI. They belong to them and are listed in "Creditos y licencias" (Credits and licenses).
+
+Free and fan-made: APEX is not made or endorsed by Mojang, Microsoft or any car brand.
+
+If you'd rather not use AI-made content, now you know before downloading. If you don't mind, enjoy it.
+
+Hecho con IA (leelo)
+
+APEX: Realistic Cars esta hecho con ayuda de inteligencia artificial (Claude, de Anthropic). Lo decimos de entrada para que nadie se lleve una sorpresa.
+
+Hecho con IA: el codigo del addon (manejo, fisicas, menus, efectos), la conversion y los arreglos de los modelos, las texturas y la pintura, algunos sonidos (como el disparo de la M2), los textos de la Guia APEX y esta descripcion.
+
+Hecho por el equipo: la idea y la direccion, elegir cada vehiculo, modelo y sonido, probar cada version en el juego en PS4 y celulares Android, encontrar los errores y decidir que se queda.
+
+Koenigsegg Agera: lo modelo el equipo con ayuda de IA en Blender.
+
+Otros autores: sus modelos y sonidos originales no son de IA. Son de ellos y salen en Creditos y licencias.
+
+Gratis y hecho por fans: APEX no lo hacen ni lo respaldan Mojang, Microsoft ni las marcas de autos.
+
+Si prefieres no usar contenido hecho con IA, ya lo sabes antes de descargar. Y si te da igual, a disfrutarlo.
+
+APEX en numeros:
+
+9 autos de marcas reales en 36 versiones de color
+
+2 patrullas de policia con calcomanias, barra de luces y sirena real
+
+2 vehiculos militares blindados y todo terreno; el G 63 Militar, con torreta M2 .50
+
+1 yate de lujo de 25 m con todo su interior, en 4 colores
+
+1 pista de carreras por el bosque, de ~1.440 bloques por vuelta, con ~1.000 arboles y 5 lagos
+
+1.500 CV en el auto mas potente y 420 km/h en el mas rapido
+
+427.405 triangulos en el mas detallado: el Cadillac Escalade, entero, sin recortar nada
+
+2 mega explosiones: la del auto (x4) y la bomba nuclear del yate
+
+1 Guia APEX con 16 apartados, en espanol y en ingles
+
+64 objetos en su propia pestana y 73 recetas
+
+0 huevos y 0 autos de juguete: todo se maneja, se choca, se repara, se pinta y se remolca
+
+Lo nuevo en la 5.5.0: puertas completas, y se abren TODAS
+
+Cada puerta se lleva todo lo suyo al abrirse: su panel de adentro, la manilla, el espejo y el vidrio. Ya no queda nada flotando ni pegado al auto, ni por fuera ni por dentro.
+
+Lamborghini Revuelto: el espejo ya no queda suelto adelante; se va con su puerta.
+
+McLaren F1: se fueron las p

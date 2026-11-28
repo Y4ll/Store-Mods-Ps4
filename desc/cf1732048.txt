@@ -1,0 +1,191 @@
+Smart AI Players 2.4.0 Warfare, Armies & Military Strategy
+
+Build armies. Command generals. Conquer territories. Shape the future of your civilizations!
+
+Smart AI Players 2.4.0 introduces a major expansion of the existing civilization system with advanced warfare, military strategy, army management, sieges, generals, military logistics, and international military cooperation.
+
+This update continues the existing Smart AI Players project. It does not replace the previous civilization, economy, diplomacy, or international relations systems. Instead, it connects them through a deeper military simulation.
+
+Alongside the new military features, 2.4.0 also introduces important quality-of-life improvements based on player feedback, giving you more control over bot behavior, chat, building, and assignments.
+
+What's New in 2.4.0?
+
+1. Advanced Army System
+
+Civilizations can now organize and manage structured military forces.
+
+- Unique army IDs.
+
+- Army commanders and unit composition.
+
+- Army positions, objectives, and history.
+
+- Automatic army formation.
+
+- Military reserves.
+
+- Mercenary recruitment.
+
+- Army merging and splitting.
+
+- Organized military operations.
+
+Armies are connected to the existing civilization and economy systems. Their actions, equipment, and supplies matter.
+
+2. Nine Military Unit Types
+
+Added 9 types of military units, each with its own role and requirements.
+
+Military units have:
+
+- Training and experience.
+
+- Equipment made from real Minecraft items.
+
+- Morale.
+
+- Maintenance costs.
+
+- Supplies and equipment requirements.
+
+Weapons and armor are obtained from civilization stockpiles rather than appearing from nowhere.
+
+3. Generals & Military Command
+
+Generals now play an important role in military decisions.
+
+- Military ranks.
+
+- Loyalty and reputation.
+
+- Six general personalities.
+
+- Memory of previous battles.
+
+- Independent tactical decisions.
+
+Generals can decide when to attack, wait, fortify positions, or retreat based on the situation, their personality, available forces, and battle history.
+
+4. Advanced Warfare
+
+Wars are now more than simple hostile relationships between civilizations.
+
+Added:
+
+- War declarations and justifications.
+
+- War objectives.
+
+- Military coalitions.
+
+- War scores.
+
+- War exhaustion.
+
+- Truces and ceasefires.
+
+- Surrender negotiations.
+
+- Peace treaties with conditions.
+
+Peace agreements can include cities, reparations, and prisoners.
+
+5. Sieges & City Assaults
+
+Civilizations can conduct organized sieges against enemy settlements.
+
+Siege mechanics include:
+
+- Siege camps.
+
+- Military engineers.
+
+- Battering rams.
+
+- Siege towers.
+
+- Barricades.
+
+- Watchtowers and defensive structures using actual Minecraft blocks.
+
+- Trade blockades.
+
+- Assaults and surrender.
+
+- City capture.
+
+- Economic consequences of prolonged sieges.
+
+Sieges affect both military forces and the economy of the involved civilizations.
+
+6. Military Buildings
+
+Added specialized military structures:
+
+- Barracks.
+
+- Military camps.
+
+- Arsenals.
+
+- Watchtowers.
+
+- Fortresses.
+
+- Border forts.
+
+- Military warehouses.
+
+- Training grounds.
+
+- Garrisons.
+
+- Command centers.
+
+These buildings support recruitment, training, defense, equipment storage, and military operations.
+
+7. Military Economy & Logistics
+
+Armies require real resources and economic support.
+
+Added:
+
+- Military budgets.
+
+- Unit maintenance costs.
+
+- Weapon and armor production.
+
+- Equipment purchases.
+
+- Equipment repairs.
+
+- Military taxes.
+
+- Food supplies.
+
+- Arrows and ammunition supplies.
+
+- Resource distribution from civilization warehouses.
+
+Military power now depends on the ability of a civilization to maintain its forces and supply its campaigns.
+
+8. Tactics & Intelligence
+
+Military commanders can consider battlefield conditions and intelligence when making decisions.
+
+Added tactical possibilities:
+
+- Military formations.
+
+- Ambushes.
+
+- High-ground advantages.
+
+- Bridge control.
+
+- Flanking maneuvers.
+
+- Reconnaissance.
+
+- Intelligence reliabi

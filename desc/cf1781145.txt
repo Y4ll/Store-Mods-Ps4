@@ -1,0 +1,211 @@
+FREE FIRE 3D WEAPONS ADDON [1.21+]
+
+-----------added weapons ----------
+
+------------------------------Battle Update------------------------------
+
+16 Iconic 3D Weapons Authentic Ballistics Custom Audio Interactive Physics
+
+Experience the thrill of Free Fire directly in Minecraft Bedrock! Featuring 16 fully modeled 3D weapons (15 firearms + the brand-new craftable TNT Launcher) with custom fire rates, scopes, tactical reloads, kinetic knockback, interactive world physics, and zero-delay instant damage.
+
+NEW WEAPON GAMEPLAY PREVIEW
+
+Firing vanilla TNT rockets over 55 blocks with real-time reload bar, explosion craters, smoke trails, and Supply Air Drops!
+
+1. TNT LAUNCHER
+
+NEW EXPLOSIVE LAUNCHER
+
+Blast Power: 4.0 AoE TNT Explosion
+
+Fire Mode: Single-Shot Launcher (Reloads with Vanilla TNT)
+
+Effective Range: 55 Blocks
+
+Heavy RPG launcher built with vanilla ingredients that fires armed TNT projectiles across long distances.
+
+2. AK47
+
+ASSAULT RIFLE
+
+Damage: 8 per shot (4 Hearts)
+
+Fire Mode: Full-Auto (6.7 rounds/sec)
+
+Effective Range: 60 Blocks
+
+High-caliber assault rifle with heavy single-shot stopping power.
+
+3. AWM
+
+SNIPER RIFLE
+
+Damage: 20 per shot (10 Hearts - Lethal)
+
+Fire Mode: Bolt-Action
+
+Effective Range: 120 Blocks
+
+The ultimate long-range sniper with pinpoint accuracy and massive blast.
+
+4. M1887
+
+DOUBLE SHOTGUN
+
+Damage: 6 6 pellets (Up to 36 Damage / 18 Hearts)
+
+Fire Mode: Lever-Action Double Shot
+
+Effective Range: 22 Blocks
+
+The dreaded close-range king that obliterates opponents in two quick taps.
+
+5. MP40
+
+SUBMACHINE GUN
+
+Damage: 5 per shot (2.5 Hearts)
+
+Fire Mode: Extreme Rapid (10 rounds/sec)
+
+Effective Range: 45 Blocks
+
+Unmatched rate of fire that melts enemies in close-quarter skirmishes.
+
+6. DESERT EAGLE
+
+HEAVY PISTOL
+
+Damage: 12 per shot (6 Hearts)
+
+Fire Mode: Semi-Auto
+
+Effective Range: 45 Blocks
+
+Powerful handgun capable of dropping targets in two well-placed shots.
+
+7. SCAR
+
+ASSAULT RIFLE
+
+Damage: 7 per shot (3.5 Hearts)
+
+Fire Mode: Full-Auto
+
+Effective Range: 65 Blocks
+
+Extremely stable with low recoil, making it the top pick for beginners.
+
+8. M1014
+
+TACTICAL SHOTGUN
+
+Damage: 5 8 pellets (Up to 40 Damage / 20 Hearts)
+
+Fire Mode: Semi-Auto Shotgun
+
+Effective Range: 20 Blocks
+
+Semi-automatic shotgun engineered for aggressive rushing tactics.
+
+9. GROZA
+
+AIRDROP AR
+
+Damage: 8 per shot (4 Hearts)
+
+Fire Mode: Full-Auto
+
+Effective Range: 62 Blocks
+
+Premium bullpup rifle delivering exceptional bullet speed and heavy punch.
+
+10. KAR98K
+
+SNIPER RIFLE
+
+Damage: 16 per shot (8 Hearts)
+
+Fire Mode: Bolt-Action
+
+Effective Range: 105 Blocks
+
+Classic marksman weapon with brisk chambering and high mobility.
+
+11. FAMAS
+
+BURST RIFLE
+
+Damage: 7 3 burst = 21 Damage (10.5 Hearts)
+
+Fire Mode: 3-Round Burst
+
+Effective Range: 60 Blocks
+
+Fires 3 lethal bullets in rapid succession with laser precision.
+
+12. M4A1
+
+ASSAULT RIFLE
+
+Damage: 7 per shot (3.5 Hearts)
+
+Fire Mode: Full-Auto
+
+Effective Range: 65 Blocks
+
+Tactical rifle built for reliable mid-to-long range spray control.
+
+13. UMP
+
+SUBMACHINE GUN
+
+Damage: 6 per shot (3 Hearts)
+
+Fire Mode: Full-Auto
+
+Effective Range: 44 Blocks
+
+Armor-shredding SMG with predictable recoil and high movement speed.
+
+14. MP5
+
+SUBMACHINE GUN
+
+Damage: 5 per shot (2.5 Hearts)
+
+Fire Mode: Rapid-Fire
+
+Effective Range: 42 Blocks
+
+Smooth, stable submachine gun perfect for run-and-gun combat.
+
+15. VSS
+
+MARKSMAN RIFLE
+
+Damage: 6 per shot (3 Hearts)
+
+Fire Mode: Silenced Semi-Auto
+
+Effective Range: 75 Blocks
+
+Integrated sound suppressor allowing for stealthy sniper ambushes.
+
+16. M60
+
+LIGHT MACHINE GUN
+
+Damage: 7 per shot (3.5 Hearts)
+
+Fire Mode: Full-Auto Heavy Fire
+
+Effective Range: 65 Blocks
+
+Heavy automatic machine gun built to pin down enemy squads.
+
+CORE ADDON FEATURES
+
+- Craftable TNT Launcher: Launch vanilla TNT rockets up to 55 blocks with smoke trails and full explosive impact.
+
+- Overhauled Combat Audio & Feedback: Weapon-specific firing & reload sounds, material-aware bullet impacts, hit/headshot ticks

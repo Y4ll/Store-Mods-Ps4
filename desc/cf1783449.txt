@@ -1,0 +1,23 @@
+AM Sounds Minecraft Bedrock Edition
+
+AM Sounds is a custom Minecraft Bedrock Edition sound resource pack designed to enhance your gameplay experience with better, more immersive, and satisfying sound effects.
+
+This pack introduces custom sounds for various in-game elements, including:
+
+- Wood Sounds: Custom sounds for logs, planks, and different wood types.
+
+- Block Sounds: Enhanced sounds for breaking, placing, and interacting with blocks.
+
+- Glass Sounds: Improved and more satisfying glass sound effects.
+
+- Grass Footsteps: Custom footsteps when walking on grass.
+
+- Wood Footsteps: Enhanced walking sounds on wooden blocks.
+
+- Stone Footsteps: Custom footsteps when walking on stone surfaces.
+
+AM Sounds brings a fresh audio experience to Minecraft, making every block interaction and every step feel more realistic and enjoyable.
+
+Enhance your world. Hear the difference.
+
+Made with by Adham.

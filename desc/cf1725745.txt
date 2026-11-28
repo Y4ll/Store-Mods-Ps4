@@ -1,0 +1,37 @@
+Give your world cleaner, denser, and more realistic foliage. Better Leaves reworks every leaf type in the game, from oak and birch to cherry, azalea, mangrove and pale oak. You get full, lush canopies that look great with PBR shaders.
+
+Features
+
+- Covers all leaf types, including the newer cherry, azalea, mangrove and pale oak
+
+- Dense, full-looking canopies with no see-through gaps
+
+- Built for Vibrant Visuals, with PBR support and subsurface scattering on the leaves
+
+- Two subpacks, so you choose the look and performance that suits your device
+
+Subpacks
+
+- Flat Leaves: a clean, lightweight look with sharp textures. It runs smoothly on low-end devices and is the best pick for FPS.
+
+- 3D Bushy Leaves: real 3D leaf clusters that make trees look thick and bushy. It's a bit heavier on performance, so it's best for mid to high-end devices.
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21.80 or newer
+
+- Works with Vibrant Visuals and other PBR-ready packs
+
+- Resource pack only, so it works in any world and needs no add-ons
+
+Requirements
+
+- Minecraft Bedrock Edition updated to 1.21.80 or newer
+
+- Vibrant Visuals turned on, since the pack uses PBR (Graphics Vibrant Visuals)
+
+- For the 3D Bushy Leaves subpack, a device that can handle extra geometry. Pick Flat Leaves on low-end devices.
+
+- Select your subpack under Settings Storage Resource Pack Subpacks, or in the pack's settings.
+
+The Vor's better leaves team

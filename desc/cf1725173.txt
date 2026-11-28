@@ -1,0 +1,99 @@
+DO NOT HEAR IT V1
+
+Something is watching you.
+
+Do Not Hear It V1 is a Minecraft Bedrock horror add-on built around unpredictable stalker encounters, creepy sounds, custom on-screen warnings, and creatures that react to the player in different ways.
+
+Some entities will simply watch you from a distance. Others may appear near windows, around your surroundings, or begin chasing you when certain conditions are met.
+
+FEATURES
+
+Multiple horror entities
+
+Random encounters during normal gameplay
+
+Window-based encounters
+
+Stalking and watching behavior
+
+Ground-based chase AI
+
+Entities respect walls and solid blocks
+
+Creatures can move across normal terrain and climb obstacles
+
+Positional sounds that follow the entities
+
+Custom horror ambience and sound effects
+
+Custom on-screen horror messages
+
+Distance warnings during certain encounters
+
+Chase and jumpscare events
+
+Hostile entities disappear after killing the player
+
+Different behavior for different creatures
+
+Rare and unpredictable spawn events
+
+Darkness and horror effects
+
+Test functions for manually triggering encounters
+
+IMPROVED MOVEMENT
+
+Creatures stay on the ground instead of randomly flying, floating, or sinking into blocks.
+
+They use grounded movement and collision, so walls, floors, doors, and other solid blocks affect their movement.
+
+If something blocks their path, they must move around it instead of simply passing through it.
+
+POSITIONAL AUDIO
+
+Creature sounds follow the creature while it moves.
+
+The farther away the entity is, the quieter it becomes. As it gets closer, the sound becomes louder, making encounters much more immersive.
+
+CUSTOM HORROR TEXT
+
+Certain encounters use custom on-screen messages such as:
+
+RUN
+
+HE IS X BLOCKS AWAY
+
+HIDE: X
+
+DO NOT LET IT IN
+
+look behind you
+
+These messages are designed to appear as part of the horror experience instead of being normal chat messages.
+
+THEY DO NOT JUST ATTACK
+
+Some creatures watch.
+
+Some stalk.
+
+Some wait.
+
+Some chase.
+
+And sometimes the safest thing you can do is pretend you never saw them.
+
+Headphones recommended.
+
+Playing at night is highly recommended.
+
+Do Not Hear It V1 is designed to make normal Minecraft survival feel uncomfortable, unpredictable, and terrifying.
+
+Watch carefully.
+
+Listen carefully.
+
+And if something starts following you...
+
+RUN.

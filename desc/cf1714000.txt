@@ -1,0 +1,65 @@
+Newb X Luminescent
+
+Newb X Luminescent is a custom edit of the popular Newb shader designed to elevate your Minecraft Bedrock experience with enhanced atmospheric visuals, immersive lighting, and optimized performance tiers for any device.
+
+Requirements & Compatibility - Newb X Luminescent
+
+It is very important to have MB Loader, Wyvern, or BetterRenderDragon to use Newb X Luminescent, since it is designed for the RenderDragon engine.
+
+https://youtu.be/_OF6k5lchtY
+
+Key Features
+
+-
+Moving Caustics: Dynamic, animated water caustics enabled by default for a lively underwater feel.
+
+-
+Custom Underwater Look: A striking and atmospheric blue/purple color grading when submerged.
+
+-
+Darker End Dimension: A deeper, more immersive, and darker aesthetic for the End.
+
+-
+Optimized Performance Tiers: Multiple versions tailored from low-end devices to high-end hardware.
+
+Performance Tiers
+
+Choose the version that best fits your device performance:
+
+-
+Potato: Simple water, no double-layer clouds, no aurora, focused purely on performance with just caustics enabled.
+
+-
+Low: Everything in Potato, plus double-layer clouds and water reflections.
+
+-
+Medium: Everything in Low, plus a stunning sky aurora (aurora does not yet reflect in water).
+
+-
+High: The ultimate experience with everything enabled, including full aurora reflections on the water surface.
+
+Screenshots
+
+POTATO
+
+LOW
+
+MEDIUM
+
+HIGH
+
+CAUSTICS
+
+END
+
+Requirements & Compatibility - Newb X Luminescent
+
+It is very important to have MB Loader, Wyvern, or BetterRenderDragon to use Newb X Luminescent, since it is designed for the RenderDragon engine.
+
+Credits & Notes
+
+-
+Based on the original Newb Shader by Devastated.
+
+-
+Feel free to report bugs or give feedback!

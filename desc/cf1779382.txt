@@ -1,0 +1,116 @@
+S A K U R A C O S M O S
+Vibrant Visuals Edition Bedrock 1.21.80+
+Created by U D G A M E R
+
+"Close your eyes. Open your world."
+
+Some shaders make Minecraft look better.
+SakuraCosmos makes it feel like a different universe.
+
+THE VISION
+
+Imagine waking up in a cherry grove at sunrise.
+The sky is pale lavender-blue. A thick, dreamy mist
+rolls silently over the ocean surface, lit from within
+by soft golden god rays. Pink petals drift past your
+face, weightless. The water below is so clear you can
+see every grain of sand, every swaying kelp blade,
+every passing fish reflected in a mirror of sky.
+
+Now imagine descending into The Nether.
+Darkness. Pure, crushing darkness broken only by
+rivers of lava so blindingly bright they bleed orange
+light across the cavern walls. Fire crackles. Nether
+ores glint like scattered embers in the black. The fog
+is red. The air tastes of smoke.
+
+Now look up in The End.
+A cosmic accretion disk a swirling purple-magenta
+vortex tears silently through a starfield of a
+thousand cold white sparks. Obsidian pillars rise like
+black monoliths against its glow. Violet aurora curtains
+rise from the horizon. An End Crystal pulses magenta
+bloom in its iron cage.
+
+This is SakuraCosmos. This is UDGAMER's vision.
+
+FEATURE SHOWCASE
+
+SAKURA MORNING MIST
+Dense lavender-pink volumetric fog cascades across
+cherry groves and ocean horizons. Sunlight pierces
+the haze in visible 3D god rays. The world looks
+like a Studio Ghibli film frame.
+
+GOLDEN HOUR ATMOSPHERE
+Sunrises and sunsets erupt into deep purple zenith
+skies that bleed down through magenta, warm peach,
+and blazing gold. A large, blooming sun disc floats
+above the horizon with a physical Mie scattering
+halo. The ocean catches every colour and throws it
+back at you.
+
+AURORA NIGHTS
+After dark, the sky deepens to navy-black, packed
+with sharp stars. A cold blue crescent moon glows
+with a soft ethereal halo. Teal and violet aurora
+ribbons drift slowly across the sky like silk in
+water. Torches and lanterns cast warm, golden point
+light the only warmth in a cold, beautiful night.
+
+NETHER DARKNESS REBORN
+No sun. No moon. Just fire and shadow. Lava runs at
+maximum emissive bloom columns of living orange
+light so intense they illuminate the netherrack
+around them. Crimson forest spores hang in a ruby
+haze. Glowstone dust glitters like stars you'll
+never reach.
+
+THE COSMIC END
+A fully original, procedurally generated accretion
+disk / black hole dominates the End sky. The void
+of the hole is pitch black. Its swirling ring pulses
+in purple and magenta. Obsidian pillars become pure
+silhouettes. End Crystals pulse with emissive
+magenta-pink bloom that casts violet light across
+their iron cages.
+
+FESTIVAL NIGHTS
+Dark blue night skies glow with soft aurora clouds
+tinted grey and teal. Warm sparkle particles drift
+like lantern embers or falling snow. The atmosphere
+feels alive a perfect backdrop for pagoda builds,
+sky lantern events, or any celebration.
+
+TECHNICAL SPECIFICATIONS
+
+ENGINE Minecraft Bedrock Deferred / Vibrant Visuals
+VERSION 1.21.80 and all newer builds
+CAPABILITY PBR (Physically Based Rendering)
+TARGET FPS 5860 on mid-range devices (Default preset)
+
+3D Volumetric Fog + God Rays
+Physical Atmospheric Scattering (Rayleigh + Mie)
+Screen-Space Water Reflections (SSR) + Wave Physics
+Emissive Bloom (Lava Fire Glowstone Crystal)
+Colored Dynamic Point Lights (Torch Lantern Lava
+Soul Fire End Crystal Campfire Froglight)
+Per-Dimension Color Grading (Overworld / Nether / End)
+14 Biome-Specific Fog Volumes
+32 PBR Texture Sets (MER: Metalness/Emissive/Roughness)
+3 Original Procedural Sky Textures
+3 Custom Particle Systems (Petals Sparkles Embers)
+Legacy + Modern Light Format (1.21.0 + 1.21.120)
+
+PERFORMANCE PRESETS (Change via Gear Icon)
+
+SC ULTRA High-end PC / Flagship phones
+Max fog density Vivid color grading
+Full atmospheric detail
+
+SC DEFAULT Mid-range devices (Recommended)
+Balanced visuals Stable 60 FPS
+All major features active
+
+SC LITE Budget Android & iOS
+Minimal volumet

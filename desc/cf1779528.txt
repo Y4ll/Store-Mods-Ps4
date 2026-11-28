@@ -1,0 +1,43 @@
+ORBITAL RAILGUN The Ultimate Orbital Superweapon
+
+Prepare for orbital annihilation.
+
+The Orbital Railgun is an advanced Minecraft Bedrock weapon designed to unleash overwhelming cosmic energy directly onto your selected target.
+
+Once activated, the weapon begins a massive charging sequence. Energy rings converge around the target, enormous glowing black spheres materialize, and smaller orbital spheres emerge around the impact zone, each firing its own powerful energy beam.
+
+As the countdown reaches zero, the main orbital beam descends from the sky, unleashing an enormous explosion followed by multiple expanding shockwaves that spread across the surrounding world.
+
+Key Features
+
+- 5 Power Levels: Low, Medium, High, Extreme and Apocalypse.
+
+- Orbital Energy Spheres: Multiple floating black spheres with glowing energy effects.
+
+- Massive Energy Beam: A multi-layered beam descending from the sky.
+
+- Energy Charging Sequence: A customizable countdown with converging energy rings.
+
+- Expanding Shockwaves: Multiple waves that spread across the terrain.
+
+- Vacuum Effect: Pulls nearby entities towards the target.
+
+- Customizable Destruction: Configure crater size, block destruction and bedrock penetration.
+
+- Advanced Settings: Customize damage, charge time, beam width, shockwave radius, camera shake, lighting and sounds.
+
+- Three Presets: Default, Apocalypse and Quick Test.
+
+- Abort System: Cancel an active orbital strike.
+
+Controls
+
+- Click / Use: Fire at the block youre looking at.
+
+- Crouch + Click / Use: Open the control panel.
+
+- Control Panel: Customize almost every aspect of the orbital strike.
+
+The sky is no longer safe. The Orbital Railgun has arrived.
+
+link to original mod https://www.google.com/goto?url=CAESXQHrOzAVXl566XoUq6F3BIHsgeHckoqAnQJ9s1-b33fdkHgLT6prZ8zc0A2bj2WpQv_wQWrR-k_rKrEt6d_kljpM0stOvM37fNEWqyMPICZJPY1QyQW8mnadZGwBxA the mod is licensed under mit open source so I'm allowed to make a version of mine also this mod will receive updates later and it differs from the original in terms of effects targeting system this one doesn't have and also an interface its interface differs and a lot of settings do to if you compare them side by side it's really different I'n a lot of ways and this is made to support bedrock edition so it can't be a 1-1 replica

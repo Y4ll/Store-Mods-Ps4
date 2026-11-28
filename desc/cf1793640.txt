@@ -1,0 +1,131 @@
+Better Weather Glass Weather Glass Addon for Minecraft Bedrock & PE
+
+Better Weather Glass is a weather glass addon that makes every window in your world react to the weather outside. Raindrops roll down the glass, thunderstorms send water streaming over it, frost creeps in from the edges, snow piles up on the frame and desert storms leave sand behind, all in clean pixel art that fits right into Minecraft.
+
+Works on Android, iOS, Windows, Xbox, PlayStation, Switch and Realms. No experimental toggles needed.
+
+Features
+
+Rain
+
+- Drops land on the side of the glass facing the rain, rest for a moment, then slide down and leave a wet trail
+
+- Drops flow from one glass block into the one below, so tall windows look like a single pane
+
+- Slanted rain still reaches windows under a short roof, while deep porches stay dry
+
+- Skylights get raindrops too
+
+- Glass dries about 30 seconds after the rain stops
+
+- Choose Drops or thin Streaks
+
+Thunderstorms
+
+- Bigger, heavier raindrops that run down faster
+
+- A streaming film of water flows over outdoor windows
+
+Snow & Frost
+
+- Ice crystals grow in from the window edges in cold biomes, spreading further at night and while it snows
+
+- Snowflakes stick to the glass and snow piles up along the bottom
+
+- Blizzards (snow + thunder) build up frost and snow much faster
+
+- In frozen biomes, frost stays on the glass even during the day
+
+- Optional light frost on the inside of the window
+
+Dust Storms
+
+- Desert: pale sand settles on the glass
+
+- Savanna: brown dust
+
+- Badlands: red sand
+
+- The wind clears it away a minute or two after the storm
+
+Breath Fog
+
+- Stand close to cold glass and your breath fogs it up, then it slowly fades
+
+Biome Aware
+
+- Jungle and swamp windows stay wet longer
+
+- Every biome type gets its own look on the glass
+
+16x / 32x / 64x Texture Detail
+
+Choose the texture detail separately for rain, snow & frost and dust:
+
+- 16x: classic Minecraft look
+
+- 32x (HD): default
+
+- 64x (Ultra HD): sharpest detail
+
+Settings
+
+Craft a Weather Glass Lens and use it to open the settings screen, or type /scriptevent bwg:settings.
+
+Section
+Options
+
+Rain
+Off / Light / Normal / Heavy 16x / 32x / 64x Drops or Streaks Storm water film
+
+Snow & Frost
+Off / Light / Normal / Heavy 16x / 32x / 64x Frost inside Breath fog
+
+Dust Storms
+Off / Light / Normal / Heavy 16x / 32x / 64x
+
+Performance
+Auto / Low / Balanced / High Radius Max window textures
+
+Weather Glass Lens recipe (crafting table, one column):
+Glass Pane (top) Copper Ingot (middle) Stick (bottom)
+
+Mobile Friendly
+
+- Auto mode switches to a lighter setup when someone plays on a phone or tablet
+
+- Only windows near players are processed, and the work is spread out over time
+
+- Nothing heavy runs while the weather is clear and the glass is dry
+
+- Your glass blocks are never replaced or changed; the effects sit on top of them
+
+Supported Glass
+
+Glass, all 16 stained glass colors, tinted glass, glass panes and all stained glass panes.
+
+About the Author
+
+Better Weather Glass is made by yogamerz. Everything in this add-on, including the code, textures and icons, was created from scratch.
+
+Usage Rules
+
+Allowed
+
+- Make YouTube videos, Shorts, reels or livestreams with this add-on
+
+- Use it in your own worlds, servers and Realms
+
+- Share the official download link from this page
+
+Not allowed
+
+- Re-uploading this add-on on any other website or link
+
+- Copying, editing or reusing its code, textures or images
+
+- Claiming this add-on as your own work
+
+- Putting it behind paid or shortened ad links
+
+If you make a video, please credit yogamerz and link back to this page. Thank you for the support!

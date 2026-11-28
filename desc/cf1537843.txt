@@ -1,0 +1,197 @@
+IMPORTANT HOW DOES THE ADDON WORK?
+
+Trailer
+
+TUTORIAL ON HOW TO ADD MUSIC! DOWNLOAD LINK IN THE OFFICIAL TRAILER VIDEO
+
+To fully enjoy this addon and generate each version of Michael Jackson, you must follow these steps:
+
+1. Craft the outfits
+
+Each Michael Jackson is linked to a specific outfit:
+
+Thriller Suit
+Smooth Criminal Suit
+King of Pop Suit
+
+Without the outfit, the characters will not appear.
+
+2. Equip the suit
+
+Once you have it:
+
+Put it on your torso (chest)
+The special event will automatically activate
+
+3. Activate the experience
+
+When equipped:
+
+The corresponding Michael Jackson will appear
+The weather or environment may change
+Unique mobs or events will spawn
+A special scene will activate
+IMPORTANT
+Each suit only works once.
+If you want to repeat the experience, you will need another suit.
+This is not a bug; it's an intentional mechanic to balance the game.
+FINAL TIP
+
+Be prepared before using a suit...
+
+Because when you activate it,
+the show begins... and you won't be able to stop it
+
+1. THRILLER MICHAEL JACKSON
+
+Health
+100 HP
+Resistant, designed as a horde boss
+Behavior
+Chases players and villagers
+Melee combat
+Can detect enemies at a great distance
+Attack
+Moderate but constant damage
+Strikes with synchronized animation (0.75 delay)
+Abilities
+Zombie Summon
+Every 1525 seconds
+Spawns zombies around you
+Appear with smoke particles
+
+Surrounds and presses you
+
+Thriller Scream
+Applies:
+Slowness
+Weakness
+Darkness
+Uses special sound (thriller_effect)
+
+Controls the battlefield
+
+Special Attack
+Nearby area
+Slows players
+Spawns critical particles
+Regeneration
+Activates at 45% health
+Slowly restores health
+Experience
+
+Boss type:
+
+Chaotic
+Horde
+Constant Pressure
+
+2. SMOOTH CRIMINAL
+
+Health
+High resistance (technical boss)
+Combat Style
+Intelligent
+Evasive
+Hard to hit
+Abilities
+Lean Dodge (iconic evasion)
+Moves laterally (dodge-type)
+Generates:
+Smoke
+Particles
+Applies slowness to the player
+Sound: smooth_effect
+
+Feels untouchable
+
+Final Phase
+Activates at 40% health
+Grants:
+Speed
+Resistance
+Intense visual aura
+
+Becomes much more dangerous
+
+Experience
+
+Boss type:
+
+Technical
+Hard to hit
+Elegant style
+
+3. BILLIE JEAN / BEAT IT BOSS
+
+High Health (Hybrid Main Boss)
+Concept
+Mix:
+Billie Jean (Control)
+Beat It (Combat)
+Abilities
+Aggressive Dash
+Teleports the player
+Appears 1 block above
+Surprise attack
+Quick Combo
+Chain attacks
+Continuous damage
+Applies slowness
+
+Punishes mistakes
+
+Red Aura
+Fire particles
+Debuff:
+Weakness
+
+Constant pressure
+
+Gang Fight
+Summons:
+Zombies
+Skeletons
+Creepers
+
+Gang-style fight (Beat It)
+
+Dynamic Phases
+75% Health
+Summon:
+sando:criminal_michael_jackson
+25% Health
+Summon:
+sando:thriller_michael_jackson
+
+Combat scales brutally
+
+Experience
+
+Boss type:
+
+Full
+Dynamic
+Multi-phase
+
+FINAL EXPERIENCE
+
+This addon isn't just about combat, it's:
+
+Cinematics
+Unique style for each boss
+Distinct mechanics
+Real progression
+FOR THE COMMUNITY
+
+This addon offers:
+
+Unique boss fights
+Direct inspiration from Michael Jackson
+Different experiences in every fight
+High replayability
+
+In short:
+Thriller = chaos and hordes
+Smooth Criminal = precision and evasion
+Billie Jean / Beat It = all-out combat

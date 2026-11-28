@@ -1,0 +1,55 @@
+Bring high-stakes nuclear warfare, hazardous material handling, and radioactive fallout zones to your Minecraft Bedrock world! The Reworked Nuke Addon introduces a multi-step nuclear launch systemfrom mining volatile uranium in the Nether and crafting protective gear to targeting coordinates and surviving the aftermath.
+
+Before handling radioactive materials or building a warhead, you will need protective equipment.
+
+SHOWCASE:https://www.youtube.com/watch?v=onofnl6r7IA
+
+Hazmat Suit
+
+Crafted using Copper Ingots and Gold Ingots:
+
+Hazmat Helmet: 5 Copper Ingots && 4 Gold Ingots
+
+Hazmat Chestplate: 7 Copper Ingots && 1 Gold Ingot
+
+Hazmat Leggings: 7 Copper Ingots (standard leggings shape).
+
+Hazmat Boots: 2 Copper Ingots && 2 Gold Ingots
+
+The Nuke
+
+Crafted using Netherite Ingots, Amethyst Shards, and Gold Ingots
+
+Uranium
+
+Uranium Ore spawns exclusively in the Nether at Netherite-level Y-coordinates (around Y = 15)
+
+You must use an Iron Pickaxe or better to harvest Uranium
+
+Always wear a full Hazmat Suit before mining or picking up Uranium.
+
+Carrying Uranium slowly damages your Hazmat Suit's durability.
+
+Even with a full suit equipped, holding Uranium inflicts mild Slowness and Blindness.
+
+Only carry 1 Uranium at a time. Carrying more than one overwhelms the Hazmat Suit, exposing you to Uranium's full lethal radiation effects.
+
+Place your crafted Nuke on the ground and Left-Click (Attack/Interact) it to claim ownership. (Note: Each player can only have 1 active Nuke claimed at a time).
+
+Place & Claim: Place your crafted Nuke on the ground and Left-Click (Attack/Interact) it to claim ownership. (Note: Each player can only have 1 active Nuke claimed at a time).
+
+Load Fuel & Payload: Drop the required items directly onto your claimed Nuke:
+
+Fuel: Coal (up to 20 Coal per nuke; determines travel range).
+
+Payload: Uranium (up to 4 Uranium per nuke; powers the nuclear blast).
+
+Enter Launch Command: Open chat and type the launch command using a cardinal direction (north, south, east, or west) and a distance (up to 500 blocks):
+
+launch <direction> <distance>
+
+Example: launch south 125
+
+Upon launch, players are alerted with an on-screen WARNING: INCOMING NUKE title banner as the missile ascends and arcs toward its target
+
+Upon impact, the warhead carves out a massive crater and triggers a blinding flash. After detonation, the surrounding 300-block radius becomes a lingering Radiation Zoneturning the sky toxic green and inflicting radiation/freezing effects on unprotected players who enter the fallout area.

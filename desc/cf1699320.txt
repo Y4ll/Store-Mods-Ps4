@@ -1,0 +1,23 @@
+More Ore Glowing transforms the way you mine in Minecraft Bedrock by combining two things every miner wants: more ore, and ore you can actually see. This addon bundles two packs into one easy install a boosted ore-generation data pack and a brand-new, hand-crafted glowing texture pack so your caves finally feel rewarding to explore.
+
+Twice the ore. Every supported ore's spawn frequency has been doubled compared to the base generation rules, meaning more Diamond, Gold, Iron, and Copper veins scattered through your world. No more empty tunnels after an hour of digging.
+
+Ores that actually glow. Every ore block in the game gets an all-original, 2x-resolution (32x32) reskin Coal, Iron, Copper, Gold, Redstone (lit and unlit), Lapis Lazuli, Diamond, and Emerald, plus every one of their Deepslate variants. Each ore has been redesigned with its own vivid, saturated color, a soft glow "bloom" baked directly into the texture, and scattered sparkle highlights, so clusters practically light up the cave wall around them and are far easier to spot from a distance than vanilla textures.
+
+A quick honesty note: these are pure resource-pack textures, so they look their brightest and most eye-catching whenever there's any light nearby (torches, lava, daylight, glowstone, etc). If you play with Vibrant Visuals / RTX enabled, the effect goes even further thanks to real dynamic lighting but the pack is built to look great with or without it.
+
+What's inside the .mcaddon:
+
+- More Ore Glowing Boost (behavior/data pack): doubled ore-generation iterations for Diamond, Copper, Iron, and Gold.
+
+- More Ore Glowing (resource pack): 18 original glowing ore textures covering both stone and deepslate variants.
+
+Installation: Tap the .mcaddon file to import both packs will be added to Minecraft automatically. Then, in your world's settings, enable both the Behavior Pack and Resource Pack under their respective tabs before playing.
+
+Compatible with: Minecraft Bedrock 1.20+ (boost pack requires 1.26.10+). Works in both new and existing worlds newly generated chunks will show the boosted ore rates.
+
+Whether you're speedrunning a Diamond hunt or just want your caves to feel a little more magical, More Ore Glowing makes every mining trip more colorful and more rewarding.
+
+Credits
+
+- lifeigniter texture art, design & ore-boost tuning for this pack

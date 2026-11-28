@@ -1,0 +1,143 @@
+Ingles
+
+Dos manos y utilidades
+
+Two-hands-and-Utilities agrega caracteristicas practicas de calidad de vida a Minecraft Bedrock manteniendo una sensacion de vainilla.
+
+La caracteristica principal es un sistema manual mas completo, por lo que puedes usar muchos elementos en tu mano secundaria que Bedrock normalmente no admite alli.
+
+Mejor de improviso
+
+Utilice su mano libre para cosas como:
+
+Alimentos y bebidas (incluidas manzanas doradas y leche)
+
+Bloques y colocacion
+
+Herramientas y mineria
+
+Cubos
+
+Proyectiles
+
+Cohetes de fuegos artificiales con elitros
+
+Y mas
+
+You can also swap items between main hand and off-hand by sneaking and double-jumping quickly.
+
+TreeCapitator
+
+Chop trees faster by breaking connected logs instead of one by one.
+
+Vein Miner
+
+Mine connected ores more easily without breaking every block individually.
+
+Dynamic Lights
+
+Carry light sources and light up your surroundings without constantly placing torches.
+
+More Utilities
+
+The addon also includes smaller features and improvements. Some are meant to be discovered while playing rather than fully listed here.
+
+Find the Secrets
+
+Not everything in this addon is listed in the description.
+
+A few hidden things are waiting to be discovered...
+
+Can you find them all?
+
+Achievements
+
+Important achievements depend on your Minecraft version:
+
+Minecraft versions before 26.50: this addon does not disable achievements. You can use it in Survival and still earn achievements.
+
+Minecraft 26.50 and newer: achievements will be disabled while this addon is active (platform behavior / Script API requirements on those versions).
+
+Requirements
+
+Minecraft Bedrock Edition
+
+Minecraft 1.26.0 or newer
+
+More features and improvements may come in future updates.
+
+Espanol
+
+Two-hands-and-utilities
+
+Two-hands-and-utilities anade funciones utiles a Minecraft Bedrock sin alejarse demasiado de la experiencia vanilla.
+
+La funcion principal es un sistema de mano secundaria mas completo, que permite usar muchos objetos en la mano secundaria que en Bedrock normalmente no se pueden usar ahi.
+
+Mejor mano secundaria
+
+Usa la mano secundaria para cosas como:
+
+Comida y bebidas (incluye manzanas doradas y leche)
+
+Bloques y colocacion
+
+Herramientas y minado
+
+Cubetas
+
+Proyectiles
+
+Cohetes de fuegos artificiales con elitro
+
+Y mas
+
+Tambien puedes intercambiar objetos entre la mano principal y la secundaria agachandote y saltando dos veces rapido.
+
+Capitador de arboles (TreeCapitator)
+
+Tala arboles mas rapido rompiendo troncos conectados en lugar de uno por uno.
+
+Minero de venas (Vein Miner)
+
+Mina minerales conectados con mas facilidad y evita romper cada bloque por separado.
+
+Luces dinamicas
+
+Lleva fuentes de luz contigo e ilumina el entorno sin estar colocando antorchas todo el tiempo.
+
+Mas utilidades
+
+El addon tambien incluye funciones y mejoras adicionales. Algunas estan pensadas para que las descubras jugando, en lugar de explicarlas todas aqui.
+
+Encuentra los secretos
+
+No todo lo que incluye este addon aparece en la descripcion.
+
+Hay cosas ocultas esperando a ser descubiertas...
+
+Podras encontrarlas todas?
+
+Logros
+
+Importante los logros dependen de la version de Minecraft:
+
+Versiones anteriores a 26.50: este complemento no desactiva los logotipos. Puedes usarlo en Supervision y seguir desbloqueandolos.
+
+Minecraft 26.50 en adelante: los logotipos si se desactivaran mis el addon este activo (comportamiento de la plataforma / requis de Script API en esas versiones).
+
+Requisitos
+
+Edicion Minecraft Bedrock
+
+Minecraft 1.26.0 o superior
+
+Pueden llegar mas funciones y mejores en futuras actualizaciones.
+
+Support My Work!
+
+If you enjoy my addons and appreciate the time and effort I put into creating them, you can support my work through Ko-fi!
+
+Your support is completely optional. There are no memberships, subscriptions, exclusive content, or paid requirements. All my addons will remain free for everyone to download and enjoy.
+
+Every contribution, no matter how small, is greatly appreciated and helps me continue 

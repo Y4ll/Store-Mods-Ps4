@@ -1,0 +1,15 @@
+Tired of the classic, stiff death and movement animations in Bedrock Edition? This mod brings immersive and fluid Java-style ragdoll physics right into your Minecraft Bedrock world!
+
+Whether you're fighting mobs, exploring dangerous caves, or just messing around with friends, your character's interactions with the environment will never look the same.
+
+Key Features:
+
+Realistic Ragdolls: Mobs and player models collapse fluidly upon taking heavy hits or defeats.
+
+Momentum-Based Reactions: Bodies react dynamically to the direction and force of attacks, just like in the Java ecosystem.
+
+Quick Recovery Mechanic: Turn into a ragdoll? No problem! Simply press the Jump button to switch back from ragdoll to your normal state instantly!
+
+Lightweight & Smooth: Optimized for Bedrock performance across various compatible devices.
+
+Multiplayer Compatible: Works great in singleplayer worlds, realms, and custom multiplayer servers.

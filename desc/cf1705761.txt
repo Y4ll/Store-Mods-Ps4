@@ -1,0 +1,123 @@
+Villages Re-imagined turns villages into proper towns. Each biome gets its own town style, with three-storey timber-framed houses, market squares, bell towers, a chapel, a windmill, stone gatehouses and watchtowers. Sometimes a much larger city generates instead.
+
+It adds towns to these biomes:
+
+- Plains
+
+- Taiga
+
+- Snowy
+
+- Desert
+
+- Savanna
+
+- Cherry Grove
+
+- Dappled Forest
+
+- Jungle
+
+- Swamp
+
+- Badlands
+
+- Mushroom Fields
+
+Locate Commands
+
+Use these commands to find the nearest town:
+
+- /locate structure voxen:town_plains
+
+- /locate structure voxen:town_taiga
+
+- /locate structure voxen:town_snowy
+
+- /locate structure voxen:town_desert
+
+- /locate structure voxen:town_savanna
+
+- /locate structure voxen:town_cherry
+
+- /locate structure voxen:town_dappled_forest
+
+- /locate structure voxen:town_jungle
+
+- /locate structure voxen:town_swamp
+
+- /locate structure voxen:town_badlands
+
+- /locate structure voxen:town_mushroom
+
+Use these commands to find the nearest city (cities are rare, so they may be far away):
+
+- /locate structure voxen:city_plains
+
+- /locate structure voxen:city_taiga
+
+- /locate structure voxen:city_snowy
+
+- /locate structure voxen:city_desert
+
+- /locate structure voxen:city_savanna
+
+- /locate structure voxen:city_cherry
+
+- /locate structure voxen:city_dappled_forest
+
+- /locate structure voxen:city_jungle
+
+- /locate structure voxen:city_swamp
+
+- /locate structure voxen:city_badlands
+
+- /locate structure voxen:city_mushroom
+
+Commands
+
+These commands can be used to summon or build a town where you are standing:
+
+- /function town/plains
+
+- /function town/taiga
+
+- /function town/snowy
+
+- /function town/desert
+
+- /function town/savanna
+
+- /function town/cherry
+
+- /function town/dappled_forest
+
+- /function town/jungle
+
+- /function town/swamp
+
+- /function town/badlands
+
+- /function town/mushroom
+
+To build a city instead of a town, use /scriptevent voxen:town plains city and change plains to any biome name.
+
+This addon is a little similar to my another mod "Better Biome Villages", but in this mod there are more huge towns, new house structures and this also adds huge cities, you may see max 50 villages in a village(rarely)
+
+NOTE: This mod does not completely remove the old/default Minecraft villages, as it is not possible to remove them entirely. Instead, it adds new villages alongside the existing ones. The original Minecraft villages will still generate normally.
+
+PLAINS TOWN
+
+DAPPLE FOREST TOWN
+
+CHERRY TOWN
+
+JUNGLE TOWN
+
+SAVANNA TOWN
+
+SWAMP TOWN
+
+SNOWY TOWN
+
+TAIGA TOWN

@@ -1,0 +1,117 @@
+SOLAR SYSTEM 15 Worlds, One Black Hole
+
+Build a rocket. Pick a world. Leave Earth behind.
+
+Minecraft has three dimensions. This addon gives you fifteen more: every planet from Mercury to Neptune, six moons and two dwarf planets and on any trip, there's a chance you meet Sagittarius A*, the black hole at the heart of the galaxy.
+
+Every world is built from real data. Real surface gravity. Real temperatures. Real landmarks: the lava lakes of Io, the cracks of Europa, the methane lakes of Titan, the geysers of Enceladus, the heart of Pluto. You can stand where Apollo 11 landed and find the Perseverance rover on Mars.
+
+Bring a suit. Almost all of these places will kill you without one.
+
+NEW IN 1.3
+
+- 7 new worlds: Io, Europa, Titan, Enceladus, Triton, Ceres and Pluto
+
+- Black hole encounters: a 20% chance on every trip to be captured by Sagittarius A* set the right engine level in 20 seconds or die
+
+- Real terrain: hills, impact craters, dunes, cliffs and lakes instead of flat ground
+
+- Real gravity for every world: floaty on Enceladus, crushing on Jupiter
+
+- Planets in the sky: Jupiter looms over Io, Saturn and its rings fill Enceladus' sky
+
+- Landmarks: Apollo 11, Perseverance, the Great Red Spot, Saturn's hexagon, Pluto's heart
+
+- New navigation menu, sorted into Planets, Moons and Dwarf Planets
+
+- Vortices on Jupiter, Saturn, Uranus, Neptune and dust devils on Mars
+
+- Only aliens live here now: zombies, skeletons and creepers no longer spawn on other worlds
+
+- Big stability fix: terrain no longer breaks after closing and reopening a world, and generation is much smoother on phones
+
+COMMUNITY
+
+r/TheForceMinecraft https://www.reddit.com/r/TheForceMinecraft/
+
+My community for all my Minecraft projects. Bugs, ideas, screenshots, questions post anything and I'll reply. The moons, the dwarf planets and the black hole in this update all came from your comments.
+
+THE ROCKET
+
+A three-block-tall ship you craft, place on the ground, and ride. There is no steering this is about where you go, not how you fly.
+
+. P . P = Lightning Rod
+G I G G = Glass I = Block of Iron
+D L D D = Diamond L = Lava Bucket
+
+The rocket is permanent. It never despawns, and stray mob attacks can't destroy it only you can break it, and when you do it drops straight back into your inventory.
+
+Launch Sequence
+
+- Ride the rocket the navigation panel opens
+
+- Pick a category Planets, Moons or Dwarf Planets
+
+- Pick a destination each one shows its real gravity and temperature
+
+- Ten seconds. The countdown runs green, then yellow, then red. Step off at any point and the launch cancels.
+
+- Zero. Engines fire, the ground shakes, the rocket climbs.
+
+- The screen fades. You come back down somewhere else entirely unless a black hole gets you first.
+
+- Touchdown the world's name, its real data and a fact about it appear on screen.
+
+Want to move on? Ride it again and pick somewhere else. It's waiting where you landed.
+
+THE PLANETS
+
+Planet
+Gravity
+Surface
+What Will Kill You
+
+Mercury
+0.38 g
+430 C by day, -180 C by night
+Both. It changes with the time of day.
+
+Venus
+0.90 g
+464 C, 92 Earth's pressure
+Heat that burns you alive. The air is so thick you wade through it.
+
+Mars
+0.38 g
+-63 C
+Cold
+
+Jupiter
+2.53 g
+-110 C
+Cold, storms, lightning and you are heavy here
+
+Saturn
+1.07 g
+-140 C
+Cold, storms, lightning
+
+Uranus
+0.89 g
+-195 C
+Deep freeze
+
+Neptune
+1.14 g
+-200 C
+Deep freeze and the strongest winds anywhere
+
+Mercury is scarred with craters and long cliffs called lobate scarps the planet shrank as its huge iron core cooled.
+
+Mars has dune fields, rocky outcrops, craters that hide water ice, and dust devils that sweep across the plains. The Perseverance rover is parked on the surface, rover tracks behind it.
+
+The Gas Giants Are Not Solid
+
+Jupiter, Saturn, Uranus and Neptune have no ground. What they have are cloud decks floating platforms with real gaps between them, stacked two or three layers deep. Miss a jump and you drop to the deck below. Miss that one too and you keep going.
+
+- Jupi

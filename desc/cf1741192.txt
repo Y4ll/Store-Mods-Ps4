@@ -1,0 +1,25 @@
+MCPs Pixel Guns
+
+Add 4 retro pixel-style guns to your Minecraft world! Craft a Revolver, a Double Barrel shotgun, a full-auto SMG and a scoped Hunting Rifle, and keep them loaded with three types of ammo: Light Ammo, Buckshot Shells and Heavy Ammo.
+
+Features
+
+- 4 craftable guns, each with its own damage, range, fire rate and magazine size
+
+- Full-auto SMG that fires only while you hold the use button
+
+- Headshot bonus for precise single shots
+
+- Shared Light Ammo for the Revolver and the SMG
+
+- Magazine counter on the action bar and in the item lore
+
+- Reload with Sneak + Use
+
+- Works in Survival and Creative (Creative needs no ammo)
+
+- No experiments required
+
+Requirements: Minecraft Bedrock 1.21.90 or newer
+
+The Thumbnail image is created using AI!

@@ -1,0 +1,56 @@
+Yo X Supplementary - Glow Enhanced is a refined and slightly upgraded version of the popular Newb X Supplementary shader pack. This edition focuses on enhancing the overall brightness, color saturation, and atmospheric feel without touching the core binary shader materials.
+
+The main goal of this pack was to push the visual intensity a little further making the sun feel warmer and more radiant, the skies more colorful, and the fog in special dimensions (Nether, Soulsand Valley, and The End) more vibrant and immersive. The changes are carefully limited to textures and fog settings so that the pack remains fully compatible with MB Loader, Wyvern, and Hynis.
+
+What has been enhanced:
+
+- Sun Texture Brightness and saturation have been increased so the sun appears more glowing and intense during sunrise, daytime, and sunset.
+
+- Clouds & End Sky Slight brightness boost for better presence in the sky.
+
+- Nether Fog Shifted to a richer, warmer orange (#ff7a1a) for a more fiery and glowing atmosphere.
+
+- Soulsand Valley Fog Made brighter and more cyan (#00fff8) so the cyan glow feels stronger and more magical.
+
+- The End Fog Deepened into a richer purple (#6a00a0) for a more mystical and colorful End dimension.
+
+All other advanced effects volumetric lighting, sun rays, god rays, block glow, reflections, waving foliage, shooting stars, underwater effects, and entity lighting remain exactly as they were in the original Newb X pack. This means you still get the full visual quality of Newb X, just with a small extra push in brightness and color vibrancy.
+
+Subpacks included (same as original):
+
+- Default
+
+- Lite (recommended for low-end devices)
+
+- Night Vision
+
+- Box Clouds (Vanilla-style clouds)
+
+- Multilayer Rounded Clouds
+
+- Chunk Loading Animation
+
+Important Notes:
+
+- This pack requires a shader loader: MB Loader (Android), Wyvern (Windows), or Hynis (iOS).
+
+- Core shader materials are unchanged. The enhancements are only in textures and fog colors.
+
+- Performance is identical to the original Newb X pack.
+
+If you love Newb X but want a slightly brighter sun and more colorful dimensional fog, this version is for you.
+
+Credits
+
+Original Shader:
+Newb X Supplementary by IndeedItzGab & devendrn
+Original source: https://newb-shader.devendrn.com/
+
+Modifications (textures + fog + packaging):
+yogamerzyt
+
+Special Thanks:
+
+- Newb X community
+
+- MB Loader / Wyvern / Hynis developers

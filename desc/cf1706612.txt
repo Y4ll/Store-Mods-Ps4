@@ -1,0 +1,37 @@
+Build a hotel your friends can actually stay in. Compete with your friends for who can build the nicest hotel! Even start a multiplayer server! Brag about staying at or building the nicest hotel in the game!
+
+UPDATE!:
+
+- 45 NEW PBR BLOCKS HAVE BEEN ADDED TO THE GAME! 15 per construction style: Art Deco, Modern Mass Timber, and Organic Brutalist. Enjoy building your hotel!
+
+- Survival stonecutter recipe bug fixed, you can now put cobblestone into a stonecutter in survival to access all of the recipes for custom blocks.
+
+Major Update:
+
+v0.1.69 Concierge + Mobile Compatability and Player Experience Update
+
+- Fixed mobile machine controls using the center of the screen instead of the spot the player tapped. Keypads, card slots, payment slots, and elevator buttons now respond to direct taps on mobile.
+
+- Added a control menu for taps where Bedrock detects the machine but cannot identify the individual button or slot.
+
+- Added a bottom-right Concierge shortcut and a gold-and-green hotel management interface. On mobile, keep the supplied Concierge Bell in your hotbar and tap the shortcut. On keyboard or controller, use the Bell. Players can also open the Concierge with /karu:desk without enabling cheats.
+
+- Added remote keycard encoding. Owners can register or replace master cards, encode guest cards for specific rooms, and collect finished cards.
+
+- Added remote room management and reservations. Owners can stock or withdraw room keys and set nightly rates. Guests can browse rooms, choose a stay length, pay, collect their key, or cancel a pending reservation and claim a refund.
+
+- Added a Bank tab for guest payments. Owners can cash out in the original currency or spend Bank emeralds on supplies. The Bank and physical payment collector share the same balance.
+
+- Added a searchable catalog of 237 products, including 51 hotel supplies and all 186 construction blocks. Each block has a thumbnail rendered from its actual textures and geometry. Orders can be paid from inventory or Bank emeralds.
+
+Commercial server packaging, re-hosting, or monetization of this addon/mod file without written consent is strictly prohibited. If you are interested in hosting a server, comment on the mod and I will set one up for you.
+
+Read the Elevator manuals if you have trouble setting up an elevator! Remember, you need to place an elevator cabin, and register it to a hotel by opening the elevator cabin's internal panel (located inside elevator cabin in left back) with an owner keycard you code at a keycard maker or in your portable keycard maker using the new concierge system (UI). After that, click "Quick Setup" while the service panel is open, to set the number of floors and the distance between each floor for your hotel's elevator system. Place an elevator landing in front of the cabin, this marks the first floor. Then count up the number of blocks you set your elevator floor to. EX: 5, count up 5 blocks from the base of landing 1, vertically, and place landing 2. This marks the second floor. In simple terms, your elevator cabin has a set of doors and it travels up and down, landings sit at each floor and open when elevator cabin arrives.
+
+Ensure your game version is Minecraft Bedrock 1.26.10 or newer.
+
+PLEASE KEEP IN MIND THAT ELEVATORS HAVE A 1 SECOND DELAY FOR ENTRY AND EXIT ONCE THEIR DOORS OPEN, AND ELEVATOR SPEED MATCHES REAL WORLD ELEVATOR SPEED TO REDUCE LAG FROM RAPID ELEVATOR MOVEMENT.
+
+Karu Resorts is a sandbox addon for Minecraft Bedrock that lets you design, build, and run your own hotel. Create the building, register its rooms, set your prices, stock the front desk, and let other players check themselves in. Guests can pay for a stay, collect a working keycard, call an elevator, and head upstairs to their room.
+
+The hotel is completely yours to create. Build a little roadside motel, a peaceful mountain lodge, a beachfront resort, a huge city tower, or a castle with an expensive penthouse hidden inside. There is no required building plan, pr

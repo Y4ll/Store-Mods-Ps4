@@ -1,0 +1,17 @@
+How To?
+
+Build a "Spawn Custom Waypoint" with an iron ingot, a stick and a gold ingot, after use you can teleport back to specific points. Or use a compass to mark your home. Then you can teleport yourself there.
+
+What if it disturbs or is wrong placed:
+
+Just kill it. Its a Entity and it has 15 lifes.
+
+Tip:
+
+You can rename it with a nametag for better gameplay.
+
+Images:
+
+ADD-ON Creators:
+
+Trailer Waypoints+

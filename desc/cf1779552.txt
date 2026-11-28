@@ -1,0 +1,35 @@
+Download
+
+Better Physics for Actions and Stuff
+
+( Achievements friendly )
+
+Note : This is not a standalone addon, you have to activate Actions and Stuff resource pack and Better physics together. Order does not matter. Activating behaviour pack won't turn off achievements.
+
+Added customization book, tag yourself 'rp_admin' before using this book. This is to avoid conflict in multiplayer worlds.
+
+Join our discord server
+
+Better Physics AS brings full ragdoll physics to the mobs of the Actions & Stuff resource pack. Every mob keeps the Actions & Stuff look you already know, but now reacts to the world with real physics.
+
+Requires Actions & Stuff
+This add-on does not include any Actions & Stuff content. It uses the models and textures from your own copy of the Actions & Stuff resource pack, so you need both packs active in your world. Actions & Stuff is made by Oreville Studios and sold separately. Better Physics AS is not affiliated with or endorsed by Oreville Studios.
+
+Features
+- Ragdoll physics for 76 mobs, using the Actions & Stuff models
+- Hits react where they land: strike the head, an arm or a leg and that part takes the blow
+- Strong hits knock mobs down, and they get back up on their own
+- Mobs knocked off a ledge fall for real and land where physics takes them
+- Killed mobs leave a ragdoll corpse that you can still push, punch and blow up
+- Corpses rest naturally on stairs, slopes and edges, and fall again if the blocks under them are removed
+- Shadows stay under the body, even while it falls
+- Saddles and chests stay visible on ragdolls
+- Pigs keep their Actions & Stuff variants: mud, flowers, snow, cherry and dappled layers, and name-tag variants
+
+How to install
+1. Add the Actions & Stuff resource pack to your world.
+2. Add Better Physics AS (behavior pack). The resource pack is added with it.
+3. Do not use Better Physics 2 in the same world. Both add-ons use the same ragdoll entities.
+
+Made by Renderphoenix Creatives
+https://renderphoenix.com

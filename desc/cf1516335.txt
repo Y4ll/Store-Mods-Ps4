@@ -1,0 +1,45 @@
+Achievement Friendly
+
+Creator: Neq Gamerz
+
+A new Minecraft Bedrock 1.21.80+ Achievement Friendly Add-on that allows players to temporarily switch between Survival Mode and Creative Mode without disabling world achievements.
+
+Features
+
+- Switch between Survival and Creative
+
+- Designed to remain Achievement Friendly
+
+- Uses a simple Wooden Sword trigger
+
+- Easy activation with long press
+
+- Fast and smooth mode changing
+
+How To Use
+
+- Hold a Wooden Sword in your main hand
+
+- Long press anywhere on the screen
+
+- Your game mode will switch:
+
+- Survival Creative
+
+- Creative Survival
+
+- Repeat the same step anytime to switch back
+
+Note
+
+- Only works while holding a Wooden Sword
+
+- Must be used in Minecraft Bedrock 1.21.80+
+
+- This add-on is made for players who want creative access while keeping achievements enabled
+
+Redistribution
+
+Redistribution is strictly prohibited.
+
+You may showcase this add-on in videos, but please do not share the direct download link like Mediafire Or Google Drive or it may lead to a legal action.

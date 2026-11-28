@@ -1,0 +1,217 @@
+Kaleidoscope Dimensions Wine (Unofficial)
+
+Requires Minecraft Version 26.3+
+
+Port Permission
+
+This add-on is an unofficial Bedrock port of Kaleidoscope: Dimensions Wine, originally developed for Minecraft Java Edition by wither_redstone and the Kaleidoscope Dimensions Wine team.
+
+The original Kaleidoscope: Dimensions Wine project is distributed under the MIT License. The full license text is available on the project's CurseForge License page.
+
+Its source code is also publicly available through the original project's GitHub repository.
+
+Source: Kaleidoscope Dimensions Wine on GitHub
+
+Special thanks to the Kaleidoscope Dimensions Wine, Kaleidoscope Tavern, and Kaleidoscope Cookery teams for creating the original mods and systems this add-on builds upon!
+
+Kaleidoscope Dimensions Wine massively expands Kaleidoscope Tavern with wines, ingredients, crops, and brewing materials inspired by Minecraft's different dimensions and several fantasy-mod concepts from the original Java addon.
+
+Travel between the Overworld, Nether, and End to gather new ingredients such as Crimson Grapes, Warped Grapes, Dreamfruit, Dragon Blood, Frostheart Fruit, Hops, Fungal Sap, and other unusual brewing materials.
+
+Use these ingredients with Kaleidoscope Tavern's Pressing Tub, Brewing Barrel, Shaker, bottle storage, and six-level quality system to produce a huge assortment of dimension-themed wines and drinks.
+
+For crop information, ingredient acquisition, brewing recipes, pressing recipes, Dragon Blood mechanics, special items, drink quality, and preparation instructions, check the Dimensions Wine section of the in-game Kaleidoscope Tavern Guidebook.
+
+REQUIRED DEPENDENCY and PACK ORDER
+
+You need Kaleidoscope Tavern and Cookery for this add-on to work. You can download them on my page.
+
+Please put Kaleidoscope Dimensions Wine ABOVE Kaleidoscope Cookery & Tavern for best results!
+
+Guidebook:
+
+The Kaleidoscope Nether Guidebook is contained within the Kaleidoscope Tavern Guidebook.
+
+All the new blocks and items:
+
+Click spoiler below to see a list of all foods and blocks added:
+
+Crops & Farming
+
+- Crimson Grape
+
+- Crimson Grapevine
+
+- Warped Grape
+
+- Warped Grapevine
+
+- Dreamfruit
+
+- Frostheart Fruit
+
+- Hop
+
+- Hop Seed
+
+Juice & Brewing Ingredients
+
+- Crimson Grape Bucket
+
+- Warped Grape Bucket
+
+- Dreamfruit Bucket
+
+- Frostheart Fruit Bucket
+
+- Enchanted Berry Bucket
+
+- Torchberries Bucket
+
+- Crimson Fungal Sap
+
+- Warped Fungal Sap
+
+- Dragon Blood Bottle
+
+- Dragon Blood Bucket
+
+- Mead Essence
+
+- Depleted Mead Essence
+
+- Goblin Essence
+
+- Angel Feather
+
+- Angel Wings
+
+- Colossal Fragment
+
+- Carbocretin Powder
+
+Nether Drinks
+
+- Black Bone Lafite
+
+- Blaze Martell
+
+- Crimson Crescendo
+
+- Ethereal Noble
+
+- Magma Royal Salute
+
+- Wart Hennessy
+
+End Drinks
+
+- Abyssal Porter
+
+- Chorus Cognac
+
+- Dragon's Breath Brandy
+
+- Draconic Blood
+
+- End Starlight
+
+- Forgotten Margarita
+
+- Phantom Dream Bubble
+
+- Silent Sherry
+
+Other Dimensional & Fantasy Drinks
+
+- Beeswax Honey Wine
+
+- Budweiser Beer
+
+- Cave Glowbrew
+
+- Dawnlight Dew
+
+- Dead End Spittle
+
+- Divine Embryo Port
+
+- Divine Energy Mist
+
+- Divine Offering Brew
+
+- Druid's Secret Brew
+
+- Embereye
+
+- Fanta
+
+- Frostvein Beastblood
+
+- Giant's Hymn
+
+- Gingerbread Warmer
+
+- Goblin's Stash
+
+- Gravitite Drunk
+
+- Healing Elixir
+
+- Honeythorn Mead
+
+- Moorglow Bird's Song
+
+- Pepsi
+
+- Perennial Frost
+
+- Pollen Nectar
+
+- Ranger's Satchel
+
+- Royal Honey Brew
+
+- Snakeskin Liqueur
+
+- Sprite
+
+- Stagcall Monsoon
+
+- Sweet Crystal Honey
+
+- Swet Fizz
+
+- Thornheart
+
+- Unbound Skyborn
+
+Containers & Miscellaneous
+
+- Pop Can
+
+Decorations
+
+String Lights
+
+Dimensions Wine includes a large collection of hanging String Lights, including:
+
+- Chicken String Lights
+
+- Bee String Lights
+
+- Slime String Lights
+
+- Shulker String Lights
+
+- Multiple colored Shulker String Lights
+
+- Special block-themed String Lights
+
+-
+
+Some Special Features
+
+- Crimson Grapes and Warped Grapes grow on custom Nether grapevines.
+
+- Dreamfruit grows as its own special fruiting vin

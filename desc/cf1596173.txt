@@ -1,0 +1,80 @@
+Undead Front: WW2 Zombie Survival
+
+The war never ended. The dead just started fighting back.
+
+Undead Front turns Minecraft Bedrock into a World War II zombie survival
+experience. Fight undead German and American soldiers, hold the line against
+Raid-style waves, and arm yourself with historical weapons.
+
+Zombies
+
+- German Soldier Zombies (StG 44) and American Soldier Zombies
+
+- Random Soldier Zombies with mixed gear
+
+- Civilian Zombies in period clothing
+
+- Tank Zombie: a heavy brute in Panzer gear
+
+- Spitter Zombie: spits acid that poisons and slows you
+
+Wave System
+
+- Start a horde with /function start_wave, stop it with /function end_wave
+
+- Every wave brings more zombies and tougher types
+
+- Clear 20 kills to advance to the next wave
+
+- The horde ends if you die
+
+Mystery Box & Upgrade Machine
+
+- Mystery Box: spend gold ingots for a random weapon or grenades, with starter ammo
+
+- Upgrade Machine: spend diamonds to double a weapon's damage and get bonus ammo
+
+- Both are craftable. Free in Creative mode for testing
+
+Arsenal
+
+Colt M1911 Mauser C96 Thompson M1A1 MP 40 PPSh-41 StG 44
+M1 Garand Karabiner 98k AK-47 Combat Shotgun
+
+Plus Mk 2 and Stielhandgranate grenades, the Entrenching Tool, and
+craftable ammo. Includes custom animations, recoil, reload sounds,
+and headshots.
+
+Uniforms & Gear
+
+- German: Stahlhelm, Feldmutze, Fallschirmjager, Luftwaffe, Afrika Korps, Winter, Camo and Panzer variants
+
+- American: M1 helmet, Garrison cap, Airborne, Khaki, Winter and Tanker variants
+
+- Civilian clothing set
+
+- All wearable by you
+
+Requirements
+
+- Minecraft Bedrock 1.21.80+
+
+- Enable the required experimental toggles (Beta APIs) in world settings
+
+- Activate both the Behavior and Resource packs
+
+- Works best in a new world
+
+Installation
+
+- Download the .mcaddon file
+
+- Open it with Minecraft
+
+- Enable both packs in your world
+
+- Run /function start_wave and survive
+
+Languages: English, Portugues (BR), Deutsch,
+
+Enjoyed it? Leave a comment and follow for updates!

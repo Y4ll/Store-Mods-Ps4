@@ -1,0 +1,205 @@
+MorphX Premium
+
+Become legendary Minecraft entities with MorphX Premium! Transform into famous Minecraft legends instantly using an easy-to-use Morph Menu. Every morph is already unlocked, so there's no need to kill mobs or complete challenges.
+
+Simply craft the Morph Menu, open it, select your favorite morph, and instantly transform with epic lightning, particles, sounds, and unique abilities.
+
+Features
+
+- Morph Menu UI
+
+- All Morphs Unlocked
+
+- Custom Weapons (Herobrine's Lightning Sword)
+
+- Survival Flight (Double-tap Jump)
+
+- Lightning Transformation Effect
+
+- Custom Transformation Particles
+
+- Immersive Sounds
+
+- Unique Powers & Passive Auras
+
+- Mobile Support
+
+- Windows Support
+
+- Console Support
+
+- Multiplayer Compatible
+
+- Optimized Performance (Ultra-lightweight ~155 KB)
+
+Available Morphs
+
+Current Morphs Included:
+
+- Herobrine
+
+- Null
+
+- Entity 303
+
+- Entity 404
+
+- Dreadlord
+
+More morphs will be added in future updates.
+
+Transformation Animation
+
+Selecting any morph instantly triggers an epic transformation.
+
+The transformation includes:
+
+- Lightning & Particle Effects (Player safe - no self damage)
+
+- Transformation Sound
+
+- Morph Activation
+
+- Special Powers & Custom Weapon Give
+
+Morph Powers & Weapons
+
+Every morph comes packed with specialized traits and unique abilities.
+
+Herobrine
+
+- Herobrine's Lightning Sword: Automatically given upon morphing (auto-removed on demorph).
+
+- Lightning Storm: Use/tap the sword to summon 4 lightning strikes in all directions with temporary fire immunity.
+
+- Blink (Teleport): Sneak + use sword to teleport 15 blocks forward instantly.
+
+- Soul Strike & Life Steal: Deals +9 extra damage and restores 1.5 hearts (3 HP) per hit.
+
+- Fear Aura: Passively damages nearby hostile monsters within a 6-block radius every second.
+
+- Survival Flight: Double-tap jump to fly even in Survival mode (requires Education Edition ON).
+
+- Buffs: Strength, Speed, Fire Resistance, Night Vision, Jump Boost.
+
+Future updates will introduce completely unique weapons and powers for the remaining morphs.
+
+How To Get Morph Menu
+
+Craft the Morph Menu using the recipe below.
+
+Crafting Recipe Screenshot
+
+After crafting:
+
+- Hold the Morph Menu.
+
+- Use the item.
+
+- Morph Menu opens.
+
+- Select any morph.
+
+- Transformation begins instantly.
+
+To return to normal:
+
+Open the menu again and select Remove Morph (all weapons & powers reset safely).
+
+How to Open the Morph Menu
+
+Using the Morph Menu is simple on every supported platform.
+
+Mobile Players
+
+- Hold the Morph Menu item.
+
+- Tap the Use button on the right side of the screen.
+
+- The Morph Menu will open instantly.
+
+- Select your favorite morph and transform.
+
+PC Players
+
+- Hold the Morph Menu item.
+
+- Right-click while holding the item.
+
+- The Morph Menu will appear.
+
+- Choose any morph to begin your transformation.
+
+Console Players
+
+- Hold the Morph Menu item.
+
+- Press the Use/Interact button (default LT on Xbox or L2 on PlayStation).
+
+- The Morph Menu will open.
+
+- Select your desired morph and enjoy your new powers.
+
+Multiplayer
+
+MorphX Premium fully supports multiplayer.
+
+Players can transform independently without affecting other players.
+
+Optimized for:
+
+- Realms
+
+- LAN
+
+- Dedicated Servers
+
+Compatibility
+
+Survival
+
+Creative
+
+Multiplayer
+
+Realms
+
+Mobile
+
+Windows
+
+Console
+
+Latest Minecraft Bedrock Edition
+
+Creator
+
+Made by Kareo Gamerz
+
+Thank you for downloading MorphX Premium!
+
+More legendary morphs, transformation effects, abilities, and powerful entities will be added in future updates.
+
+If you enjoy this addon, consider leaving a comment and sharing it with your friends!
+
+Installation Guide
+
+- Download the addon.
+
+- Open the .mcaddon file.
+
+- Minecraft will import automatically.
+
+- Create or edit a world.
+
+- Enable the Behavior Pack.
+
+- Enable the Resource Pack.
+
+- Turn on any required Experimental Features if the addon version requires them. And enable Education Features to unlock the flying ability.
+
+- Enter your world and enjoy!
+
+License
+
+All Rights Reserved.

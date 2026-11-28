@@ -1,0 +1,75 @@
+Divine Judgment
+
+Godslayer: Grand Celestial Relic
+An overpowered sacred greatsword with an 18.5-second sky-high judgment array, built to run at 60 FPS on mobile and PC.
+
+Achievement Friendly Key Features Controls Crafting Installation Changelog
+
+Divine Judgment is an overpowered mythical weapon for Minecraft Bedrock Edition. It gives you a sacred, flame-bladed greatsword with devastating area-of-effect melee combat, a reactive celestial aura, and a colossal sky-high judgment array that pulls enemies into a vortex before erasing them.
+
+Achievement Friendly
+
+Earn achievements and trophies while wielding a god-slaying weapon. Divine Judgment requires no experimental toggles, so your survival world stays fully achievement-enabled.
+
+Key Features
+
+Grand Celestial Cataclysm (18.5s Ultimate Sequence)
+
+- 1024p multi-tiered sacred mandala: summons a dual-layered ground sanctum and a colossal 4-tiered celestial mandala high in the clouds, with counter-rotating 3D Seraphim Gyroscope Wheels.
+
+- Vortex gravity and levitation: during the convergence phase, every hostile entity within 28 blocks is pulled toward the center of the seal, highlighted with a glowing aura, and lifted helplessly into the air.
+
+- Colossal light pillar and 8 orbital satellite beams: a massive central beam surrounded by 8 revolving satellite pillars, symmetrical lightning strikes, custom starburst shockwaves, and 5,000 instant AoE damage.
+
+- Reverse collapse and recall vortex: leftover golden star particles are drawn back into the core while each tier of the sky formation folds and shrinks in reverse order, from bottom to top.
+
+OP Melee Combat (Divine Cleave & Smite)
+
+- 100 base attack damage: lethal single-target strikes right out of the box.
+
+- AoE Golden Slash (7-block radius): every melee hit triggers a golden star slash burst, strikes the primary target with lightning, ignites surrounding enemies for 10 seconds, and deals 220 to 350 cleave damage with heavy outward knockback.
+
+- Godslayer combat buffs: striking enemies in close combat grants you temporary Absorption and Regeneration.
+
+Passive Wielder Aura & Blessing
+
+- Celestial body aura: holding the greatsword surrounds you with a gentle ring of ascending golden starlight particles.
+
+- Mode-reactive blade embers: the blade emits particles at your right hand, glowing with starlight shimmer in GRACE mode or crackling with sacred flames in WRATH mode.
+
+- Passive Fire Resistance: continuous Fire Resistance while held in your main hand, keeping you immune to fire and magma inside your own craters.
+
+Dual-Mode System (Destroyer vs Purifier)
+
+- WRATH mode (Destroyer): obliterates terrain into a 15-block wide elliptical crater lined with scorched sacred blocks (Gold Block, Shroomlight, and Magma).
+
+- GRACE mode (Purifier): purges nearby enemies with full visual and audio grandeur without destroying a single block, so it is 100% safe to use inside or near your builds.
+
+Performance & Player Comfort
+
+- Anti-lag crater generator (system.runJob): terrain destruction is processed progressively across ticks and vaporizes blocks without spawning thousands of lag-inducing item drops.
+
+- Built-in camera shake toggle: switch screen tremor between LOW (default, smooth positional shake), OFF, and HIGH directly in-game.
+
+- Long-range render sync: optimized entity scaling and real-time query.life_time animation binding keep the formation visible from afar and always in sync.
+
+Controls
+
+Player Action
+Effect
+
+Left-Click / Tap Entity (Melee)
+Triggers Divine Cleave: 7-block AoE slash, Smite lightning, sacred fire, and wielder buffs.
+
+Right-Click / Hold Screen (Standing)
+Summons the Grand Celestial Cataclysm at your target location (up to 85 blocks away).
+
+Sneak + Right-Click (Looking Forward)
+Toggles weapon mode between WRATH (Destroyer) and GRACE (Purifier).
+
+Sneak + Right-Click (Looking Straight Down)
+Cycles camera shake intensity: LOW, then OFF, then HIGH.
+
+Crafting Recipe
+
+Get the sword from the Creative Inventory (Equipment tab, under

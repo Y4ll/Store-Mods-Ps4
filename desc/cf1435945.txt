@@ -1,0 +1,83 @@
+Many adventurers came before you. They dug too deep, trusted the wrong ceiling, or picked a fight with something way out of their league. Now all that's left of them are bones, lost sacks and a few rusty coins... and you're about to make the same mistakes.
+
+Legacy Stone: Advanced turns Minecraft Bedrock survival into a longer, harder and much more rewarding journey. Reinforce your materials, keep your gear repaired, loot the remains of the fallen, take on contracts, hunt champions and survive the eras as the world grows more dangerous. And when you die (you will), the whole server will know exactly where... and laugh about it.
+
+Read this first: this is a progression add-on
+
+Legacy Stone: Advanced changes how you progress through the game. It is not a cosmetic pack.
+
+It does not add:
+
+- New mobs (champions are stronger versions of vanilla mobs)
+
+- Firearms or magic
+
+- Thirst, temperature or other survival meters
+
+It does change some vanilla content:
+
+- Tool and armor recipes (materials must be reinforced first)
+
+- Pickaxe tiers (a pickaxe that is too weak breaks the block without dropping anything)
+
+- Villager trades (now paid with coins)
+
+- Bastion and Ancient City chest loot (to add Relic Fragments)
+
+- Mob behavior (smarter AI, optional through a subpack)
+
+Add-ons that don't change those same things should work fine alongside it. Using another mob add-on? Pick the Compatibility subpack and the add-on won't touch any mob files. Pair it with your favorite mob pack, structures or hardcore mod, and make your world as brutal as you want.
+
+Forge Your Way Up
+
+Nothing is handed to you. Every tier has to be earned.
+
+- Reinforced materials: stone, copper, iron, gold, diamond and amethyst must be reinforced before they can become tools.
+
+- A longer progression: wood stone copper iron steel diamond... then the legendary relics.
+
+- Tool tiers: iron ore needs a copper pickaxe, diamond needs steel. Use a pickaxe that is too weak and the block breaks with nothing to show for it. Pickaxes from other add-ons are supported too.
+
+- Steel: a new metal forged from raw iron and coal. Steel tools are Tempered, so they wear out slower.
+
+- Hammers: mine a 3x3 area and follow the same tier rules as pickaxes. No, the wooden one can't mine iron. We checked.
+
+- Chainmail armor: now craftable with iron chains and leather string, and it's the base for every other armor.
+
+Relics of the Fallen
+
+The strongest materials can't just be crafted. You have to go find them.
+
+- Ignarok: fragments hidden in Nether Bastions. Its weapons set enemies on fire.
+
+- Criolita: fragments frozen in the hands of Fallen Skeletons in snowy lands and icebergs. Its weapons freeze and weaken.
+
+- Sculk: fragments resting in Ancient Cities. Sculk tools blind and slow whatever they hit.
+
+- Amethyst: resonates against the undead, healing you and dealing extra damage.
+
+Repair Kits
+
+Tools don't just break, they wear out.
+
+- When durability drops low, tools and weapons become worn: they mine slower and hit weaker. Worn bows and crossbows deal less damage too.
+
+- Use a Repair Kit of the same material to restore durability, or a Universal Repair Kit for anything.
+
+- Works on tools from other add-ons, and enchantments are always kept. Your Fortune III pickaxe is safe.
+
+Survive the Underground
+
+- Cave-ins: deep underground the ceiling may crack. When you hear it, you have 2 seconds to run before a ball of rubble comes down on you.
+
+- Fragile Stone: pockets of weak rock that crumble in a cloud of dust when mined, opening new tunnels and caves.
+
+- Medkit: heals you instantly and gives Regeneration. 3 uses.
+
+- End Essence: the fallen used it to escape at the last second. Teleport up to 8 blocks where you look.
+
+- Lava melts armor: every second in lava costs 10% durability. Netherite and Fire Protection pieces are safe.
+
+The Fallen
+
+- Fallen Skeletons: the remains of past adventurers, from the deepest caves to the surface and even underwater. Break them for their loot... if they don't get back up fi

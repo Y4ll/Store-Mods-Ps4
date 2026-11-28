@@ -1,0 +1,65 @@
+Introducing Zip & Swing
+
+With this addon, you can zip and swing around just by right-clicking with a sword or pickaxe. It works kind of like a grappling hook, aim, zip forward, and swing through the air!
+Perfect for getting around quickly, exploring tall places, or just having fun with friends.
+
+Try it out and enjoy swinging around!
+
+FEUTURES OF THIS ADDON
+
+- Multiplayer-friendly: Play with friends! This addon is compatible with multiplayer, so everyone can swing without any issues!
+
+- Reduced fall damage: Fall damage still exist but lowered, so players can experience swinging high cliffs and edges!
+
+- Fast Travel: Great for adventure, exploring big caves, and going to your destination quick and easy!
+
+- Works everywhere: Whether you are in the Overworld, The Nether, or The End, Zip & swing still works without any problems
+
+- Smooth and Optimized Gameplay: Runs smoothly with any devices with no lag for smooth and fun gameplay!
+
+- No setup needed: Just install the addon and activate it to your world, and enjoy zipping and swinging!
+
+Configurable script:
+
+To configure the scrip, such as customizing swing power or enabling/disabling features, open the file scripts/config.js.
+
+file overview:
+
+//How strong is the grapple impulse (Default = 10)
+export const grapplePower = 10
+
+//Modified damage on fall (Default = 26)
+export const damageReduction = 26
+
+//Grapple to entities and swing, true or false (Default = true)
+export const canGrappleEntities = true
+
+//What items can trigger to swing (can be custom items)
+export const triggerItems = [
+"minecraft:wooden_sword",
+"minecraft:stone_sword",
+"minecraft:copper_sword",
+"minecraft:iron_sword",
+"minecraft:golden_sword",
+"minecraft:diamond_sword",
+"minecraft:netherite_sword",
+"example:custom_item_name"
+]
+
+INSTALLATION
+
+- Download the .mcpack file
+
+- Import the file to your Minecraft
+
+- Choose a world or use an existing world then activate the Behavior Pack
+
+- No need to activate any experiment games.
+
+- Done! now you can enjoy swinging around
+
+HOW TO USE?
+
+By right-clicking (for mobile, hold your screen) any types of swords, or pickaxes, you will be able to shoot an arrow with a lead on it, then aiming to a solid block or an entity that has collision, you will be able to zip right to it! You can use it to move faster, exploring massive caves, reach high places, or swing across big gaps!
+
+yes

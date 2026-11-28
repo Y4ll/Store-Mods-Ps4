@@ -1,0 +1,59 @@
+About
+
+Smoother frames, less stutter, and a cooler device without changing how your world plays. Fps Booster Plus v2.0.0 trims heavy particles, motion-only mob animations, distant entity clutter, and fog so Minecraft Bedrock runs cleanly on mobile, low-end PCs, and PvP setups.
+
+Showcase
+
+5 Subpack Modes
+
+Pick the exact balance of visuals and performance you want from the packs gear menu:
+
+ModeBest For
+
+BalancedEveryday survival reduces laggy particles while keeping essential combat, critical hit, and XP particles visible.
+
+PvPCompetitive fights strips background clutter while preserving crisp combat hits, crits, and potion cues.
+
+High AnimatedHigh FPS gains while keeping key world animations moving.
+
+Ultra StaticFreezes animated textures (water, lava, fire, portals, sculk, lanterns) and disables motion-only mob animations.
+
+Potato CullMaximum optimization for older phones static textures, heavy particle removal, and maximum distance culling.
+
+Whats New in v2.0.0
+
+- Safe animation stripping: removes idle motion-only mob animations while preserving armor, elytra, crossbows, baby mobs, and Creeper swelling.
+
+- Smart particle filtering: keeps critical combat, hit, and XP particles visible in Balanced & PvP modes.
+
+- Cleaner sightlines: opaque fast leaves and multi-biome no-fog visibility reduce visual clutter and GPU load.
+
+- 31 distance-culling controllers: stops wasting frames rendering faraway entities out of view.
+
+- 100% Achievement Friendly: pure Resource Pack safe for survival worlds, Realms, and servers.
+
+How to Use
+
+- Download the .mcpack file and open it with Minecraft.
+
+- Activate Fps Booster Plus in Settings Global Resources (or on a single world) above other packs.
+
+- Tap the gear icon to choose Balanced, PvP, High Animated, Ultra Static, or Potato Cull, then load your world.
+
+Join Our Discord Community!
+
+Want to join discussions, share your opinions, suggest new ideas, report bugs, or see sneak peeks of upcoming projects? Come hang out with us on our Discord server everyone is welcome!
+
+Join the HumanlyInfinite Discord Server
+
+More by HumanlyInfinite
+
+- Universal Enchantments Stack incompatible enchantments like Mending + Infinity on any item!
+
+- Fullbright Night Vision Toggle crystal-clear cave and night vision without potions!
+
+- Radiant X-Ray Spot diamonds, ancient debris, and ores instantly!
+
+- XP = OP Every XP level unlocks stacking buffs & auto-enchanted crafting!
+
+Enjoying the boost? A rating or comment helps a lot thank you! 2026 HumanlyInfinite.

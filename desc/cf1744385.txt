@@ -1,0 +1,63 @@
+FISHING DROPS OP ITEMS [ YS ] Every Cast Is A Jackpot
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21+
+
+Fishing Drops OP Items [ YS ] turns every fishing trip into a treasure hunt. Cast your rod and reel in diamonds, netherite or enchanted golden apples. Keep fishing and you might pull up a fully enchanted Netherite armor piece, an Elytra, a Mace or a Nether Star.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: every catch should be worth the wait.
+
+WHAT'S INSIDE
+
+One Catch = One OP Drop
+
+Every successful catch gives one random reward. No piles of junk, just one good drop each time. Rewards include cooked Salmon and Cod, Pufferfish, Tropical Fish, Nautilus Shells, Name Tags, Saddles, Emeralds, Gold, Iron, Diamonds, Golden Apples and Bottles o' Enchanting.
+
+Enchanted Gear & Books
+
+Rare catches include enchanted Fishing Rods, Tridents, Enchanted Books, Diamond Swords, Pickaxes, Chestplates and Boots, plus Bows, Diamond Blocks and the Heart of the Sea. All gear comes pre-enchanted, so there is no enchanting table and no XP grinding.
+
+Netherite Treasure
+
+Epic catches include Netherite Ingots, enchanted Netherite Swords and armor pieces (Helmet, Chestplate, Leggings, Boots), Enchanted Golden Apples and Totems of Undying.
+
+Legendary Treasures
+
+Keep an eye out for the rarest catches: Elytra, Mace, Netherite Blocks, Nether Stars and Beacons. They are rare, but they are out there.
+
+DROP TIERS
+
+Common (~64%): cooked fish, Pufferfish, Tropical Fish, Nautilus Shell, Name Tag, Saddle, Emeralds, Gold, Iron, Diamonds, Golden Apples, XP bottles
+Rare (~25%): enchanted Fishing Rod, Trident, Enchanted Books, enchanted Diamond gear, Bow, Diamond Blocks, Heart of the Sea
+Epic (~8%): Netherite Ingots, enchanted Netherite gear, Enchanted Golden Apples, Totems
+Legendary (~3%): Elytra, Mace, Netherite Block, Nether Star, Beacon
+
+HOW IT WORKS
+
+1) Works With Any Fishing Rod: Cast, wait for the bite and reel in. Every catch is an OP drop.
+
+2) Pre-Enchanted Gear: Weapons, tools, armor and books drop with strong enchantments already applied.
+
+3) Zero Setup: No commands, no configuration. Add it to any world and start fishing.
+
+4) Lightweight: No scripts, no extra entities, no resource pack and no performance overhead.
+
+5) Good To Know: This pack replaces the vanilla fishing loot, so the usual junk and treasure catches (like old boots and bowls) no longer appear.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Fishing Drops OP Items [ YS ] is an evolving project. Future updates are planned to add new loot tiers and more rare catches.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Fishing Drops OP Items [ YS ] v1.0 Bedrock Edition

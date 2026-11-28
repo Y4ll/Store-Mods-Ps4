@@ -1,0 +1,63 @@
+Simple Backpack Rebuilt
+
+Want a backpack in your world? Then this add-on is for you! It adds a backpack that doesn't need the player.json file, so it works alongside other add-ons with one exception worth knowing: the pack also includes its own copy of the vanilla piglin definition, so an add-on that changes piglins will conflict with it (whichever loads last wins).
+
+Piglins stay as dangerous as they are in vanilla: open a chest, barrel or shulker box near one and it comes for you, exactly as before. Opening your own backpack is the one container they ignore.
+
+This add-on was rebuilt with permission from KommanderT to port it to newer versions of the game. The rebuild also fixes the "Unknown" container title the backpack GUI now shows "Backpack", including backpacks placed by older versions and updates the pack to the current Minecraft Bedrock engine, still without the player.json file or Beta APIs.
+
+New in 1.3.0-1.4.0: every vanilla dye now has a backpack, all sixteen sit in one Backpacks entry in the creative inventory, and brown dye puts a backpack back to normal. From 1.3.0: contents inside shulker boxes and bundles are preserved, enchantments and durability survive being stowed, and a backpack you were wearing is back on your back when you rejoin.
+
+One download, the whole add-on: the file below is a complete pack the behavior pack and the resource pack are bundled together, with all eighteen item sprites, the sixteen backpack model textures, the entity and the recipes. Import it once and enable both entries in your world; you do not need to install anything else.
+
+#1: Recipes
+
+Leather Backpack crafting table, shaped:
+
+G S G
+L C L
+L L L
+
+G gold ingot S string L leather C chest
+
+Backpack Glove crafting table, shaped:
+
+L L
+L G L
+L
+
+L leather G gold ingot
+
+You need the glove to pick the backpack up and to take it off again. You don't need it to open a backpack, and a pair of shears (while sneaking) will destroy one.
+
+Coloured backpacks sixteen of them, one for every vanilla dye. Section #2 shows how to dye one, and how to put it back to the original brown.
+
+#2: How to Dye and Undye
+
+- Dye it: hold a dye and interact with the backpack the one on your back or one placed in the world. One dye is used per dyeing, and the backpack changes colour immediately.
+
+- Undye it: hold brown dye and interact the same way. The backpack goes back to the original undyed brown exactly the look the crafting recipe gives you. Brown dye is one cocoa bean in a crafting grid, so returning to normal never costs a second backpack.
+
+Dyeing is an interaction rather than a crafting recipe on purpose: a crafting result is a brand-new item, so the old crafting-table dye recipe silently emptied the backpack. Interacting recolours the backpack where it stands instead.
+
+#3: How to Use
+
+- Open it: interact with a placed backpack. It holds as many items as a normal Minecraft chest.
+
+-
+
+What it can't hold: a backpack can't hold another backpack, a shulker box or an ender chest the item comes straight back to you instead. The other way round is fine: a backpack can go inside a shulker box or an ender chest, and it keeps everything inside it. But you can toggle it using the backpack config item
+
+-
+
+Pick it up: hold the Backpack Glove in your hand and interact with the backpack.
+
+(The backpack attaches to the player's back instead of being worn like normal armour, so you can wear armour alongside it.)
+
+-
+
+Dying keeps your backpack. If you die while wearing one, the backpack comes back on your back a moment after you respawn with everything still inside it instead of staying where you died. It works even if you die in lava or fall into the void, because the bag is put away on your player the instant you die rather than being left in the world.
+
+-
+
+Turn it off if you prefer: craft a Backpack Settings item (leather + paper) one is also handed out on your first join and use it to open a settings menu. It has five switches, each shown in its current state: Death protect

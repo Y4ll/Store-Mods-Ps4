@@ -1,0 +1,239 @@
+Discover more features underground! Nico's Cave Expansion is an add-on that enhances your underground exploration by introducing a variety of new caves. It also adds new mobs, blocks, plants, food, ores, and equipment.
+
+(v1.9.56)
+
+NEW UPDATES:
+
+Version: 1.9.6
+
+Version: 1.9.6
+
+NOTE:
+
+- This update only works with Minecraft version 26.50 and higher.
+
+MOBS:
+
+- Crystalmite:
+
+- Increased the amount of XP dropped upon death.
+
+- Glowbird:
+
+- Wild Glowbirds can now destroy crops and Farmland.
+
+- Moss Mushling:
+
+- Mushling effects no longer affect mobs that already have the same effect, preventing their effect durations from being overridden.
+
+- Mossy Skeleton:
+
+- Fixed the animation while riding.
+
+- Can now pick up and use custom spears.
+
+- Tamed Mossy Skeletons can now be equipped with Carved Pumpkins and Mob Heads.
+
+- Myceling & Glowceling:
+
+- Wild Mycelings and Glowcelings can now destroy crops and Farmland.
+
+- Will no longer take thorn damage through Sweet Berry Bushes.
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.50 version.
+
+Version: 1.9.5
+
+Version: 1.9.5
+
+NOTE:
+
+- This update only works with Minecraft version 26.40 and higher.
+
+WORLD GENERATION:
+
+- Reduced the density of Glow Lichen vegetation in the Mosshroom Caves.
+
+MOBS:
+
+- Egg-laying mobs can now lay eggs on Cinnabar, Sulfur, Grassed Blocks, Mossed Blocks, and Myceliated Blocks.
+
+- Glowbird:
+
+- Can now also spawn in Lush Caves.
+
+- Mossy Skeleton:
+
+- Updated its animation and model to match the vanilla Skeletons animations.
+
+BLOCKS:
+
+- Fixed Custom Walls attaching to non-full solid blocks.
+
+- Fixed the Mosshroom Door sound.
+
+ITEMS:
+
+- Added Custom Spears:
+
+- Tin Spear
+
+- Zinc Spear
+
+- Bronze Spear
+
+- Brass Spear
+
+- Olivine Spear
+
+VISUALS:
+
+- Reduced the intensity of the emissive PBR textures on some blocks.
+
+- Tweaked the textures of:
+
+- Bales
+
+- Zinc Ores
+
+- Raw Zinc
+
+- Block of Raw Zinc
+
+- Zinc Nugget
+
+- Zinc Ingot
+
+- Copper & Zinc Ingot
+
+- Zinc Armors
+
+- Zinc Tools
+
+- Block of Zinc
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.40 version.
+
+Version: 1.9.4
+
+Version: 1.9.4
+
+NOTE:
+
+- This update only works with Minecraft version 26.30 and higher.
+
+WORLD GENERATION:
+
+- Increased the density of Mycelium Sprouts and Glowcelium Sprouts in Mushroom Islands and Mushroom Caves.
+
+- Increased the generation rate of Tin Ore Patches and Zinc Ore Patches.
+
+MOBS:
+
+- Improved mob spawning rules, increasing the spawn rate of custom mobs in custom biomes and custom caves.
+
+BLOCKS:
+
+- Stripped Mosshroom Stems and Stripped Mosshroom Hyphae no longer emit light.
+
+- Added Short Glowcelium Sprouts
+
+- Added Mosshroom Door
+
+- Added Mosshroom Trapdoor
+
+- Added Mosshroom Fence
+
+- Added Mosshroom Fence Gate
+
+- Added Walls:
+
+- Limestone Wall
+
+- Polished Limestone Wall
+
+- Limestone Brick Wall
+
+- Marble Wall
+
+- Polished Marble Wall
+
+- Marble Brick Wall
+
+- Soul Stone Wall
+
+- Polished Soul Stone Wall
+
+- Soul Stone Brick Wall
+
+- Updated the texture of:
+
+- Block of Tin
+
+- Block of Zinc
+
+- Block of Bronze
+
+- Block of Brass
+
+- Fixed the block drops of Polished Marble Stairs and Polished Soul Stone Stairs.
+
+VISUALS:
+
+- Added local lighting effects to custom light-emitting blocks:
+
+- Active Heated Netherrack
+
+- Clump of Mosshroom Fungus
+
+- Glowbird Egg
+
+- Glowceling Egg
+
+- Glowcelium Sprouts Bale
+
+- Moss Berry Bush
+
+- Mosshroom Fungus
+
+- Mosshroom Hyphae Lamp
+
+- Mosshroom Hyphae Lantern
+
+- Mosshroom Light
+
+- Potted Glowcelium Sprouts
+
+- Potted Mosshroom Fungus
+
+- Quartz Cluster
+
+- Rose Quartz Cluster
+
+- Rose Quartz Lamp
+
+- Tall Glowcelium Sprouts
+
+TECHNICAL CHANGES:
+
+- Updated several files to 26.30 version.
+
+Version: 1.9.3
+
+Version: 1.9.3
+
+MOBS:
+
+- Removed the ability for custom mobs to regenerate health while resting. Most custom mobs can already be healed through feeding, giving healing items more usefulness.
+
+- Golden Dandelions now work on custom baby mobs, preventing them from growing up.
+
+- Moss Mushling release effects no longer affect other Moss Mushlings.
+
+BLOCKS:
+
+- Added the Moss Sprouts B

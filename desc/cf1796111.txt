@@ -1,0 +1,22 @@
+Orbital Golem Strike
+
+Adds a giant Iron Golem that strikes from space and leaves a massive crater.
+
+Mark a target with the Golem Strike Remote and the camera flies up into space. Behind the world, a giant Iron Titan rises with glowing red eyes and smashes it.
+
+Golem Strike Remote:
+- Hold right-click on a block to lock the target (up to 320 blocks away)
+- Breaks after 3 strikes in survival, 60 second cooldown
+- Crafted with a Carved Pumpkin, 4 Iron Blocks, a Nether Star and a Block of Redstone
+
+The Strike:
+- Full cinematic cutscene, skippable with Sneak
+- The titan's giant arm swings down out of the sky and stays in the crater
+- Huge explosion with shockwaves, a mushroom cloud and flying debris
+
+The Crater:
+- 72 blocks wide radius with glowing lava cracks
+- Scorched land, burnt trees and fires all around
+- Mobs and players in the blast get hit, the player who calls the strike is safe
+
+This addon is a port of my original Java mod: https://www.curseforge.com/minecraft/mc-mods/orbital-golem-strike

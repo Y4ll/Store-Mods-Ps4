@@ -1,0 +1,21 @@
+Block Placement Effects adds lightweight visual effects when players place blocks, giving every building action a more polished and satisfying feel.
+
+The addon is designed to remain Achievements Friendly, focusing on visual enhancements without introducing gameplay-altering mechanics or requiring cheats.
+
+Features
+
+- Visual effects when placing blocks
+
+- Makes building feel more responsive and satisfying
+
+- Lightweight and designed for smooth gameplay
+
+- Achievements Friendly
+
+- Works naturally with normal survival gameplay
+
+- Focused on visual enhancement rather than gameplay changes
+
+- Simple to install and use
+
+Whether you're building a massive castle, a detailed medieval city, or a simple survival base, Block Placement Effects adds a little extra impact to every block you place.

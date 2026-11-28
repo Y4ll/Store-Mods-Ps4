@@ -1,0 +1,58 @@
+Elevator & Trains
+
+Real building elevators and drivable subtweight, and safe to remove.
+
+No menus, no commands, no setup. Place twolevator. Place a car on any rail and youhave a subway.
+
+Why this add-on?
+
+- Simple. Two blocks make an elevator. One item makes a subway car. That's it.
+
+-
+- Works with what you already built. E floors, at any height. Trains run on thevanilla rails already in your world. No special rails, no fixed floor heights.
+- Lightweight. About 50 KB. The scripteone is using an elevator or a train is inthe world. Stopped trains cost almost nothing.
+- Plays nice with other add-ons. It do file (no player.json, no rail or blockoverrides). Everything uses its own namespace.
+- Safe to remove. It never changes van leaves no scoreboards or commands behind.Remove it and your world loads like before, with your rails in place.
+- No experimental toggles. Built only for the latest Minecraft Bedrock.
+
+Elevators
+
+Place two Elevator Blocks in the same the start, the top one is the limit.Everything between them becomes an elevator.
+
+- Jump to go up one floor. Sneak to go down one floor.
+- Floors are detected from the building ith two blocks of air above it is a floor.Make your floors as tall as you want, and change the building anytime.
+- Carpets, signs and torches don't get in
+- The current floor shows discreetly in the action bar: G, 1, 2, 3... and PH for the top floor.
+- Need a taller building? Stack more Elevalumn.
+- Each player uses it on their own: one player jumping doesn't move anyone else.
+- Outside an elevator, jumping and sneakinla.
+
+Subway trains
+
+A ~6-block-long subway car with a cab at eors and seats for 7 players.
+
+- Use the Subway Car item on any vanilt 5 connected rail blocks).
+- The first player to get in drives: **forward** to accelerate up to 12 blocks/s, back to brake or
+reverse. Everyone else rides as a passenge
+- Faster than a minecart, and it follows curves and slopes smoothly the body tilts on hills.
+- Powered rails boost the train on the Unpowered rails bring it to a stop:build your stations with them.
+- Couple up to 4 cars by placing them next to each other or bumping them together. Sneak and interact with a car to uncouple it.
+- Sounds like a minecart rolling on the rails, and goes quiet when it stops.
+- Sturdy: mobs, fire and explosions can't destroy it, and nobody can push it off the track. Hit it a few times to pick it back up.
+
+Crafting
+
+- Elevator Block (2): 8 iron ingots around 1 redstone dust.
+- Subway Car: 3 glass panes on top; iron ingot, minecart, iron ingot in the middle; iron ingot, redstone dust, iron ingot at the bottom.
+
+Both are also in the creative inventory.
+
+Installation
+
+1. Download the `.mcaddon` and open it. Minecraft imports both packs.
+2. In your world settings, activate Elevator & Trains (BP). The resource pack is added automatically.
+3. No experimental toggles needed. Requires Minecraft Bedrock 1.26.50 or newer.
+
+YT OVERVIEW:
+
+https://youtu.be/0JkuKkBCQbM

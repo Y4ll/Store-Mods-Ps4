@@ -1,0 +1,21 @@
+Offhand Swapper [1.0.0]
+
+Swap supported items between your mainhand and offhand with a simple right-click interaction & no need to open your inventory!
+
+- Install the Add-on: Import the Offhand Swap .mcpack file into Minecraft: Bedrock Edition
+
+- Activate the Behavior Pack: Open your world's settings, go to Behavior Packs --> My Packs, and activate Offhand Swap
+
+- Enable Beta APIs: In your world settings, open Experiments and enable Beta APIs
+
+- Start Swapping!: Enter your world and use one of the supported items while holding it in your main hand. No inventory screen is needed!
+
+- Quickly move supported items into your offhand
+
+- Swap items between both hands when the offhand is occupied
+
+- Preserve item properties such as enchantments, durability, custom names, and stack quantities
+
+Have questions, feedback, or ideas to share? Join our Discord community to connect with other members, get help with our projects, report issues, share suggestions, and stay updated on the latest news, releases, and improvements
+
+Discord Community: Zepai Community

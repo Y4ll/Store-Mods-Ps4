@@ -1,0 +1,41 @@
+Sodium Max FPS & PvP Resource Pack
+
+Showcase:
+
+Sodium Max is a high-performance Minecraft Bedrock resource pack designed to deliver smooth gameplay, higher FPS, and a clean PvP experience, especially on low-end devices.
+
+Features
+
+FPS Boost optimized for smoother gameplay
+
+PvP Pack clean and competitive visuals
+
+Short Swords better visibility during PvP
+
+Dot Crosshair precise aiming
+
+Quick Craft faster crafting experience
+
+Low Fire reduced fire overlay
+
+No Particles removes unnecessary particles
+
+Mini Totem smaller Totem of Undying
+
+No Animations simplified animations for performance
+
+Detailed Textures clean and optimized textures
+
+Small Food compact food items
+
+Small Tools smaller tools for a cleaner HUD
+
+Quick Chat / Java Chat improved chat experience
+
+Dark UI clean dark interface
+
+Low-End Device Friendly built for weaker devices
+
+200+ FPS Potential depending on your device and settings
+
+Created by GAMERJOTXT & McLegend

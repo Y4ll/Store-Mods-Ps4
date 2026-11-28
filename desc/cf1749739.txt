@@ -1,0 +1,27 @@
+IterationT: Overdrive Skybox brings a high-definition, immersive atmosphere to your Minecraft Bedrock world! Featuring custom celestial visuals and optimized performance, this pack completely transforms your overworld sky.
+
+Features:
+
+Subpacks Included:
+
+Switch seamlessly between Event Horizon Sky and Iteration Sky in the resource pack settings.
+
+FPS Friendly: Optimized textures designed to run smoothly without dropping frames.
+
+Wide Compatibility: Supports Minecraft Bedrock versions 1.16 all the way up to 1.26+.
+
+Credits:
+
+Created by StevenMCPE & Doppu (Unofficial port of the IterationT Java Shader).
+
+Cubemaps by MrSangg
+
+YouTube:
+
+StevenMCPE
+
+Doppu
+
+Discord:
+
+Resource Room

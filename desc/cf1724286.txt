@@ -1,0 +1,171 @@
+Kaleidoscope World Liquor (Unoffical)
+
+Requires Minecraft Version 26.3+
+
+Port Permission
+
+This add-on is an unofficial Bedrock port of Kaleidoscope World Liquor, originally developed for Minecraft Java Edition by ChenjdyUltra and the Kaleidoscope World Liquor team.
+
+The original Kaleidoscope World Liquor project was distributed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License CC BY-NC-SA 4.0.
+
+NOTE: Newer Versions of the Original Mod are under ARR (All Rights Reserved). Therefore, this port does not contain all features from latest Java Version. I have requested permission and would love to continue!
+
+Kaleidoscope World Liquor greatly expands Kaleidoscope Tavern with a collection of real-world-inspired spirits, wines, cocktails, soft drinks, frozen foods, bar furniture, decorations, and new Tavern equipment.
+
+Brew and collect drinks inspired by vodka, rum, gin, whiskey, sake, cider, Moutai, cocktails, tea, and other beverages, with Tavern's full multi-quality brewing system.
+
+The add-on also adds the Freezer, which is used to prepare several special frozen foods and items, along with 16 colors of bar stools, bottle-storage cabinets, pendant lamps, paintings, and a custom music disc.
+
+For brewing recipes, shaker recipes, Freezer recipes, drink ingredients, quality information, storage instructions, and explanations of the add-on's features, check the World Liquor section of the in-game Kaleidoscope Tavern Guidebook.
+
+REQUIRED DEPENDENCY and PACK ORDER
+
+You need Kaleidoscope Cookery and Tavern for this pack to work. You can downlaod them on my page.
+
+Please put Kaleidoscope World Liquor ABOVE Kaleidoscope Cookery and Tavern for best results!
+
+Guidebook:
+
+The Kaleidoscope Worlf Liquor Guidebook is contained within the Kaleidoscope Cookery and Tavern Guidebooks.
+
+All the new blocks and items:
+
+Click spoiler below to see a list of all foods and blocks added:
+
+Spirits & Bottled Drinks
+
+- Absolut Vodka
+
+- Bacardi Superior White Rum
+
+- Bamboo Leaf Green Liquor
+
+- Bombay Sapphire Gin
+
+- Chateau Lafite Rothschild 1982
+
+- Dassai Sake
+
+- Feitian Moutai
+
+- Jack Daniel's
+
+- Johnnie Walker
+
+- Kvass
+
+- Malibu Coconut Rum
+
+- SKYY Vodka
+
+- Smirnoff Red Label Vodka
+
+- Spirytus 96% ABV Vodka
+
+- Strongbow Cider
+
+Cocktails & Mixed Drinks
+
+- Around the World
+
+- Gin Tonic
+
+- Highball
+
+- Long Island Ice Tea
+
+- Pina Colada
+
+- Shrimp Cocktail
+
+Non-Alcoholic & Other Drinks
+
+- Cola
+
+- Iced Black Tea
+
+- Icy Refreshing Black Tea
+
+- Sour Plum Drink
+
+- Tonic Water
+
+Foods & Freezer Items
+
+- Bocchi Pudding
+
+- Kita Stuffed Crisp
+
+- Magical Crispy Horn
+
+- Yamada Ryo Ice Cream Cone
+
+Equipment
+
+- Freezer
+
+Furniture
+
+Bar Stools
+
+- Bar stools are available in 16 Minecraft dye colors.
+
+Bar Cabinets
+
+- Birch Bar Cabinet
+
+- Cherry Bar Cabinet
+
+- Dark Oak Bar Cabinet
+
+- Oak Bar Cabinet
+
+- Spruce Bar Cabinet
+
+Cellar Cabinets
+
+- Birch Cellar Cabinet
+
+- Cherry Cellar Cabinet
+
+- Dark Oak Cellar Cabinet
+
+- Oak Cellar Cabinet
+
+- Spruce Cellar Cabinet
+
+Decorations
+
+- Green Pendant Lamp
+
+- Pink Pendant Lamp
+
+- Community Paintings
+
+- Bar Music Disc
+
+Some Special Features
+
+- A large collection of real-world-inspired liquors and spirits has been adapted into Kaleidoscope Tavern.
+
+- Alcoholic drinks use Tavern's six-level quality system.
+
+- Bottles can be placed and displayed using compatible Tavern bottle racks, holders, bar cabinets, and cellar cabinets.
+
+- Bottle quality is retained when stored and retrieved.
+
+- The Freezer allows special ingredients to be combined with fluids to create frozen foods and other products.
+
+- Bar cabinets and cellar cabinets provide functional bottle storage with visible bottles.
+
+- Bar stools are available in all 16 dye colors.
+
+- Decorative pendant lamps and paintings expand Tavern-style builds.
+
+- Recipes and preparation instructions are documented directly in the in-game Guidebook.
+
+Additional Thanks to:
+
+[if you translate the mod more accurately than has been done your name will go here!]
+
+No Player.json 

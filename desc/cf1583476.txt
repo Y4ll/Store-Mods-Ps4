@@ -1,0 +1,77 @@
+Supports achievements in Minecraft worlds.
+
+ARMOR SETS:
+
+Starite Armor:
+
+An armor set crafted for ultimate protection. It is twice as strong and durable as Netherite.
+
+Obtaining the full set is almost impossible even a skilled player may need more than 100 days to obtain it.
+
+Millennium Armor:
+
+An armor set that falls between Blazerite and Starite. Each piece absorbs 20% of explosion damage, while the full set absorbs 80% of explosion damage.
+
+Millennium Boots:
+
+When the wearer of Millennium Boots falls from a height of 10 blocks or more, an explosion is triggered. The higher the fall, the stronger the explosion. However, you must sneak while falling to activate the explosion. You can now blow up the enemy along with its area. Millennium Boots also absorb 100% of fall damage. However, crafting Millennium Boots has become more difficult, as the recipe now requires 2 Nether Stars and 4 Millennium Ingots.
+
+Blazerite Armor:
+
+A powerful fire-themed armor set that surpasses Netherite in strength and resistance.It gives a fire resistant effect
+
+Enderite Armor:
+
+It falls between of netherite and blezerite, and its manufacture is easier compared to netherite, although it is slightly stronger than netherite.
+
+Enderite Chestplate:
+
+Absorbs 100% of void damage.
+
+Enderite Boots:
+
+The Enderite Boots give you a unique way to move safely across dangerous areas and gaps.
+
+When you are wearing them and not sneaking, they create a temporary platform of Obsidian beneath your feet, allowing you to walk across the air and avoid falling into dangerous areas.
+
+The platform disappears after a short time, allowing you to keep moving without leaving permanent blocks behind.
+
+The boots are especially useful for crossing gaps, escaping dangerous terrain, and moving through difficult environments.
+
+Sneak to disable the ability when you want to move normally without creating a platform.
+
+Enderite Leggings:
+
+The Enderite Leggings give you a powerful movement ability that can help you escape dangerous situations, reach difficult areas, and even save you from falling into the Void.
+
+When you sneak, the ability activates, giving you Levitation for a short time followed by Slow Falling, allowing you to rise into the air and safely control your descent.
+
+The ability also gives you a powerful forward boost, helping you move quickly through the air and cover large distances.
+
+After activation, the ability enters a 15-second cooldown before it can be used again.
+
+Satellite Armor:
+
+A tier close to Diamond in strength. It can be crafted using excess Iron, but has low durability and breaks quickly. It can also be upgraded to Diamond armor using less Diamond than required to craft it from scratch.
+
+Resistance has been added to compensate for the Armor Toughness attribute, which cannot be added. It has been applied at different levels for each armor set.
+
+SPECIAL WEAPONS:
+
+Awakened Starite Sword:
+
+A legendary weapon that triggers upon activation every 7 seconds, granting the player a 5-second burst of increased damage, speed, invisibility, and fire resistance. Both the sword and its ability feature beautiful visual particles and amazing sound effects.
+
+Awakened Starite Hammer:
+
+A weapon like the Mace. When hitting an entity while falling, the damage is multiplied, with the multiplier being slightly higher than the Mace's. Upon a successful hit, you get launched upward, similar to the Wind Burst enchantment, but without it. Also, upon a successful hit, all entities within a 7-block radius receive the same multiplied damage.
+
+It is like the Mace, but slightly stronger, and it hits multiple mobs at once instead of just one.
+
+You can also use the area attack without falling by pressing Use Item. All entities within a 7 block radius will then receive 10 points of damage and the Slowness effect
+
+When holding Use Item while falling, you can land a successful hit more easily, but using it gives you a cooldown.
+
+Awakened Starite Pickaxe:
+
+A powerful mining tool that combines the 

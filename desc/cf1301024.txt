@@ -1,0 +1,27 @@
+Enhance Minecraft's visuals with Fog Rework!
+
+This Minecraft resource pack adds a more gentle, dramatic fog to Minecraft, giving your Minecraft worlds a greater sense of scale. Also includes Pale Garden fog. If the Pale Garden fog is not as thick as you would like, you can turn the render distance down, and the fog will thicken.
+
+There are also subpacks if you want to make the fog less intrusive or if you have a lower render distance.
+
+RECENT UPDATES:
+
+Fixed the missing fog in the Dappled Forest and Sulfer Caves
+
+So apparently blinking in a photo is a problem in minecraft too
+
+BDUBS MODE UPDATE
+
+Inspired by the YouTuber BdoubleO100's Java Edition fog configuration mod and the Java Edition fog update, this update makes the fog stretch from the camera all the way to the render distance.
+
+(This might be the best mode)
+
+BETTER NETHER FOG
+
+See further in the Nether!
+
+Please report any issues, and I might just fix them!
+
+THANK YOU!!!
+
+Please enjoy and check out my other packs!

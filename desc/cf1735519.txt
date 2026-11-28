@@ -1,0 +1,147 @@
+Disabilities Full Mod Overview
+
+Disabilities is a Minecraft Bedrock challenge and medical-survival add-on that gives players a huge variety of disabilities, diseases, medical conditions, injuries, treatments, assistive equipment, prosthetics, cybernetics, and special game modes.
+
+Instead of simply applying a negative status effect, each condition has its own mechanics, symptoms, progression, counters, equipment, and potential treatments.
+
+The add-on currently contains dozens of conditions, ranging from blindness and deafness to tuberculosis, brittle bones, heart attacks, allergies, schizophrenia, amputations, and more.
+
+The current uploaded build is version 1.0.55 and targets Bedrock 1.21.90+, using the Bedrock Script API 2.0.0.
+
+CONDITIONS
+
+Sensory
+
+- Blindness severely impaired vision with a darkness/vision overlay.
+
+- Color Blindness altered visual presentation.
+
+- Deafness removes normal hearing advantages.
+
+- Mute prevents normal communication.
+
+- Prosopagnosia / Face Blindness players can become difficult to identify, including unreliable names and shuffled identification.
+
+Neurological & Cognitive
+
+- Dementia periodic confusion/ability disruption.
+
+- ADHD movement and attention-related effects, including periods of hyperactivity and penalties for remaining still.
+
+- Narcolepsy unpredictable sleep episodes.
+
+- Seizures attacks can trigger warnings followed by seizure episodes.
+
+- Parkinsons tremors, involuntary movement, and increased chances of dropping or misusing items.
+
+- Tourettes involuntary movements, drops, attacks, and other unpredictable effects.
+
+- Schizophrenia hallucinations, phantom players, fake sounds, fake items, disappearing mobs, fake chat, false interactions, and other visual/audio disturbances.
+
+- Dumb periodically causes the player to temporarily forget abilities.
+
+- Vertigo becomes significantly worse at higher elevations, with camera movement, nausea, slowness and darkness at severe levels.
+
+- OCD periodic compulsions that must be completed or cause penalties.
+
+- Anxiety approaching threats can progressively increase symptoms.
+
+- Insomnia causes progressively worsening sleep-related effects.
+
+Physical / Mobility
+
+- Wheelchair changes movement and introduces the wheelchair system.
+
+- Amputation separate conditions for legs, arms, and hands.
+
+- Arthritis painful flare-ups, fatigue and potential tool/weapon problems.
+
+- Scoliosis changes posture and can cause different effects depending on the direction of the spinal bend.
+
+- Brittle Bones incoming damage is increased and qualifying attacks can break bones.
+
+- Tall increased height comes with additional hunger and fall-related penalties.
+
+- Short reduced health, shorter reach, and movement penalties.
+
+Respiratory
+
+- Asthma sprinting can trigger breathing attacks; attacks cause Slowness and damage until the player catches their breath.
+
+- Tuberculosis a complete three-stage disease system.
+
+Cardiovascular / Blood
+
+- Heart Attack / Cardiac Arrest
+
+- Hemophilia
+
+Other diseases
+
+- Cancer
+
+- Diabetes
+
+- Leprosy
+
+- Drunk condition
+
+Allergies
+
+The mod contains individual allergy conditions for:
+
+- Seafood
+
+- Dairy
+
+- Honey
+
+- Wheat
+
+- Pollen
+
+- Eggs
+
+- Berries
+
+- Bee stings
+
+Each can be treated with the appropriate medical system.
+
+TUBERCULOSIS
+
+TB is one of the more elaborate conditions in the mod.
+
+It has three stages.
+
+Stage 1
+
+The player experiences coughing episodes.
+
+- Basic cough lasts about 0.75 seconds.
+
+- Normal cough cooldown: 1525 seconds.
+
+- Running for 2 seconds has a 50% chance of triggering a cough.
+
+- Running cough cooldown: 515 seconds.
+
+- Coughs cause temporary Slowness.
+
+- Hunger II can occur after coughing.
+
+- Weakness follows coughing episodes.
+
+Stage 2
+
+The condition becomes substantially worse.
+
+- Normal cough cooldown decreases to 817 seconds.
+
+- Running cough cooldown becomes 413 seconds.
+
+- A new knee-drop cough is introduced.
+
+- The player drops to one knee during the animation.
+
+- Slowness IV occurs during the approximately 2-se

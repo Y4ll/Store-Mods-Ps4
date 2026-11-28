@@ -1,0 +1,136 @@
+Watch the Dragon Legends Showcase
+
+Watch on YouTube
+
+Cromos Dragon Legends
+
+Hatch your companion. Earn its trust. Take to the skies.
+
+Turn the vanilla Dragon Egg into the beginning of a new adventure. Choose an elemental base, hatch your dragon, raise it from a baby, and tame it before taking your place on its back.
+
+Cromos Dragon Legends brings eight elemental dragon varieties to Minecraft Bedrock Edition, combining dragon-raising gameplay with colorful wings, glowing eyes, elemental particles, and animated movement.
+
+Meet Your Dragon Companion
+
+From crimson Fire Dragons to pale, spectral Ghost Dragons, each variety brings a different visual identity to your adventure.
+
+- Fire Dragon: crimson scales, orange wings, and golden eyes.
+
+- Ice Dragon: frost blue scales with bright cyan details.
+
+- Water Dragon: deep ocean blue with turquoise accents.
+
+- Forest Dragon: emerald scales, leaf green wings, and lime eyes.
+
+- Nether Dragon: dark scales with scarlet, lava-inspired details.
+
+- Ender Dragon: purple-black scales with magenta accents.
+
+- Aether Dragon: pearl white and sky blue with golden details.
+
+- Ghost Dragon: pale mint-gray scales with spectral teal tones.
+
+The elemental themes describe each dragons appearance. Elemental combat abilities are not included in this alpha.
+
+From Egg to Dragon
+
+Your dragons element begins with one simple choice: the block beneath its egg.
+
+- Defeat the Ender Dragon and find the vanilla Dragon Egg on the central exit portal.
+
+- Collect the egg using a piston or by dropping it onto a torch.
+
+- Place it directly on a supported elemental block from the table below.
+
+- Keep the area loaded for approximately 60 seconds while the egg incubates.
+
+- Welcome your baby dragon!
+
+Choose Your Incubation Block
+
+Dragon Type
+Supported Blocks Beneath the Egg
+
+Fire Dragon
+Magma Block
+
+Ice Dragon
+Ice, Packed Ice, or Blue Ice
+
+Water Dragon
+Prismarine or Sea Lantern
+
+Forest Dragon
+Moss Block or Grass Block
+
+Nether Dragon
+Netherrack or Nether Bricks
+
+Ender Dragon
+End Stone or End Stone Bricks
+
+Aether Dragon
+Block of Quartz
+
+Ghost Dragon
+Soul Sand or Soul Soil
+
+The supporting block is preserved. When incubation starts, the placed egg becomes an incubating egg entity.
+
+On an unsupported block, the egg remains a normal vanilla Dragon Egg and incubation does not begin.
+
+Raise, Tame and Fly
+
+Hatching is only the beginning. Give your companion time to grow, feed it raw fish, and prepare for your first ride.
+
+Raise Your Dragon
+
+Baby dragons are configured to grow into adults in approximately five minutes while active.
+
+Feeding raw cod or raw salmon accelerates growth. Babies cannot be ridden, so allow your companion to mature before preparing for flight.
+
+Earn Its Trust
+
+Use raw cod or raw salmon to tame your dragon.
+
+Each feeding attempt has a 40% chance of success, so bring a few extra fish. You can begin taming your dragon while it is still a baby.
+
+Mount Your Companion
+
+Once your dragon is both adult and tamed, interact with it using an empty hand to mount.
+
+No saddle is required.
+
+Flight Controls
+
+On PC, the configured aerial controls use movement keys and camera direction:
+
+- Ascend: look upward and move forward.
+
+- Descend: look downward and move forward.
+
+- Navigate: guide the dragon using movement input and your camera.
+
+Dismounting restores gravity. This alpha does not include a dedicated landing button.
+
+Eight Elemental Appearances
+
+Choose the visual style you want to raise and use its corresponding incubation block. All eight varieties share the core hatching, growth, taming, and riding systems.
+
+Features
+
+- Eight dragon varieties with distinct elemental palettes.
+
+- Block-based incubation using the vanilla Dragon Egg.
+
+- Baby-to-adult progression with fish-assisted growth.
+
+- Fish-based taming and adult dragon riding.
+
+- Configured aerial controls using movement input and camera direction.
+
+- Refreshed vanilla-based textures for all eight types.
+
+- Separate emissive eye layers and elemental particles.
+
+- Groun

@@ -1,0 +1,5 @@
+This mod allows you to spawn unstable characters and allows you to control null using the purple totem. With that you can control tamed null, wraiths, generals, and commanders.
+
+You can set a bounty on a mob, player, and a unstable character to hunt them as it'll tp null and a general to their location.
+
+Following bots in here are: Null, General, commanders and wraiths.

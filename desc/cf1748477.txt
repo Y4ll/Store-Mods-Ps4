@@ -1,0 +1,85 @@
+JaGGeR Vehicle Controller
+
+The JaGGeR Vehicle Controller is the required backbone engine that powers all vehicle add-ons created for this ecosystem. It manages all physics calculations, manual and automatic transmissions, central security, custom HUD displays, turn signals, and refueling stations.
+
+IMPORTANT COMPATIBILITY NOTICE
+
+This add-on does NOT contain vehicles by itself!
+To get vehicles, you must install at least one compatible vehicle pack alongside this controller:
+
+- Nuckem Vehicles Pack
+
+- Mercedes-Benz Sprinter Minibus Add-On
+
+Core Engine Features
+
+- Advanced Vehicle Physics
+
+- Terrain Alignment (Pitch & Roll): Vehicles dynamically lean forward, backward, and sideways to smoothly conform to uneven hills, terrain slopes, and ramps.
+
+- Slope Speed Reduction: Realistic incline drag causes heavy vehicles to lose speed when driving uphill, requiring gear shifting.
+
+- Drifting & Boost Physics: Press and hold Jump while turning to initiate a drift with tire smoke and exhaust backfire. Release to trigger a brief boost.
+
+- Dual Transmission System (Manual & Automatic)
+
+- Manual Sequential Gearbox: Shift through Gears 1 to 5, Neutral, and Reverse with realistic RPM drops during gear changes.
+
+- Automatic Transmission (AKPP): Switch to full automatic mode (P - R - N - D) via settings. The vehicle automatically handles gear changes based on speed and throttle.
+
+- Speed Limiter (Cruise Control): Set an exact maximum speed limit for automatic driving in the settings menu.
+
+- Physical Keys & Central Locking
+
+- Vehicle-Bound Keys: When a vehicle is spawned, an individual key bound to that specific vehicle is generated. Only the matching key will start the engine!
+
+- Universal Master Key: A special key variant that starts and opens any vehicle (ideal for admins and creative mode).
+
+- Exterior Central Locking: Right-click the vehicle from the outside with its key to lock or unlock it. Locking triggers alarm sounds and automatically closes all open doors, trunks, and hoods. Locked cars cannot be entered by unauthorized players!
+
+- Auto Key Cleanup: Dismantling a vehicle with a wrench automatically removes its corresponding keys from nearby player inventories.
+
+- Turn Signals & Hazard Lights
+Signal your turns and alert other drivers on the road:
+
+- Touch Screen (Mobile): Dedicated on-screen interactive buttons for Left Turn, Hazard, and Right Turn.
+
+- Hotbar Shortcuts (PC/Console): Quickly switch between hotbar slots 1, 2, and 3 while driving to toggle blinkers.
+
+- Keybind Commands (PC): You can bind commands or run /scriptevent in chat/macros:
+
+- /scriptevent jagger:left Toggle Left Turn Signal
+
+- /scriptevent jagger:right Toggle Right Turn Signal
+
+- /scriptevent jagger:hazard Toggle Hazard Lights
+
+5. Fuel & Refueling Mechanics
+
+-
+
+- Fuel Pumps: Grab the fuel nozzle from the pump to refuel nearby vehicles directly to 100%. Moving too far snaps the hose and resets the nozzle.
+
+- Fuel Canisters: Portable canisters that store up to 20L of fuel. Each canister features an item description tracking its remaining liters and individual ID. Canisters can also be placed on the ground as physical objects.
+
+- Explosive Collisions: Ramming fuel pumps at high speed triggers massive, fiery explosions!
+
+6. Sub-Entity Interactive Hierarchy
+
+-
+
+- Passenger Seats: Multi-seat support allowing friends to sit in passenger compartments and operate their own doors.
+
+- Storage Trunks & Hoods: Interactive storage compartments.
+
+- Auto-Close on Drive: Shifting into gear and moving automatically closes all open doors, hoods, and trunks for driving safety.
+
+7. Custom Cameras, HUD & Graphics Settings
+
+-
+
+- Settings Menu: Use the Settings to open global server toggles (fuel consumption, vehicle damage, ramming damage to mobs, explosive pumps).
+
+- Camera Modes: Standard, dynamic chase camera, reversing front view, and an advanced Collision-Free Free Camera that glides behind the vehicle without clipping into blocks.
+
+- Customizable HUD: Switch speedometers between 

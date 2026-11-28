@@ -1,0 +1,66 @@
+CRYPTID - Fear the Dark
+
+Original datapack: CRYPTID - Minecraft Data Packs - CurseForge
+
+They infested your world and live in the earth. Listen for the heartbeats, check your radio, and don't stare.
+
+CRYPTID is a unique horror mod revolving around a doom-like aesthetic and creepy ambience. Fight the demons, uncover deep secrets, and fear the dark. This is the Bedrock port of the original datapack by STEAMPWRED, ported by Decon (and my team)
+
+This mod is still in beta, so feedback is encouraged (plus bug reports). Updates will be frequent based on feedback.
+[WARNING] This mod contains flashing scenes.
+
+Mod Discord -> https://discord.gg/RZjTKNRJpR
+
+Mod Music Playlist -> CRYPTID Vol.1 (OST) - Taste of Iron [Introduction]
+
+Mod Wiki -> CRYPTID Wiki
+
+# Mod trailer (not exactly similar to the port. It's old):
+
+HOW TO INSTALL:
+
+Download the .mcaddon file and open it in Minecraft Bedrock. You can do this by simply opening it.
+
+[This mod NEEDS the experimental beta API enabled]
+
+You should set your simulation distance as high as possible as well. If you're playing with friends, preferably have the person with the best device host the world.
+
+Common Q/A
+
+Q: How do I turn the screen overlay on/off?
+A: Check resource pack options.
+
+Q: How do I stop dying?
+A: Pay attention to the tips or hidden messages for tricks on how to play better. It gets much easier after the 2nd or 3rd run. (or join the Discord!)
+
+Q: Where is the wiki?
+A: wiki guy is gone or smth idk
+
+Q: Who is The Team?
+A: Me and my friends (not including STEAMPWRED and his team)
+
+Q: How can I manually test events?
+A: Use /scriptevent cryptid:dev help. You'll see what you need to know there
+
+Q: Nothing's happening!
+A: If nothing's happening (and the add-on is working, you'll know if you saw the tutorial), maybe you should try manic mode. Of course, it'll get more chaotic naturally, though.
+If you didn't see the tutorial... turn on experimental beta APIs (world creation -> experiments -> Beta APIs)
+
+Q: I ran out of lives! How can I get more?
+A: Use /scriptevent cryptid:dev lives set (number) (player name)
+
+### Spoiler Help
+
+Q: I got to the boss dimension, but I died. How do I get another void totem?
+A: Hearts will naturally drop void totems when you kill them, albeit at a sort of rare chance. It shouldn't take you too long to get another one
+
+### Basic info:
+- Vibrant visuals DOES work, but is a bit buggy with the entity models. Use it at your own risk
+- Optimally, do not use other resource packs/mods. Conflicts are possible. Continue at your own risk
+- Entities each have unique AI and griefing potential. Expect massive corruption damage!
+- All events and cryptids are based on your world harmony. Stay away from the heartbeats and entities, and fewer events will happen. Charge at them, and suffer the consequences. Refer to the radio for more details
+- Events are 3x more common at night
+- Challenge charm is irreversible. You are meant to survive as long as possible.
+- This add-on has limited lives! Players start with 5 lives, which regenerate based on your harmony level.
+- Not everything is 1:1 with the original datapack. Bedrock accommodations have been made
+- I DO have the necessary permission from STEAMPWRED to make this add-on.

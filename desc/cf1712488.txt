@@ -1,0 +1,3 @@
+Mod Morph lets you transform into different mobs using a single command.
+
+Use /morph to choose a mob and /unmorph to return to normal. Explore minecraft in a whole new way by becoming your favourite mobs.

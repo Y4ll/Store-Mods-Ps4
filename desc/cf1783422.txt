@@ -1,0 +1,39 @@
+X Ray Outline That Doesn't Turn Off Achievements and Shows all Precious Ores Without Any Issue . It Also Have Built In Glowing Ore When You Turn On Vibrant Visuals.So That You Can Easily Spot Ores. :)Features
+
+- All vanilla ores are visible and bright.
+
+- Invisible outlined blocks
+
+- Works on Realms and Servers
+
+NOTICE!!
+
+This uses a RenderDragon material so you must either use one of these material bin loader applications:
+
+Android: MB Loader
+
+iOS: Minecraft Hynis
+
+Windows: Wyvern
+
+Turn off "smooth lighting" and switch to "simple" graphic mode to make ores brighter.
+
+Socials:
+
+Join our discord :
+
+Support On Kofi:
+
+You Are Allowed To:
+
+- Showcase my work in videos/streams if you give proper credit (e.g., link to the official download).
+
+- Edit file for personal use only
+
+You Are Not Allowed To:
+
+- Distribute through monetized links (AdFly, Linkvertise, etc.).
+
+- Edit and re-share my projects
+
+If You Give Low Rating ,You Should Comment the Reason

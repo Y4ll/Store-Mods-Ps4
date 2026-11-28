@@ -1,0 +1,37 @@
+Doutor da Praga / Plague Doctor Terror of the Plague
+Something walks between the living and the dead.
+Inspired by the classic SCP-049, the Plague Doctor is a tall, silent horror that hunts players and other creatures without mercy. He is not a simple boss he is a constant threat that spreads a progressive disease called the Plague.
+Core Features
+The Plague Doctor
+Aggressive AI that actively hunts players and most living mobs
+Three unique abilities:
+Miasma a toxic plague cloud
+Cane Slam powerful close-range strike
+Blackout darkness effect on players
+Progressive infection system (3 stages):
+Stage 1: Fever and weakness
+Stage 2: Hunger + mining fatigue
+Stage 3: Slowness, nausea and intense effects
+Cured only by milk or golden apple
+Vulnerable to fire (he freezes in pain)
+Converts villagers he kills into Civilian Zombies
+Allies with all zombies (vanilla + custom)
+Undead Front WWII Zombie Soldiers
+German and American zombie soldiers with multiple authentic uniforms and helmets:
+Feldgrau, Afrika Korps, Winter, Camouflage, Luftwaffe, Panzer, Fallschirmjager
+US M41, Khaki (Pacific), Winter, Airborne, Tanker and Garrison variants
+Civilian Zombies with period clothing
+Special infected:
+Tank Zombie heavy and tough
+Spitter Zombie shoots acid
+Loot & Progression (v1.2.1)
+Significantly improved Plague Doctor drops
+Alchemy ingredients, golden apples, emeralds, experience bottles
+Rare chances for enchanted golden apple, diamonds, totem of undying and his own spawn egg
+Technical Info
+Minecraft Bedrock 1.21.80+
+Behavior Pack + Resource Pack
+Script-based AI and infection system
+Fully translated (Portuguese + English)
+Install both packs and enable them together.
+Survive the night... if the fever doesnt take you first.

@@ -1,0 +1,101 @@
+GLOWING ARMOR TRIMS PRO
+
+The Ultimate Neon Emissive Armor Trim Overhaul for Minecraft Bedrock!
+
+Illuminate Your Survival Experience
+
+Tired of your expensive netherite and diamond armor trims looking dull and invisible in dark caves, night battles, or underwater depths? Glowing Armor Trims Pro breathes high-energy neon life into your equipment! Every single trim pattern actively emits vibrant luminescence, turning your gear into a radiant badge of mastery while preserving standard vanilla textures.
+
+Feature & Performance
+Vanilla / Older Packs
+Glowing Armor Trims Pro
+
+Night & Cave Visibility
+Trims fade to black in darkness
+Full self-illuminating neon emissive glow
+
+Golden Leggings on Players
+Broken (Duplicate render key bug)
+100% Fixed & Verified across all armors
+
+1.21 Pale Garden (Resin Trim)
+Missing or purple-black error texture
+Full Resin palette & darker variant support
+
+Mobile GPU Overhead
+2x Geometry overdraw penalty
+Single-pass RenderDragon controller (0 lag)
+
+Achievements & Multiplayer
+Often requires behavior packs
+100% Client-side (Realms, Servers & Solo)
+
+Radiant trim emission in 0-light cave environments without ambient lighting washout.
+
+Elite Features & Armor Support
+
+- Precision RenderDragon Architecture: Custom single-controller dispatch ensures armor trims glow independently without "leaking" emissive light onto bare untrimmed armor.
+
+- Complete 42-Attachable Coverage: Covers all mob & player variants: Netherite, Diamond, Iron, Gold, Chainmail, and Turtle Shell Helmets.
+
+- Full Pale Garden & Resin Integration: Ready for Minecraft 1.21.40+ Bundles of Bravery & The Pale Garden, incorporating radiant Resin orange trims!
+
+- Dynamic Glint Synchronization: Enchantment glints flow seamlessly over emissive trims without washing out or distorting colors.
+
+- Inventory UI Glow Overlays: Equipped trims and smithing previews in inventory menus display vibrant luminescent icon overlays!
+
+Supported Materials & Palette Colors:
+
+Diamond Amethyst Emerald Gold Iron Lapis Lazuli Netherite Quartz Redstone Resin Copper
+
+Supported Trim Patterns (All 18 Templates):
+
+Bolt Coast Dune Eye Flow Host Raiser Rib Sentry Shaper Silence Snout Spire Tide Vex Ward Wayfinder Wild
+
+Universal compatibility across every armor type, smithing pattern, and palette shade.
+
+Foolproof Installation Guide
+
+- Download: Grab Glowing_Armor_Trims_Pro.mcpack from the Files tab above.
+
+- Import: Double-click (PC) or tap (Android/iOS) the downloaded .mcpack file. Minecraft Bedrock will launch and import automatically.
+
+- Activate: Go to Settings > Global Resources (or your individual World Resource Packs), select Glowing Armor Trims Pro, and click Activate.
+
+- Enjoy: Jump into your survival world, Realm, or multiplayer serverno experimental toggles required!
+
+More Must-Have Projects by ZenXveda
+
+Elevate your Minecraft experience with our community-favorite shaders, survival tools, and FPS boosters!
+
+BSL ZenXveda Shaders
+
+Performance-friendly Deferred Renderer pack with radiant glowing ores, crystal-clear water, and vibrant cinematic lighting.
+
+ZenXveda: Reimagined
+
+Ultimate Vanilla+ RenderDragon shader featuring 3D volumetric blocky clouds, water caustics, and 60+ FPS optimization.
+
+ZenXveda Vanilla+ Shaders
+
+Real shader visuals on pure Vanilla Bedrock with 3D terrain shading, glowing ores, and cinematic fog at smooth 60+ FPS.
+
+ZenXveda Essentials
+
+All-in-one survival & PvP companion featuring Vein Miner, Tree Capitator, Dynamic Lighting, and Auto-Totem activation.
+
+ZenXveda Dynamic Lights
+
+Hold torches and light sources in your main hand or offhand to dynamically illuminate the world in real time.
+
+ZenXveda High-FPS Optimizer
+
+Maximum FPS boost and PvP performance enhancer with particle lag removal and Anti-Crash XP clustering.
+
+Dynamic Happy Ghast Flight
+
+6 on-demand flight speeds (0x hover lock to 10x hyperspeed) with live HUD and 100% achievement safety.
+
+Java Regeneration & Saturation
+
+True Java Edition health regeneration in Bedrock with heart wave animations

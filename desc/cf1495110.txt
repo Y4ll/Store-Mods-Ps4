@@ -1,0 +1,5 @@
+Disclaimer: the image was created by AI
+
+The Dynamic Light script is a simple lighting system that enhances realism in Minecraft by allowing certain light sourcessuch as torches or lanternsto emit light dynamically while being held or moved. This creates a more immersive experience, as the environment reacts to your movement instead of relying only on static lighting.
+
+What makes this different from other add-ons is that it doesnt change any core systems; it only provides improvements.

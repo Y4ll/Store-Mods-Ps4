@@ -1,0 +1,189 @@
+He sees you. He hears you. He never forgets.
+
+Welcome to The Stalker, a terrifying horror experience for Minecraft Bedrock Edition!
+
+You are never truly alone in your world. Something is watching you from the darkness. It follows your movements, appears when you least expect it, and slowly becomes more dangerous as the nights pass.
+
+Will you survive The Stalker?
+
+FEATURES
+
+The Stalker Entity
+
+- A terrifying creature with an unsettling face and unnatural appearance.
+
+- Randomly appears around players.
+
+- Watches players from a distance.
+
+- Sometimes stands completely still until you look at it.
+
+- Can suddenly disappear without warning.
+
+- Becomes increasingly dangerous as the nights pass.
+
+- Cannot be damaged by normal player attacks.
+
+- Deals 6 HP (3 hearts) of damage per hit.
+
+Night Progression System
+
+Daytime
+
+- The Stalker occasionally appears nearby.
+
+- It usually observes instead of attacking.
+
+- It may disappear when you look directly at it.
+
+Nights 12
+
+- The Stalker begins watching you.
+
+- Strange sounds and disturbing encounters occur.
+
+- Unexpected jumpscares can happen.
+
+- The Stalker does not start its full 30-second hunt.
+
+Night 3 and Beyond
+
+- The Stalker becomes aggressive.
+
+- It can chase and attack players for 30 seconds.
+
+- Encounters become much more dangerous.
+
+- Surviving the night becomes a real challenge.
+
+Terrifying Jumpscares
+
+The Stalker features multiple unpredictable horror events.
+
+LOOK BEHIND YOU
+
+A mysterious warning suddenly appears on your screen.
+
+When you turn around, The Stalker may be standing directly behind you.
+
+Looking at it can trigger a terrifying jumpscare with a disturbing image and a loud scream.
+
+STAND STILL OR HE WILL HEAR YOU...
+
+A red warning appears on your screen.
+
+If you remain completely still for 24 seconds, a sudden jumpscare can occur.
+
+Random Jumpscares
+
+Some jumpscares happen without any warning.
+
+You might be mining, exploring, building, or simply walking through your world when the nightmare begins.
+
+Disturbing Chat Messages
+
+The Stalker can send mysterious messages such as:
+
+- I can see you.
+
+- Dont turn around.
+
+- Im watching.
+
+- You cannot hide.
+
+- Behind you.
+
+- RUN.
+
+- I know where you are.
+
+You may also encounter fake player join and leave messages.
+
+The Stalker joined the game.
+
+But nobody actually joined...
+
+Random Darkness Events
+
+Sometimes your vision suddenly becomes dark.
+
+You might hear strange sounds or experience an unexpected encounter.
+
+Not every darkness event leads to an attack, making the experience even more unpredictable.
+
+Haunted Witch Ruin
+
+Discover a mysterious abandoned house that can appear near your starting location.
+
+Inside, you may find:
+
+- Broken stone walls
+
+- Dark wooden structures
+
+- Cobwebs
+
+- Soul lanterns
+
+- Bookshelves
+
+- Creepy decorations
+
+- A mysterious chest
+
+- The Death Note
+
+The Death Note
+
+Inside the haunted ruin, you can discover a mysterious book called Death Note.
+
+Interact with the book to open its custom reading interface.
+
+The Death Note displays the names of players currently present in the world.
+
+Its player list updates when the book is opened.
+
+Why does this book know everyones name?
+
+Nobody knows.
+
+Horror Sounds and Atmosphere
+
+Experience unsettling horror effects, including:
+
+- Loud jumpscare screams
+
+- Disturbing sound effects
+
+- Sudden darkness
+
+- Unpredictable encounters
+
+- Mysterious warnings
+
+- Uncomfortable moments of silence
+
+Every encounter is designed to make you feel watched.
+
+INSTALLATION
+
+Minecraft Bedrock Edition
+
+- Download the .mcaddon file.
+
+- Open the downloaded file with Minecraft.
+
+- Wait until Minecraft finishes importing the addon.
+
+- Create a new world or edit an existing world.
+
+- Open the Behavior Packs section and activate The Stalker.
+
+- Open the Resource Packs section and activate The Stalker if it is not already enabled.
+
+- Enable any experimental features required by your Minecraft version.
+
+- Start your world and enjoy the horror!
+
+Important: For the best experience, use a new wor

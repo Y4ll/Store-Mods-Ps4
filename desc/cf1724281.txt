@@ -1,0 +1,159 @@
+Kaleidoscope Sculk (Unoffical)
+
+Requires Minecraft Version 26.3+
+
+Port Permission
+
+This add-on is an unofficial Bedrock port of Kaleidoscope Sculk, originally developed for Minecraft Java Edition by TequilaCat66 and the Kaleidoscope Sculk team.
+
+The original Kaleidoscope Sculk project is distributed under the BSD 3-Clause License. You can view the original project and its licensing information on the Kaleidoscope Sculk CurseForge page.
+
+Special thanks to the Kaleidoscope Sculk, Kaleidoscope Cookery, and Kaleidoscope Tavern teams for creating the original mods!
+
+Kaleidoscope Sculk expands Kaleidoscope Cookery and Kaleidoscope Tavern with foods, ingredients, crops, tools, cooking equipment, and alcoholic drinks inspired by the Deep Dark, Ancient Cities, Sculk, and the Warden.
+
+Explore the Deep Dark to gather unusual ingredients such as Warden Tendrils, Ancient Bone Fragments, Sculk Fungus, Sculk Flesh, Souls, and Sculk Pineapples. Grow the special Echo Crop, process Sculk ingredients with Cookery equipment, prepare new dishes, and brew several Sculk-themed wines through Kaleidoscope Tavern.
+
+For recipes, farming information, ingredient sources, Warden drops, brewing instructions, equipment behavior, and explanations of the add-on's special mechanics, check the Kaleidoscope Sculk section of the in-game Kaleidoscope Cookery or Kaleidoscope Tavern Guidebook.
+
+REQUIRED DEPENDENCY and PACK ORDER
+
+You need Kaleidoscope Cookery and Tavern for this to work. You can Download them on my page.
+
+Please put Kaleidoscope Sculk ABOVE Kaleidoscope Cookery and Tavern for best results!
+
+Guidebook:
+
+The Kaleidoscope Sculk Guidebook is contained within the Kaleidoscope Cookery and Tavern Guideboos.
+
+All the new blocks and items:
+
+Click spoiler below to see a list of all foods and blocks added:
+
+Crops & Farming
+
+- Echo Seed
+
+- Echo Crop
+
+- Sculk Pineapple
+
+- Sculk Caterpillar
+
+Raw Foods & Ingredients
+
+- Ancient Bone Fragment
+
+- Ancient Brittle Bone Fragments
+
+- Echo Pu-erh Tea Sachet
+
+- Eerie Meat
+
+- Sculk Branch
+
+- Sculk Dough
+
+- Sculk Dust
+
+- Sculk Flesh
+
+- Sculk Fungus
+
+- Sculk Bucket
+
+- Soul
+
+- Warden Tendril
+
+Foods
+
+- Ancient City Style Sashimi
+
+- Boiled Sculk Pineapple
+
+- Cooked Eerie Meat
+
+- Cooked Warden Tendril Bowl
+
+- Deepslate Cake
+
+- Deepslate Cake Slice
+
+- Erosion Dumpling Skewer
+
+- Pork Ancient Bone Soup
+
+- Sculk Chicken Stew
+
+- Sculk Fungus Soup
+
+- Sculk Lamb Chop
+
+- Sculk-Flavored Mooncake
+
+- Sculk Pineapple Jelly
+
+- Sculk Pork Ribs
+
+- Sculk Stew
+
+- Soul Pancake
+
+Drinks
+
+- Echo Pu-erh Tea
+
+- Honglan Wine
+
+- Huadiao Wine
+
+- Sculk Brew
+
+Alcoholic drinks use the Kaleidoscope Tavern quality system and can be brewed in multiple quality levels.
+
+Special Items & Tools
+
+- Erosion Kitchen Knife
+
+- Silent Kitchen Knife
+
+- Silent Upgrade Smithing Template
+
+- Sculk Bone Sickle
+
+- Soul Sail
+
+Cooking Equipment
+
+- Deepslate Stove
+
+Some Special Features
+
+- Echo Crops are special Sculk-themed crops with unique growing and harvesting behavior.
+
+- Sculk Pineapples provide several ingredients and foods.
+
+- Warden Tendrils and Ancient Bone Fragments can be obtained through Warden-related gameplay.
+
+- Sculk blocks can provide special cooking ingredients when processed using the appropriate tools.
+
+- The Erosion Kitchen Knife and Silent Kitchen Knife provide special ingredient-processing functions.
+
+- The Sculk Bone Sickle can harvest a large area of compatible crops at once.
+
+- The Soul Sail stores collected experience and can be upgraded to hold greater amounts.
+
+- Honglan Wine, Huadiao Wine, and Sculk Brew integrate with Kaleidoscope Tavern's brewing and quality systems.
+
+- Sculk drinks can be stored and displayed using supported Tavern bottle racks and cabinets.
+
+- Recipes, ingredient acquisition, crop behavior, and special tool instructions are documented directly in the Guidebook.
+
+Additional Thanks to:
+
+[if you translate the mod more accurately than has been done your name will go here!]
+
+No Player.json - Achievement Friendly - Realm Friendly
+
+DISCO

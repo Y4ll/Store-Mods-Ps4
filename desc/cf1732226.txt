@@ -1,0 +1,353 @@
+How to make Ore Trees?
+
+Combine 8 units of the desired ore/resource with a sapling to create the corresponding Ore Sapling.
+
+There are 10 different Ore Trees:
+
+- Coal
+
+Drop Rate
+
+Drop
+Fortune 0
+Fortune I
+Fortune II
+Fortune III
+
+Coal
+8.00%
+8.89%
+10.00%
+13.33%
+
+Coal Sapling
+2.50%
+2.78%
+3.13%
+4.17%
+
+Sticks (1-2)
+2.00%
+2.22%
+2.50%
+3.33%
+
+- Copper
+
+Drop Rate
+
+Drop
+Fortune 0
+Fortune I
+Fortune II
+Fortune III
+
+Raw Copper
+8.00%
+8.89%
+10.00%
+13.33%
+
+Copper Sapling
+2.50%
+2.78%
+3.13%
+4.17%
+
+Sticks (1-2)
+2.00%
+2.22%
+2.50%
+3.33%
+
+- Diamond
+
+Drop Rate
+
+Drop
+Fortune 0
+Fortune I
+Fortune II
+Fortune III
+
+Diamond
+4.00%
+4.44%
+5.00%
+6.67%
+
+Diamond Sapling
+2.50%
+2.78%
+3.13%
+4.17%
+
+Sticks (1-2)
+2.00%
+2.22%
+2.50%
+3.33%
+
+- Emerald
+
+Drop Rate
+
+Drop
+Fortune 0
+Fortune I
+Fortune II
+Fortune III
+
+Emerald
+4.00%
+4.44%
+5.00%
+6.67%
+
+Emerald Sapling
+2.50%
+2.78%
+3.13%
+4.17%
+
+Sticks (1-2)
+2.00%
+2.22%
+2.50%
+3.33%
+
+- Gold
+
+Drop Rate
+
+Drop
+Fortune 0
+Fortune I
+Fortune II
+Fortune III
+
+Raw Gold
+6.00%
+6.67%
+7.50%
+10.00%
+
+Gold Sapling
+2.50%
+2.78%
+3.13%
+4.17%
+
+Sticks (1-2)
+2.00%
+2.22%
+2.50%
+3.33%
+
+- Iron
+
+Drop Rate
+
+Drop
+Fortune 0
+Fortune I
+Fortune II
+Fortune III
+
+Raw Iron
+6.00%
+6.67%
+7.50%
+10.00%
+
+Iron Sapling
+2.50%
+2.78%
+3.13%
+4.17%
+
+Sticks (1-2)
+2.00%
+2.22%
+2.50%
+3.33%
+
+- Lapis Lazuli
+
+Drop Rate
+
+Drop
+Fortune 0
+Fortune I
+Fortune II
+Fortune III
+
+Lapis Lazuli
+12.00%
+13.33%
+15.00%
+20.00%
+
+Lapis Sapling
+2.50%
+2.78%
+3.13%
+4.17%
+
+Sticks (1-2)
+2.00%
+2.22%
+2.50%
+3.33%
+
+- Redstone
+
+Drop Rate
+
+Drop
+Fortune 0
+Fortune I
+Fortune II
+Fortune III
+
+Redstone Dust
+12.00%
+13.33%
+15.00%
+20.00%
+
+Redstone Sapling
+2.50%
+2.78%
+3.13%
+4.17%
+
+Sticks (1-2)
+2.00%
+2.22%
+2.50%
+3.33%
+
+- Quartz
+
+Drop Rate
+
+Drop
+Fortune 0
+Fortune I
+Fortune II
+Fortune III
+
+Quartz
+12.00%
+13.33%
+15.00%
+20.00%
+
+Quartz Sapling
+2.50%
+2.78%
+3.13%
+4.17%
+
+Sticks (1-2)
+2.00%
+2.22%
+2.50%
+3.33%
+
+- Netherite
+
+Drop Rate
+
+Drop
+Fortune 0
+Fortune I
+Fortune II
+Fortune III
+
+Netherite Scrap
+4.00%
+4.44%
+5.00%
+6.67%
+
+Netherite Sapling
+2.50%
+2.78%
+3.13%
+4.17%
+
+Sticks (1-2)
+2.00%
+2.22%
+2.50%
+3.33%
+
+How to plant them?
+
+Place an Ore Sapling on suitable ground and let it grow.
+
+Ore Trees can grow on a variety of blocks, including ores and common stone-type blocks.
+
+Planting a tree on its corresponding ore gives it a better chance of growing.
+
+For example:
+
+- Diamond Sapling Diamond Ore / Deepslate Diamond Ore
+
+- Iron Sapling Iron Ore / Deepslate Iron Ore
+
+- Redstone Sapling Redstone Ore / Deepslate Redstone Ore
+
+- Gold Sapling Gold Ore / Deepslate Gold Ore
+
+- Gold Sapling can also grow in the Nether on Nether Gold Ore and other suitable Nether blocks.
+
+How do I grow the tree?
+
+You can simply wait for the sapling to grow naturally.
+
+Or, if you're in a hurry, you can speed up its growth by using the tree's corresponding resource, similar to using bone meal.
+
+Different trees use different items for growth.
+
+For example:
+
+- Coal Tree Coal or Charcoal
+
+- Copper Tree Raw Copper or Copper Ingots
+
+- Gold Tree Raw Gold or Gold Ingots
+
+- Netherite Tree Netherite Scrap
+
+- Quartz Tree Quartz
+
+- Diamond Tree Diamonds
+
+What can you do with the trees?
+
+Strip the logs with an axe.
+
+Stripping an Ore Tree log turns it into a stripped version and gives you the tree's corresponding resource.
+
+Collect the leaves with shears.
+
+Shears let you collect the special Ore Tree leaves.
+
+Harvest the leaves for resources.
+
+Ore Tree leaves can drop their corresponding resource and can also give you another sapling, allowing you to grow more trees.
+
+Leaves will decay.
+
+When the leaves are no longer connected to the tree's logs, they can naturally disappear and may drop resources or saplings.
+
+If you are doing a YouTube video or something, you are not allowed to make your own download links, and you must give the MCPEDL link.
+
+You must be at least on version 1.21.90 to play with this add-on.
+
+Compatible with Minecraft 26.52
+
+Achievement-Friendly (does not disable achievements)

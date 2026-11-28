@@ -1,0 +1,24 @@
+THE CRYPTID Bedrock Edition
+The Java horror, finally on Bedrock. It doesn't just attack you it plays with you first.
+
+Credits
+Original Java mod by VOXLA [ https://www.curseforge.com/minecraft/mc-mods/the-cryptid ]
+
+Bedrock port by caracol studios
+
+This project is FREE on MCPEDL and CurseForge. If you found it anywhere else, support the port from the official page.
+
+Features
+It stalks you. It watches from the dark, hides behind blocks, peeks around corners and laughs at you long before it decides to run at you.
+
+It never looks the same twice. It climbs your walls, swims after you, crawls through your tunnels, flees when hurt... and when you barricade yourself in, it changes and breaks through the wall. Only obsidian holds it back.
+
+Getting caught is a nightmare. It grabs you screaming in first person shaking you, hurling you through the air, smashing you into the dirt again and again. Armor won't save you. A Totem might.
+
+It learns your tricks. Run from it and it will punish you. Hide on a tower and it will leap up and drag you down. Ignore it and it may vanish... or burst out of the ground right in front of you.
+
+It sounds like a nightmare. Its own chase music silences the game's, with whispers, mockery and distant screams stalking you between hunts and the closer it gets, the redder everything turns.
+
+Good to know
+Latest Bedrock version. No cheats and no experiments are required. Multiplayer and survival friendly.
+Something scared you wrong? Tell us on Discord: [ https://discord.gg/9W2q4pMUCn ]

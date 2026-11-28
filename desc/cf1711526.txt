@@ -1,0 +1,53 @@
+# Saturation Boost
+
+Java Edition's fast healing, now on Bedrock, without disabling achievements.
+
+In Java Edition, when your hunger bar is completely full and you still have saturation left, you heal very quickly: half a heart every 0.5 seconds. This is called the saturation boost. Bedrock Edition normally only heals slowly: half a heart every 4 seconds.
+
+This add-on adds Java-style saturation boost healing to Bedrock and keeps the numbers matched to Java.
+
+## How It Works
+
+| | Java | Bedrock Vanilla | Bedrock + Saturation Boost |
+|---|---:|---:|---:|
+| Fast healing when hunger is 20 and saturation is above 0 | 1/2 heart / 0.5s | No | 1/2 heart / 0.5s |
+| Cost per 1/2 heart | 1.5 saturation | - | 1.5 saturation |
+
+- Same rules as Java: it only works when your hunger bar is full and saturation is above 0.
+- Same cost as Java: healing uses saturation through exhaustion, so your food drains like it does on Java.
+- High-saturation food matters more: golden carrots, steak, and cooked porkchops help you recover faster after a fight.
+- Respects game rules: turning `naturalRegeneration` off also turns this add-on off.
+
+## Achievement-Friendly
+
+This version is built for the newer Bedrock add-on behavior where add-ons can be used without disabling achievements.
+
+- Achievements remain enabled when used in a normal Survival world.
+- No experimental toggles are required.
+- Cheats do not need to be enabled.
+- Uses stable Script API.
+- Tested with achievements enabled and the mechanic working in-game.
+
+## Features
+
+- Java-style saturation boost regeneration
+- Achievement-friendly setup
+- No experimental toggles required
+- Behavior pack only
+- No textures changed
+- No vanilla files overwritten
+- Lightweight: one small script
+- Works with other add-ons as long as they do not conflict with player hunger, saturation, or regeneration behavior
+
+## Installation
+
+1. Download and open `Saturation Boost.mcaddon`.
+2. Let Minecraft import it automatically.
+3. Open your world settings.
+4. Go to Behavior Packs and activate `Saturation Boost`.
+5. Keep Cheats and Experiments turned off if you want achievements.
+6. Eat until your hunger bar is full, take damage, and enjoy Java-style fast healing.
+
+## Requirements
+
+- Minecraft Bedrock Edition `1.26.52` or newer

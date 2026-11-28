@@ -1,0 +1,3 @@
+This deffered rendering pack uses 16x16 heightmaps for block surfaces and 128x128 normal maps for items insuring everything is well detailed. This is a personal project i do in my pass time and that i will add onto with time until i reach completion. Each height map is made from a 3D model's face heights meaning the heightmaps are as accurate as they can possibly be.
+
+No ai will ever be used or in this project and is made purely from passion and human sweat.

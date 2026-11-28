@@ -1,0 +1,24 @@
+Hardcore Hearts (Fake)
+
+Give your normal Survival world a bold new HUD look! This lightweight resource pack replaces your standard health hearts with a custom, hand-pixeled Hardcore-style heart design dark maroon shading, a bright red core, and a clean black outline.
+
+Features:
+
+Custom full-heart and half-heart textures
+
+Visual only does not enable Hardcore mode, change your max health, difficulty, or
+respawn behaviour
+
+Lightweight: texture-only, no scripts or behaviour packs
+
+Works in Survival, Adventure, or any world/game mode
+
+particle
+
+Compatible with Minecraft Bedrock 1.16+
+
+Installation:
+
+1.Download and open the "MCPACK" file with Minecraft 2.Go to your world's Settings Resource Packs 3.Activate Hardcore Hearts (Fake) 4.Load into your world and enjoy the new look!
+
+This is a visual-only pack. It does not affect gameplay, difficulty, or health mechanics in any way.

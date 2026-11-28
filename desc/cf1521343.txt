@@ -1,0 +1,11 @@
+Overview
+
+D Instant Trades is an achievement-friendly behavior pack designed to respect your time by removing the leveling up from the villager trading system. In the vanilla game, players must spend significant resources and time just to see if a villager carries high-tier items like Mending or Diamond gear. This addon completely bypasses that progression hurdle, making every tradefrom Novice to Masterfully visible and accessible the moment a villager claims a workstation.
+
+Features
+
+Immediate Tier Access All five trading levels are unlocked instantly, allowing you to browse the entire inventory immediately.
+
+High Performance Optimized logic ensures zero "trade-refresh" stutter and keeps the UI snappy and responsive.
+
+Achievement-friendly & Compatible Built without the need for experimental toggles, ensuring maximum stability for your survival worlds and realm compatibility.

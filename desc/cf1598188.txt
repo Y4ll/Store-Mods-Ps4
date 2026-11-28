@@ -1,0 +1,47 @@
+About
+
+Invisible Item Frames is a visual resource pack that completely hides standard and glow item frames, making items inside them look as if they are floating in the air.
+
+Perfect for builders, clean storage rooms, decorations, and showcase setups. It is client-side, lightweight, and can be activated through Global Resources for use in worlds, servers, and Realms.
+
+Features
+
+- Full Transparency: Makes the wooden border and the background backing of item frames completely invisible.
+
+- Multiple Modes (Subpacks): Choose which frames you want to hide via settings:
+
+- Invisible Both: Both standard and glow item frames are invisible.
+
+- Standard Only: Hides only standard item frames; glow item frames remain visible.
+
+- Glow Only: Hides only glow item frames; standard item frames remain visible.
+
+- Pure Resource Pack: No behavior packs, no scripts, no experimental toggles, and no cheats required.
+
+- Global Resources: Apply the pack client-side without installing a behavior pack on the server or Realm. Other resource packs that change item frames may override it.
+
+- Vibrant Visuals Compatibility: Keeps Vibrant Visuals available when the pack is enabled on supported devices.
+
+How to use
+
+- Download and open the .mcaddon file to import it into Minecraft Bedrock.
+
+- In the game settings, go to Global Resources (or your world settings) and activate Invisible Item Frames. The pack name is translated when using Russian or Spanish.
+
+- Click the gear icon on the active pack to select your preferred mode (Both, Standard Only, or Glow Only).
+
+- Restart the game client to apply the block configurations.
+
+Notes
+
+- This pack only affects the rendering of the frame itself; items placed inside remain fully visible and render normally.
+
+- If you change the subpack mode, a full game restart is recommended to refresh the cache.
+
+- If frames remain visible, check for other resource packs that change item frames and give this pack higher priority where possible.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.50 or newer
+
+- Vibrant Visuals is optional and requires a supported device.

@@ -1,0 +1,61 @@
+Truly Realistic Weather (TRW) V3.01
+
+Possibly the best weather addon on Minecraft Bedrock. Fully physically simulated storm clouds you can see from miles away, tornadoes that tear up the land, hurricanes that flood the coast, and real instruments to track it all.
+
+V3.01 quick version fix: now supports Minecraft 26.0 and above.
+
+Tip for the best look: the vanilla overworld fog can wash out distant storms. On Flarial Client use Fog Changer module > Disable Fog: ON. The addon still looks great without it thanks to far-rendering support.
+
+How It Works
+
+Weather in TRW is not random scenery. It is a system:
+
+A 4-day forecast drives the weather. Each day gets a risk level: General Thunder, Marginal, Slight, Enhanced, Moderate or High. Higher risk means more storms, more supercells and stronger storms. High Risk days are rare. Regional risk zones also drift across the map and show up on the radar.
+
+Storms form, mature and die in real time. A supercell grows over about 4 minutes, builds its anvil layer by layer, can produce tornadoes, then decays. Every storm is simulated, so no two look the same.
+
+Tornadoes come from their parent supercell. They sprout from the storm, move on their own path and speed, and die when they reach the storm's edge.
+
+Storms are local. Rain, wind, thunder and fog only affect the area around the storm, not the whole world. Vanilla weather is blocked so it never clashes with TRW.
+
+Everything runs on a real-time clock, so storms keep forming and moving properly even if your game or server lags.
+
+What's New in V3
+
+V2 had supercells, tornadoes (EF0-EF5), nimbostratus, auroras, the Weather Tablet and a simple Aim To Player setting. Here is everything V3 adds or changes.
+
+New storms and clouds
+
+New supercell / cumulonimbus system with 9 physically simulated anvil types: Classic Incus, Sheared Plume, Broad Scalloped Cap, Mushroom Tower, Split Anvil Lobes, Hooked Anvil, Overshooting Dome, Crosswind Fan and Spiral Bands.
+
+Hurricanes, Category 1-5 (winds from 74 to 200 mph), about 1000 blocks wide, with a calm eye and a counter-clockwise wind spiral. Higher categories flood more ground (1 to 3 blocks of water), pick up more blocks, and fling them harder. They have their own lightning and lighting.
+
+Squall lines: 5 supercells in a line, about 800+ blocks wide, moving steadily across the land. The gust front has sustained 160 mph winds with gusts up to 260 mph, picks up blocks, and raises the chance of tornadoes.
+
+Stratocumulus clouds and everyday neutral/background clouds, plus nimbostratus rain clouds.
+
+New visuals
+
+Cloud lighting (like PMWeather): clouds change color with the time of day, from golden-hour orange sunsets to dark nocturnal supercells. Can be turned off in Weather Settings.
+
+Realistic dynamic lightning flashes: no more flat PNG flashes. They vary in size and shape, and light up the clouds.
+
+Realistic volumetric rain with new rain splashes. Rain is dynamic: it leans with the wind, gusts and sways, falls as drizzle at a storm's edge and as a downpour in its core, wraps around hurricanes, and is pulled toward a tornado.
+
+Wind particles: grass, sand and leaves blow around you in strong wind. Dense tree canopies still shed leaves.
+
+Storm fog and sky that change through 32 steps over the day, so the sky darkens naturally under a storm.
+
+Auroras appear at night in snowy and frozen biomes.
+
+Sand and leaf particles for tornadoes and wind.
+
+Tornado upgrades
+
+Six tornado shapes: Rope, Cone, Bigger Cone, Wedge, Bigger Wedge and Multivortex Wedge, rated EF0-EF5 (70 to 260 mph). Wind speed controls the damage.
+
+Dynamic pull: players are lifted into the air and flung out when a tornado catches them. After being flung you get a short immunity so you are not instantly sucked back in.
+
+Better shelter detection: players underground or inside an enclosed base (even under a one-block roof) are not pulled in.
+
+Real block debris: leaves, glass, fences, dirt, logs and planks spin around the tornado and are flung. Sand and gravel

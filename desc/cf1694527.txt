@@ -1,0 +1,95 @@
+Entity Animation Framework
+
+Entity Animation Framework (EAF) is the framework component created for Motion+, providing the underlying animation-state handling required by the project.
+
+EAF is designed to work specifically with Motion+ and is not intended to function as a standalone animation pack.
+
+EAF + MOTION+
+
+EAF
+
+Framework / animation-state system
+
+EAF handles the framework-side logic required by Motion+.
+
+Motion+
+
+Third-person player animation resource pack
+
+Motion+ contains the actual player animation resources that EAF works with.
+
+Both are required for the complete Motion+ system.
+
+Get Motion+
+
+MOTION+ https://www.curseforge.com/minecraft-bedrock/texture-packs/motionplus
+
+REQUIREMENTS
+
+Motion+ REQUIRED
+
+EAF only works with Motion+.
+
+EAF does not provide a standalone collection of player animations by itself. Motion+ supplies the animation resource side that EAF is designed to work with.
+
+EAF without Motion+ is not a complete setup.
+
+Download Motion+ on CurseForge
+
+THIRD-PERSON DESIGN
+
+EAF is designed around the third-person player animation system used by Motion+.
+
+It does not exist to replace your first-person animation setup.
+
+This means EAF is intended to operate alongside your preferred first-person visual/animation packs rather than turning EAF itself into a first-person animation framework.
+
+MODULAR FRAMEWORK
+
+EAF is built as a separate framework so that the underlying animation logic can remain independent from the visual animation resources.
+
+This allows Motion+ to be developed and expanded separately while keeping EAF as the framework layer behind it.
+
+COMPATIBILITY
+
+Minecraft: Bedrock Edition
+
+Required: Motion+
+
+Purpose: Motion+ animation framework
+
+Focus: Third-person player animation
+
+KNOWN BUGS
+
+EAF is actively being developed alongside Motion+.
+
+If you encounter an EAF-related issue, please include:
+
+Minecraft version
+
+EAF version
+
+Motion+ version
+
+What happened
+
+Any relevant screenshots or video
+
+This makes animation-state problems much easier to reproduce and fix.
+
+CHANGELOG
+
+EAF V1.0.0
+
+Initial Entity Animation Framework release
+
+Motion+ integration
+
+Framework-side animation-state handling
+
+Third-person focused architecture
+
+Modular framework structure
+
+THANKS FOR DOWNLOADING MY TEXTURE PACKS

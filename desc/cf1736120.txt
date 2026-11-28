@@ -1,0 +1,23 @@
+All the information you need to use this Add-On is listed below!
+
+Requirements
+
+- The Education Edition slider (found in settings under cheats) must be turned on in order for this Add-On to work!
+
+How to use this Add-On
+
+- All the item recipes can be found in the recipe book and equipped like a normal piece of armor to become Sonic, Shadow, Tails, and more! All characters have a ball item that can be right-clicked to roll up and increase speed. Some characters are given items that can be right-clicked to trigger an ability. Below is a list of the different characters and what they can do!
+
+- Sonic: The Master Emerald can be right-clicked to become Super Sonic. You can fly like in creative mode. Right-click again to revert to normal.
+
+- Shadow: Has an item that lets him teleport on right-click! He also has the Master Emerald which works the same as Sonic.
+
+- Tails: Has a projector item that can be right-clicked to spawn in clones that fight hostile mobs.
+
+- Amy: Has a hammer item that can be right-clicked to knock mobs back.
+
+- Knuckles: Has increased strength and a double jump item that can be right-clicked while in the air for a boost.
+
+- Silver: Can fly like in creative mode and has a telekenisis item that can be right-clicked to lift mobs and right-clicked again to throw them.
+
+- Metal Sonic: Can be right-clicked to turn on and off. When on, you can phase through different blocks. Look down and sneak to phase into the ground

@@ -1,0 +1,63 @@
+This addon adds a total of 5 guns with a few attachments
+
+The Guns are
+
+M16A4
+
+* 5.56 45mm
+
+* No Attachments Yet
+
+* Assault Rifle
+
+AKM
+
+* 7.62 39mm
+
+* No Attachments Yet
+
+* Assault Rifle
+
+M1911
+
+* 45 ACP
+
+* No Attachments Yet
+
+* Pistol
+
+MP-7
+
+* 4.6 30mm
+
+* Suppressor
+
+* Submachine Gun
+
+SCAR H
+
+* 7.62 51mm
+
+* Suppressor,ACOG,Red Dot Sights, Foregrip
+
+* Battlerifle
+
+The Addon Also Features Crafting Recipes
+
+Known Bugs
+
+-Icon images not appearing in first person
+
+Planned Features
+
+-Addition of particles
+
+-Reworked anims and reworked models specifically on M16A4 and AKM
+
+Devs
+
+SSIA - Modeller
+
+VerDen23 - Coder
+
+Act 27 - Animator

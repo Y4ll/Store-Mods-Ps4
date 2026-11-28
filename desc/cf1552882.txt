@@ -1,0 +1,19 @@
+This addon adds lootable corpses that will appear on death, and display the armor the player was wearing.
+Corpses can be looted by opening them and extracting items, or hitting to collect all items at once and remove the corpse.
+This addon is compatible with other armor/tool addons.
+
+This addon does not require any experimental features, and does not disable achievements.
+
+TOS: You may use this addon, but you may not modify or redistribute files or assets.
+
+CREDITS: Addon by @died0nce, ragdoll system by @looisy
+
+V6.0 Update:
+
+- New settings configuration
+
+- New ragdoll corpse system
+
+- Realms support
+
+- New corpse UI

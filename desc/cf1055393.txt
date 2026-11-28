@@ -1,0 +1,21 @@
+Link to my Discord Server.
+
+With this addon installed, at various times when an item is used and results in the main hand being empty or with an item with a different id, an item with the same id as the previous one will be looked for and they will swap places
+
+This addon needs Script API Beta enabled
+
+You can:
+
+Use the addon in addonpacks or maps (Give credit with link to this page)
+
+Record videos of the addon (put download link to this page with shortener or not)
+
+Use codes to learn
+
+You can't:
+
+Redistribute the addon on other sites without my permission
+
+Redistribute the addon as your own
+
+Examples of how the addon works:

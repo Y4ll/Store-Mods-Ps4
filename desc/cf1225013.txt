@@ -1,0 +1,21 @@
+Dynamic Torch by Keyyard is a Minecraft addon that enhances gameplay by adding a dynamically lit torch. This torch emits light that follows the player, even when held in the offhand, making exploration in dark areas more convenient. Keyyard created the addon with assistance from Beyond64.
+
+Features:
+
+1. Real-Time Lighting Light sources will glow dynamically as you move.
+2. Supports Offhand Slot Hold a torch in your offhand for a seamless experience.
+3. Works with Different Torches:
+
+- Regular Torch Bright light (Level 13)
+
+- Soul Torch Medium light (Level 11)
+
+- Redstone Torch Dim light (Level 9)
+
+4. No Lag! Optimized for smooth gameplay.
+
+How It Works
+
+1. Hold a Torch Equip any supported torch in your hand or offhand.
+2. Watch the Light Follow You Your surroundings will automatically brighten.
+3. Remove the Torch The light fades away when you unequip it.

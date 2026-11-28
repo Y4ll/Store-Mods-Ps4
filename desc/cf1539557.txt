@@ -1,0 +1,85 @@
+Advanced Netherite - Bedrock Edition
+
+Advanced Netherite is a vanilla-friendly, open-source mod originally created for Java Edition. This project is an unofficial Bedrock Edition port that brings the same extended Netherite progression to Minecraft Bedrock.
+
+Permissions, Credits & History
+
+This port is an authorized unofficial version. The original creator of the Java version, Autovw, has granted permission to create this adaptation for Bedrock Edition.
+
+Development History:
+
+- The Bedrock port was originally started and developed by Memorie Studio (up to version 1.4.2).
+
+- The project has now been completely reworked and is currently developed by Lilium Studio.
+
+Click here to view the permission proof from the original creator.
+
+Original textures by: LizterZapZap (Java Edition)
+
+Features
+
+- 4 new tiers of Netherite: Iron, Gold, Emerald, and Diamond.
+
+- Full armor sets for each tier.
+
+- Full tool sets (Sword, Spear, Pickaxe, Axe, Shovel, and Hoe) for each tier.
+
+- Each Netherite tier has its own unique properties.
+
+Feature Showcase
+
+Port Specifications (Bedrock)
+
+This port has been optimized to offer the best possible compatibility:
+
+- No Experiments: No experimental toggles required to play!
+
+- Compatible Version: Works on version 1.26.60 and up.
+
+- Maximum Compatibility: This mod DOES NOT use player.json, allowing you to use it with other addons that modify the player without conflicts.
+
+- Modified Entities: Uses phantom.json, piglin.json, and enderman.json to maintain original mechanics (like Piglins not attacking you while wearing Netherite-Gold armor).
+
+Smithing Table
+
+Every upgrade uses the vanilla Netherite Upgrade Smithing Template. Place the previous tier's item in the base slot and the custom ingot of the tier you are crafting in the addition slot:
+
+- Template: Netherite Upgrade Smithing Template
+
+- Base: the item from the previous tier
+
+- Addition: the custom Netherite ingot (Iron, Gold, Emerald, or Diamond)
+
+The custom ingots are only accepted in the addition slot, so they cannot be mistaken for a smithing template.
+
+Color Armor Bar (V1.1.0)
+
+Durability Armor Viewer Compatibility
+
+Advanced Netherite is fully compatible with Durability Armor Viewer by Dimzcraft.
+
+Download Durability Armor Viewer here.
+
+Actions & Stuff Compatibility (V2.0.0)
+
+Advanced Netherite integrates with Actions & Stuff by Oreville Studios through an optional subpack. The subpack ships no models or animations of its own: every tool and weapon reuses the exact held model, swing animations and effects that Actions & Stuff already applies to the matching vanilla netherite item, so the custom tiers behave like first-class Actions & Stuff items.
+
+To choose which look you want, open the resource pack settings, select Advanced Netherite, and press the gear icon:
+
+- Vanilla tools and weapons use the standard flat item sprite. Pick this if you do not use Actions & Stuff.
+
+- Actions & Stuff Compatibility (default) enables the Actions & Stuff held models. Pick this if Actions & Stuff is active in your world.
+
+Armor is compatible either way and needs no subpack: it uses the vanilla armor geometry, which Actions & Stuff does not replace.
+
+The subpack is built against Actions & Stuff 1.13 and also covers every spear. Since that pack renames its internal resources between releases, the subpack has to be rebuilt when Actions & Stuff updates.
+
+Bedrock Limitations
+
+Due to technical differences between Java and Bedrock engines, the following changes have been made:
+
+- Armor Toughness & Knockback Resistance: Armor does not feature the toughness or knockback resistance of the Java version due to current API limitations.
+
+- Blocks: Custom blocks currently do not function as Beacon bases.
+
+Advanced Netherite Bedrock Port - Unofficial | Reworked by Lilium Studio

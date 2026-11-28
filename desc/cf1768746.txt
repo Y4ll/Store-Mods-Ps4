@@ -1,0 +1,70 @@
+EATING DROPS OP ITEMS [ YS ] Every Meal Is A Jackpot
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21.60+
+
+Eating Drops OP Items [ YS ] turns every bite into a gamble. Eat a loaf of bread and you might find a fully enchanted Diamond sword at your feet. Munch a Golden Apple and the loot gets much better. Eat an Enchanted Golden Apple and you could get a Nether Star, a Beacon or even the Dragon Egg.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: every meal should have a chance to be a treasure.
+
+WHAT'S INSIDE
+
+Tasty Surprises
+
+Every time you finish eating a supported food, there is a chance that an OP reward drops next to you. When it happens, a "Tasty Surprise!" message appears in chat and you hear a level-up sound, so you never miss a drop.
+
+Fully Enchanted Tools & Armor
+
+Gear drops with strong enchantments already applied, such as Sharpness V, Efficiency V, Fortune III, Protection IV, Unbreaking III and Mending. You can find Diamond and Netherite tools and armor, Bows, Crossbows, Shields, Fishing Rods, Tridents, Maces and Elytra.
+
+Valuable Materials
+
+Expect Diamonds, Emeralds, Diamond, Emerald, Gold and Iron Blocks, Golden Apples, Enchanted Golden Apples, Bottles o' Enchanting, Ender Pearls, Firework Rockets, Wind Charges, Netherite Ingots, Netherite Scrap, Ancient Debris and Totems of Undying.
+
+Jackpot Loot
+
+The best foods roll from the legendary loot pool: Nether Stars, Beacons, the Dragon Egg, Heavy Cores, End Crystals, Netherite Blocks, Conduits, Hearts of the Sea, Elytra, Maces, Tridents and enchanted Netherite gear. A "JACKPOT!" message shows when you hit one.
+
+FOOD TIERS
+
+Everyday Food: Apple, Bread, Baked Potato, Carrot, Potato, Beetroot, Melon Slice, Sweet Berries, Glow Berries, Dried Kelp, Cookie, Pumpkin Pie, Mushroom Stew, Rabbit Stew, Beetroot Soup
+6% chance per meal. Mostly enchanted Diamond gear, Diamonds, Emeralds, valuable blocks and Golden Apples.
+
+Cooked Meat & Fish: Cooked Beef, Porkchop, Chicken, Mutton, Rabbit, Cod and Salmon
+10% chance per meal. Same loot as everyday food.
+
+Special Food: Golden Carrot, Honey Bottle, Suspicious Stew, Chorus Fruit (20%) and Golden Apple (30%)
+Enchanted Netherite gear, Tridents, Maces, Elytra, Netherite materials and Totems, with legendary items as the rare jackpot.
+
+Enchanted Golden Apple: 60% chance
+Always rolls from the legendary jackpot pool.
+
+HOW IT WORKS
+
+1) Works On 30 Foods: Everyday food, cooked meat and fish, and special foods are all supported.
+
+2) Eat To Trigger: The reward drops when you finish eating, so the food is still used up normally.
+
+3) Pre-Enchanted Gear: No enchanting table and no XP grinding needed.
+
+4) Zero Setup: No commands and no configuration. Add it to a world and start eating.
+
+5) Good To Know: Drops are turned off in Creative mode. Foods that are not in the list give no OP loot.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21.60+
+Works in Survival Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Eating Drops OP Items [ YS ] is an evolving project. Future updates are planned to add more foods, new loot tiers and more rare drops.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Eating Drops OP Items [ YS ] v1.0 Bedrock Edition

@@ -1,0 +1,88 @@
+WitherBeans Wither Storm Tweaks Bedrock Port
+
+This is an unofficial Bedrock Edition port of WitherBeans Wither Storm Tweaks.
+
+The original texture pack was created by WitherBean, and I have permission to port this pack to Minecraft Bedrock Edition.
+
+This port brings the look and feel of the original Wither Storm Tweaks resource pack over to Bedrock so Bedrock players can enjoy the redesigned Wither Storm textures and other visual changes.
+
+Important Performance Warning
+
+WARNING FOR WINDOWS 10 / OLDER DEVICES
+
+This resource pack may cause significant lag or reduced performance on Windows 10 and older or lower-end devices.
+
+For the best experience, I strongly recommend using this pack only on modern devices with good hardware.
+
+If you experience low FPS, stuttering, crashes, or other performance problems, try disabling the pack.
+
+Features
+
+- Bedrock Edition port of WitherBeans Wither Storm Tweaks
+
+- Updated Wither Storm visuals
+
+- Based on the original Java resource pack
+
+- Designed for use with compatible Bedrock Wither Storm add-ons
+
+- Keeps the style and appearance of the original pack as closely as possible
+
+Credits
+
+Original Resource Pack: WitherBeans Wither Storm Tweaks Original Creator: WitherBean Bedrock Port: The Wither Storm Fan
+
+Permission was received from the original creator to make and release this Bedrock port.
+
+Please support the original creator and check out the original Java Edition resource pack on CurseForge.
+
+Installation
+
+- Download the .mcpack or .mcaddon file.
+
+- Open the downloaded file.
+
+- Minecraft Bedrock Edition should automatically import the resource pack.
+
+- Open your world settings.
+
+- Go to Resource Packs.
+
+- Activate WitherBeans Wither Storm Tweaks Bedrock Port.
+
+- Load your world.
+
+Compatibility
+
+This pack is made for Minecraft Bedrock Edition.
+
+Compatibility may depend on the Wither Storm add-on or version of Minecraft you are using.
+
+Disclaimer
+
+This is a fan-made Bedrock port and is not affiliated with Mojang Studios, Microsoft, or the creators of Minecraft: Story Mode.
+
+Minecraft is a trademark of Microsoft.
+
+Again: This pack can lag on Windows 10 and older devices. Using a modern device is strongly recommended.
+
+https://www.curseforge.com/minecraft/texture-packs/wwst-witherbeans-wither-storm-tweaks
+
+WitherBeans Wither Storm Tweaks Bedrock Port
+
+This project is a Bedrock Edition port of the original WitherBeans Wither Storm Tweaksresource/texture pack.
+
+Original creator: WitherBean
+Original project: [PUT THE LINK TO WITHERBEAN'S ORIGINAL PROJECT HERE]
+
+Full credit for the original textures and original concept goes to WitherBean. I did not create the original Java Edition artwork.
+
+What is different about this version?
+
+This version has been converted and adapted specifically for Minecraft Bedrock Edition. The files, texture locations, naming, and pack structure have been changed as necessary so that the textures can work with the Bedrock version of the Wither Storm content.
+
+This is not the original project and is not intended to replace it. It is a Bedrock-compatible port/adaptation for players who want to use these visual changes on Bedrock Edition.
+
+Please support the original creator and download the original project from the link above.
+
+Permission/License: This port is distributed in accordance with the original project's license/permission. [ADD ANY SPECIFIC PERMISSION INFORMATION HERE.]

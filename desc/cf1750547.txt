@@ -1,0 +1,33 @@
+Orbital Railgun + Charge up and blast powerful shots with 5 colours of Ray Guns, or call in an Air Strike to destroy large areas, alongside a Crouch to Aim system. Or essentially the most visual handheld orbital lasers in Minecraft Bedrock!
+
+Check out my other mods: Nikolais Orbital Strike Cannon: https://www.curseforge.com/minecraft-bedrock/addons/nikolais-orbital-strike-cannon
+
+For beutifull visual destruction!;
+
+And Orbital Railgun Starnova: https://www.curseforge.com/minecraft-bedrock/addons/orbital-railgun-starnova
+
+The Ray Gun comes in 5 colours - Blue, Red, Green, Purple and Yellow. Point it at anything up to 640 blocks away and fire: a beam charges up from your gun to the target, swells,and then slams into a huge explosion that carves a crater and throws the blocks flying through the air, using a unique block explosion system, rather than a normal boring block disappearing one.
+
+Crouch to Aim: crouch while holding a Ray Gun (standing on the ground) to look through a zoomed sniper scope with a crosshair and slower, steadier aiming. Useful for long distance, and precision.
+
+The Air Strike Gun marks a huge circle (about 90 x 90 blocks) and carpet-bombs it from the sky, there's a small charge up and then anything in the area gets destroyed. There are 2 modes; Insta Fire, useful to instantly destroy something, or Remote Fire, set a target, and then whenever you wish fire at it, from anywhere.
+
+Everything is fully configurable via the Settings item: control who can fire and who can open the settings, change the charge-up time, beam size, range and cooldown, the explosion size (up to a 40 block radius!), damage, knockback, flying blocks and their launch power, the scope zoom and aim speed, and every part of the Air Strike (size, number of rays, charge and duration). Turn on Rainbow Mode for a random colour every shot, Cosmetic Mode for explosions that break nothing, or infinite durability. Try the built-in presets - Fun Mode, MAX Mode and Optimised Mode - to reconfigure everything in one tap.
+
+Ray Guns, and Air Strikes are craftable alongside the Survival Settings Normal settings however must be grabbed from creative since it's not survival friendly.
+
+Showcase Video by "hamzah gamer pro" on yt;
+
+https://www.youtube.com/watch?v=sGOdf6_jXLU
+
+Minecraft Bedrock 1.21.90 or newer is recommended.
+
+-Nikolai201202
+
+Raygun design by:
+
+-Noura.
+
+Full credits;
+
+https://docs.google.com/document/d/1KmjXAS1Jgb5lRsgQydRXaF9WQTwOrM_6js8OPNOQnFE/edit?usp=sharing

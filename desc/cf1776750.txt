@@ -1,0 +1,17 @@
+Ultra Realistic Shader (Vibrant PBR)
+
+Bring your Minecraft world to life with this lightweight Vibrant Visuals pack for Bedrock Edition (1.21.90+). It adds realistic PBR textures with normal and roughness maps for core blocks like stone, dirt, grass (top and side), sand, cobblestone, oak logs and planks.
+
+Beyond textures, it reworks the atmosphere:
+
+Lighting: natural sunlight that turns golden-orange at sunrise and sunset, soft blue moonlight, a gentle ambient glow and subtle sun rays.
+
+Sky: a deep blue zenith fading to a pale horizon, with warm sunrise and sunset bands and softer sun and moon glare.
+
+Color grading: filmic ACES tonemapping at a neutral 6500K white balance, with slightly richer contrast and saturation for a vibrant, cinematic look.
+
+Fog: soft volumetric fog and haze tuned per biome, including desert, jungle, swamp, taiga, snow and more.
+
+Water: realistic underwater light absorption, so reds fade first and deep water turns blue-green, plus per-biome water colors from turquoise warm oceans to dark navy deep oceans.
+
+Requirements: Vibrant Visuals must be enabled in Video settings, on a device that supports it.

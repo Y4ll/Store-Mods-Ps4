@@ -1,0 +1,79 @@
+Hey guys! If you are tired of mining for hours and breaking massive jungle trees block by block, this addon is for you. I created the RR Trinity Miner to completely change how you gather resources in survival mode. It literally saves you hours of grinding.
+
+This is a 3-in-1 system that combines a Vein Miner, a Tree Capitator, and an Auto-Smelter into a single, lag-free addon.
+
+What is new in Version 2.7.0?
+
+- Easy Menu on Mobile: Now just hold a Book and Use it to open the menu. No sneaking needed anymore!
+
+- Custom Packs Support: Ores and trees from OTHER packs now work too! Any custom ore or custom log will vein-mine and drop normally.
+
+- Milestone Alerts Fixed: Alerts now trigger correctly even when a big vein crosses the number.
+
+- General Fixes: Clearer help screens and general improvements.
+
+Key Features
+
+- Magnet Mode: Mined items will automatically fly directly to you. No more losing your diamonds in lava!
+
+- XP Multiplier: You now get up to a 5x bonus experience multiplier while using the vein miner.
+
+- Auto Torch: The addon automatically places torches in dark areas while you mine so creepers do not spawn behind you.
+
+- Multi-Tool Support: The system now supports Shovels! You can instantly clear massive areas of sand, gravel, and clay.
+
+- In-Game Settings Menu: Use a Book to open a custom menu. You can track your mining stats (blocks mined, trees chopped) and change settings on the fly.
+
+- Visual & Audio Feedback: Added custom sound effects for mining and cool particle effects when a vein is destroyed.
+
+Major Improvements
+
+- Max block destruction limit increased from 64 to 256 blocks per break!
+
+- Added full support for Ancient Debris and Nether Gold Ore.
+
+- Added support for Crimson and Warped Stems in the Nether.
+
+- Added all Deepslate ore variants.
+
+- Much better vein detection to stop blocks from being left behind.
+
+- Highly optimized performance for zero lag, even on lower-end mobile devices.
+
+- Cleaned up the action bar display.
+
+Supported Blocks
+
+- Ores (Use Pickaxe): Coal, Iron, Gold, Copper, Diamond, Emerald, Lapis, Redstone, Quartz, Ancient Debris, Nether Gold, and all Deepslate versions.
+
+- Wood (Use Axe): Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Crimson Stem, and Warped Stem.
+
+- Terraforming (Use Shovel): Sand, Red Sand, Gravel, Clay, Soul Sand, and Soul Soil.
+
+- Custom Packs: Any custom ore (something_ore) and custom logs from other packs vein-mine and drop normally!
+
+How to Use
+
+The controls are super simple and designed to prevent you from accidentally destroying your own base.
+
+- To Mine/Chop: You MUST Sneak (Crouch) and break the block with the correct tool. If you just stand normally, you will only break one block like vanilla Minecraft.
+
+- To Open Menu: Hold any regular Book in your hand and Use it (Right-click or Tap). No sneaking needed!
+
+Bug Fixes in this version
+
+- Fixed the menu not opening without sneaking (mobile friendly now).
+
+- Fixed milestone alerts being missed when a large vein crossed the number.
+
+- Fixed ores and trees from other packs not working with vein mining.
+
+[ AI DISCLAIMER ]
+Please note that the promotional images and gallery screenshots for this project have been enhanced using AI tools for better visualization.
+
+[ IMPORTANT REQUIREMENT ]
+This addon works WITHOUT Beta APIs or experimental toggles just import the pack and play. Requires Minecraft 1.21.0 or above. (Note: old versions needed Beta APIs, but this is no longer required.)
+
+Developer: Racing Raftaar
+Version: 2.7.0
+Supported Minecraft Versions: 1.21.0 and above

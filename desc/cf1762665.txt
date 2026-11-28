@@ -1,0 +1,59 @@
+Minecraft Bedrock Addon
+
+SNEAK TO ORE
+
+One Sneak. One Chance. A World of Ores.
+
+A unique Minecraft Bedrock survival experience
+
+Your Next Ore Could Be Anything!
+
+What if the ground beneath your feet could become your next mining discovery? With Sneak to Ore, a simple sneak can turn an eligible block beneath you into a random ore. Explore your world, manage your limited chances, and see what fortune has waiting for you!
+
+Features
+
+Sneak to Transform
+
+Sneak while standing over an eligible block and trigger an ore transformation. The block beneath you becomes your next unexpected discovery.
+
+Five Uses Per Minute
+
+You get up to 5 successful transformations per 60-second cycle. Use your chances wisely, then wait for the cooldown to finish.
+
+Chase Rare Discoveries
+
+Common ores keep the adventure moving, while rare possibilities make every attempt exciting (Diamonds, Emeralds & Nether ores).
+
+Clear Cooldown Feedback
+
+A compact on-screen actionbar shows your remaining uses and cooldown timer in real time.
+
+How to Play
+
+- Import the Sneak to Ore addon into Minecraft Bedrock Edition.
+
+- Enable the Behavior / Resource pack in your world's settings.
+
+- Enter your world and stand on an eligible block.
+
+- Sneak to attempt an ore transformation.
+
+- Watch your remaining uses on the actionbar.
+
+- Wait for the 60-second cooldown once uses are exhausted.
+
+Important Notes & Guidelines
+
+- Intended for Minecraft Bedrock Edition.
+
+- Only eligible surface blocks transform.
+
+- Each cycle allows up to five successful transformations.
+
+- Always make a backup of your world before applying addons.
+
+Screenshots & Previews
+
+Stop wondering what lies beneath your feet. Sneak, transform, and discover your next surprise!
+
+Download Activate Sneak Discover

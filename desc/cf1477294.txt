@@ -1,0 +1,10 @@
+(Image created by AI picture)
+
+This add-on allows you to enter Creative mode while in Survival mode and is achievement-friendly.
+
+The challenge in this addon is that you must craft your first book, or you can buy one from a villager. After obtaining a book, you can convert it into an Admin Book.
+
+With the Admin Book, you can switch between Creative, Survival, and Spectator modes without disabling your achievement rewards.
+
+This add-on does not use player.json.
+This add-on is achievement-friendly.

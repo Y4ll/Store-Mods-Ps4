@@ -1,0 +1,47 @@
+Aura Enchanted Outline adds colored, glowing outlines to supported enchanted tools, weapons, armor and elytra in Minecraft Bedrock.
+
+Armour
+
+Tools
+
+Webpens
+
+Eylira
+
+Glowing Eyes
+
+Choose white, green, orange, red, blue, yellow, cyan, purple or rainbow outlines in the pack settings. Tool outlines include animated rainbow glow. Armor uses a static rainbow across each armor piece.
+
+Features
+
+- Colored outlines for supported enchanted tools and weapons.
+- Glowing enchanted shield outlines, with solid-color and animated rainbow options.
+- Separate armor-outline and elytra-outline toggles.
+- Enchanted turtle helmet outlines.
+- Armor and elytra outline support on armor stands.
+- Optional local-player glowing eyes, off by default, with separate color and shape settings.
+
+Compatibility
+
+Armor & Eylira outlines are designed for vanilla armor & Eylira models. Custom 3D armor & Eylira skins and different armor models are not supported. Aura Enchanted Outline is not compatible with other animation packs or 3D model packs (custom tool, weapon or armor models). Packs that change the same models or animations may overlap or break the outlines. Outline Glowing do not work when Vibrant Visuals graphics is enabled - Vibrant Visuals support will be added in the next update.outline Glow are not supported yet - they will be added in a future update.
+
+Achievement friendly. This is a resource pack and does not require a behavior pack.
+
+Installation
+1. Download and open the .mcpack file with Minecraft Bedrock.
+2. Activate Aura Enchanted Outline in your resource packs.
+3. Open the pack settings to choose colors and enable or disable optional features.
+
+"AI Disclaimer: Some images in this project may be AI-generated or AI-enhanced and are used for showcase/presentation purposes."
+
+By Tamilcrafters Studio.
+
+Copyright Disclaimer
+
+Creator: Tamilcrafters
+
+2026 Tamilcrafters. All rights reserved.
+
+You may use this addon in your worlds, Realms, and servers. You may not redistribute, reupload, modify and republish, or claim this addon as your own without explicit permission from the creator.
+
+Please share the official download link instead of uploading the files elsewhere.

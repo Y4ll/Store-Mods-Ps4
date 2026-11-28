@@ -1,0 +1,21 @@
+Vanilla Ragdoll
+
+Vanilla Ragdoll adds physics-driven ragdolls for vanilla mobs and players using Simple Ragdoll.
+
+It runs entirely as a resource pack, with no behavior pack required. A simple Ragdoll Generator also lets creators make separate ragdoll patches for their add-ons.
+
+Features
+
+- Death ragdolls for vanilla mobs and players
+
+- Resource pack only, with no behavior pack required
+
+- Customize ragdoll triggers by editing the Molang variables in animation files ending in _gate.json under animations/
+
+- Name a mob ragdoll with a name tag to activate ragdoll physics
+
+- Switch between Ragdoll and Blocky modes in the resource pack settings
+
+- Use the Ragdoll Generator to create simplified ragdoll effects for your add-ons
+
+The add-on used in the screenshot is from Alylica's Dungeons.

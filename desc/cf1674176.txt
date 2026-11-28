@@ -1,0 +1,59 @@
+Heheboy's X-Ray Bedrock Edition
+
+Custom X-Ray pack made for Minecraft Bedrock 1.26.xx. Features 18 subpacks so you can choose exactly what you want to see. Dirt is NOT transparent only stone, deepslate, gravel, sand, netherrack etc. turn see-through.
+
+ONLY WORKS ON:
+
+- Flarial with Shader Loader
+
+- Mbloader
+
+- Patched Minecraft
+
+Will NOT work on unmodified / official Minecraft Bedrock!
+
+Features:
+
+- Fully optimized for Bedrock 1.26.xx
+
+- 18 subpacks included mix & match, enable only what you need
+
+- Dirt remains solid surface still looks natural
+
+- Ores & valuable blocks clearly visible
+
+- Stone, deepslate, gravel, sand, netherrack transparent
+
+- Works on Win10/11, Android, iOS, Console with the loaders above
+
+- Lightweight 16x resolution, no FPS drop
+
+Supported Versions:
+
+- Minecraft Bedrock 1.26.xx (1.26.00 / 1.26.10 / 1.26.20 / 1.26.30 / 1.26.40 / latest)
+
+Installation:
+
+- Download .mcpack
+
+- Import & activate through your loader: Flarial / Mbloader / Patched Minecraft
+
+- Enable main pack + your chosen subpacks
+
+- Done!
+
+DO NOT STEAL BY heheboy10009
+
+This addon was made by heheboy10009.
+Please do not steal, reupload, modify, or claim this addon as your own.
+
+DO NOT FORCE PEOPLE TO SUBSCRIBE TO LINKS OR COMPLETE LINK-SHORTENER TASKS TO GET THIS ADDON.
+Do not use this addon to force others to complete subscriptions, surveys, or link-shortener tasks.
+
+Important:
+
+- Singleplayer / private worlds are fine
+
+- Most public servers ban X-Ray check rules before using
+
+- Not responsible for bans or penalties

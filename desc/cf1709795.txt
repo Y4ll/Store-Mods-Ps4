@@ -1,0 +1,61 @@
+The Sword of God
+
+Do you have what it takes to wield the ultimate weapon in Minecraft? The Sword of God is not just another weapon; it is a divine artifact that grants celestial powers to those who manage to forge it. Designed to be the absolute endgame weapon, this sword combines devastating damage with unique flight mechanics and majestic visual effects.
+
+Main Features
+
+* Devastating Damage (500 Damage): Eliminate almost any creature in the game with a single strike. Command the battlefield with unparalleled power.
+
+* Divine Retribution (Lightning Strike): Every time you land a hit on an enemy, a majestic lightning bolt will strike down from the sky upon them, igniting them in sacred fire.
+
+* Angelic Flight (Slow Falling): Master the skies. If you are in the air or falling, simply press the crouch (sneak) button once to activate an ultra-slow, floating descent. You can glide across long distances accompanied by a custom flight sound effect. Touch the ground, enter water, or press crouch again to cancel the flight mechanics.
+
+* Aura of Immunity: While holding the sword in your main hand, you will receive infinite immunity to fire and lava. Traverse the Nether and survive extreme environments without taking burn damage.
+
+* Immersive Experience: Includes custom sound effects when equipping, unequipping, and flying, as well as an epic celestial music theme that plays the exact moment you forge the weapon.
+
+* Multidimensional: All powers and lightning strikes function flawlessly in the Overworld, the Nether, the End, and any custom dimension introduced by other addons.
+
+The Impossible Crafting
+
+Attaining the power of a god demands an equivalent sacrifice. The recipe for this sword is known as the "Impossible Crafting." To forge it in a traditional crafting table, you will need to collect the rarest artifacts from across all dimensions:
+
+* Dragon Egg
+
+* Nether Star
+
+* Beacon
+
+* Heavy Core
+
+* Enchanted Golden Apple
+
+* Elytra
+
+* Heart of the Sea
+
+* Echo Shard
+
+* Netherite Sword (Note: It must be completely brand new, with zero damage or prior uses).
+
+Will you be able to gather all these materials in your Survival world?
+
+How to Use Its Powers (Quick Guide)
+
+* Equip: Hold the sword in your main hand to gain automatic fire immunity.
+
+* Attack: Strike any mob. The lightning and fire effects will apply instantly upon impact.
+
+* Fly: Jump from a high elevation and, while in mid-air, press the "Sneak" button to initiate the glide.
+
+Requirements and Compatibility
+
+* Required Version: Minecraft Bedrock 1.21.20 or higher.
+
+* Fully compatible with other mods due to its modern programming structure (custom_components). It will safely integrate with your existing worlds.
+
+See the Sword in Action
+
+If you want to watch showcases of this modification, discover its mechanics, and stay updated on my upcoming projects, be sure to visit my YouTube channel: Santu. Subscribe and support th
+
+e development of future mods.

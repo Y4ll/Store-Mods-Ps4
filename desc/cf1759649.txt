@@ -1,0 +1,53 @@
+Transform the natural atmosphere of your Minecraft Bedrock world with Wild and Alive, an addon designed to make nature feel more alive and immersive. Starting with Version 1.0: Interactive Ground Foliage, this addon introduces interactive grass and ground foliage that responds to its surroundings, adding more life and movement to the world as you explore.
+
+INTERACTIVE GROUND FOLIAGE
+
+INCLUDED FOLIAGE :
+
+- Short Grass
+
+- Tall Grass
+
+- Fern
+
+- Large Fern
+
+- Bush
+
+- Short Dry Grass
+
+- Tall Dry Grass
+
+- All Natural Small Flowers
+
+- All Natural Tall Flowers (Sunflower haven't included yet)
+
+WILL BE ADDED SOON :
+
+- Berry Bush
+
+- Crops
+
+- Sunflower
+
+GRASS DENSITY OPTION
+
+Includes a Normal Density Grass subpack option for worlds with too much grass or devices that struggle with dense foliage. You can switch to Normal Density Grass through the Behavior Pack's subpack settings to reduce grass density and help improve performance.
+
+WHAT'S NEXT?
+
+Not all ground foliage is interactive yet. Some plants have not been implemented and will receive interactive behavior in future updates. Wild and Alive is an ongoing project, and more improvements to Minecraft's natural environment are planned for future releases.
+
+IMPORTANT NOTES
+
+- Minecraft : Bedrock Edition
+
+- Achievements: Friendly
+
+- Performance Friendly, but how smooth foliage animation is depending on how fast your device is
+
+- Optional Configuration: Normal Density Grass subpack available in the Behavior Pack settings.
+
+- Current Version: 1.0 Interactive Ground Foliage
+
+~ LET THE WILD BE ALIVE ~

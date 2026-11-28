@@ -1,0 +1,84 @@
+Item Upgrader Lite Reforge
+
+Less browsing. More upgrading. Turn everyday Minecraft items into a chance to earn the rewards you want!
+
+Created by CROMOS.GG for Minecraft Bedrock / PE, this standalone Lite edition keeps the Item Upgrader trade and roulette system while simplifying item selection. Choose your offer, pick a reward, check your success chance, and spin the wheel.
+
+How it works
+
+- Choose your offer: select an eligible item from your inventory.
+
+- Choose your reward: open the unified All Items grid, browse its pages, or search for an item.
+
+- Set your quantities: adjust both your offer and reward with the + / buttons or the Quantities menu. Use Maximum to offer all matching eligible items across your inventory stacks.
+
+- Check the chance: the displayed percentage uses the actual values and quantities selected for that attempt.
+
+- Spin: win to receive your chosen reward, or lose the items you offered.
+
+No real money or paid currency is involved. Attempts use your in-game items.
+
+One selection screen
+
+Reward selection takes you straight to All Items. Weapons, tools, armor, resources, blocks, utility items, and supported enchanted books share the same searchable, paginated grid.
+
+- No separate category tabs to navigate.
+
+- Item icons help you recognize rewards.
+
+- Supported enchanted-book levels appear as individual choices alongside the other rewards.
+
+- Item details show the value used by the upgrade system.
+
+- Search recognizes supported names in Portuguese, English, and Spanish.
+
+Your offer. Your reward. Your risk.
+
+The success chance compares the total value of your offer with the total value of your selected reward. Changing either quantity changes the chance. The maximum success chance is 90%, so even a high-chance attempt can fail.
+
+For example, offering one diamond for two diamonds gives a 50% chance. Each attempt is independent. A previous win or loss does not improve your next roll, and the win streak is only a statistic.
+
+The wheel's colored arc and risk label help you read the chance before committing. The 2, 4, and 8 shortcuts set reward quantities based on your offer's value; they do not guarantee a win.
+
+Clear results
+
+- Success: receive the selected reward and see positive result feedback.
+
+- Failure: the offered items are consumed and the result displays negative feedback.
+
+- Try again: repeat an attempt when you still have enough matching offer items.
+
+- Full inventory: rewards that cannot fit remain pending for later collection.
+
+The game calculates the result using the upgrade system's probability. The wheel animation represents that result; its visual position does not set your odds.
+
+What makes it Lite?
+
+- Direct access to the unified reward grid.
+
+- No separate category, enchanted-book, or favorites menus.
+
+- No ranking or history screens to navigate.
+
+- Reduced overhead marker particles and rarity spark bursts.
+
+- Reward definitions are reused during searches, including supported enchanted-book choices.
+
+The Lite edition preserves the base version's item values, chance formula, trade rules, quantity controls, multipliers, and safe reward delivery. It is a simpler alternative to the complete edition. Actual performance depends on your device, world, and active packs.
+
+Languages
+
+Portugues (Brasil) English Espanol
+Translated interface content follows your Minecraft language settings.
+
+Getting started
+
+- Import the .mcaddon file.
+
+- Enable both the Lite Behavior Pack and Resource Pack in your world.
+
+- Hold and use the Item Upgrader Lite terminal to open the interface.
+
+A terminal is provided on your first join when inventory space is available. You can also craft one using 4 cobblestone, 4 iron ingots, and 1 redstone dust: cobblestone in the corners, iron ingots along the sides, and redstone in the center.
+
+Edition and pack order: Lite installs separately and does not overwrite the complete edition. Its terminal and player data are separate. For the current test release, use one Item Upgrader editi

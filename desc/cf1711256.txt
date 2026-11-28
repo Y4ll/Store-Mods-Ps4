@@ -1,0 +1,246 @@
+Custom Swords
+
+Upgrade your Minecraft Bedrock combat with 16 unique custom swords, each designed around a different power and combat style.
+
+Every sword has its own active ability and special melee effect, along with custom damage, durability, crafting recipes, textures, cooldowns, particles, sounds, and combat mechanics.
+
+Features
+
+- 16 Custom Swords
+
+- Unique abilities for every sword
+
+- Active abilities
+
+- Special melee/on-hit abilities
+
+- Custom particles and visual effects
+
+- Custom ability sounds and feedback
+
+- Ability cooldown system
+
+- Advanced targeting system
+
+- Defensive abilities
+
+- Knockback and movement abilities
+
+- Healing and regeneration mechanics
+
+- Poison and damaging effects
+
+- Frost and freezing effects
+
+- Lightning and storm abilities
+
+- Shadow and void abilities
+
+- Solar abilities
+
+- Earth and gravity abilities
+
+- Time-based abilities
+
+- Custom crafting recipes
+
+- Custom sword textures
+
+- Designed for Minecraft Bedrock Edition
+
+Swords
+
+Ember Blade
+
+A fast fire-based sword.
+
+Active: Ember Burst
+
+On Hit: Ember Edge
+
+Builds heat through combat and uses it to unleash a powerful burst of fire.
+
+Inferno Sword
+
+A powerful fire sword designed for close-range combat.
+
+Active: Infernal Cleave
+
+On Hit: Searing Brand
+
+Burn your enemies with powerful frontal attacks.
+
+Thunder Sword
+
+Harness the power of lightning.
+
+Active: Thunder Strike
+
+On Hit: Static Charge
+
+Strike enemies from range and build electrical effects through combat.
+
+Frost Sword
+
+Control the battlefield with freezing attacks.
+
+Active: Frost Nova
+
+On Hit: Frostbite
+
+Slow and freeze enemies while dealing cold-based damage.
+
+Wind Sword
+
+A fast sword focused on movement and knockback.
+
+Active: Wind Burst
+
+On Hit: Wind Momentum
+
+Push enemies away and gain movement advantages.
+
+Earth Sword
+
+A heavy weapon built around power and defense.
+
+Active: Earth Shock
+
+On Hit: Stone Guard
+
+Release a powerful ground shockwave and strengthen your defenses.
+
+Ocean Sword
+
+Harness the power of the ocean.
+
+Active: Tidal Wave
+
+On Hit: Aqua Affinity
+
+Send enemies away with a powerful wave while gaining water-related benefits.
+
+Nature Sword
+
+Use the power of nature to attack and recover.
+
+Active: Nature's Grasp
+
+On Hit: Nature's Vitality
+
+Damage enemies while gaining healing and regeneration effects.
+
+Shadow Sword
+
+A mobility-focused sword using shadow powers.
+
+Active: Shadow Step
+
+On Hit: Shadow Edge
+
+Dash through combat and exploit enemies after repositioning.
+
+Crystal Sword
+
+A defensive crystal-powered weapon.
+
+Active: Crystal Burst
+
+On Hit: Crystal Guard
+
+Release crystal energy while strengthening your defenses.
+
+Void Sword
+
+Manipulate the power of the void.
+
+Active: Void Rift
+
+On Hit: Void Drain
+
+Create a powerful rift that pulls enemies together and drain their strength.
+
+Solar Sword
+
+Harness destructive solar energy.
+
+Active: Solar Flare
+
+On Hit: Solar Radiance
+
+Blast enemies with solar energy and gain additional combat benefits.
+
+Gravity Sword
+
+Control gravity itself.
+
+Active: Gravity Crush
+
+On Hit: Heavy Force
+
+Pull enemies together, crush them with gravity, and apply powerful force.
+
+Poison Sword
+
+A weapon specialized in poison damage.
+
+Active: Venom Burst
+
+On Hit: Venomous Edge
+
+Spread poison through groups of enemies and strengthen venom effects through combat.
+
+Time Sword
+
+A powerful sword capable of manipulating combat timing.
+
+Active: Time Freeze
+
+On Hit: Temporal Edge
+
+Build temporal charge and freeze enemies for a limited period.
+
+Storm Sword
+
+Combine wind and lightning into a devastating combat style.
+
+Active: Storm Surge
+
+On Hit: Storm Momentum
+
+Unleash a powerful storm attack and gain benefits from movement during combat.
+
+Combat System
+
+Custom Swords uses an advanced ability system instead of simple damage boosts.
+
+Abilities can use:
+
+- Area targeting
+
+- Directional targeting
+
+- Ray-based targeting
+
+- Knockback
+
+- Pulling
+
+- Dashing
+
+- Status effects
+
+- Healing
+
+- Damage
+
+- Defensive effects
+
+- Cooldowns
+
+- Charge systems
+
+- Movement effects
+
+- Particles
+

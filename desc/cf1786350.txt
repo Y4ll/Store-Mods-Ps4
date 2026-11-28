@@ -1,0 +1,31 @@
+NOTICE
+
+The bug this resource pack took advantage of got patched. Last compatible version is now v26.62. This resource pack won't work on versions newer than that.
+
+DO NOT REDISTRIBUTE/MIRROR/RELINK ANYWHERE ELSE.
+
+NOT EVEN ON MCPEDL OR CURSEFORGE.
+
+You are allowed to use the official MCPEDL/CurseForge link anywhere including in your videos.
+
+Export World OreUI is a resource pack that unhides world export button similar to Import/Export Button Unhider but on the modern UI (also known as OreUI).
+
+Which you can use to export your Minecraft world on devices that don't show the button.
+
+Special thanks to Mrwang for finding this out
+
+When downloading make sure to download the file that matches your game version or UI will NOT work properly.
+
+Usage
+
+- Import the resource pack
+
+- Activate in Settings -> Global Resources
+
+- Restart the game
+
+Support my work
+
+- If you like my work you can support me on Patreon
+
+- You can also check out my other addons and texture packs on MCPEDL

@@ -1,0 +1,43 @@
+Showcase Video
+
+https://youtu.be/SHDc4Zs4Dv8
+
+Health Status
+
+On bottom left health value show your total health, and down parts show body parts health.
+
+Healing ui system
+
+Only for bandages, plaster & Golden Madkit
+
+How to heal?
+
+You need to Craft healing kits. This addon including 7 kits, craft and use them here is all kits description
+
+Healing Kits
+
+1. Healing Stew: Give you level 1 regeneration effect for 2 seconds
+
+2. Single Plaster: Give you level 1 regeneration effect for 3 seconds
+
+3. Double Plaster: Give you level 2 regeneration effect for 2 seconds
+
+4. Bandage: Give you level 2 regeneration effect for 4 seconds
+
+5.Madkit : Give you level 1 regeneration effect for 10 seconds,
+
+Give you level 1 absorption effect for 10 seconds
+
+6.Golden Madkit : Give you level 2 regeneration effect for 10 seconds, Give you level 2 absorption effect for 10 seconds
+
+7.Medicin: Only remove all negative effect like poison, wither, hunger etc
+
+Give you level 1 regeneration effect for 10 seconds
+
+If you can't understand just check my yt video
+
+Check this
+
+Showcase Video
+
+https://youtu.be/SHDc4Zs4Dv8

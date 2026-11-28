@@ -1,0 +1,245 @@
+YGP! Ultimate FullBright + Night Vision v1.0.2
+
+See more. Explore further. Control your own vision.
+
+YGP! Ultimate FullBright + Night Vision adds 4 per-player vision modes to Minecraft Bedrock 26.0026.xx.
+
+Every player's mode is independent, so changing your vision does NOT change the vision mode of other players.
+
+See The Difference
+
+Start Area Without Night Vision
+
+This is how the same area looks with normal Minecraft lighting and the vision system turned OFF.
+
+Start Area With Night Vision
+
+Enable Night Vision to make the same area significantly easier to see in dark environments.
+
+***
+
+What's Included
+
+YGP! Ultimate FullBright + Night Vision v1.0.2 includes:
+
+- 4 vision modes
+
+- YGP Vision Lens item
+
+- Per-player mode saving
+
+- Multiplayer-safe vision states
+
+- First-join setup
+
+- Action-bar mode indicator
+
+- Chat mode information
+
+- Optional /ygp:vision command
+
+- Death/respawn mode restoration
+
+- Automatic mode restoration after effects are cleared
+
+- Lightweight 10-second refresh system
+
+The 4 Vision Modes
+
+1/4 OFF
+
+Returns your vision to normal Minecraft behavior.
+
+This removes the vision effects provided by the addon.
+
+Normal Minecraft lighting.
+
+2/4 FullBright
+
+Makes dark environments much easier to see.
+
+Useful for:
+
+- Caves
+
+- Mining
+
+- Underground bases
+
+- Nighttime
+
+- Nether exploration
+
+- End exploration
+
+- Dark structures
+
+FullBright also clears the darkness effect, including the darkness effect associated with Warden/sculk gameplay.
+
+3/4 Night Vision
+
+Classic Minecraft Night Vision.
+
+This provides the normal Minecraft night-vision visual effect.
+
+Important:
+
+Warden/sculk darkness is left alone in this mode.
+
+The green Night Vision appearance is normal Minecraft behavior.
+
+4/4 MAX
+
+The strongest visibility mode.
+
+MAX combines FullBright with:
+
+- Water vision through Conduit Power
+
+- A lighter personal fog stack
+
+- Reduced distance haze
+
+This is designed for players who want the maximum visibility provided by the addon.
+
+How To Use
+
+YGP Vision Lens
+
+On first join, the addon gives you a:
+
+YGP Vision Lens
+
+Use the lens to cycle through the modes:
+
+OFF
+
+FullBright
+
+Night Vision
+
+MAX
+
+OFF
+
+Each time you change mode, the addon tells you your current mode in chat.
+
+---
+
+Sneak + Use
+
+Sneak while using the YGP Vision Lens to immediately return to:
+
+1/4 OFF
+
+This provides a quick way to return to normal Minecraft vision.
+
+---
+
+Commands
+
+The addon also provides the optional:
+
+/ygp:vision
+
+Available commands:
+
+/ygp:vision off
+/ygp:vision fullbright
+/ygp:vision night_vision
+/ygp:vision max
+/ygp:vision lens
+/ygp:vision status
+
+off
+
+Switches your vision to OFF.
+
+fullbright
+
+Switches your vision to FullBright.
+
+night_vision
+
+Switches your vision to Night Vision.
+
+max
+
+Switches your vision to MAX.
+
+lens
+
+Gives/handles the YGP Vision Lens functionality.
+
+status
+
+Shows your current vision mode.
+
+---
+
+Mode Indicator
+
+The action bar shows your current mode.
+
+Examples:
+
+1/4 OFF
+2/4 FullBright
+3/4 Night Vision
+4/4 MAX
+
+This makes it easy to know which mode you are currently using.
+
+---
+
+Multiplayer
+
+YGP! Ultimate FullBright + Night Vision is designed for multiplayer.
+
+Every player's vision mode is independent.
+
+For example:
+
+Player A FullBright
+
+Player B Night Vision
+
+Player C MAX
+
+Player D OFF
+
+Changing Player A's mode does not change Player B, C or D.
+
+This allows everyone to use their preferred vision mode in the same world.
+
+---
+
+Your Mode Is Saved
+
+Your selected mode is stored for that player in the world.
+
+If you leave and rejoin the same world, the addon can restore your saved mode.
+
+---
+
+Death & Respawn
+
+When you die:
+
+Vision effects are cleared.
+
+Your saved mode is retained.
+
+Your selected mode is restored after respawning.
+
+You don't need to manually configure your preferred mode every time you die.
+
+---
+
+Milk & Effect Removal
+
+Milk and other gameplay situations can clear Minecraft effects.
+
+If your vision effects are removed, the addon checks your saved mode and restores it within approximately 10 seconds.
+
+The addon uses a

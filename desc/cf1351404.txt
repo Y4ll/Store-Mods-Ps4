@@ -1,0 +1,115 @@
+Dinosaur Saga
+
+By mystery93(@mystery_93._85992), Alexvr587 and @zephiron0000_72419 ---------------------------------------------------
+
+DISCORD
+
+YOUTUBE
+
+Dinosaur Saga adds dinosaurs to Minecraft with full survival systems. Track creatures with the Spyglass, knock them out with torpor, tame and breed them, craft weapons and armor from bones and leather, and take ranked **party missions** from the Guild Master, alone or with other players.
+
+* 7 creatures with unique AI, variants and loot
+
+* 3 weapon tiers with their own combat kits (charge attacks, combos, specials)
+
+* 6 armor sets with stackable abilities (up to level 4)
+
+* 3 taming systems: torpor + feeding, passive feeding, baby reclaim
+
+* Cooperative Mission Board with shared progress and split rewards
+
+* In-game help menus (items, creatures, abilities, equipment analysis)
+
+* Translated into **17 languages**
+
+---
+
+## Creatures
+
+### Velociraptor
+
+Aggressive pack predator with dangerous claws it can trap and confuse you. Hunts in packs, **can open doors**, bad swimmer.
+
+- **Biomes:** Beach, Savanna, Bamboo Jungle
+
+- **Taming:** drop raw meat nearby and crouch, repeat until tamed
+
+- **Loot:** Raw Mutton, Velociraptor Claw, Velociraptor Tooth, variant Leathers
+
+- **Skins:** each raptor is born with a random skin (7 normal variants plus the red Alpha), and each drops its own leather. Rename one `blue` with a nametag to switch it to the special Blue skin (drops Blue Leather); rename it anything else to revert to its birth skin.
+
+### Velociraptor Alpha
+
+The strongest raptor vivid colors and red particles. Aggressive and powerful pack leader.
+
+- **Biomes:** same as Velociraptor
+
+- **Taming:** same passive method
+
+- **Loot:** Raw Mutton, Claw, Tooth, Alpha Leather
+
+### Megaloceros
+
+Neutral giant deer. It ignores you if you pass by, but attacks if you stay too close. Flees from carnivores.
+
+- **Biomes:** Snowy, Forest, Taiga, Plains
+
+- **Taming:** feed it apples directly
+
+- **Loot:** Raw Mutton, Special Leather (36, used in hunter armor)
+
+### Herrerasaurus
+
+Dangerous pack hunter that traps prey like the raptor. Flees home at low health. **Ridable and usable in combat.**
+
+- **Biomes:** Desert
+
+- **Taming:** knock it out with torpor, lower its health, put food in its inventory
+
+- **Loot:** Raw Mutton, Giant Bone, Sharp Claw, variant Leathers
+
+### Albertosaurus
+
+Hungry aggressive beast, expert in shoves and heavy hits. Enrages at low health, can lose its tail, escapes to its base. **Not tameable.**
+
+- **Biomes:** Plains
+
+- **Loot:** Monster/Giant Bones, Strong/Weak Leathers, Sharp Claw, Sharp Fang, Skull, Tail
+
+### Tylosaurus Proriger
+
+The king of the seas aggressive when hungry, keep your distance. **Ridable and usable in combat.**
+
+- **Biomes:** Special Deep Ocean
+
+- **Taming:** knock it out with torpor, lower its health, put food in its inventory
+
+- **Loot:** Monster/Giant Bones, Sharp Fang, Scales, Fin, Skull, Tail
+
+### Tyrannosaurus Rex
+
+The tyrant king destroys with its huge jaws, flees to its base at low health. Includes the giant **Alpha variant (2.8x)**. **Ridable and usable in combat.** Small raptor packs can climb onto its back.
+
+- **Biomes:** Plains, Savanna, Taiga, Snowy, Jungle, Forest
+
+- **Taming:** knock it out with torpor, lower its health, put food in its inventory
+
+- **Loot:** Raw Mutton, Giant/Special Bones, variant Leathers
+
+---
+
+## Weapons
+
+Three tiers **Wood** (starter), **Bone** (balanced), **Albertosaurus** (heavy) each with 6 weapon types, every one with its own combat kit:
+
+- **Katana** builds charge while fighting: *Samurai* damage ramp + *Kenjutsu* sequential cuts.
+
+- **Hammer** 3 charges that build torpor/knockout points and stun enemies.
+
+- **Great Sword** heavy area slashes: basic 1-2-3 combo with a knockback **finisher** + directional charged shockwaves.
+
+- **Dual Blades** ultra-fast assassin weapon: *Demonic Madness* stacks + dash *Killing Charge*.
+
+- **Spear** aerial fighter: upward launch + aerial propulsion area damage.
+
+- **Automatic Gun** ranged: r

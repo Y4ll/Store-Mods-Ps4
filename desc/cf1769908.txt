@@ -1,0 +1,101 @@
+Natural Disaster TNT
+
+Place it. Light it. Watch the disaster. 28 TNT blocks that unleash meteor showers, tornadoes, volcanoes, nukes, orbital lasers and more right where you put them. No experiments needed.
+
+Every disaster starts from a TNT block you place yourself nothing happens on its own.
+
+How to use
+
+- Craft in a Crafting Table: 1 TNT in the center, 4 Gunpowder in the corners, 4 special items on the sides (see the picture below)
+
+- Light it with Flint and Steel, a Fire Charge, Redstone or blow it up with another explosion
+
+- It flashes, swells and gets pushed around just like vanilla TNT, then the disaster begins
+
+- Creative: open the Items tab or search "TNT"
+
+All recipes
+
+Can't craft it? Make sure both the Behavior Pack and the Resource Pack are turned ON in your world, and that your Minecraft is up to date.
+
+Top 5 disasters
+
+Orbital Laser lock-on, charge, and a beam from the sky drills deep into the ground (top of the page)
+
+Volcano a mountain rises from the ground and erupts lava bombs
+
+Nuke blinding flash, shockwaves and a mushroom cloud
+
+Tornado sucks up mobs and blocks, then throws them everywhere
+
+Black Hole pulls everything in, then explodes
+
+All 28 TNTs
+
+Natural disasters
+
+- Meteor Shower burning meteors rain down from the sky
+
+- Tornado sucks up mobs, items and blocks, then throws them everywhere
+
+- Volcano a mountain rises from the ground and erupts lava bombs
+
+- Earthquake the ground shakes and cracks open
+
+- Thunderstorm lightning strikes again and again
+
+- Frost Nova freezes water, snows the ground, raises ice spikes
+
+- Black Hole pulls everything in, then explodes
+
+Big booms
+
+- Nuke blinding flash, shockwaves and a mushroom cloud
+
+- Orbital Laser a beam from the sky drills deep into the ground
+
+- Airstrike TNT rains from the sky
+
+- Chain Collapse rings of blasts make the ground cave in
+
+- Mega Cluster (splits into 8 TNTs)
+
+Handy
+
+- Flattening clears the land above and fills holes with grass
+
+- Mining digs a 3x3 shaft, ores drop as items
+
+- Lake Lava Pit Shelter (glass dome) Torch (lights up caves) Garden (grass & flowers)
+
+Just for fun (no block damage)
+
+- Firework Show Paint (colorful wool ground) Farm Animal XP Smoke Bomb Launch Pad Teleport
+
+Random
+
+- Random Disaster you never know which disaster you get!
+
+Settings
+
+Open your world settings and press the button on this add-on:
+
+- Effect radius (412 blocks)
+
+- Fuse time (15 seconds)
+
+- Chain Collapse speed Blasts work underwater
+
+- Camera shake & flash (turn off if you prefer)
+
+- Meteors and lightning start fires
+
+Compatibility
+
+- No experimental features required
+
+- Lightweight big effects are spread over time, and only a few run at once
+
+- Multiplayer ready
+
+- English & Japanese

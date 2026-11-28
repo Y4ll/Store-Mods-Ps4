@@ -1,0 +1,63 @@
+Hey everyone! The Mace introduced in Minecraft 1.21 is a fantastic heavy weapon - but after a few weeks in survival it starts to feel like just another tool. What if this Mace could summon real lightning? What if it worked exactly like Mjolnir, the mythical hammer of Thor? Welcome to RR Thor's Hammer - a complete combat overhaul that turns you into the God of Thunder. This is the Full Access Edition: every attack mode and power is completely unlocked from the very start.
+
+The 6 Legendary Attack Modes
+
+Ultimate control over the weather and your enemies - switch between 6 different attack modes:
+
+- Single Strike: The classic, precise attack. Aim at any mob or block, use the Mace, and a devastating bolt of lightning hits that exact spot. Perfect for taking out a Creeper from a safe distance.
+
+- Multi Strike: Getting surrounded? This mode calls down multiple random bolts (adjustable from 1 to 10 strikes) around your target, wiping out groups instantly.
+
+- Chain Lightning: Amazing during Pillager Raids. When the bolt hits your target, it chains to up to 5 nearby enemies.
+
+- Thunder Storm: Area denial - rains down 8 strikes across a zone, wiping out everything caught inside.
+
+- Mjolnir Throw: A trailing path of 10 lightning strikes follows the trajectory of your throw straight to the target.
+
+- Ragnarok: The boss-killer. Expanding rings of lightning strikes around your target that obliterate massive hordes.
+
+Battle Powers (Stun, Dash & Area Damage)
+
+Wondering where "God Mode" went? These Battle Powers ARE the god powers - and like everything else, they are unlocked from the start. There is nothing to find, no secret unlock - just pure power.
+
+- Lightning Stun: Your strikes freeze enemies in place (adjustable 1-5 seconds) - perfect against tough mobs.
+
+- Thunder Dash: Teleport straight to your target the moment lightning lands.
+
+- Area Damage: Bolts also hit everything near the strike point - with bonus 2x damage against bosses (Warden, Wither, Ender Dragon).
+
+Live HUD & Combat Statistics
+
+A clean HUD (while holding the Mace) shows your current Attack Mode, Power Level and a live cooldown countdown. The Stats screen tracks your strikes, kills, chain hits, best multi-kill and boss kills - reset it any time from the menu.
+
+The Custom Settings UI
+
+Open the Settings Menu simply by holding a normal Book and tapping Use - no sneaking needed, no commands. You fully control the balancing:
+
+- Cooldown: From 0 seconds (spam lightning!) up to 10 seconds between strikes for fair survival play.
+
+- Damage Boost: Add up to 50 extra damage points per strike.
+
+- Range & Count sliders: Chain spread (5-25 blocks) and Multi Strike bolt count (1-10).
+
+- Stun Duration: How long enemies stay frozen (1-5 seconds).
+
+- Sound & Particle toggles.
+
+How to Use (Quick Guide)
+
+Everything is a simple tap - no long pressing, no typing:
+
+- Lightning Strike: Hold the Mace, look at a mob OR a block, and TAP Use. Boom! (There is a short cooldown between strikes - you'll see the countdown on screen.)
+
+- Settings & Modes: Hold a Book and TAP Use - Attack Modes, Battle Powers, Stats, Help, everything is in the menu.
+
+- Tips: Stun helps against tough mobs, Chain Lightning = crowd control, Ragnarok = boss killer, Dash = quick escape.
+
+[ AI DISCLAIMER ]
+Please note that some of the graphical assets, promotional thumbnails, and gallery screenshots used to showcase this project may have been created or enhanced using AI tools for better visual presentation.
+
+[ IMPORTANT REQUIREMENT ]
+This addon uses scripts to summon lightning and manage its menus. You do NOT need to enable any Beta APIs or experiments - just import the pack and play. Scripts only need to stay enabled in your world (they are on by default). If your world disables scripts, the addon cannot work there.
+
+Developer: Racing Raftaar | Version: 3.1.0

@@ -1,0 +1,37 @@
+This add-on is an unofficial port of the FastFood Delight Mod to Bedrock Edition, meticulously reproduced to match the original as closely as possible. It enhances gameplay by adding a variety of new crops, recipes, and cooking mechanics, bringing a richer and more immersive farming experience to Minecraft Bedrock players.
+
+Port Permission
+
+The FastFood Delight mod on Java edition is under the MIT License. This license allows me to port it to bedrock edition.
+
+Here is the original project link:FastFood Delight - Minecraft Mods - CurseForge
+
+Special thanks to akaneo2 for creating this excellent mod!
+
+Dependent Mod
+
+Farmer's Delight (made by Moaswies)
+
+Foods and Drinks
+
+Checkout Machine (Sneak and right-click to assign the FastFood profession to a villager)
+
+FastFood Waiter (He spawns every 20 minutes, and he stays for 30~40 minutes)
+
+Cooking Pot Recipes
+
+The cooking pot will display the cooking pot recipes in this addon.
+
+Finally, thanks for downloading!
+
+Additional addons created by me for Farmer's Delight
+
+Casualness Delight Bedrock (Unofficial)
+
+Luncheon Meat 's Delight Bedrock (Unofficial)
+
+Dumplings Delight Bedrock (Unofficial)
+
+Sunflower Delight Bedrock (Unofficial)
+
+Pineapple Delight Bedrock (Unofficial)

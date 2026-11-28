@@ -1,0 +1,79 @@
+VeinMine+ | Vein Miner Addon
+
+Break one ore and the entire connected vein follows. VeinMine+ brings fast, vanilla-accurate vein mining to Minecraft Bedrock, with full support for enchantments, durability and XP.
+
+NOW SUPPORT ACHIEVEMENTS!!
+
+Features
+
+- Connected ore detection, including diagonals (up to 64 blocks per activation)
+
+- Requires the correct pickaxe tier, just like vanilla
+
+- Fortune, Silk Touch and Unbreaking support
+
+- Tool durability is consumed per block
+
+- Vanilla drops and XP
+
+- Normal and deepslate ores count as one vein
+
+How to Use
+
+- Hold a pickaxe
+
+- Sneak
+
+- Break an ore
+
+The rest of the vein breaks automatically. Vein mining is disabled in Creative mode.
+
+Preview: Fortune
+
+Fortune increases ore drops exactly like vanilla mining.
+
+Preview: Silk Touch
+
+Silk Touch drops the ore block itself, with no XP, for the whole vein.
+
+Configuration
+
+Max blocks, sneak requirement and individual feature toggles can be changed in scripts/config.js.
+
+Support & Community
+
+Enjoying VeinMine+? Follow Aizhu and stay connected for more Minecraft Bedrock addons, development updates, and upcoming projects.
+
+Creator: Aizhu
+
+Follow Aizhu
+
+- YouTube: @siaizhu
+
+- TikTok: @siiaizhu
+
+- Instagram: @endviii
+
+Join the Community
+
+- Discord: Aizhu Community
+
+Explore More Projects
+
+- CurseForge: Aizhu's Projects
+
+Support Future Development
+
+Enjoying my addons? Your support helps me continue developing free Minecraft Bedrock projects, improving existing addons, and creating new features for the community.
+
+Every coffee makes a difference. Thank you for supporting independent development!
+
+You can also support through:
+
+- Ko-fi
+
+- Sociabuzz
+
+Thank you for being part of the journey. Every bit of support helps keep Aizhu creating!
+
+All rights reserved by Aizhu.

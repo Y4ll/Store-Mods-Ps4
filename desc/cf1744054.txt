@@ -1,0 +1,83 @@
+Morph Into Dinosaurs : Primal Dominion
+
+57 prehistoric animals roam your world. Hunt them down, and become them.
+
+Primal Dominion fills Minecraft Bedrock with vanilla-style dinosaurs, pterosaurs and sea monsters: simple blocky bodies, clean player-skin-style textures and big readable eyes that sit right next to Minecraft's own mobs. Every one of them can be hunted, studied, hatched and morphed into. Kill a dinosaur and its morph is yours. Then stomp the world as a Tyrannosaurus, soar over it as a Quetzalcoatlus, or hunt the oceans as a Mosasaurus.
+
+Become any dinosaur
+
+- Kill it, unlock it. Defeat any dinosaur and its morph unlocks instantly. You can also decode its DNA at a Morph Altar to unlock it without a fight.
+
+- You are the animal. You get its body, size, hitbox, health, speed and weapons, with full animations in third person.
+
+- 34 unique abilities per species. That's 50 kinds of ability in total: crushing bites, earthquakes, tail clubs, horn charges, venom spit, frost breath, sonic calls, pack calls, dive bombs, whirlpools and more. They sit on ability items in your hotbar, and each slot shows its own cooldown sweep.
+
+- Dinosaur armour. Put on armour while morphed and it appears on the dinosaur, fitted to its head, body, legs and feet, in every material from leather to netherite. Helmets have eye pieces, so your dinosaur looks out through framed eye holes.
+
+- A signature attack for every species. Each dinosaur fights its own way, wild or morphed: the T. rex's Death Shake, Dilophosaurus's Blinding Spit, the Pteranodon's Dive & Grab, Ankylosaurus's stunning Club Smash, the Oviraptor stealing food from your pack, and 52 more.
+
+- Every body plan moves its own way:
+
+- Fly as a pterosaur. Jump to take off, hold jump to flap, glide to soar, sneak to dive.
+
+- Glide as Microraptor.
+
+- Climb walls as small hunters.
+
+- Swim and breathe underwater as sea monsters.
+
+- Smash through forests as the giants.
+
+- Return to human at any time from the Primal Morph Totem.
+
+57 species across 11 families
+
+Family
+Species
+
+Tyrants & Great Hunters
+Tyrannosaurus rex, Giganotosaurus, Spinosaurus, Allosaurus, Carnotaurus, Baryonyx, Ceratosaurus, Dilophosaurus, Albertosaurus, Tarbosaurus, Majungasaurus, Acrocanthosaurus, Suchomimus, Cryolophosaurus, Yutyrannus, Therizinosaurus
+
+Raptors & Small Hunters
+Velociraptor, Deinonychus, Utahraptor, Microraptor, Troodon, Compsognathus, Oviraptor, Coelophysis
+
+Long-Necked Giants
+Brachiosaurus, Diplodocus, Apatosaurus, Argentinosaurus, Amargasaurus, Mamenchisaurus
+
+Horned Faces
+Triceratops, Styracosaurus, Pachyrhinosaurus, Protoceratops, Chasmosaurus, Einiosaurus
+
+Duck-Bills & Iguanodonts
+Parasaurolophus, Edmontosaurus, Corythosaurus, Iguanodon, Maiasaura
+
+Armoured Tanks
+Ankylosaurus, Euoplocephalus, Sauropelta
+
+Plated Lizards
+Stegosaurus, Kentrosaurus
+
+Dome-Heads
+Pachycephalosaurus, Stygimoloch
+
+Ostrich Mimics
+Gallimimus, Struthiomimus
+
+Pterosaurs
+Pteranodon, Quetzalcoatlus, Dimorphodon
+
+Sea Monsters
+Mosasaurus, Plesiosaurus, Liopleurodon, Elasmosaurus
+
+Each animal has:
+
+- its own vanilla-style model: a few blocks for the body, a connected neck and tail, short sturdy legs and visible arms, a carved 3D head (brow ridges, eye ridges, nostrils, cheek and jaw muscles, a tapered snout and rows of real 3D fangs), plus its own horns, frills, crests, sails, plates, clubs, feathers or wings
+
+- a full, smooth animation set: idle, slow, weighty walking and running, chomping, clawing, stomping, charging, roaring, eating, resting and death. Long necks and tails are built from many segments, so they bend in smooth curves: the spine flexes with every step, and the neck leads into a turn while the tail swings out behind
+
+- real Minecraft creature sounds, pitched to its size
+
+- for 26 species, a visible roar: shockwave rings, frosty breath, venom spray, trumpet honks or bubbles leaving the mouth, different for each
+
+- its own temperament: aggressive hunters, skittish grazers and herds that defend each other
+
+Straight out of t

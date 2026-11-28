@@ -1,0 +1,111 @@
+Harness the Redstone Singularity!
+
+Hidden within rare temples in jungle biomes is an artifact capable of bending reality itself: the Redstone Singularity.
+
+Find the temple, destroy its two redstone stabilizers to disable the protective field and strike the core to begin absorbing it. Stay close while the Singularity pulls itself apart, destroys everything around it and fuses with you.
+
+Once equipped, your normal hotbar is safely stored and replaced with a complete arsenal of powers. Every ability is controlled by a rechargeable 100 Energy system, with custom menus, HUD effects, particles, animations and sounds.
+
+Singularity Abilities
+
+Singularity Beam
+
+Hold to fire a reality-cutting laser with two modes:
+
+- Focused Laser: A thin, extremely lethal beam designed for precision.
+
+- Unleashed Laser: A more destructive explosive beam that consumes additional Energy.
+
+Sneak while using the ability to switch modes.
+
+Voxel Warping
+
+Control the terrain itself with three different powers:
+
+- Voxel Warping: Tear blocks from the world, gather them in front of you and launch them as destructive projectiles.
+
+- Wall: Pull nearby terrain together into a huge defensive wall.
+
+- Orbiting Shields: Create four rotating voxel shields that intercept incoming projectiles for 60 seconds.
+
+Sneak while using the ability to open the selection menu.
+
+Wormholes
+
+Create two linked portals across extreme distances. Wormholes form directly on the surfaces you target and can transport players between both ends with custom portal particles and spatial audio.
+
+Spirit Avatar
+
+Manifest your spirit outside your body and travel freely for 30 seconds before being pulled back to where you began. Double jump to exit on command.
+
+Sneak while activating this ability to summon a Spirit Sprite instead: a temporary companion that circles you and attacks nearby enemies.
+
+All-Seeing Eye
+
+Reveal targets through the world using visible tracers. Choose exactly what the Eye searches for:
+
+- All entities
+
+- Players
+
+- Storage blocks
+
+- Ores
+
+Sneak while using the ability to change its target mode.
+
+Mind Control
+
+Hold your gaze on a mob or player to take control of their body. Move them yourself, attack through them, use their special abilities and watch from a cinematic chase camera.
+
+The alternate Pets mode binds mobs to you permanently. Your controlled pets follow you, teleport back when left behind and attack whatever you attack.
+
+Controlling the Ender Dragon:
+
+Shield of Strikes
+
+Toggle a reactive strike defence that automatically detects nearby threats, vaporizes projectiles and strikes enemies with red lightning, knockback and stun effects.
+
+Supernova
+
+Consume all 100 Energy to unleash the Singularity's ultimate attack: a catastrophic supernova with a four-minute cooldown.
+
+Passive Power
+
+Fusing with the Singularity also grants constant protection:
+
+- Automatic saturation/hunger restoration
+
+- Passive health regeneration
+
+- Rescue from dangerous falls
+
+The Singularity can be surrendered through the final hotbar ability Leave the Singularity. Releasing it triggers a violent explosion sequence and returns the artifact to the world for somebody else to claim.
+
+Finding the Singularity
+
+Singularity Temples generate rarely in jungle biomes. The singularity is protected by a red energy field while both redstone block stabilizers remain intact. Destroy one of the redstone blocks to open the shield, the recommended way of doing this is towering up outside the shield then reaching with a pickaxe and breaking the redstone block from the outside.
+
+For testing or custom maps, the following functions are included:
+
+- /function spawn_temple
+
+- /function find_temple
+
+- /function infinite_energy
+
+- /function infinite_energy_off
+
+- /function body_particles/on
+
+- /function body_particles/off
+
+- /function set_energy_recharge_rate/<number>
+
+The default recharge rate is 2 Energy per second.
+
+IMPORTANT WORLD-DESTRUCTION WARNING!
+
+UNFORETOLD POWER CAN DESTROY YOUR BUILDS AND TERRAIN.
+
+The Unleashed

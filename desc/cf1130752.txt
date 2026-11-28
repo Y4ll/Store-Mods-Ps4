@@ -1,0 +1,17 @@
+Bike details
+
+The KTM 1290 Super Duke is a 158 race track monster. It has a 120Nm torque and a 999ccm engine.
+
+It has high speed, 1 seat and advanced animations where the bike reacts to the direction you drive
+
+Bike colors
+
+Has 2 colors
+
+1)White, Blue & Black - Racing Blue
+
+<figure class="image"></figure>
+
+2)Black
+
+<figure class="image"></figure>

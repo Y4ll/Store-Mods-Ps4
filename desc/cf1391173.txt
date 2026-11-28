@@ -1,0 +1,387 @@
+Better Paxels V1.8
+
+Better tools. More efficiency. Less inventory space.
+
+Better Paxels adds powerful multi-purpose tools to Minecraft Bedrock Edition.
+
+Instead of carrying multiple tools, use a single Paxel or Paxe to handle multiple jobs.
+
+Achievement Friendly
+
+No Experimental Features Required
+
+Features
+
+Paxels
+
+A Paxel combines:
+
+-
+
+Pickaxe
+
+-
+
+Axe
+
+-
+
+Shovel
+
+into one tool.
+
+Paxes
+
+A Paxe combines:
+
+-
+
+Pickaxe
+
+-
+
+Axe
+
+into one tool.
+
+Available Materials
+
+Better Paxels currently includes:
+
+-
+
+Wooden Paxel & Paxe
+
+-
+
+Stone Paxel & Paxe
+
+-
+
+Copper Paxel & Paxe
+
+-
+
+Iron Paxel & Paxe
+
+-
+
+Golden Paxel & Paxe
+
+-
+
+Diamond Paxel & Paxe
+
+-
+
+Netherite Paxel & Paxe
+
+Off-Hand Support
+
+All Paxels and Paxes can be placed in the off-hand.
+
+Paxels
+
+Wooden Paxel
+
+A basic multi-tool combining a Pickaxe, Axe, and Shovel.
+
+Stat
+Value
+
+Damage
+5
+
+Mining Speed
+4
+
+Durability
+118
+
+Stone Paxel
+
+A stronger early-game Paxel with better durability and mining speed.
+
+Stat
+Value
+
+Damage
+7
+
+Mining Speed
+6
+
+Durability
+262
+
+Copper Paxel
+
+A durable alternative to Stone tools with improved performance.
+
+Stat
+Value
+
+Damage
+8
+
+Mining Speed
+8
+
+Durability
+382
+
+Iron Paxel
+
+A reliable mid-game multi-tool.
+
+Stat
+Value
+
+Damage
+9
+
+Mining Speed
+10
+
+Durability
+512
+
+Golden Paxel
+
+The Golden Paxel focuses on extremely fast mining speed.
+
+Stat
+Value
+
+Damage
+6
+
+Mining Speed
+16
+
+Durability
+64
+
+Diamond Paxel
+
+A powerful late-game Paxel with high damage and durability.
+
+Stat
+Value
+
+Damage
+12
+
+Mining Speed
+12
+
+Durability
+3122
+
+Netherite Paxel
+
+The strongest Paxel in the addon.
+
+Stat
+Value
+
+Damage
+14
+
+Mining Speed
+14
+
+Durability
+4062
+
+Fire Resistance
+
+The Netherite Paxel is fire retardant.
+
+Paxes
+
+Wooden Paxe
+
+A lightweight Pickaxe + Axe combination.
+
+Stat
+Value
+
+Damage
+4
+
+Mining Speed
+3
+
+Durability
+88
+
+Stone Paxe
+
+An early-game Paxe with improved durability.
+
+Stat
+Value
+
+Damage
+6
+
+Mining Speed
+5
+
+Durability
+196
+
+Copper Paxe
+
+A balanced Paxe with improved mining speed and durability.
+
+Stat
+Value
+
+Damage
+7
+
+Mining Speed
+6
+
+Durability
+286
+
+Iron Paxe
+
+A reliable mid-game Paxe.
+
+Stat
+Value
+
+Damage
+8
+
+Mining Speed
+8
+
+Durability
+384
+
+Golden Paxe
+
+The fastest Paxe in the addon, but with very low durability.
+
+Stat
+Value
+
+Damage
+5
+
+Mining Speed
+13
+
+Durability
+48
+
+Diamond Paxe
+
+A powerful Paxe designed for late-game Survival.
+
+Stat
+Value
+
+Damage
+10
+
+Mining Speed
+10
+
+Durability
+2340
+
+Netherite Paxe
+
+The strongest Paxe available in Better Paxels.
+
+Stat
+Value
+
+Damage
+12
+
+Mining Speed
+12
+
+Durability
+3045
+
+Off-Hand Support
+
+Keep your main hand free.
+
+All Paxels and Paxes can be placed in the off-hand.
+
+This allows you to keep another item in your main hand while still having access to your multi-tool.
+
+Why Better Paxels?
+
+Save Inventory Space
+
+Instead of carrying three separate tools, carry one Paxel.
+
+Work Faster
+
+Switching between Pickaxe, Axe, and Shovel is no longer necessary.
+
+Multiple Materials
+
+Choose the material that fits your playstyle, from Wood all the way to Netherite.
+
+Off-Hand Compatible
+
+Keep your Paxel or Paxe in your off-hand whenever you need another item in your main hand.
+
+Achievement Friendly
+
+No Experimental Features Required
+
+Better Paxels is designed to work without enabling Experimental Features.
+
+Experimental Features are NOT required.
+
+This makes the addon suitable for normal Survival gameplay while preserving the Achievement Friendly design.
+
+Installation
+
+-
+
+Download the latest .mcaddon file.
+
+-
+
+Open the file with Minecraft Bedrock Edition.
+
+-
+
+Wait for Minecraft to import the addon.
+
+-
+
+Create a new world or edit an existing world.
+
+-
+
+Activate Better Paxels.
+
+-
+
+Enter your world and start playing!
+
+Always make a backup of important worlds before installing or updating an addon.
+
+Supported Versions
+
+The current release is:
+
+Better Paxels V1.6 [Achievement Friendly]
+
+The addon currently supports multiple recent versions of Minecraft Bedrock Edition, including the 26.x series.
+
+Check the Game Versions section at the top of the CurseForge page for the complete co

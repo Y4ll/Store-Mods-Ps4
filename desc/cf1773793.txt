@@ -1,0 +1,19 @@
+Multi Block Miner: Scythes
+
+Five craftable scythes (Stone to Netherite) that work as a pickaxe, axe, shovel and hoe in one. Right-click to pick a mode, then clear 3x3, 5x5 or 7x7 areas and long tunnels in one swing.
+
+Crafting Recipes
+
+Craft any scythe with 5 of its material and 2 sticks, as shown in the image. Stone accepts Cobblestone, Stone, Blackstone or Cobbled Deepslate, Iron uses Iron Ingots, Gold uses Gold Ingots, and Diamond uses Diamonds.
+
+Netherite: Combine a Diamond Scythe with a Netherite Ingot in the crafting grid. Enchantments carry over.
+
+Enchantments
+
+Scythes can be enchanted with Mending, Unbreaking, Silk Touch and Efficiency. Silk Touch applies to every block in the mining area, and Unbreaking helps your scythe last longer. Any other enchantment is removed automatically, and your enchantments carry over when you upgrade a Diamond Scythe to Netherite.
+
+Mining Modes
+
+Right-click with any scythe to open the mode menu and choose how you want to mine. You can pick Single Block for normal mining, 3x3, 5x5 or 7x7 to clear a whole area at once, or Tunnel 10 and Tunnel 20 to dig a long straight line. When you choose a tunnel, a second menu lets you set the size to 1x1 or 1x2, and the 1x2 option is tall enough to walk through. Your current mode is always shown on the action bar.
+
+Install: Enable both the resource pack (texts) and the behavior pack (items) in your world.

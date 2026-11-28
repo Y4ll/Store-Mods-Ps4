@@ -1,0 +1,76 @@
+DAMAGE GIVES OP ITEMS [ YS ] Every Hit Is A Jackpot
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21.60+
+
+Damage Gives OP Items [ YS ] turns pain into power. Every time you take damage, OP loot drops right at your feet. Fall from a cliff and you might get Netherite boots or an Elytra. Get burned and the loot gets hotter. Get blown up by a Creeper and you could walk away with Netherite armor and a Totem of Undying.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: getting hurt should be worth it.
+
+WHAT'S INSIDE
+
+A Reward For Every Hit
+
+Whenever you take damage, an OP reward drops next to you, and a message in chat tells you what you got. The kind of damage you took decides what kind of loot you receive.
+
+Fully Enchanted Gear
+
+Gear drops with strong enchantments already applied, such as Sharpness V, Efficiency V, Protection IV, Feather Falling IV, Unbreaking III and Mending. You can find Diamond and Netherite tools and armor, Shields, Tridents, Maces and Elytra.
+
+Valuable Materials
+
+Expect Netherite Ingots, Netherite Scrap, Ancient Debris, Diamond and Emerald Blocks, Golden Apples, Enchanted Golden Apples, Totems of Undying, Ender Pearls, Wind Charges and Firework Rockets.
+
+Jackpot Loot
+
+Any hit can turn into a jackpot with a chance of 5%, and big hits of 10 damage or more get double the chance. Jackpots drop legendary items like Nether Stars, Beacons, the Dragon Egg, Heavy Cores, End Crystals, Netherite Blocks, Conduits, Elytra, Maces, Tridents and Netherite armor.
+
+DAMAGE TYPES
+
+Fall Damage:
+Enchanted Netherite and Diamond boots, Elytra, Wind Charges, Ender Pearls, Firework Rockets, Totems and Maces.
+
+Fire, Lava, Magma & Lightning:
+Golden Apples, Enchanted Golden Apples, Netherite Ingots and Scrap, Ancient Debris, Netherite helmet and chestplate, Totems.
+
+Drowning:
+Turtle Helmet, Conduit, Heart of the Sea, Trident, Netherite boots, enchanted Diamond helmet, Totems and Enchanted Golden Apples.
+
+Mob & Arrow Attacks:
+Shields, enchanted Netherite armor and sword, Totems and Enchanted Golden Apples.
+
+Explosions:
+Enchanted Netherite armor, Shields, Totems, Enchanted Golden Apples and End Crystals.
+
+Any Other Damage:
+Small hits (under 4 damage) give enchanted Diamond gear and valuable materials. Big hits (4 or more) give enchanted Netherite gear and rare materials.
+
+HOW IT WORKS
+
+1) Take Damage, Get Loot: Every time you get hurt, the matching loot drops next to you.
+
+2) Anti-Spam Cooldown: You can get one reward every 2 seconds at most, so constant damage like burning or poison cannot flood your world with items.
+
+3) Pre-Enchanted Gear: No enchanting table and no XP grinding needed.
+
+4) Zero Setup: No commands and no configuration. Add it to a world and start getting hurt.
+
+5) Good To Know: Falling into the void, starvation and suicide give no rewards. Drops are turned off in Creative mode.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21.60+
+Works in Survival Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Damage Gives OP Items [ YS ] is an evolving project. Future updates are planned to add more damage types, new loot tiers and more rare drops.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Damage Gives OP Items [ YS ] v1.0 Bedrock Edition

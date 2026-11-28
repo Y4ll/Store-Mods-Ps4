@@ -1,0 +1,21 @@
+Shrek Craft is an immersive Minecraft Bedrock Edition addon that brings the iconic world of Shrek directly into your game. Explore the swamps, encounter familiar characters, and experience custom mechanics and horror-themed elements inspired by the Shrek universe!
+
+- Iconic Characters:
+
+- Custom Structures: Discover unique world structures like Shreks iconic house and Ogre-themed blocks.
+
+- Custom Items & Equipment: Equip special items, including Puss in Boots' hat and rapier, delicious gingerbread treats, onions, and various spawn eggs.
+
+- Custom Sounds & Audio: Fully immersive custom ambient sounds, mob roars, ambient tracks, and custom hurt/death sound effects for all added entities.
+
+- Animations & Behaviors: Custom-coded behaviors, render controllers, and smooth animations bringing every character and structure to life.
+
+Dive into the swamp and start your Shrek adventure today!
+
+Socials
+
+Discord: https://discord.gg/f5SHj32uAj
+
+YouTube: https://www.youtube.com/@MeBesm
+
+Telegram: https://t.me/tMeBesm

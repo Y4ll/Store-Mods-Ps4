@@ -1,0 +1,45 @@
+Usual Shader is a biome-atmosphere pack for Minecraft Bedrock Edition (1.21.80 and newer) that gives every corner of your world its own light, air and water. Cherry groves blush pink. Jungles breathe golden-green. Swamps shimmer like glass at noon and glow with drifting motes at night. Snowfields turn icy lavender, badlands burn terracotta, and oceans sink into deep sapphire blue. The Nether and the End are rebuilt as glowing, otherworldly dimensions.
+
+Unlike traditional "shader" mods that need powerful PCs and inject custom graphics code phones cannot run, Usual Shader is built entirely from original, data-driven resource-pack content: per-biome fog atmospheres, volumetric light tinting, water surface colors, richer foliage, and subtle floating particles. There is no copied code and no stolen assets everything in this pack was authored from scratch for this project.
+
+What changes in your world
+
+28 hand-tuned fog atmospheres. Each biome family gets its own air color and density: pink cherry-blossom haze, jungle gold-green, warm swamp mist, peach meadow light, lavender snowfields, terracotta badlands, deep ocean blue, glowing lush-cave mist, and near-black deep-dark stillness.
+
+Light that takes the color of the biome. The pack tints how sunlight scatters through the air in each biome. With Vibrant Visuals enabled, light shafts feel pink among cherry trees and emerald under the jungle canopy the screenshot look, rendered live by the game engine.
+
+Per-biome sky, sun, moon and cinematic color grading (v1.1). Using the game's Vibrant Visuals graphics settings, every biome mood gets its own sky colors across the full day cycle, stronger sun glare and moon glow, and film-style color grading warm golden highlights, rich shadows, boosted saturation. Cherry groves glow pink at sunset, jungles stay lush gold-green, and nights shine with a brighter moon.
+
+Vivid, mirror-like waters. Every biome family gets its own water surface color: teal swamp lakes, icy blue frozen rivers, turquoise beaches, deep blue oceans.
+
+Richer foliage. Signature biomes get boosted leaf and grass colors vivid pink cherry canopies, deep jungle greens, lush swamp tones.
+
+Floating light motes. Subtle drifting particles complete the mood: petal-like motes in cherry groves, firefly dust in swamps and jungles, snow sparkle in frozen biomes, and embers, spores and ash across the Nether.
+
+The Nether, reimagined. All five Nether biomes get dense glowing fog and dark tinted skies: blood-red wastes, ember-lit crimson forests, teal warped forests, ghostly blue soul-sand valleys, and violet basalt deltas each with its own drifting particles.
+
+The End, transformed. A dramatic violet dimension with magenta light scatter, deep purple skies and drifting blue spores across the central island and the outer islands alike.
+
+Requirements
+
+- Minecraft Bedrock / Pocket Edition 1.21.90 or newer (phones, tablets, consoles, PC) the per-biome sky, sun/moon and color-grading engine features need 1.21.90+.
+
+- For the full cinematic look, turn ON "Vibrant Visuals" in Settings Video. The pack still improves colors and water with it off.
+
+- No experiments or cheats required. No behavior pack needed this is a single resource pack.
+
+Installation
+
+- Download Usual_Shader.mcpack and tap / open it Minecraft will import it automatically.
+
+- To use it in one world: open the world settings Resource Packs My Packs activate Usual Shader.
+
+- To use it everywhere: Settings Storage Global Resources activate Usual Shader.
+
+- Make sure Vibrant Visuals is enabled in Video settings, then step into a cherry grove at noon and look at the light.
+
+FAQ
+
+Is this a real shader? It is a resource pack that restyles atmosphere, light tint, water and foliage per biome. The dramatic sun shafts are rendered by the game's Vibrant Visuals engine, which this pack complements.
+
+Will it lag my phone? The pack uses the game's built-in systems, so the performance cost is tiny compared to code-injection shaders. If your device alread

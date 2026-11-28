@@ -1,0 +1,95 @@
+[FUNNYSAD] Orbital Strike Cannon
+
+A Bedrock add-on built around fishing rods that call down large-scale TNT strikes, plus an army of Null mobs, two extra dimensions of terrain, and an operator panel to control all of it. BETA 2.5.
+
+Warning: the big rods spawn thousands of TNT entities. Back up your world, and expect heavy lag on weaker devices.
+
+Orbital rods
+
+Each rod is single-use. You cast it, and it fires a pattern of explosives or entities at the point you hit.
+
+- Stab Shot: a column of explosions that digs straight down until it reaches a blast-resistant block.
+
+- Null Shot: spawns a Null Soldier at the target.
+
+- Wither Shot: rings of dangerous wither skulls.
+
+- Mk2 Shot (three sizes): multi-ring TNT bursts with a delayed main nuke.
+
+- Mk6 Shot: one large TNT wave.
+
+- Nuke Shot: weak, normal, mid and strong patterns.
+
+- World Annihilate: a 100-ring escalating orbital, the biggest pattern in the set.
+
+- Rail Gun, Warden and Wither rods, and Division (swaps places with the nearest target).
+
+Custom rods
+
+Build your own payload from the admin panel.
+
+- Normal: pick the entity, pattern, amount per ring, ring count, force multipliers, center payload and payload delay.
+
+- Advance: per-ring maps for amount, force and entity type, plus math formulas for force and pattern shape.
+
+- Command: a rod that runs commands when used. Separate several commands with a comma, for example gamemode c,kill @e,effect funnysad resistance infinite 255.
+
+- Recent: your last 10 rods are kept automatically, and you can edit them before getting one again.
+
+- Saved: name a rod and save it with no limit. Rename, edit or remove it later. The item takes the saved name.
+
+Null army
+
+Soldier, Captain and Commander, each with its own gear and combat behavior.
+
+- Horn orders: hostile toggle, line up, honor guard, squad, rotation, stealth, invisibility and more.
+
+- Stealth takes off all gear, and turning it off puts the gear back, trimmed armor included.
+
+- Whitelist: add players as allies and your Null will not attack them.
+
+- Build menu for Null structures.
+
+Worlds
+
+- Underworld: a separate dimension with its own biomes, crystals and a long rift.
+
+- Farland: an extra ring of layered terrain in the Overworld, with a configurable distance. It can repeat the Orbital Strike Cannon structure along its edge, with a rift toward the void and an optional keep-loaded mode.
+
+Mechanics
+
+- Bedrock breaking and a TNT duper.
+
+- Optimization options: TNT that still explodes outside simulation distance (temporary ticking areas at far targets), and a flat TNT particle so far-away TNT stays visible.
+
+Admin panel
+
+Operators open it with the Admin Panel Wand (fn:admin_wand) or the in-game menu. It covers the get-rod menus, give item, enchant, effect, gamemode, Null controls, world settings and the changelog. Admin toggles are saved in the world, and they switch off automatically for any player who loses operator status.
+
+Unstable bots
+
+Wemmbu and Wraith bots are in a separate companion pack so you can install them only if you want them. Wraith has a small chance to drop the exploit trident.
+
+Changelog (BETA 2.5)
+
+- forgotten dimension and its biomes
+
+- rift 160 blocks wide and 10000+ blocks long
+
+- more Null orders (honor guard, squad, rotation) and a reworked line up
+
+- Null stealth / invisibility orders, and Null whitelist
+
+- Farland in the Overworld, with the repeating OSC pattern
+
+- advance, command, recent and saved custom rods
+
+- optimization: TNT outside simulation distance, visible TNT from far away
+
+- admin panel wand, headers and icons in the panel
+
+- admin abuse toggles saved in the world
+
+Notes
+
+Bugs and feedback are welcome in the comments. All Rights Reserved. Please do not redistribute or reupload.

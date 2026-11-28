@@ -1,0 +1,23 @@
+This is a very very lightweight render dragon shader, perfect for playing survival without affecting performance, bringing a significant graphical improvement, even enhancing vanilla aspects like water, and eliminating effects that block the view of certain areas. 100% free lag
+
+totally compatible with actions and stuff or others texture pack no vibrant visuals (if you want to use the shader with a texture pack and preserve the glow ores, you must place the shader on top of the texture or pack)
+
+Characteristics:
+
+Wave in leaves
+
+Wave in water
+
+subpacks
+
+glow textures
+
+aurora, animated end
+
+balanced nether, night and water bright
+
+this shader only works on mb loader or wyvern on windows.
+
+Make sure you download the correct version for your device and install it properly before commenting that it doesn't work.
+
+CLICK HERE To join my discord server

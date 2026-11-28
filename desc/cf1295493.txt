@@ -1,0 +1,5 @@
+This pack tries to remaster vanilla panoramas with classic textures of Minecraft, or more accurately, Classic Texture Fix, one resource pack of mine.
+
+All panoramas are taken in vanilla Minecraft, with no extra shader pack.
+
+Please note that these panoramas are only enabled when Vibrant Visuals is OFF, or it will use the default Vibrant Visuals panorama.

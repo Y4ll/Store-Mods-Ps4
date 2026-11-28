@@ -1,0 +1,73 @@
+This add-on adds unique armor and multi-functional tools that can be used for mining, attacking mobs, farming, and more. Bug fixes In the green prism boss , sword color changes, item word
+
+The latest update is Prisma Green V3.40
+
+1.new armor the white Ruby armor
+
+2.new motorcycle and Three new Apples
+
+3.The Prisma Green Boss' blood increase to 12 thousand and changes to his subordinates
+
+4.addition of multi-function swords and others
+
+New two boats
+
+Update the Crystal Red Tools
+
+Update adjustments
+
+New the crystal red gui&gui can be turned off and on in the resospack addon section
+
+Changes to material upgrades and changes to the creation of the Prisma Green Armor
+
+New armor red How to make it using the crafting table, see the all recipes section in the crafting table
+
+The latest features of motorcycle
+
+the green prisma boss health upgrade and new
+
+Increased effect duration and new effects, reduced cowldown and removal of crafting soup to immortality or death and unlimited soup cannot be crafted, only get it at the start of the game, don't let it happen Get lost and enjoy (:
+
+New item Immortaly or death can be obtained when you first enter, it can make you invulnerable for 45 Second and the item cowldown is 5 minutes, each player can get 1 for each world. (New)
+
+Improved the prisma green boss consists
+
+-Health 1850 to 2100, has teleportation feature now, can destroy blocks in front of it, spawns baby husk every 60 seconds, and improved item drops, sound changes
+
+-Now the prism green armor can be used to upgrade the crystal red Armor
+
+3.The green prism upgrade and repair for smiting table and to repair dianvil how to craft it
+
+4.the crystal prisma green The material for upgrading armor is obtained from boss drops, the drop change is 3.47%
+
+5.Supports vibrant visuals (shaders)
+
+6.Remove the default UI and GUI of the Prisma Green mod to keep it natural and natural with the default Minecraft Bedrock.
+
+For other items, check the crafting table for all recipes. (:
+
+Special Feature:
+
+Achievement Supported: This add-on fully supports achievements in the latest version of Minecraft Bedrock Edition!
+
+Features & Stats:
+
+Armor Durability: 1000+ durability for each individual armor piece.
+
+Total Armor Defense: 116 points for the full armor set.
+
+Armor Effects: Each piece (Helmet, Chestplate, Leggings, and Boots) individually grants both Fire Resistance and Water Breathing.
+
+Lava Immunity: The armor items are completely immune to lava and fire, meaning they won't burn when dropped or upon player death.
+
+Multi-functional Sword: Has 1000+ durability and combines 5 tools in 1 (Sword, Pickaxe, Axe, Shovel, and Hoe) with 3x2 mining capability.
+
+Boss & Rewards:
+
+This add-on also introduces a challenging new boss. Defeating the boss grants random drops. If you are lucky, there is a 5.52% chance to get the rare crystal prism green, which is required to craft the custom armor, tools, and shields.
+
+Note:
+
+This add-on is still in the development stage. Created by a developer
+
+from Indonesia.

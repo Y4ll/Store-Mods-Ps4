@@ -1,0 +1,153 @@
+# SHEEP DROPS OP LOOT ADDON | Minecraft Bedrock / MCPE
+
+**What if every sheep in Minecraft could drop insanely OVERPOWERED loot?**
+
+Introducing **Sheep Drops OP Loot** a fun, chaotic, and completely unexpected **Minecraft Bedrock Edition / MCPE Addon** that turns ordinary sheep into a surprising source of **OP and rare loot!**
+
+Forget the usual **Wool and Mutton**. With this addon installed, defeating a sheep can reward you with incredible items that can completely change your survival experience!
+
+Whether you're playing **Survival, Hardcore, Challenge Worlds, or making YouTube content**, this addon adds a fresh and unpredictable twist to your Minecraft gameplay.
+
+---
+
+## WHAT CAN SHEEP DROP?
+
+Every sheep has a chance to surprise you with powerful and valuable loot, including:
+
+**Netherite Armor**
+
+**High-Tier & Powerful Weapons**
+
+**Enchanted Tools**
+
+**Stacks of Diamonds**
+
+**Enchanted Golden Apples (God Apples)**
+
+**Rare Totems**
+
+**And More Unexpected OP Loot!**
+
+**You never know what you're going to get!**
+
+One sheep might give you something ordinary...
+
+Another sheep might completely change your entire survival world!
+
+---
+
+## KEY FEATURES
+
+**OP Loot From Sheep** Defeat sheep and get a chance to receive powerful items.
+
+**Randomized Loot Drops** Every sheep encounter can bring a different surprise.
+
+**Chaotic Survival Experience** Makes your normal Minecraft survival gameplay much more exciting.
+
+**Perfect for Challenges** Great for OP loot challenges, survival challenges, and custom gameplay.
+
+**Amazing for YouTube & Content Creators** Perfect for Minecraft YouTubers, streamers, and showcase videos.
+
+**Fun With Friends** Play together and see who can get the best loot from sheep!
+
+**Lightweight & Optimized** Designed to keep the addon simple and minimize unnecessary performance impact.
+
+---
+
+## WHY TRY THIS ADDON?
+
+Tired of the same old Minecraft survival experience?
+
+**Sheep Drops OP Loot** adds an element of **luck, surprise, and chaos** to your world.
+
+You can start your survival world with nothing and suddenly get access to extremely powerful items all from defeating a simple sheep!
+
+**Every sheep is a surprise.**
+
+**Every drop can be valuable.**
+
+**Every encounter can change your gameplay.**
+
+Are you lucky enough to get the ultimate OP loot?
+
+---
+
+## MINECRAFT VERSION COMPATIBILITY
+
+**Minecraft Edition:** Bedrock Edition / MCPE
+
+**Supported Versions:** `1.21.0` `1.26.33+`
+
+**Supported Platforms:**
+
+- Windows 10 / 11
+
+- Android
+
+- iOS
+
+- Xbox
+
+- PlayStation
+
+- Nintendo Switch
+
+> Compatibility may vary depending on the Minecraft version, device, and future game updates.
+
+---
+
+# REQUIRED EXPERIMENTAL SETTINGS
+
+For the addon to function correctly, you **MUST enable the required Experimental Features** before entering your world.
+
+### Required Experiments:
+
+1. **Beta API**
+
+2. **Upcoming Creator Features**
+
+### How to Enable:
+
+**World Settings** **Experiments** Turn ON **Beta API** & **Upcoming Creator Features** Create or Load Your World.
+
+**Important:** If the required experiments are not enabled, the addon may not work properly or some features may not function as intended.
+
+---
+
+# HOW TO INSTALL
+
+### Step 1
+
+Download the **`.mcaddon`** or **`.mcpack`** file.
+
+### Step 2
+
+Open the downloaded file and let Minecraft automatically import the addon.
+
+### Step 3
+
+Open your Minecraft World Settings.
+
+### Step 4
+
+Activate the **Behavior Pack** (and **Resource Pack**, if included).
+
+### Step 5
+
+Enable the required **Experimental Features**.
+
+### Step 6
+
+Enter your world and start hunting sheep!
+
+**Good luck... You might find something insanely OP!**
+
+---
+
+# TERMS OF USE & CREDITS
+
+You are free to use this addon in your **YouTube videos, livestreams, singleplayer worlds, and multiplayer worlds**.
+
+If you showcase or review this addon on YouTube or any other platform, **please provide proper credit and include a link to this official CurseForge project page.**
+
+Please do not re-upload, redistribute, or claim this addon as your

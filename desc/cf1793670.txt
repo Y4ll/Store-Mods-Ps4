@@ -1,0 +1,61 @@
+Proxii's Outlined X-Ray
+
+An xray pack for Minecraft Bedrock. Blocks turn hollow with a thin outline, so you can see ores through the ground.
+
+What it does
+
+- Stone and other blocks become hollow outlines
+
+- All ores are visible, and so are gravel and sand
+
+- Everything is bright, even in dark caves
+
+- Works on servers
+
+- You can turn Dirt X-Ray ON or OFF in the pack settings
+
+Outlined blocks
+
+Stone and its variants, tuff, dirt, deepslate, cobbled deepslate, netherrack, basalt, blackstone, calcite, dripstone, soul sand and soul soil.
+
+Requirements
+
+- Minecraft Bedrock 1.26.60 or newer
+
+- A shader loader for your platform:
+
+- Android: MB Loader or a patched Minecraft
+
+- Windows: Wyvern Loader
+
+- iOS: Minecraft with Hynis (sideloaded, IPA from the Newb Community Discord)
+
+- Linux / Mac: mcpelauncher with shadersmod (Apple Silicon untested)
+
+Install
+
+- Set up the loader for your platform
+
+- Import the pack and turn it on in target world or global settings Resources
+
+- Turn Smooth Lighting off in Video settings
+
+- Open the pack settings to choose Dirt X-Ray ON or OFF
+
+Everything looks purple/black?
+
+Your loader is not being used. Launch or inject it, then open the pack. The pack needs it to work.
+
+Known limits
+
+- Some ores appear only when you walk into a new chunk. That is how Minecraft loads the world
+
+- Blocks you place are hollow too, so turn the pack off when you build
+
+Credits
+
+All textures and the icon are my own work. This pack is not affiliated with Mojang or Microsoft.
+
+License
+
+All Rights Reserved. You can show the pack in videos and screenshots if you credit me and link to this page. Please don't re-upload or change it.

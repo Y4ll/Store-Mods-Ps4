@@ -1,0 +1,35 @@
+More Iron Golems
+
+Build gold, diamond and netherite golems the same way as an iron golem plus 7 golems that each have a job.
+They look and move like vanilla iron golems, just made of different blocks.
+
+Tier Golems just stronger
+Gold Golem 150 HP
+Diamond Golem 250 HP
+Netherite Golem 400 HP, fireproof
+
+Role Golems each has a job
+Obsidian Tank: pulls nearby monsters onto itself, immune to explosions
+Emerald Healer: heals nearby players, villagers and golems
+Beacon Buffer: gives nearby players and golems Strength and Resistance
+Lapis XP: monsters it kills drop experience
+Redstone Area damage: hits monsters around its target too
+Magma Fire: sets monsters on fire, immune to fire and lava
+Amethyst Ranged: shoots amethyst shards from a distance
+
+How to build
+
+Place 4 blocks in a T shape and put a carved pumpkin (or jack o'lantern) on top same as an iron golem
+Beacon Golem: beacon in the middle, iron blocks for the arms and legs
+Golems you build will never attack you
+
+Villages
+Villages sometimes spawn a gold or diamond golem instead of an iron golem.
+You can change the chance in the settings (0 = never).
+
+Settings
+World settings Behavior Packs More Iron Golems gear icon
+
+Compatibility
+No experimental features needed
+Works with Mob Health Bar (shows the golems' health)

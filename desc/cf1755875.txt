@@ -1,0 +1,96 @@
+StandCraft A&S
+
+Actions and Stuff Easter Eggs In a Single Click. No anvils, no XP, no routine.
+
+To make everything work, make sure to download Actions and Stuff.
+
+StandCraft A&S is a utility addon designed specifically for players who use the legendary Actions and Stuff texture pack and want to activate its hidden easter eggs without any extra hassle.
+
+How it works in the original game:
+To activate the secret armor stands, you need to:
+
+1. Get a name tag.
+
+2. Rename it to or using an anvil.
+
+3. Spend precious XP for every single renaming.
+
+4. Apply the name tag to the armor stand.
+
+5. Repeat this process over and over for every new stand
+
+And here is a major pain point: the and symbols are invisible formatting codes, meaning they don't show up as text in the name tag's label. Visually distinguishing one tag from another is practically impossible you either have to remember which is which or double-check each one. Make a mistake, and you've wasted your XP.
+
+On top of that, in vanilla Minecraft, an armor stand takes up two blocks in height. This isn't always convenient, especially when building compact decorations or trying to fit a stand into a tight space.
+
+StandCraft A&S completely eliminates this tedious routine. Instead of name tags, anvils, and XP, you simply place a ready-made item and get a pre-configured stand with the correct name instantly. Furthermore, thanks to a special placement mechanic, the stand takes up only one block.
+
+What the addon adds:
+
+The addon registers 3 new items, each tailored to a specific task:
+
+Placeable Props ``
+> Places an armor stand that is already renamed to .
+> Used for decorations and activating the corresponding easter eggs.
+
+Placeable Item ``
+> Places a stand named .
+> Also used for decorations, but allows you to display any items you are currently holding in your hand.
+> Added very recently in version 1.12.
+
+Multi Placeable ` / `
+
+> A universal item with a mode selection available right during placement.
+> Can't decide or don't want to carry two separate items at once? This one is for you.
+
+Compactness: 1 Block Instead of 2
+
+How StandCraft A&S mechanics work: when you use an item, it first places a block, which is then instantly replaced by an armor stand. Because of this, the stand fits into a single block of space.
+
+What this provides:
+
+- Compact builds you can fit the stand into spaces where the vanilla version simply won't fit.
+
+- Precise positioning it's much easier to integrate the stand into decorations, walls, and niches.
+
+- Space saving perfect for interiors, display cases, and mini-builds.
+
+- Vanilla compatibility the easter eggs work exactly the same way, just much more conveniently.
+
+Crafting
+
+The recipes are incredibly simple no rare ingredients or complex combinations required.
+
+Placeable Props () and Placeable Item ()
+Both items are crafted using the exact same recipe:
+
+- 1 Armor Stand
+
+- 1 Name Tag
+
+Multi Placeable ( / )
+To get this universal item, simply combine the two previous ones:
+
+- 1 Placeable Props
+
+- 1 Placeable Item
+
+Easter Eggs Rename A&S
+
+Don't know what easter eggs exist?
+
+If you are just getting started with Actions and Stuff and don't know what hidden easter eggs are available or how to activate them, Ive made a separate guide texture pack just for you:
+
+Easter Eggs Rename A&S is a visual guide to all Actions and Stuff easter eggs, built directly into the game. It includes:
+
+- All hidden armor stand variants and their visual appearances
+
+- Exact symbol combinations for renaming name tags
+
+- Helpful tips on which item to apply and where
+
+- Visual examples, so you don't have to guess based on words alone
+
+This pack perfectly complements StandCraft A&S: first, you see what easter eggs exist, and then you activate them in a single click using the addon. No forums, no 20-minute videos, and no web searches everything is right at your fingertips inside the game.
+
+> Use Easter Eggs Rename A&S as your reference guide and StandCraft A&S as your tool. Together, they 

@@ -1,0 +1,69 @@
+Minecraft, But Grass Drops OP Items!
+
+Ever wished mowing the lawn made you rich? This addon turns every patch of foliage in your world into a jackpot. Break grass, chop a flower, or pull up a dead bush and instead of nothing (or a sad little seed), you get a shot at fully enchanted netherite gear, stacked valuable blocks, and rare vanilla items.
+
+Achievement Friendly this addon works entirely through scripting, no cheats or commands required, so your achievements stay intact!
+
+What Drops the Loot?
+
+Every natural foliage block is covered, including:
+
+- Short Grass & Tall Grass
+
+- Fern & Large Fern
+
+- Dead Bush
+
+- Seagrass
+
+- Flowers: Dandelion, Poppy, Blue Orchid, Allium, Azure Bluet, all 4 Tulip colors, Oxeye Daisy, Cornflower, Lily of the Valley, Sunflower, Lilac, Rose Bush, Peony
+
+50+ OP Items to Discover
+
+There's a huge pool of custom-named, max-enchanted loot waiting in the grass. You won't find them all in one sitting here's just a taste:
+
+Item
+Type
+Highlights
+
+Obsidian Cleaver
+Netherite Sword
+Sharpness V, Looting III, Mending
+
+Crown of the Abyss
+Netherite Helmet
+Protection IV, Respiration III
+
+World-Breaker Pickaxe
+Netherite Pickaxe
+Efficiency V, Fortune III, Mending
+
+Immortal Effigy
+Totem of Undying
+Stacks of extra lives
+
+Crystalline Core
+Diamond Block
+Dropped in large stacks
+
+...and 45+ more
+
+Weapons, armor, tools, rare resources
+
+Features
+
+- 50+ OP items
+
+- Every kind of grass will drop op items
+
+- Achivement Friendly!
+
+Installation
+
+- Download the .mcpack file
+
+- Tap it to import into Minecraft
+
+- Enable it under World Settings Behavior Packs
+
+Video Showcasing The Mod -

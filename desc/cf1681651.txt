@@ -1,0 +1,93 @@
+Explorer Texture Pack V2
+
+A vanilla-friendly texture pack designed to make Minecraft survival cleaner, more beautiful and more enjoyable.
+
+Explorer Texture Pack improves a wide variety of textures and visual elements while keeping the original Minecraft identity intact.
+
+The goal is simple: enhance the vanilla experience without completely changing the look and feel of the game.
+
+Features
+
+- Vanilla-friendly visual improvements
+
+- Multiple redesigned textures
+
+- Cleaner and more detailed survival experience
+
+- Visual improvements for blocks, items and environments
+
+- Designed to remain recognizable as Minecraft
+
+- Lightweight resource pack
+
+- No scripts or behavior pack required
+
+- Made for Minecraft Bedrock Edition
+
+Made for Exploration
+
+Explorer Texture Pack was created for players who enjoy vanilla Minecraft but want the world to feel more polished and visually interesting.
+
+Instead of replacing Minecraft's visual identity, the pack focuses on improving details throughout the game while preserving the familiar vanilla style.
+
+Vanilla-Friendly Improvements
+
+The pack contains many small and large visual changes across the game. These improvements are designed to work together and create a more refined survival experience without making Minecraft feel like a completely different game.
+
+Some elements of the pack are inspired by or adapted from community projects such as Vanilla Tweaks and Bedrock Tweaks.
+
+Showcase
+
+Want to see Explorer Texture Pack in action?
+
+Watch the Explorer Texture Pack showcase on YouTube
+
+Installation
+
+- Download the .mcpack file from CurseForge.
+
+- Open the downloaded file.
+
+- Minecraft should automatically import the resource pack.
+
+- Open your world settings.
+
+- Go to Resource Packs.
+
+- Activate Explorer Texture Pack.
+
+- Enter the world and enjoy!
+
+Compatibility
+
+Explorer Texture Pack V2 is made for Minecraft Bedrock Edition.
+
+Check the Files section for the latest supported Minecraft versions and available releases.
+
+Credits
+
+Project: Spike Studios
+
+Some textures and ideas included in this pack originate from or are inspired by:
+
+- Vanilla Tweaks
+
+- Bedrock Tweaks
+
+All third-party resources are used according to their respective terms and guidelines.
+
+Explorer Texture Pack V3
+
+A larger update to Explorer Texture Pack is currently in development.
+
+V3 will expand the pack with additional visual improvements, redesigned textures and new features while continuing to preserve the vanilla-friendly style.
+
+Follow the project to receive updates when the next major version is released.
+
+Support the Project
+
+If you enjoy Explorer Texture Pack, consider leaving a rating, following the project and checking out my other Minecraft Bedrock creations.
+
+Every download helps support future updates and projects!
+
+Thanks for exploring!

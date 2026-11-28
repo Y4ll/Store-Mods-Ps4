@@ -1,0 +1,73 @@
+Fast Houses v2
+
+Craft it. Click the ground. Press Yes. Your giant dream house is built in seconds.
+
+Fast Houses is a Minecraft Bedrock add-on that gives you 15 huge, fully furnished, ready-to-live-in houses you can build instantly. No blueprints, no commands, no hours of placing blocks. Craft a house item, right-click the ground, confirm, and watch the whole house appear in front of you.
+
+Screenshots of every house are in the Media / Gallery section of this page.
+
+What's New in v2
+
+- 5 brand-new houses (10 15 in total): the Underground Bunker, Lighthouse Residence, Stilt House, Cliffside House and Research Station.
+
+- Bigger, bolder builds: the new houses come with their own terrain. A grassy hill hides the bunker, a lake surrounds the stilt house, a rock face is carved into for the cliffside house, and a rocky base holds up the lighthouse.
+
+- Upgraded interiors in ALL houses: the original 10 houses were rebuilt with a brand-new interior toolkit. Expect richer furniture, kitchens, bedrooms, bathrooms, lounges, libraries, chandeliers, rugs, tapestries and better lighting in every room.
+
+- Smarter staircases: new spiral and straight staircase systems connect the floors of the tallest houses.
+
+- New recipes: the 5 new houses each have their own crafting recipe. All original recipes are unchanged.
+
+- Same easy one-click building, safe-build protection and mobile-friendly batching as before.
+
+Key Features
+
+- 15 unique houses: from a cozy cabin to a gothic manor, an underground bunker, a lighthouse and a science base, each with its own style, materials, interior and surroundings.
+
+- One-click building: craft the item, right-click the ground, press Yes. That's it.
+
+- Fully furnished interiors: rooms, windows, lighting and decoration are all included, so you can move in right away.
+
+- Landscaping included: paths, flowers, trees, lamps, fences and extras that match each house's theme.
+
+- Smart orientation: the house faces the direction you are looking, with the front door toward you.
+
+- Safe building: you get a Resistance effect while the house is being built, and you are teleported to the front door when it's done.
+
+- Built for mobile: the house is placed in small batches every tick, so it builds smoothly on phones and tablets without freezing the game.
+
+- Survival friendly: every house needs a craftable item, so it fits survival worlds as a big reward. In Creative the item is not consumed.
+
+How to Use
+
+- Craft the house item at a crafting table (recipes are listed below). Each item stacks up to 16.
+
+- Hold the item in your hand.
+
+- Right-click the top face of a block on the ground where you want the house.
+
+- A menu appears: "Do you want to build this house?" Press Yes.
+
+- Wait a few seconds while the house builds. A progress percentage is shown on screen. The biggest houses take a little longer.
+
+- When you see "House built! Enjoy your new home.", you're done.
+
+Important Tips
+
+- Aim at the ground: you must click the top face of a block (the floor), not the side.
+
+- Keep the house item in your hand when you press Yes. If you switch to another item, the build is cancelled.
+
+- Anything that prevents the house from being fully built will be deleted. Trees, blocks and other objects inside the house area are cleared. Choose an open area, and back up your world if you have builds nearby.
+
+- The new houses are bigger. The largest ones are over 55 blocks wide, up to 58 blocks deep and, in the case of the lighthouse, 56 blocks tall. Make sure you have plenty of open space.
+
+- Some houses reshape the land. The Underground Bunker digs down below the ground, the Stilt House creates a lake, and the Cliffside House raises a rocky mountain.
+
+- Flat, open ground works best.
+
+- In Survival, one item is consumed per house. In Creative, it is free.
+
+The 15 Houses
+
+Every house has its own crafting recipe. Houses 1 to 12 use all 9 slots of the crafting grid. The three newest recipes (Stilt House, Cliffside House and Research Station) only use the top two

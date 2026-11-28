@@ -1,0 +1,51 @@
+About OP Villagers v2.0.0
+
+OP Villagers turns every Minecraft Bedrock villager into a walking loot vault now 100% Achievement Friendly! Trade a single dirt, stick, seed, or cobblestone to walk away with god-enchanted Netherite gear, stacks of diamond blocks, enchanted golden apples, totems, elytra, beacons, and rare Master Relics.
+
+Rebuilt from the ground up with 520 unique OP trades across all 13 villager professions plus a Mythic Black Market Wandering Trader, zero experimental toggles, and full add-on compatibility.
+
+Showcase
+
+Key Features
+
+- 100% Achievement Friendly: Official Bedrock Behavior + Resource Pack with zero experimental toggles required.
+
+- Add-On Compatible: No vanilla villager_v2.json entity override, so it combines cleanly with other add-ons.
+
+- 520 Unique OP Trades: All 13 villager professions roll custom themed OP deals every villager feels different.
+
+- Mythic Black Market Wandering Trader: Traveling traders bring rare Black Market deals right to your base.
+
+- 5 Progression Tiers: Level villagers from Novice to Master to unlock 1-paper maxed enchantment books and 45 Master Relics.
+
+- Vanilla Mechanics Intact: Workstations, breeding, sleeping, raids, and iron golems continue working normally.
+
+How to Use
+
+- Download and open the .mcaddon file with Minecraft Bedrock.
+
+- Activate OP Villagers in both Behavior Packs and Resource Packs (no Experiments needed).
+
+- Spawn or employ villagers in any new or existing world and start trading for OP loot!
+
+Also on Java Edition
+
+Playing Minecraft Java? Grab the official OP Villagers Java Fabric mod port.
+
+Join Our Discord Community!
+
+Want to join discussions, share your opinions, suggest new ideas, report bugs, or see sneak peeks of upcoming projects? Come hang out with us on our Discord server everyone is welcome!
+
+Join the HumanlyInfinite Discord Server
+
+More by HumanlyInfinite
+
+- Fps Booster Plus Lightweight Bedrock FPS optimizer with 5 performance subpacks.
+
+- XP = OP Every XP level unlocks stacking buffs and auto-enchanted crafting.
+
+- Mob Evolution BE Mobs evolve across 6 tiers with 74 abilities as you survive.
+
+- Kill = OP Every mob kill grants overpowered loot and scaling buffs.
+
+Enjoying OP Villagers? Leave a rating or comment below thank you! 2026 HumanlyInfinite.

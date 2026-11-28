@@ -1,0 +1,165 @@
+SEVERITY 1.0.0
+
+First Official Release
+
+Severity 1.0.0 is officially released!
+
+Welcome to the first public release of Severity, a Minecraft Bedrock weather simulation addon focused on extreme weather, storm chasing and dynamic atmospheric systems.
+
+TORNADOES
+
+-
+
+Tornado intensity levels from F0 to F5
+
+-
+
+Multiple tornado morphologies
+
+-
+
+Rope, Cone, Stovepipe and Wedge formations
+
+-
+
+Multi-vortex configurations
+
+-
+
+Entity suction and launching
+
+-
+
+Block pickup and debris effects
+
+DYNAMIC WEATHER
+
+-
+
+Procedural weather generation
+
+-
+
+Perlin noise-based weather patterns
+
+-
+
+Dynamic winds and gusts
+
+-
+
+Automatic supercell formation
+
+-
+
+Lightning and storm effects
+
+-
+
+Distant storm simulation
+
+WEATHER RADAR
+
+-
+
+NEXRAD-style radar
+
+-
+
+Tornado detection mode
+
+-
+
+Supercell monitoring mode
+
+-
+
+Multiple radar ranges
+
+-
+
+Fixed radar equipment
+
+HURRICANES
+
+-
+
+Hurricane categories C1 to C5
+
+-
+
+Hurricane eyes and eyewalls
+
+-
+
+Spiral rainbands
+
+-
+
+Dynamic wind fields
+
+-
+
+Hurricane warning sirens
+
+STORM CHASING
+
+-
+
+TIV2
+
+-
+
+Dominator
+
+-
+
+Chaser Van
+
+-
+
+Tornado interception probe
+
+-
+
+Portable anemometer
+
+WEATHER EQUIPMENT
+
+-
+
+Tornado sirens
+
+-
+
+Wind monitoring equipment
+
+-
+
+Weather TV
+
+-
+
+Storm warning systems
+
+-
+
+Weather-related sound effects
+
+RELEASE NOTES
+
+-
+
+Version: 1.0.0
+
+-
+
+Release type: Official Release
+
+-
+
+Platform: Minecraft Bedrock Edition
+
+This is the beginning of Severity. Thank you to everyone who downloads, tests and supports the addon.
+
+Watch the skies. The storm is coming.

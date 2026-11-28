@@ -1,0 +1,77 @@
+Clean PvP Sounds
+
+Clean PvP Sounds is a sound pack designed to improve your Minecraft experience with clean and satisfying audio for different in-game actions.
+
+This is the first release of the pack, focused on adding better sounds to your gameplay while keeping everything simple, clean, and PvP-friendly!
+
+Key Features
+
+- Clean UI Sounds: Improved sounds for different Minecraft interface actions.
+
+- Eating Sounds: New and satisfying sounds when eating food.
+
+- PvP Friendly: Designed to provide a clean audio experience without unnecessary distractions.
+
+- More Sounds Coming Soon: This is only the beginning! More sounds and features will be added in future updates.
+
+Current Sounds
+
+UI Sounds
+
+New and improved sounds for Minecraft's user interface, making menus and interactions feel cleaner and more satisfying.
+
+Eating Sounds
+
+Improved sounds when eating food to make the gameplay experience feel more polished.
+
+Future Updates
+
+Clean PvP Sounds is currently in its first release, and more content will be added over time!
+
+Future updates may include:
+
+- More clean UI sounds
+
+- Additional gameplay sounds
+
+- More PvP-focused audio
+
+- New sound improvements
+
+How to Install & Use
+
+- Download the .mcpack file.
+
+- Open the .mcpack file with Minecraft Bedrock.
+
+- Go to Settings > Global Resources.
+
+- Activate Clean PvP Sounds.
+
+- Enjoy the new sounds!
+
+Pack Information
+
+- Version: 1.0
+
+- Release: First Release
+
+- Compatibility: Minecraft Bedrock Edition
+
+There's a pack called Clean Visuals by another creator, and the image is somewhat similar, but I wasn't inspired by that; I was inspired by Custom Damage Sounds, my other pack.
+
+More sounds and improvements will be coming in future updates!
+
+Found a bug or have a sound suggestion? Leave a comment below! If you enjoy the pack, don't forget to give it a !
+
+Terms of Use
+
+- Download this pack only from the official pages.
+
+- Do not reupload or redistribute this pack.
+
+- Do not upload modified versions of this pack.
+
+- Personal modifications are allowed for private use only.
+
+- Do not claim this pack as your own.

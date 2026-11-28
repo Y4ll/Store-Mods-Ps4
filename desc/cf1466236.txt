@@ -1,0 +1,37 @@
+Death Coords is an extension pack for Deesse UI Pack to shows the exact position of your player's death, this pack is lightweight and works well on servers or realms.
+
+NOTICES
+
+- Because this is an extension pack. This pack only works if Deesse UI Pack has been installed and put this pack on top of Deesse UI Pack.
+
+- Deesse UI Pack v1.3.1 or higher is required to support this extension pack.
+
+- Death Coords will disappear if you leave the world or change dimensions for some reasons, so make sure you remember or note it down.
+
+Features
+
+- Shows the exact position of your player's death.
+
+- Shows the distance from your position and your death position (not very accurate)
+
+- Your death position automatically disappears once you get there.
+
+- Highly compatible with other packs.
+
+- It's only JSON UI !!!
+
+You are ALLOWED to:
+
+- Modify this pack only for personal uses.
+
+- Make a review about this pack, as long as you put original download link in description (Curseforge or Mcpedl).
+
+You are NOT ALLOWED to:
+
+- Use or claim my codes from this pack without my permission.
+
+- Distribute the modified pack to public.
+
+- Redistribute this pack to other sites (9minecraft, modbay and etc.)
+
+- Share links that are not from original sources (Curseforge or Mcpedl).

@@ -1,0 +1,97 @@
+ORE FARM
+
+GROW HARVEST EXPAND
+
+Grow valuable Minecraft resources directly on farmland using custom mineral seeds, unique crops and renewable harvesting mechanics.
+
+12 MINERALS 8 STAGES 3 / HARVEST 25% SEED MULTIPLAYER
+
+FARMABLE RESOURCES
+
+Coal
+Copper
+Iron
+Gold
+
+Redstone
+Lapis
+Quartz
+Amethyst
+
+Glowstone
+Emerald
+Diamond
+Netherite
+
+Each crop has 8 visible growth stages and displays its mineral as it matures.
+
+FARMING LOOP
+
+01 CRAFT
+
+02 PLANT
+
+03 GROW
+
+04 HARVEST
+
+HARVEST RESET REGROW REPEAT
+
+SMART HARVEST
+
+3 resources per mature harvest 25% extra seed chance Interact to harvest
+Automatic crop reset Immature crops return seeds Mature crops drop rewards
+
+FARMING MECHANICS
+
+Hydrated Farmland Faster Growth Bone Meal Supported
+Mineral Fertilizer Strong Boost Rare Minerals Longer Growth
+
+Balanced growth keeps powerful resource farms useful without removing normal survival progression.
+
+RESOURCE OUTPUT
+
+COPPER Raw Copper
+IRON Raw Iron
+GOLD Raw Gold
+
+DIAMOND Diamond
+EMERALD Emerald
+NETHERITE Scrap
+
+FIELD GUIDE
+
+Seed Recipes Crop Information Fertilizer Guide Farming Help
+English Support Hinglish Support In-Game Information
+
+Learn Ore Farm directly inside Minecraft without constantly checking external guides.
+
+PERFORMANCE
+
+Multiplayer Friendly Survival Friendly Vanilla-Inspired
+No Global Block Scanning No Forced Chunk Loading Performance Focused
+
+INSTALLATION
+
+01 DOWNLOAD
+
+02 IMPORT
+
+03 ENABLE
+
+04 PLAY
+
+Bedrock Edition Behavior + Resource Pack Target 1.26.00+
+
+CREATOR
+
+GAVTI
+
+Ore Farm is an original Minecraft Bedrock addon created by Gavti.
+All addon rights and distribution credits belong to Gavti.
+
+PLANT GROW HARVEST
+
+Build your farm Expand your crops Grow your resources
+
+Minecraft is owned by Mojang Studios / Microsoft. Ore Farm is an independent project and is not affiliated with Mojang or Microsoft.

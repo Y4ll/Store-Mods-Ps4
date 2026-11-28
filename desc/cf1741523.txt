@@ -1,0 +1,119 @@
+Ore Boost | Minecraft Ore Veins Multiplier
+
+More Ores, Better Mining, Faster Resource Collection
+
+Ore Boost is a Minecraft Bedrock ore generation addon designed to make underground mining more rewarding by significantly increasing the amount of ores generated throughout your world.
+
+Instead of spending hours searching for valuable resources, this addon offers three adjustable ore generation modes ranging from 3x to 15x, allowing you to choose how resource-rich your Minecraft world becomes.
+
+Whether you prefer a moderate increase for balanced survival or extremely abundant ores for faster progression, Ore Boost gives you the flexibility to customize your mining experience without introducing unnecessary gameplay systems.
+
+Increase ore generation up to 15x, discover more underground resources, and choose the perfect mining experience for your Minecraft world.
+
+Three Powerful Ore Generation Modes
+
+Ore Boost includes three different generation configurations, each designed for a different level of resource abundance.
+
+Mode 1 3x to 5x Ore Generation
+
+Balanced Ore Boost
+
+This mode increases ore generation by approximately 3 to 5 times compared with normal Minecraft.
+
+It makes ores more common while preserving the experience of exploring caves and searching for resources.
+
+Ideal for players who want easier mining without making valuable materials excessively abundant.
+
+Mode 2 8x to 10x Ore Generation
+
+Enhanced Ore Boost
+
+This mode significantly increases underground ore availability, generating approximately 8 to 10 times the normal amount.
+
+It is designed for players who want to gather resources much faster and spend less time searching through underground terrain.
+
+Useful for survival progression, large building projects, resource collection, and mining-focused gameplay.
+
+Mode 3 10x to 15x Ore Generation
+
+Maximum Ore Boost
+
+The most powerful configuration in the addon, increasing ore generation by approximately 10 to 15 times.
+
+This mode creates a much more resource-rich world, making underground mining considerably more rewarding.
+
+Ideal for players who want maximum ore abundance, large resource collections, and faster access to mining materials.
+
+Choose 35x for balanced survival, 810x for faster mining, or 1015x for maximum ore abundance.
+
+Main Features
+
+Three Custom Ore Generation Modes
+
+3x to 5x Ore Generation Multiplier
+
+8x to 10x Ore Generation Multiplier
+
+10x to 15x Ore Generation Multiplier
+
+Increased Underground Ore Availability
+
+More Resource-Rich Minecraft Worlds
+
+Customizable Mining Experience
+
+Suitable for Survival and Creative Worlds
+
+Useful for Large Building Projects
+
+Optional X-Ray Vision Combination
+
+Standalone Minecraft Behavior Pack
+
+Designed for Minecraft Bedrock Edition and MCPE
+
+Installation & World Setup
+
+Ore Boost modifies world generation, so creating a new world with the addon activated is recommended.
+
+Step 1 Download Ore Boost
+
+Download the Ore Boost addon and import it into Minecraft Bedrock Edition.
+
+Step 2 Create a New World
+
+Open Minecraft and select Create New World.
+
+Step 3 Activate the Behavior Pack
+
+While creating your world, navigate to Behavior Packs.
+
+Find Ore Boost in your available packs and activate it.
+
+Step 4 Select Your Generation Mode
+
+Choose your preferred Ore Boost configuration from the available pack options.
+
+Select 35x, 810x, or 1015x depending on how much you want to increase ore generation.
+
+Step 5 Optional X-Ray Vision
+
+For easier ore discovery, you can also use my separate X-Ray Vision resource pack.
+
+Enable X-Ray Vision through Settings Global Resources.
+
+This step is completely optional. Ore Boost works independently.
+
+Step 6 Recommended Video Settings
+
+If you are using X-Ray Vision, open Settings Video.
+
+Set Smooth Lighting: OFF.
+
+For clearer X-Ray visibility, also use Brightness: 100% and enable Night Vision.
+
+These settings improve X-Ray visibility; they do not affect how many ores generate.
+
+Step 7 Start Mining
+
+Create your world and begin exploring with your selected o

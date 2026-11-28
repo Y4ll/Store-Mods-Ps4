@@ -1,0 +1,11 @@
+Always use the latest version of the project! The Old Versions folder is only for older (obsolete) versions.
+
+Install Vulkandrock and boost your Minecraft Bedrock performance, with automatic FPS gains in Fancy graphics and Vibrant Visuals. Compatible with Android and Windows. Vulkandrock is a mod for Minecraft Bedrock, not an addon; you need to watch the installation tutorial.
+
+Optimizes Vibrant Visuals graphics by reducing GPU VRAM consumption; unlocks Vibrant Visuals; optimizes Fancy graphics by reducing GPU VRAM consumption; removes OreUI and the HDR panorama; delivers real FPS gains. Java-to-Minecraft Bedrock mod ports can be found on the creator's official website (Click here). 06/10/2026: Translations of the End Poem have been added for all languages available in the game.
+
+How to install (enable English dubbing | Activa el doblaje al espanol):
+
+Bonus tutorial: Want to edit an addon so you can earn achievements with it? Watch the video below to see if addons will prevent you from earning achievements anymore:
+
+Create addons unlock achievements (enable English dubbing | Activa el doblaje al espanol):

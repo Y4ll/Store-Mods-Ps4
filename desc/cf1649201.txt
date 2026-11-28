@@ -1,0 +1,117 @@
+Marketing / Showcase Version (for store page, trailer, social posts)
+
+PROJECT: NEXUS High-Tech Combat for Minecraft Bedrock
+
+Step into a scifi survival experience built entirely on Minecraft Bedrocks Script API and content tools. PROJECT: NEXUS replaces boring swords and bows with a full arsenal of energy weapons, power armor, and a rideable combat mech all with custom projectiles, particles, sounds, and gameplay mechanics.
+
+High-Tech Weaponry
+
+Unleash a diverse arsenal where every weapon feels unique:
+
+Photon Thrower Energy blaster whose projectile remembers durability; kills grant brief Regeneration.
+
+Electro Dagger Hybrid melee/thrown weapon you can launch and retrieve.
+
+Phase Blaster Automatic blaster with distance-based damage and Slowness on hit.
+
+Static Chargers Multi-directional energy volleys for crowd control.
+
+Plasma Pulse Continuous plasma fire for sustained pressure.
+
+Flux Equalizer Premium energy cannon with custom particles, sound, and fire cycle.
+
+Fusion Axe High-damage axe that also chops wood efficiently.
+
+Spectral Scythe Ethereal scythe with spectral effects and strong melee presence.
+
+Static Slicer Electrified blade with shock visuals on every strike.
+
+Next-Gen Armor Systems
+
+Two full armor lines redefine protection and mobility:
+
+Mega Armor High-durability set with per-piece bonuses (Night Vision, Health Boost, Strength, Slow Falling) and stacking Resistance when wearing multiple pieces.
+
+Ultra Armor Endgame power armor with extreme durability and full-set bonuses: Resistance, Speed, and Sneak-to-fly movement using Levitation + forward push.
+
+Rideable Mech Robot
+
+Pilot a giant combat mech with 50 HP, knockback resistance, custom animations, and a dedicated weapon system:
+
+Walk, jump, and land with unique motion and sound.
+
+Fire Mech Laser projectiles via a dedicated event (loth_sw:mech_shoot).
+
+Fully animated cockpit experience not just a mob, but a vehicle.
+
+Progression & Resources
+
+Follow a clear tech tree:
+
+World generation Mega/Ultra Crystals Mega/Ultra Shards Craft weapons & armor Upgrade your loadout.
+
+Immersive Combat
+
+Every hit feels impactful thanks to:
+
+Custom particles: laser beams, trails, sparks, slashes, mech stomps, and more.
+
+Dedicated sound effects: laser variants, cannon fire, mech movement, robot hits.
+
+A built-in Guidebook that auto-gifts on first join, explaining systems and recipes.
+
+PROJECT: NEXUS is designed for servers and single-player worlds that want futuristic combat without leaving Minecrafts vanilla feel.
+
+Technical / README Version (for GitHub, docs, or detailed description)
+
+PROJECT: NEXUS Technical Overview
+
+A Minecraft Bedrock addon introducing a high-tech combat system with custom weapons, armor tiers, a rideable mech, resource-based progression, and extensive Script API usage for durability, projectiles, particles, and audio.
+
+1. Weapon Arsenal
+
+The addon provides multiple energy and melee weapons, each with distinct projectile behavior and combat roles.
+
+1.1 Energy Weapons
+
+Photon Thrower
+
+Type: Ranged energy weapon.
+
+Behavior: Fires a projectile in the look direction.
+
+Durability Sync: Projectile stores the weapons durability state; upon retrieval, the weapon can be respawned with matching durability.
+
+On Hit: Electrical VFX + laser SFX.
+
+On Kill: Grants short-duration Regeneration to the attacker.
+
+Electro Dagger
+
+Type: Hybrid melee/thrown weapon.
+
+Behavior: Can be thrown as a projectile and retrieved after use.
+
+Playstyle: Enables both close-range and mid-range engagements.
+
+Phase Blaster
+
+Type: Automatic energy blaster.
+
+Behavior: While held, continuously spawns projectiles.
+
+Damage Scaling: Damage decreases at very close range; higher damage when no close target is detected.
+
+Debuff: Applies Slowness on hit for crowd control.
+
+Static Chargers
+
+Type: Multi-angle energy weapon.
+
+Behavior: Continuously fires projectiles that spawn at varying positions around the player, simulating a multi-directional turret.
+
+Use Case: Effective against groups.
+
+Plasma Pulse
+
+Type: C

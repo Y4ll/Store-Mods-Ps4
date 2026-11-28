@@ -1,0 +1,37 @@
+DROPS ARE MULTIPLIED!
+
+Turn every drop into a massive loot explosion!
+
+Ever wanted absolute chaos in Minecraft? With this addon, every block you break and mob you defeat can reward you with 1000x multiplied drops! Collect enormous amounts of loot and experience a completely different survival adventure.
+
+FEATURES
+
+1000x Drop Multiplier
+
+Multiply drops from blocks, ores, mobs and player item drops.
+
+Massive Mob Loot
+
+Defeat a single mob and receive huge quantities of its drops.
+
+Stack Safety System
+
+Built-in safety stack cap distributes drops into full stacks of 64 to help prevent entity overflow crashes and keep gameplay smoother.
+
+FAQ
+
+Q. How much are drops multiplied?
+
+A. Every supported drop is multiplied by 1000x.
+
+Q. Does it work on mobs?
+
+A. Yes! Mob drops are multiplied too.
+
+Q. Will all the drops appear in one stack?
+
+A. No. The safety system distributes them into stacks of 64.
+
+Q. Is this addon achievement friendly?
+
+A. It uses the achievement-friendly metadata configuration. Compatibility can depend on your Minecraft version and world settings.

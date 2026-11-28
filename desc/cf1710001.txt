@@ -1,0 +1,33 @@
+A black hole quietly warps the stars behind your menu.
+
+Features
+
+- Animated black hole / event horizon background: 64-frame flip-book, seamless 16.7-second loop
+
+- Deep blacks preserved, with the photon ring and accretion disk sharpened and lightly color-enhanced
+
+- Oversized background that fills every screen ratio with no gaps
+
+- Animation on the start, Play, pre-game Settings and loading screens
+
+- Static still and panorama fallbacks included
+
+- Clean start, settings, chat and pause screens
+
+- Mainhand durability, compass/clock and EXP/boss percent on the HUD
+
+- No extra dependency pack required
+
+- Requires Minecraft Bedrock 1.21.100 or later
+
+Installation
+
+- Download the .mcpack file and open it with Minecraft. It imports automatically.
+
+- Go to Settings Storage / Global Resources and activate Black Hole UI PACK.
+
+- Restart the game so the animated background loads.
+
+Created by Mods Tabi. Built on the open-source BetMC UI template by BetMC2411 (GPL-3.0). rights belong to its original creator(s).
+
+Disclaimer: This is unofficial, fan-made content, not affiliated with or endorsed by Mojang Studios, Microsoft, or the original creators of the source footage. It is shared for the community, and all original rights remain with their respective owners.

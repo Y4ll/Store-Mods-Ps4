@@ -1,0 +1,167 @@
+BlockyPets v1.2 for Minecraft Bedrock
+
+BlockyPets Trailer
+
+Ever wanted a pet made of blocks? Now you can. BlockyPets adds 10 unique block-inspired pets to your world, each with custom animations, sounds, intelligent AI, and special abilities.
+
+What's Next: BlockyPets v2.0 in Development
+
+We are officially working on our next major milestone: BlockyPets v2.0. This major release will introduce deeper mechanics, expanded capabilities, and new features designed to take the addon to the next level.
+
+Community feedback is central to this update: every single comment, bug report, and pet idea you share is being reviewed and considered by the team during development. Your input directly influences which pets and features arrive in the world of BlockyPets, so keep sharing your suggestions below.
+
+Update Warning
+
+If you are updating from v1.1, please create a new world. Pets that exist in your current world may disappear or behave incorrectly due to changes in internal entity identifiers. Your builds and items will not be affected only existing pets.
+
+Features
+
+- 10 unique pets inspired by Minecraft blocks
+
+- Custom animations idle, walk, attack, injured, sitting, and angry
+
+- Custom sounds for each pet
+
+- Intelligent AI follows owner, defends against monsters, reacts to damage
+
+- Unique ability for each pet
+
+- Taming system each pet has its unique taming item
+
+- 3 new blocks added with crafting recipes (Stonecutter, Glowing Obsidian, Nether Reactor Core)
+
+- Natural spawning in specific biomes and dimensions
+
+- No experiments required works without Beta APIs
+
+Pets, Abilities & Where to Find Them
+
+Pet
+Ability
+Location
+Biomes
+
+Amethyst Pet
+Debilitates enemies
+Underground
+Caves, Dripstone Caves, Lush Caves
+
+Chest Pet
+Area explosion damage
+Surface
+Plains, Mesa, Cherry Grove, Savanna
+
+Choir Pet
+Slows enemies
+The End
+The End
+
+Craftsman Pet
+Self-regeneration
+Surface
+Plains, Jungle, Flower Forest
+
+Cutter Pet
+Area explosion damage
+Surface
+Plains, Forest, Taiga
+
+Ender Pet
+Debilitates enemies
+The End
+The End
+
+Glow Pet
+Slows enemies
+Nether
+All Nether biomes
+
+Mycelium Pet
+Self-regeneration
+Surface
+Mooshroom Island
+
+Observer Pet
+Area explosion damage
+Underground
+Caves, Dripstone Caves, Lush Caves
+
+Pistie Pet
+Debilitates enemies
+Surface
+Plains, Forest, Taiga, Savanna
+
+How to Tame
+
+Right-click a pet with its taming item to tame it. Right-click again to sit or stand.
+
+Pet
+Taming Item
+
+Amethyst Pet
+Amethyst Shard
+
+Chest Pet
+Oak Planks
+
+Chorus Pet
+Chorus Fruit
+
+Craftsman Pet
+Iron Ingot
+
+Cutter Pet
+Cobblestone
+
+Ender Pet
+Ender Pearl
+
+Glow Pet
+Glow Obsidian
+
+Mycelium Pet
+Brown Mushroom
+
+Observer Pet
+Quartz
+
+Pistie Pet
+Redstone
+
+Pet Abilities
+
+All pets share these core behaviors:
+
+- Follow their owner
+
+- Automatically attack nearby monsters
+
+- Defend their owner when attacked
+
+- Can be healed with specific items
+
+- Sit / Stand with right-click
+
+New Blocks
+
+Three classic blocks have been added to the game, each with a crafting recipe:
+
+- Stonecutter
+
+- Glowing Obsidian
+
+- Nether Reactor Core
+
+Important Notes
+
+About Beta APIs and the previous version
+
+If you don't mind enabling Beta APIs in your world settings, we recommend staying on BlockyPets v1.1 for now. We are working on an upcoming version that will take full advantage of scripts to add new functions and unique features for each BlockyPet things that simply aren't possible without Beta APIs. When that version is ready, it will be worth the switch.
+
+v1.2 is designed for players who want the addon with no extra requirements. The next version will be for those who want the full experience.
+
+Why the Chest and Ender Pet inventory was removed
+
+The 27-slot inventory was removed because it relied on open_inventory, a property that only works with Beta APIs enabled. Without that experiment, the property is invalid and the game ignores it completely meaning the inventory didn't open at all.
+
+Rather than ship a broken feature, we decided to remove it temporarily. The inventory will return in the next version along

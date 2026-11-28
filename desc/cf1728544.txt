@@ -1,0 +1,203 @@
+Deepforge Addon Version 2 New ores and decorative stairs and slabs
+
+We've listened to your feedback! V2 is all about making your custom ores go further, focusing heavily on easier, more affordable crafting for decorative blocks.
+
+New Stairs & Slabs (Crafted with Ingots)
+
+No more wasting full ore blocks just to get stairs! You can now craft stairs and slabs directly using your ingots and gems, making it much easier to build with your favorite materials.
+
+Based on the images provided, here is how the new recipes work:
+
+Stairs: Place your ingots/gems in a standard stair pattern (3 in the bottom row, plus 2 above and 1 in the top left corner) to get 4 Stairs.
+
+Slabs: Place 3 ingots/gems in a straight horizontal line to get 6 Slabs.
+
+Visual Showcase
+
+Ruby Stairs Recipe
+
+Ruby Slabs Recipe
+
+Sapphire Stair Recipe
+
+Sapphire Slab Recipe
+
+Cobaltite Stair Recipe
+
+Cobaltite Slab Recipe
+
+Bonus
+
+The Stairs can connect with each other(as seen below) and the slabs can be used decoratively meaning you can make all kinds of crazy builds
+
+Stairs Connecting
+
+Examples of Builds(Simple build)
+
+The Ultimate Guide
+
+Don't forget to check your inventory on spawn! You now receive the Deepforge Guide Book. It contains everything you need to know about the 50 ores, their abilities, and exact Y-levels.
+
+Old DeepForge Addon 50 Ores, 5 Tiers, Infinite Power!
+
+Ever felt like Minecraft's ores ran out of ideas after Netherite?
+
+DeepForge adds 50 brand-new ores across 5 tiers each with its own tools, armor, and game-changing abilities.
+
+From humble starter ores to god-tier materials that break the game on purpose.
+
+Craft. Wear. Dominate.
+
+---
+
+What It Does
+
+50 Custom Ores: Spread across 5 tiers, each with full tool sets (sword, pickaxe, axe, shovel, hoe, spear) and armor.
+
+Unique Abilities: Every high-tier ore does something special from lifesteal to lightning to literal god mode.
+
+Tamable Pets: Wear full T4/T5 armor sets and loyal mob companions spawn to fight for you.
+
+Achievement Friendly: 100% safe in survival. No cheats required.
+
+Works Everywhere: Compatible with Minecraft Bedrock on Android, iOS, Windows, and consoles.
+
+---
+
+How To Use It
+
+1. Download the .mcaddon file.
+
+2. Open it with Minecraft both packs install automatically.
+
+3. Enable Deep Forge BP and Deep Forge RP in your world settings.
+
+4. Mine, craft, and become unstoppable.
+
+---
+
+Notes
+
+Requires Minecraft Bedrock 1.21+ (tested up to 26.51).
+
+Both Behavior Pack and Resource Pack are included no separate downloads.
+
+Some T5 abilities are intentionally overpowered. That's the point.
+
+---
+
+Tier 1 Stone Tier
+
+Your starting ores. Humble, reliable, and perfect for early-game survival.
+
+No flashy abilities here just solid gear that gets the job done.
+
+Ores included:
+
+1. Emerald (full set = Hero of the Village)
+
+2. Ferrite
+
+3. Tin
+
+4. Florium
+
+5. Shaleore
+
+6. Saltpeter
+
+7. Limeite
+
+8. Magnetite
+
+9. Soapstone
+
+10. Brimstone (unbreakable pickaxe that mines Bedrockium)
+
+11. Claystone
+
+---
+
+Tier 2 Iron Tier
+
+Stepping up. T2 ores come with defensive and utility abilities that reward smart play.
+
+Ores included:
+
+1. Verdantite
+
+Regen 1 while standing on grass, dirt, or crop blocks.
+
+2. Voltine
+
+Plain starter ore.
+
+3. Mithril
+
+Full set = Night Vision + Water Breathing.
+
+4. Cinderite
+
+Plain starter ore.
+
+5. Toxite
+
+Poison on hit with any Toxite tool.
+
+Full set = poison immunity.
+
+6. Saprolite
+
+Regen while standing still.
+
+Hoe drops a full stack of any crop.
+
+7. Zincite
+
+Plain starter ore.
+
+8. Nickel
+
+Plain starter ore.
+
+9. Cobaltite
+
+1-3 pieces = Resistance 2.
+
+Full set = Resistance 5.
+
+10. Obsidian Shard
+
+Damage scales with hearts lost.
+
+Instant kill at half a heart.
+
+Full set = explosion immunity.
+
+---
+
+Tier 3 Diamond Tier
+
+Where things get interesting. T3 ores come with combat, mobility, and elemental abilities.
+
+Ores included:
+
+1. Orichalcum
+
+Haste while holding tools.
+
+Absorption scales with armor pieces.
+
+2. Cryosite
+
+Plain starter ore.
+
+3. Ferrosteel
+
+Plain starter ore.
+
+4. Emberglass
+
+Fire Resistance.
+
++

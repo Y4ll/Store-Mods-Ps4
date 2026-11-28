@@ -1,0 +1,39 @@
+ZN Pack V1
+
+ZN Pack V1 is a Minecraft Bedrock texture pack designed to improve the visual experience with a darker interface, simplified textures, useful PvP features, and customizable visual effects.
+
+Features
+
+- Dark UI: A darker interface for a cleaner look.
+
+- Performance Optimizations: Removes selected particles and visual effects to help improve performance.
+
+- Ore Outlines: Makes ores easier to spot while mining.
+
+- Transparent Shield: Changes the shield's appearance.
+
+- No Fog: Removes environmental fog.
+
+- Full Grass: Changes grass block textures.
+
+- Durability Display: Adds durability information to the interface.
+
+- Coordinates and HUD: Includes useful on-screen information.
+
+- Villager Trades: Unlocks villager trades.
+
+- Visual Improvements: Removes selected pumpkin and spyglass overlays and adds block outlines.
+
+- Potion Guide: Provides a useful potion reference.
+
+- Customizable Subpacks: Choose between different combinations of animations and particles.
+
+Subpacks
+
+Choose the configuration that best suits your preferences, with options for animations and particles.
+
+Compatibility
+
+Made for Minecraft Bedrock Edition. Compatibility may vary depending on the game version.
+
+Enjoy ZN Pack V1!

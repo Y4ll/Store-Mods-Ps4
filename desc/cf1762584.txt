@@ -1,0 +1,11 @@
+Funny Totems Pack
+
+Funny Totems Pack is a simple Minecraft resource pack that changes the look of the Totem of Undying. It replaces the default vanilla totem texture with a collection of 12 popular internet memes.
+
+Features
+
+12 New Textures: Changes the standard Totem of Undying to different meme faces.
+
+100% Client-Side: Works on any multiplayer server or Realms. You don't need server admin permissions to use it.
+
+Great Compatibility: Works perfectly alongside your existing PvP, UI, or block texture packs.

@@ -1,0 +1,157 @@
+Framed
+
+Unleash your true building potential! Framed adds copper frames in 13 shapes that take on the look of almost any block in the game. Place a frame, click it with a block, and it becomes a slab, stair, wall, door or button made of that block nearly 400 textures to choose from.
+
+No experimental toggles needed. Works with texture packs: frames use the textures from whatever resource pack you have on.
+
+How it works
+
+- Craft a framed shape (recipes below) and place it it starts as a bare copper frame.
+
+- Hold a block (stone, oak planks, glass, concrete, copper grate...) and use it on the frame. The frame takes on that block's look, and one block is used up in Survival.
+
+- Break the frame to get your block back. In Creative you can re-texture a frame as often as you like.
+
+- Sneak while clicking to place a block against a frame normally instead of texturing it.
+
+Framed blocks keep the important properties of their block too: glowstone and sea lanterns give off light, wood and wool can burn, bedrock can't be broken, glass and leaves are see-through, and grass and leaves take on the colour of the biome.
+
+The 13 shapes
+
+Shape
+What it does
+
+Slab
+Top or bottom half, like vanilla slabs
+
+Stairs
+Connects into inner and outer corners like vanilla stairs
+
+Fence
+Connects to the blocks around it
+
+Panel
+A thin 2-pixel sheet against one side of the block
+
+Layer
+1 to 15 pixels thick on the floor or ceiling click its top with another layer to stack it
+
+Vertical Slab (new)
+A half block standing against the side you're looking at
+
+Vertical Layer (new)
+Layers on a wall click the open face with another to thicken it
+
+Horizontal Stairs (new)
+A full-height corner: one vertical quarter is cut out, facing you
+
+Wall (new)
+Connects like vanilla walls, with a post and full-height sides when something sits on top
+
+Door (new)
+Two blocks tall; opens by hand or with redstone; two side by side make a double door
+
+Trapdoor (new)
+Floor or ceiling; opens by hand or with redstone
+
+Button (new)
+Gives a redstone signal for one second
+
+Pressure Plate (new)
+Gives a redstone signal while anything is standing on it
+
+Crafting recipes
+
+All recipes use a crafting table.
+
+Made from copper ingots
+
+Shape
+Recipe
+Makes
+
+Framed Slab
+3 copper ingots in a row
+6
+
+Framed Stairs
+6 copper ingots in a staircase (like vanilla stairs)
+4
+
+Framed Fence
+Copper ingot, stick, copper ingot two rows of that
+3
+
+Framed Panel
+2 copper ingots stacked
+6
+
+Framed Layer
+2 copper ingots side by side
+6
+
+Made from other framed blocks (new in 2.0)
+
+Shape
+Recipe
+Makes
+
+Framed Vertical Slab
+1 Framed Slab
+1
+
+Framed Vertical Layer
+1 Framed Layer
+1
+
+Framed Horizontal Stairs
+1 Framed Stairs
+1
+
+Framed Wall
+1 Framed Fence
+1
+
+Framed Door
+2 Framed Panels stacked
+1
+
+Framed Trapdoor
+1 Framed Panel
+1
+
+Framed Button
+1 Framed Layer + 1 redstone dust, side by side
+1
+
+Framed Pressure Plate
+2 Framed Layers side by side
+1
+
+Textures
+
+Nearly 400 blocks can be applied, including:
+
+- Every colour of concrete, concrete powder, terracotta, glazed terracotta, wool and stained glass
+
+- All woods: logs, stripped logs, wood, planks and leaves including cherry, pale oak, bamboo, crimson, warped and the new poplar
+
+- Stone, deepslate, tuff, blackstone, sandstone, quartz, prismarine, purpur, mud bricks and resin
+
+- Every copper block, cut copper, chiseled copper, copper grate and copper bulb, in all four ages
+
+- The new sulfur and cinnabar blocks from Chaos Cubed
+
+- Ores, mineral blocks, nether and end blocks, coral blocks, froglights, sculk, ice, snow and more
+
+Requirements
+
+- Minecraft Bedrock 1.26.40 or newer
+
+- No experimental toggles
+
+- Turn on both packs (Framed BP and Framed RP) for your world
+
+Updating from an older version
+
+Your builds are safe: blocks placed with 1.x keep their shape and texture after updating.

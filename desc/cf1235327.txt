@@ -1,0 +1,49 @@
+This mod makes villages more useful, as you can craft a village controller, a powerful tool that allows you to claim control of the land and let you enable taxation of the villages, which comes at risk of being targeted by illagers raids, which are now more powerful.
+
+You can defend the village enlisting guards and other units among the villagers.
+
+The village produce can be further processed in blast furnaces and smokers to make more refined products, including a new form of energy and a method to quickly use your industrial output to manufacture almost any item in minecraft.
+
+This mod has a general vision for balance and possibility of automation in mind. Trades and items values have been carefully pondered, you can now produce a lot of aesthetic blocks easily, with the production chains, so it makes life easier for the builder while maintaining a general balance for the items that are actually useful.
+
+You can also make use of all vanilla items that now have all a good purpose, like the leather armor that unlocks powerful modes, like a tree capitator, by wearing it. In addition to this you have handy tools, like -sethome, -gohome and -tpa @(name of player) to process some of the necessary server interactions!
+
+I am making a playlist on youtube, where each video is focused on a particular feature of this mod: https://www.youtube.com/playlist?list=PLvXarkLIjR7Dq8AM1koOYPeg_z9XB-rc7
+
+INSTALLATION:
+
+Treat it as any other addon, you need to install both the resource pack and the behavior pack.
+
+THE BETA API EXPERIMENT IS REQUIRED FOR THE MOST ADVANCED FUNCTIONS, SO ENABLE IT FOR THE MOD TO WORK
+
+By downloading this addon using the following links you will be prompted to watch an AD, that will help and motivate to continue this project. Thank you!
+
+BEHAVIOR PACK:
+
+https://loot-links.com/s?fegv
+
+RESOURCE PACK:
+
+https://loot-links.com/s?fegI
+
+Thank you!
+
+FEATURES:
+
+VILLAGE CONTROLLER:
+
+- Is a powerful tool that is used to claim your land and obtain resources from a village. IT MUST BE PLACED INSIDE A VILLAGE boundary otherwise the placement will fail and you will get the item back.
+
+- When placed it searches for other village controllers inside a 250 blocks radius, if found it will tell you that you can't place it there, because there is a "zone of control" exercised by the controller, on top of the land claimed.
+
+- The existance of the village controller is tied to the village it rules, if the village dies, for example if all villagers die or all beds are destroyed, the controller will fall and it will explode.
+
+- It is crafted from 6 copper blocks and 3 emerald blocks. It is neutral to any mobs or entity so ignored in fights. It cannot be directly damaged by the owner or players in the same team of the controller, but can be damaged by enemy players that can then set their own controllers in its place, effectively conquering the land.
+
+- The owner can discard it interacting with a wooden hoe while sneaking.
+
+- Once placed, a village controller will have the name of its owner, and will claim all land in a radius of 48 blocks from it. This means that other players that enter this claimed zone will be forced into adventure mode, not being able to break blocks and generally having the interactions with the land greatly diminished.
+
+- The village controller has an inventory that can be retrieved by vanilla hoppers, so it can be placed into an automation system. When the inventory interface is available the controller will display some red dots in its textures. Interacting with a TORCH WITHOUT SNEAKING will cycle to the TRADE INTERFACE and those dots will become green, you can cycle back and forth between inventory and trade. The trade offers of the controller let you dump some low value items and excess energy or raw materials (items of the new manufactory system) and also buy some pre packed instant buildings.
+
+- The standard mode when you place a controller is LAND CLAIMING ONLY MODE which has a green flag symbol on its faces. In th

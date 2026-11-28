@@ -1,0 +1,95 @@
+MINECRAFT BUT DBZ TRADES OP ITEMS
+
+By StarkerYT Minecraft Bedrock Edition
+
+ACHIEVEMENT FRIENDLY
+
+Version 0.0.1
+
+About This Add-on
+
+Bring the world of Dragon Ball Z into Minecraft! Meet Goku, Vegeta and Piccolo as custom NPC villagers and trade with them to obtain powerful weapons, legendary armor, rare items and much more.
+
+Discover five custom OP items, each featuring unique abilities that can make your Minecraft adventure even more exciting!
+
+Meet the Characters
+
+Goku 13 Trades
+
+Get Kamehameha Wave, Ultra Instinct, enchanted golden apples, Elytra, Totems, Nether Stars, Dragon Eggs and more.
+
+Vegeta 15 Trades
+
+Get Frieza Force Armor, Trunks Sword, Netherite equipment, enchanted weapons, Beacons and more.
+
+Piccolo 9 Trades
+
+Get Destructive Death, Totems, Elytra, Golden Apples and fully enchanted Netherite armor.
+
+5 Custom OP Items
+
+Kamehameha Wave
+
+Charge and unleash an energy beam that damages enemies, knocks them back and creates explosions when hitting walls.
+
+Destructive Death
+
+Throw a destructive disc that travels forward, damages its first target and strikes it with lightning before returning.
+
+Trunks Sword
+
+A powerful sword dealing 60 damage with 6,000 durability and a special dash-and-slash ability.
+
+Frieza Force Armor
+
+A powerful chestplate providing 32 protection, along with Strength II, Resistance II and Fire Resistance while worn.
+
+Ultra Instinct
+
+Automatically dodges incoming attacks by vanishing and reappearing behind your attacker or at a safe nearby location.
+
+NPC Features
+
+- Three custom NPCs with 10,000 health each.
+
+- Natural spawning in the Overworld.
+
+- Custom spawn eggs for all three characters.
+
+- Custom trading interfaces.
+
+- NPCs can wander, look around, open doors and interact with their environment.
+
+- NPCs do not despawn and are immune to knockback.
+
+More Features
+
+- Enchanted Netherite tools, weapons and armor.
+
+- Special weapon abilities and animations.
+
+- Custom Trunks Sword durability system.
+
+- Repair the Trunks Sword using emeralds or another sword.
+
+- Repair Frieza Force Armor using emeralds.
+
+- Powerful effects and unique item mechanics.
+
+Video Showcasing This Mod
+
+Useful Commands
+
+Spawn all three NPCs
+
+/function spawn_dbz_npcs
+
+Get all five custom items
+
+/function DBZ_Items
+
+ACHIEVEMENT FRIENDLY
+
+Created by StarkerYT
+
+Enjoy the power of Dragon Ball Z in Minecraft!

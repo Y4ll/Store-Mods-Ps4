@@ -1,0 +1,43 @@
+HealthDisplay+ is a unique and useful mod to enhance your survival experience. With our mod you can make your Minecraft Bedrock Edition survival world more fun, and allow the players to strategize more by adding in Health Indicators above the names of Mobs, Animals, and now even Players!
+
+We are now offering support once again for this addon, come join our server by clicking here to get support, or be the first to know about updates
+
+To ensure you the best possible experience with this mod please follow the steps below.
+
+- Ensure that you only download the mod from Curseforge, and/or MCPEDL. We do not upload our mods, worlds, skins, or addons elsewhere. This step is vital to ensure you get the best experience we can provide.
+
+- For HealthDisplay+ the mod / script belongs in the Behaviour Pack section of your Minecraft: Bedrock Edition world only. Make sure you have it listed over all other mods if you want the best experience.
+
+- Always make sure you enable BetaAPIs in the Expiremental section of your Minecraft: Bedrock Edition world.
+
+- Load into the game. For animals, and mobs walk near them and look at them for the health indicator to appear. For players the health indicator will always be visible with their nametag.
+
+Only want it to work with mobs / animals, and not players?
+
+- Open your chat in your Minecraft: Bedrock Edition world and use the following command, /tag @a add ss:hide_health and it will hide the health indicator for all online players.
+
+- To add the health indicator back to players use the command, /tag <playername> remove ss:hide_health and it will add the health indicator back to showing above the specified players head.
+
+Images:
+
+Here are a few images to show off how the mod / script looks, and works.
+
+player name hidden for player privacy.
+
+Key Features:
+
+- Automatic updating health indicator showing current entity/player health, and max entity/player health.
+
+- Ability to hide, and remove the health indicator from all, or specific players.
+
+- Compatible with renaming / nametags. Supports colors, and any type of nametag.
+
+- When players crouch the health indicator hides with the nametag.
+
+- The health indicator is glowing so it can be seen easily at night.
+
+- Low health indicator turns health display red when player is low health.
+
+- Works with custom mobs, entities, NPCs and more.
+
+- Works with over 99.9% of other mods.

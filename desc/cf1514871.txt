@@ -1,0 +1,115 @@
+KARMAPHOBIA Your Body Is Now The Real Boss Fight
+
+Made with too much detail by Andreys_mods [CF]
+
+UPDATE LOG v12 THE HUMAN UPDATE
+
+v11 gave you a body. v12 gives you a person. You now choose traits, you pee, spit, vomit, sit, play dead and cauterize your own wounds, the screen itself reacts to blood and fainting, and a full in-game guide The Red Book explains every number in the addon. Almost every menu was rebuilt, so read this before you update an old world.
+
+What changed from v11
+
+#
+Change
+What it means for you
+
+1
+New third choice at character creation: Traits
+After Genetic and Personality you now spend 5 points on traits. Positive traits cost points, negative traits give points back. 40 traits, permanent for the whole run.
+
+2
+Body Actions was rebuilt from scratch
+The old plain list of 5 buttons is gone. It is now a dark custom menu with your paper doll, status tags, 3 view modes, 3 pages of actions and a + button that shows every action in one grid. The page you closed on is remembered.
+
+3
+Body Details (Status Star) now has 7 tabs
+A new Traits tab was added after Body Summary, with an icon next to every trait you picked.
+
+4
+Prosthesis buttons renamed
+Attach prosthesis is now Prosthesis and Remove prosthesis is now Detach. The Amputate menu also got a Head button.
+
+5
+Organ regeneration rule relaxed
+Damaged organs used to need a full hunger bar and full health. Now both only need to be above 70%. When the timer is paused, the organ list shows it in red with an [x].
+
+6
+Coughing and sneezing no longer hurt your lungs
+The lung damage from a cough or a sneeze was removed. Lungs still suffer from chest wounds, heatstroke and hypothermia.
+
+7
+Big performance rework
+Dozens of once-per-second jobs now start on different ticks instead of all at once, the HUD only resends when something actually changed, the heart now pulses through an HUD animation instead of a loop, and light and allergy scans are spaced out. The camera stutter when turning is much smoother.
+
+8
+The starting kit now includes The Red Book
+Status Star (Body Details), Body Actions, Nutritional Table, 3 Bandages and the new guide.
+
+9
+New reset command
+/scriptevent pa:reset wipes everything the addon saved on you and starts the character over, so you can pick genetics, personality and traits again.
+
+New systems
+
+#
+System
+One-line summary
+
+10
+The Red Book
+An in-game guide with 63 pages in 9 topics, a built-in search keyboard, an AZ index, related-page links and pictures. Craft it with a Book + Red Dye.
+
+11
+40 Traits
+20 positive and 20 negative, from Athlete and Bat Eyes to Epilepsy, Paranoia and Cancer. Many of them change what you see on screen.
+
+12
+Urine system
+Every point of thirst you lose adds urine (max 20). The new Urinate action empties it in an arc of droplets.
+
+13
+Voluntary Cough, Sneeze and Spit
+Do them on purpose, no damage. Spit throws blue drops and costs 1 thirst.
+
+14
+Relax
+Refills stamina 5 faster until you move.
+
+15
+Vomit
+Costs hunger, health and thirst, makes your camera tilt down, sprays particles and leaves puddles that dry like blood.
+
+16
+Cauterize
+Seal a bleeding limb with a torch. It works, and it hurts.
+
+17
+Play Dead
+Lie down with Resistance V while mobs refuse to come near you.
+
+18
+Sit
+Sit down anywhere on an invisible seat until you jump or sneak.
+
+19
+Decapitation
+The Amputate menu has a Head button. It asks for confirmation, uses your axe, sprays blood and kills you: DECAPITATED.
+
+20
+Blood on the ground
+Losing blood now leaves flat red puddles (real blocks) that dry after 5 minutes, plus blood drops that fall with gravity and splash.
+
+21
+Fainting vignette
+From 1% faint chance the edges of your screen start to darken, and it gets heavier with every extra 1% (90 intensity levels).
+
+22
+Bleeding vignette
+A red screen border with veins and blood stains. 4 intensities, decided by your worst bleeding limb, with 3 random looks per level.
+
+23
+Cold breath
+In cold and frozen biomes your breath turns into a soft cloud that fades away.
+
+24
+Real poses
+Fainting,

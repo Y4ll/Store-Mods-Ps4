@@ -1,0 +1,17 @@
+ENGLISH:
+
+A set of different armor pieces that can be crafted at the armor workbench for use as cosmetic items or actual armor, with different effects depending on which one you choose.
+
+To apply the effects of each piece of armor, equip the helmet.
+
+If you don't see any effects, it means its function is to remove harmful effects.
+
+SPANISH:
+
+Conjunto de diferentes armaduras que pueden ser crafteadas con la mesa armor workbench para que lo uses como cosmetico y armadura real con distintos efectos dependiendo cual escojas.
+
+Para aplicar los efectos de cada armadura colocate el "casco".
+
+Si no ves ningun efecto es que su funcion es quitar efectos daninos.
+
+PLEASE REPORT ANY BUG IN COMMENTS// FAVOR DE REPORTAR CUALQUIER BUG EN LOS COMENTARIOS.

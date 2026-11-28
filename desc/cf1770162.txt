@@ -1,0 +1,96 @@
+JUMP LOOT
+
+Just jump. Get rich! Every time you jump in Minecraft, there is a 37% chance that a powerful, enchanted item pops out 1-2 blocks in front of you with golden & purple sparkles and a custom loot sound. No junk, only strong and useful items!
+
+How It Works
+
+- Install the add-on and turn on both packs in your world.
+
+- Play in Survival or Adventure mode.
+
+- Jump! Each jump has a 37% chance to drop loot.
+
+- After a drop, there is a 2 second cooldown so it never spams.
+
+- Pick up your reward and enjoy!
+
+Drop Chances
+
+Per jump: 37% to drop loot | Cooldown: 2 seconds
+The list below shows what you get when loot drops:
+
+- Netherite Sword 6.25%
+
+- Netherite Pickaxe 6.25%
+
+- Netherite Axe 6.25%
+
+- Netherite Armor <small>(helmet, chestplate, leggings, boots each)</small> 3.75%
+
+- Trident <small>(Loyalty III, Impaling V)</small> 3.1%
+
+- Bow <small>(Power V, Infinity, Unbreaking III)</small> 5%
+
+- Enchanted Golden Apple 7.5%
+
+- Totem of Undying 7.5%
+
+- 16 Ender Pearls 7.5%
+
+- Enchanted Books <small>(Prot IV, Sharp V, Mending, Fortune III, Eff V, Unbreaking III)</small> 3.75% each
+
+- Diamond Block 5%
+
+- Shulker Box 2.5%
+
+- Elytra <small>(Unbreaking III, Mending)</small> 2.5% LEGENDARY
+
+- Netherite Ingot 1.9% LEGENDARY
+
+- Beacon 1.25% LEGENDARY
+
+Features
+
+- Loot drops 1-2 blocks in front of you with a smooth upward pop.
+
+- Custom golden & purple particle burst effects.
+
+- Satisfying loot drop sounds.
+
+- "Lucky Jump!" onscreen message (Legendary drops trigger a big title!).
+
+- Items come pre-enchanted with top-tier enchantments (Sharpness V, Efficiency V, Protection IV, Mending, etc.).
+
+- Smart cooldown prevents spamming.
+
+- Fully compatible with Survival and Adventure modes.
+
+- Lightweight and optimized for smooth performance without lag.
+
+How To Install
+
+- Download the .mcaddon file and open it with Minecraft.
+
+- Create a new world (or edit your existing world).
+
+- Go to Behavior Packs and activate Jump Loot BP.
+
+- Go to Resource Packs and activate Jump Loot RP.
+
+- Start the world, play in Survival or Adventure mode, and jump!
+
+Tip: If nothing drops, ensure both packs are enabled and you are not in Creative mode. Jump a few times since it's a 37% chance per jump!
+
+Pack Info
+
+- Edition: Minecraft Bedrock
+
+- Minimum Version: 1.21.80+
+
+- Supported Modes: Survival, Adventure
+
+- Creator: BRGAMERS
+
+Enjoyed Jump Loot? Check out more awesome add-ons!
+
+Visit BRGAMERS.ONLINE

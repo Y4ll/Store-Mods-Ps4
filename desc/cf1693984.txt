@@ -1,0 +1,68 @@
+Throwing Discs By Baku
+
+Bring a new fighting style to Minecraft Bedrock! Craft five throwing discs, launch them at enemies, bounce them off walls, and watch them fly back to you.
+
+Features
+
+- Five Disc Types: Copper, Iron, Golden, Diamond, and Netherite.
+
+- Automatic Return: Your disc comes back after each throwno Loyalty enchantment needed.
+
+- Wall Ricochets: Bounce your disc off solid surfaces to change its direction.
+
+- Multi-Mob Hits: Strike multiple enemies lined up along its path.
+
+- Spinning Flight: Custom spinning projectiles with matching material textures.
+
+- Distinct Weapon Stats: Each material has its own damage, durability, and cooldown. Golden discs fly and return faster!
+
+- Non-Stackable Weapons: Each disc occupies its own inventory slot.
+
+- Multiplayer Support: Each player can have one disc in flight at a time.
+
+Crafting Recipes
+
+Craft Copper, Iron, Golden, and Diamond Discs at a crafting table. Place four matching materials in the top-middle, middle-left, middle-right, and bottom-middle slots. Leave the center and corners empty.
+
+- Copper Disc: 4 Copper Ingots
+
+- Iron Disc: 4 Iron Ingots
+
+- Golden Disc: 4 Gold Ingots
+
+- Diamond Disc: 4 Diamonds
+
+- Netherite Disc: Upgrade a Diamond Disc with 1 Netherite Ingot at a smithing table. Leave the template slot empty.
+
+How to Use
+
+- Hold a throwing disc in your main hand.
+
+- Aim and press Use / Throw Disc.
+
+- Hit enemies, ricochet off walls, and wait for your disc to return!
+
+Each successful Survival throw uses durability. If your inventory fills up during flight, the returning disc waits until a slot becomes available.
+
+Installation
+
+- Open the .mcaddon file with Minecraft.
+
+- Activate both the Behavior Pack and Resource Pack in your world.
+
+- Enter your world, craft a disc, and start throwing!
+
+No experimental toggles required.
+Designed for mob combat; discs do not damage players.
+Main-hand throwing supported.
+
+Connect with Baku
+
+Join the Discord Community
+
+Watch Baku on YouTube
+
+Follow Baku on Instagram
+
+Created by Baku
+Craft it. Throw it. Catch it. Repeat.

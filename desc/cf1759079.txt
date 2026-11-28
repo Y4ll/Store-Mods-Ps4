@@ -1,0 +1,59 @@
+WEAPON MOTION Cinematic Sword Animations
+
+Bring Your Sword to Life!
+
+Are you ready to experience Minecraft Bedrock combat in a completely new way? Introducing WEAPON MOTION, an animation-focused pack designed to make sword combat feel more dynamic, immersive, and cinematic while keeping the familiar Minecraft atmosphere.
+
+Every battle begins with the way you hold your weapon. Every strike creates a moment of action, and every movement contributes to the feeling of combat. WEAPON MOTION aims to enhance these moments through stylish sword animations, smooth transitions, and a fantasy-inspired visual identity.
+
+Designed for Minecraft Bedrock Edition 1.21.100+, this project focuses on improving the visual experience of using your sword without turning your survival world into a completely different game. The goal is simple: make ordinary sword combat feel more exciting while preserving the recognizable vanilla sword style.
+
+Whether you are exploring dangerous caves, defending your base, fighting hostile mobs, or taking cinematic screenshots and gameplay recordings, WEAPON MOTION is built around a more expressive weapon experience.
+
+WHAT IS WEAPON MOTION?
+
+WEAPON MOTION is a sword-animation project focused on movement, presentation, and combat immersion. Instead of introducing an entirely new weapon system, its concept centers on enhancing the way the familiar sword is presented and animated in supported gameplay situations.
+
+The visual direction combines Minecraft's blocky aesthetic with dramatic fantasy-inspired energy, purple highlights, and cinematic action. The intention is to make sword movements feel more noticeable without losing the recognizable look of Minecraft.
+
+This project is intended for players who enjoy combat-focused gameplay, immersive survival adventures, fantasy-themed worlds, and visually appealing gameplay videos.
+
+KEY FEATURES
+
+1. Sword Equip Animation
+
+Picking up your sword should feel like the beginning of an action sequence.
+
+WEAPON MOTION is designed around a more expressive sword-equip experience, giving weapon selection a cinematic feel where supported by the game's rendering and animation capabilities.
+
+The sword should remain in its normal hand-held position rather than appearing as a separate floating object. Preserving the familiar relationship between the player's hand and the weapon is an important part of the intended experience.
+
+2. Dynamic Attack Animations
+
+Combat is one of the most frequent activities in Minecraft, so weapon movement can make a noticeable difference to how each encounter feels.
+
+The attack-animation concept focuses on giving sword strikes a stronger sense of movement and impact. Instead of relying only on the standard visual presentation, the goal is to create a more energetic and satisfying combat style.
+
+Whether you are battling zombies, skeletons, spiders, or other hostile mobs, the intended visual direction is fast, expressive, and cinematic.
+
+Actual animation behavior depends on the features supported and correctly implemented in the installed pack.
+
+3. Smooth Idle Sword Pose
+
+A sword does not need to be in motion constantly to make gameplay feel immersive.
+
+The idle-pose concept focuses on a natural-looking held weapon that fits Minecraft's familiar visual style. The intention is to maintain a clean appearance during exploration, movement, and preparation for combat.
+
+The sword should remain attached to the player's hand, without unnecessary floating models or duplicate weapons.
+
+4. Unequip Animation Concept
+
+Switching away from a sword can be part of the overall weapon presentation.
+
+WEAPON MOTION includes an unequip-animation concept intended to make leaving combat feel more fluid and cinematic where Bedrock supports the necessary transition.
+
+Because Minecraft controls how held items change when players switch hotbar slots, the exact timing and visibility of an unequip animation may depend on the game's rendering behavior.
+
+5. Hit and Impact Visual Style
+
+A strong c

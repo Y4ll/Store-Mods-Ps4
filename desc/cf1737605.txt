@@ -1,0 +1,82 @@
+Unstable Weaponry is a Minecraft Bedrock addon that introduces heavy artillery, volatile firearms, and tactical siege mechanics to your world. designed to pair with Sieged!, where acquiring firearms requires progression, rare materials, and careful resource management.
+
+Firearm Progression: Craft weapons through a tiered upgrade path from hand cannons to muskets and blunderbusses.
+
+Artillery Mechanics: Deploy Field Cannons and Great Bombards featuring variable powder charges, stress buildup, misfires, and horse-towing.
+
+Tactical Mercenaries: Recruitable Rangers and Cannoneers to hold choke points, defend bases, or automate artillery fire.
+
+Specialized Ammunition & Explosives: Multi-purpose cannon rounds (Chain, Grapeshot, Sticky, Bouncy, Fiery) and chain-detonating Powder Kegs.
+
+World Generation: Explore naturally spawning Cannonforts guarded by hostile Sharpshooters and stocked with rare loot.
+
+Firearms cannot be crafted directly. You must acquire a Firearm Blueprint (10% drop from exploding Firework Rockets) and combine it with Netherite and Diamonds to craft Firearm Templates.
+
+Sulfur: Detonate TNT on Sulfur Ore, or collect it as a random drop from TNT explosions.
+
+Black Powder: Crafted shapelessly with Sulfur, Coal, and Sand.
+
+Ammunition: Combine Iron Ingots and Black Powder for Musket Balls and Cannonballs.
+
+Artillery Components: Assemble Cannon Barrels, Heavy Ropes, and Wooden Stands to construct heavy siege machinery.
+
+Firearms
+
+Hand Cannon: Heavy sidearm delivering extreme close-range damage and knockback.
+
+Matchlock: Upgraded at a Smithing Table using a Hand Cannon, Firearm Template, and Netherite Ingot. Long-range, but carries a misfire risk during rain and thunderstorms.
+
+Flintlock: Fast-drawing precision sidearm upgraded from the Matchlock.
+
+Musket: High-accuracy marksman rifle built for medium to long-range engagements.
+
+Blunderbuss: Devastating short-range shotgun weapon with a wide pellet spread.
+
+Accessories
+
+Armors
+
+Holster: Worn on legs to prevent firearms from taking durability damage when fired.
+
+Ammo Satchel: Chestwear that stores Musket Balls and auto-reloads your active firearm.
+
+Bandolier: Chestwear that bypasses loose Black Powder requirements during reloads.
+
+Items
+
+Cleaning Rag: Clears firearm damage and reduces artillery stress buildup.
+
+Field Cannon
+
+Deployable using a Field Cannon Placer. Load with up to 3 Gunpowder Chargesmore charges increase firing distance and damage, but dramatically raise the risk of stress accumulation and catastrophic explosions. Can be hitched to horses for rapid field deployment.
+
+Great Bombard
+
+Constructed on-site using schematics and Iron Blocks. Capable of pre-loading multiple rounds for automated salvoes, but tears itself apart after hitting its structural shot limit.
+
+Villagers
+
+Rangers: Tame with Emeralds to hire personal guards that wield firearms in combat. create rangers by giving firearms to villagers
+
+Cannoneers: Specialized mercenaries (or conscripted Villagers) assigned to operate and automate Field Cannons. create cannoneers by giving villagers cannonballs
+
+Illagers
+
+Sharpshooter: An illager ranged mob that specializes in firearm weaponry.
+
+Cannonforts: Fortified enemy outposts that generate naturally in the world, filled with Sharpshooter guards, armed artillery, and rare loot chests.
+
+More to come...
+
+Compatibility Note: For full feature balance, crafting recipes, and optimal performance, make sure you are running the latest version of Sieged alongside Unstable Weaponry. Craft the Unstable Guide (Book + Sulfur) in-game to access full recipe details anytime.
+
+Join the Sieged Discord Server to stay updated on development, share feedback, and coordinate multiplayer sieges with the community!
+
+Requirements:
+
+Doesn't require cheats or beta features :)
+
+Unstable Weaponry - A Solo Creation
+Bringing authentic medieval warfare to Minecraft Bedrock Edition
+
+You are not allowed to publish this addon on any other platform or take credit for its work!) This addon is A

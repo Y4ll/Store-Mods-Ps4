@@ -1,0 +1,39 @@
+Orbital Arsenal Uplink Remote
+
+Call down orbital strikes with a single remote. Mark a spot with your crosshair, press the button, and watch a cinematic cutscene as weapons in deep space wake up, charge and fire at your target.
+
+13 strikes, each with its own cutscene, sound design and world-changing aftermath, two orbital tools (Orbital Drop and Recon Drone), a redstone Launch Console, and a Shield Projector, Radar Station and Decoy Beacon to defend against strikes.
+
+Cinematic space cutscenes
+
+- Every strike travels to its source. The camera leaves Earth and flies out to where the weapon lives: the Sun for the Helios Lance, Saturn's rings for the Saturn Spike, the Moon for the EMP Pulse, Io for the Vulcan Drill. Strikes that are already in orbit start right there.
+
+- Every strike starts with a huge, detailed space scene: Earth with oceans, deserts, mountain ranges, storm systems and clouds, the Sun, Saturn and its rings, the Moon, asteroids, a black hole, a comet, nebulae, a spiral galaxy and the Milky Way.
+
+- Real 3D in space: planets, moons, asteroids, the orbital platforms and the tungsten spike are true 3D models. They rotate, catch the sunlight and show day and night sides from every angle.
+
+- Colossal orbital weapons: the Arsenal Lance hangs over Earth with its barrel pointing straight down, a mirror dish catching the sun, ten accelerator coils, solar wings, radiators, attitude thrusters puffing as it aims, blinking navigation lights and little service drones flying past for scale. The Saturn Spike fires from a tall mass-driver tower in Saturn orbit that vents steam as it charges. Specks of dust drift past the lens when the camera moves.
+
+- A living planet: city lights glow on Earth's night side, sunsets burn along the day-night line, the thin blue line of the atmosphere shines around the edge and the Sun glints off the oceans. Saturn's rings are solid bands with gaps, and the planet's shadow falls across them.
+
+- Real explosions: every impact bursts into rolling fireballs, a white shock shell and a wall of dust race out along the ground, the flash really lights up the land at night, and a column of smoke rises over the crater afterwards (a cold white mist for the Cryo Lance). The biggest strikes throw up a mushroom cloud, the Saturn Spike leaves a vapour trail hanging in the sky, and the beams pour down with energy streaming along them.
+
+- Film-style camera work: slow cranes, fly-bys along the hulls, long-lens and wide-lens shots, a dolly zoom that makes UY Scuti swell up behind our Sun, a dive straight down the guide laser before the beam lands, slow orbits around the crater afterwards, lens flares, hand-held sway and a lens punch with a flash on every big hit.
+
+- Watch it together: turn on Show cutscenes to nearby players and everyone within 64 blocks watches the strike with you (they can sneak to skip). It plays far above the build limit, so blocks never get in the way.
+
+- Impact frames: short black and white flashes on the biggest hits, like in anime. You can turn them off.
+
+- Original sound design: explosions with flying debris and echoes, rolling thunder, sonic booms, energy cannon shots, beam roar, charge-ups, rocket launches and burning meteors, all made from scratch for this addon.
+
+OA-1 Helios Lance
+
+A mirror-array cannon in orbit around the Sun gathers sunlight in its mirror dish and focuses it into one lance. A red guide laser marks your target; 18 seconds later the beam lands and erases the entire column of the world inside the circle, from the sky down to the void.
+
+OA-2 Saturn Spike
+
+A tungsten spike is loaded into a mass-driver tower high above Saturn, its accelerator rings wake one by one, and it is fired. It falls out of the sky in total silence. A shock ring flattens the land around a molten crater, and the sonic boom only reaches you after the wave has passed. The spike stays planted from bedrock to the build limit, and you can mine it back with a netherite pickaxe.
+
+OA-3 Orion's Fall
+
+The constellati

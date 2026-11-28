@@ -1,0 +1,75 @@
+HOLOBUILD
+
+THE HOLOGRAM BUILDING ADD-ON FOR MINECRAFT BEDROCK
+
+SAVE ANY BUILD. BUILD A COPY ANYWHERE. GUIDED BY HOLOGRAMS, ONE LAYER AT A TIME.
+
+You've seen the perfect build. A friend's house. A village bank. That castle you built last year in another world. And you want another one, right here. So you open a second screen, squint at screenshots, count blocks along a wall, place three, lose your place, count again. Half an hour later the roof is one block off and you don't know where it went wrong.
+
+Not any more. Holobuild turns any build into a blueprint, then puts a full-size hologram of it wherever you want: every block in its real shape and texture, floating exactly where it goes. Stairs look like stairs. Logs lie the right way. Doors know which way they open. You just fill in the ghosts.
+
+WATCH IT APPEAR
+
+Hold the Holo Wand and the build projects out of it: streams of light pour from the tip, and the whole build rises out of the ground as a glowing blue wireframe, a layer at a time.
+
+- THE LAYER YOU'RE ON in real blocks and real textures, so you know exactly what goes where
+
+- THE REST OF THE BUILD as a wireframe, so you always see the shape of the whole thing
+
+- SEE AS MUCH AS YOU LIKE just this layer, this one and the one below, everything up to here, or the whole build at once
+
+- YOUR CHOICE OF LOOK the wireframe, or every layer as solid ghost blocks, in their real shapes either way
+
+- ONE PUNCH TO CHANGE IT a row of buttons beside the build switches which layers show, wireframe or solid, how see-through your layer is, and the side panel
+
+- A FAINT BLUE TINT on every ghost, so you never mistake a hologram for a real block
+
+SAVE ANY BUILD
+
+Take the Holo Wand, look at one corner of your build and use it. Then the opposite corner. That's it.
+
+- THE BOX FITS ITSELF glowing walls show exactly what's being saved, and the height measures itself, so you never cut the chimney off
+
+- NUDGE ANY SIDE buttons beside the box grow or shrink each side a block at a time
+
+- NAME IT AND IT'S YOURS a scan of light sweeps up through the build, stars burst over the top, and "Saved!" lights up your screen
+
+- UP TO 64 64 64 from a market stall to a cathedral, 40 blueprints per world
+
+- ALREADY HAVE STRUCTURES? Anything saved with a structure block, /structure, or another add-on becomes a blueprint in one tap
+
+- GOT A STRUCTURE FILE? Drop your .mcstructure files on holobuild.bedrockrelay.com and it makes you a pack to add to your world. New ones are marked New in the game
+
+- FIVE STARTERS INCLUDED a Market Stall, a Food Shop, a Sugarcane Farm, an Oak Starter House and a Starter's Refuge, ready to build the moment you install it
+
+PUNCH TO PLACE
+
+Pick a blueprint and a copy appears in front of you, exactly as it will look. The buttons beside it do the rest. Just punch them:
+
+- MOVE IT a block at a time, the way you're facing. Raise it, lower it
+
+- TURN IT a quarter at a time
+
+- MIRROR IT and every stair, door, rail and button faces the mirrored way, exactly as Minecraft itself would mirror it
+
+- BRING IT BACK in front of you in one punch
+
+- FLY ROUND IT the camera circles the whole copy, so you can see it from every side before you build
+
+- SEE THROUGH IT make it fainter to line it up with what's already there
+
+- TEXTURED, PLAIN COLOURS OR WIREFRAME one punch switches the style, and it's remembered for next time. The lighter styles suit slower devices
+
+- CHANGED YOUR MIND? Move, turn or mirror a build even after you've started it
+
+A punch is a click, a tap, or a trigger. It works the same on PC, phone, tablet and controller. And nothing ever asks you to aim with a menu open.
+
+IT SHOWS YOU EVERYTHING
+
+- REAL SHAPES, REAL TEXTURES slabs, stairs, fences, walls, trapdoors, panes, lanterns, all of it, joined up just like the real thing
+
+- A YELLOW OUTLINE round the next block to place: the nearest one you can place right now, from your hand first, then your inventory
+
+- GREEN ghosts for the blocks that match what's in your hand
+
+- RED around a wrong

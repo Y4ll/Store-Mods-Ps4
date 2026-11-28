@@ -1,0 +1,29 @@
+Want to get rid of travelling thousands of blocks just to reach your friend or their base? Or maybe you want to quickly travel from the Nether or End back to your base? This teleport addon gives you an easy way to travel around your world without spending hours walking or flying.
+
+- Teleport to Players - Send a teleport request to any player and teleport to them after they accept it
+
+- Teleport to You - Send a request asking another player to teleport to your location
+
+- Saved Locations - Save up to 20 important locations such as your base, farms, villages, or other places and teleport back to them anytime
+
+- Teleport to Coordinates - Enter exact X, Y, and Z coordinates to teleport directly to a location
+
+- Teleport History - Your last 20 locations are saved so you can easily return to a place you visited before
+
+- Works Across Dimensions - Teleport between the Overworld, Nether, and End without having to travel all the way back
+
+- Teleport Requests - Other players must accept your request before you are teleported to them
+
+- Request Timeout - Unanswered teleport requests automatically expire after 30 seconds
+
+- Menu Settings - Choose between the available menu styles from the Settings option
+
+How to Use?
+
+- Type /tpa in the chat to open the teleport menu
+
+- A menu will appear on your screen with all the available teleport options
+
+- Choose the option you want and follow the instructions in the menu
+
+Having any issues with my mods or found a bug? Or maybe you have an idea for a mod that you would like me to make? Join my Discord server and let me know! I'm active there regularly and would love to hear your feedback, suggestions, and ideas.

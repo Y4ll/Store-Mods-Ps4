@@ -1,0 +1,61 @@
+Rainbow Killers is built around Generator equipment: a set of extremely powerful weapons, tools, armor and magical items for players who want something far beyond vanilla gear.
+
+Generator Equipment
+
+Generator Sword a devastating melee weapon with custom visual effects.
+Generator Bow a powerful ranged weapon with special effects and a custom aiming system.
+Generator Pickaxe instant mining with a full settings menu (sneak + use): area, tunnel and vein mining, adjustable size and depth, block filters, auto-smelting, smart harvesting and area tilling.
+Generator Armor Set powerful defensive abilities and special movement, including double jump.
+Generator Apple a special apple that grants divine powers.
+Generator Ingot the main material for the addon's strongest gear.
+
+Rainbow Magic
+
+The Generator Orb casts a massive ultimate ability: Rainbow Magic.
+Throw the orb and, when it hits a block or entity (or stays in the air too long), the spell activates at that spot:
+
+A huge area of effect with rainbow particles and magic circles.
+Enemies are pulled toward the center of the spell.
+A devastating final strike instantly eliminates the affected targets.
+
+The orb is reusable, never loses durability and has only a short cooldown.
+
+Singularity Core Black Hole
+
+The ultimate magic of the addon. Throw the Singularity Core to open a black hole that grows for a full minute, up to a 64-block radius, pulling in and devouring everything around it: blocks, chests and their contents, items, mobs and players.
+
+The caster is immune.
+No armor, power or Totem of Undying can save anyone caught in it.
+Only one black hole can exist in the world at a time.
+
+Generator Mobs
+
+Generator Creeper a much stronger creeper with its own look and behavior.
+Generator Ghast faster, tougher and fires rapid shots in the Nether.
+Generator Skeleton a rare soul reaper with soul arrows that can call a horde to fight by its side.
+
+Each one has its own collectible head.
+
+Mob Heads & Statues
+
+Over 170 mob heads, including variants and many creatures that have no obtainable head in vanilla. Wear them or place them as decorative blocks.
+Miniature statues of every mob, crafted from its head and a Rainbow Block. They can be placed at multiple angles and have their own creative tab.
+
+Generator Ore & Rainbow Block
+
+Generator ore, deepslate ore and ingots spawn naturally in the world. Combine them with rare materials to craft the animated Rainbow Block and the addon's most powerful items.
+
+Spawncraft Integration
+
+Includes Spawncraft content: craftable spawn eggs, spawners and portals, giving survival players more ways to get mob-related resources without relying on Creative Mode.
+
+Survival & Utility
+
+Generator Furnace a custom furnace with special smelting.
+Crimson and Warped boats that sail on lava.
+Chunk minimap on the HUD.
+Health bar above mobs (can be turned off).
+Repair damaged anvils using iron.
+Water placement in the Nether.
+Beds that safely set your spawn in the Nether and the End without exploding.
+Extra utility recipes.

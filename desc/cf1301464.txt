@@ -1,0 +1,7 @@
+Entity from The void
+
+This entity only stalks the player
+
+The entity of the void
+
+This is another entity that also stalks the player.

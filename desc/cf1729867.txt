@@ -1,0 +1,208 @@
+Firearms
+
+Turn survival into a firefight. Firearms adds craftable guns, ammo, sights and body armor to Minecraft Bedrock, all made from vanilla iron and copper.
+
+13 Guns
+
+- Pistols: Pistol, Revolver
+
+- Machine pistol and SMG: Machine Pistol, SMG
+
+- Assault rifles: Assault Rifle, Burst Rifle, AK-47
+
+- Semi-auto rifle: Marksman Rifle
+
+- Machine gun: Light Machine Gun
+
+- Shotguns: Pump Shotgun, Auto Shotgun
+
+- Snipers: Bolt Sniper, Anti-Material Rifle
+
+Each gun has its own damage, magazine size, fire rate, spread, reload time and range. Fire modes include semi-auto, full-auto, burst, pump and bolt-action. Headshots deal bonus damage.
+
+Ammo
+
+There are 5 ammo types: Pistol, Rifle, Shotgun Shell, Sniper and Magnum rounds. All are crafted from iron nuggets and copper nuggets.
+
+Sights
+
+Craft a Red Dot or a Scope from glass and iron nuggets. Then combine a gun and a sight to get the sighted version. Sights tighten your spread and extend your range. Snipers come with a scope built in.
+
+Bulletproof Armor
+
+A full-body set (helmet, vest, leggings and boots) crafted from iron, copper and leather, in a slate-blue design with orange trim. It's stronger than netherite armor, and wearing the full set cuts gun damage by 50%.
+
+Piece
+Protection
+Durability
+
+Helmet
+4
+450
+
+Vest
+9
+650
+
+Leggings
+7
+610
+
+Boots
+4
+530
+
+Full set
+24
+
+Armor can be repaired with iron ingots.
+
+Sound
+
+Custom gunshot, reload, pump, bolt and empty-click sounds for each weapon class.
+
+Controls
+
+Action
+Input
+
+Shoot
+Right-click (hold for automatic guns)
+
+Reload
+Left-click
+
+Steadier aim
+Crouch
+
+Open the Gunsmith menu
+Right-click the Gunsmith Manual, or crouch + right-click a crafting table
+
+Your magazine and reserve ammo show on the action bar.
+
+Gunsmith Menu
+
+Craft everything from one menu, without needing the crafting grid.
+
+- New players get a Gunsmith Manual on first join. You can also find it in the Equipment tab or use /give @s fa:gunsmith_book.
+
+- Right-click the manual, or crouch and right-click a crafting table with an empty hand.
+
+- Pick a category: Guns, Ammo, Sights, Attach a sight or Armor.
+
+- Items you have the materials for show in green, and the rest show in red. Tap one to craft it.
+
+Creative Inventory
+
+Open the Equipment tab. Guns, sights and ammo have their own Guns and Ammo sections. The armor pieces sit with the vanilla helmets, chestplates, leggings and boots.
+
+Crafting
+
+Everything can be crafted at a crafting table or in the Gunsmith menu. Guns use iron and copper ingots, and the snipers also use iron blocks.
+
+For shaped recipes, read each row from top to bottom. . means an empty slot.
+
+Materials: I iron ingot C copper ingot B iron block N iron nugget G glass L leather
+
+Weapons
+
+Item
+Pattern
+
+Pistol
+II / CI
+
+Revolver
+III / ICC
+
+Machine pistol
+III / CIC
+
+SMG
+IIC / CII / I..
+
+Assault rifle
+IIC / ICI / I..
+
+Burst rifle
+ICI / CII / I.I
+
+Marksman rifle
+IIC / CCI / ..I
+
+LMG
+III / CCI / I.I
+
+Pump shotgun
+IIC / .CI / ..I
+
+Auto shotgun
+IIC / CCI / II.
+
+Bolt sniper
+IIB / CCI / ..I
+
+Anti-material rifle
+BBI / CCB / ..B
+
+AK-47
+IIC / ICI / I.I
+
+Armor and sights
+
+Item
+Pattern
+
+Bulletproof helmet
+ICI / L.L
+
+Bulletproof chestplate
+I.I / CLC / IIC
+
+Bulletproof leggings
+ICI / L.L / I.I
+
+Bulletproof boots
+I.I / L.L
+
+Red-dot sight
+NN / NG
+
+Scope
+NNN / GGG / NNN
+
+Ammo
+
+These are shapeless recipes, so arrange the ingredients anywhere in the crafting grid.
+
+Ammo
+Ingredients
+Output
+
+Pistol
+2 iron nuggets + 1 copper nugget
+8
+
+Rifle
+3 iron nuggets + 2 copper nuggets
+6
+
+Shell
+2 iron nuggets + 2 copper nuggets
+4
+
+Sniper
+4 iron nuggets + 2 copper nuggets
+3
+
+Magnum
+4 iron nuggets + 3 copper nuggets
+4
+
+Sight attachments
+
+Shapeless: combine a weapon with either a red-dot sight or a scope. This works for the pistol, revolver, machine pistol, SMG, assault rifle, burst rifle, marksman rifle, LMG, pump shotgun, auto shotgun and AK-47.
+
+Damage
+
+Damage values are in Minecraft health points (2 points = 1 heart). Headshots multiply damage by 1.5, or 2 for the Bolt Sniper and Anti-Material Rifle. The fu

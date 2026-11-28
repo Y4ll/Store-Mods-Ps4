@@ -1,0 +1,15 @@
+basically simple shader
+
+inspired by simply no shading ( java mod ), this RD shader removes the shading on blocks, entities, and clouds
+
+note:
+
+the leaves doesnt have ambient occlusion bc of my skill issues at coding ffs
+
+this is RD shaders, so you need to use the correct tools to use this ( e.g. MaterialBinLoader, Minecraft patch, or any shaderloader ).
+
+supported platforms:
+
+Android, Windows, Ios
+
+preview:

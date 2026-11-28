@@ -1,0 +1,69 @@
+Have you ever felt that vanilla bows are boring? Useful Bows is an advanced Bedrock add-on that introduces legendary weapons with unique scripting logic to enhance your survival experience.
+
+Ender Bow:
+
+Not just a teleportation tool. When the arrow hits the ground, you teleport to its location. Unique Mechanic: You have a 5-second window to sneak (Shift) and instantly return to your original firing position!
+
+Explosive Bow:
+
+Causes an instant explosion on impact. Dynamic Scaling: The explosion's power increases with the 'Power' enchantment level. More power = bigger craters!
+
+Void Bow (CAUTION):
+
+The ultimate weapon. On impact, it executes a kill command for all entities in the area. Use with care, as it can clear your entire world!
+
+Swapper Bow:
+Bend the laws of reality! Shoot at two different locations to instantly swap everything between them.
+
+Spatial Swap: Exchanges a 7x7x7 area of terrain. Perfect for quick landscaping or trapping enemies in their own terrain.
+
+Entity Mover: Does the swap include mobs or villagers? They will be transported to the new location instantly!
+
+Frozen Bow:
+Become the Master of Frost! This is not just a bow; it's a portable blizzard.
+
+Giant Freezing Blast: Unleash a massive explosion of Blue Ice and Powder Snow that swallows everything in its path!
+
+The Ultimate Trap: Watch as the ground turns into deadly Powder Snow, sinking your enemies while they try to escape.
+
+Absolute Zero: Any mob lucky enough to survive the blast will be hit with Slowness III, making them easy targets.
+
+Auto-Heal Technology: Unleash chaos without regrets! The ice is magical and will melt away, restoring your world to its original beauty after 30 seconds.
+
+Toxic Bow: contaminates the battlefield with a 30-second toxic cloud with a 4-block radius. Anyone caught inside is poisoned.
+
+- New cloud: green particles, smoke and spores, gas and bubble sounds, and a ground ring that marks the exact area.
+
+- Great for sealing corridors or weakening entire waves of mobs.
+
+Levitation Bow:
+Take control of the skies! This weapon defies the laws of physics, turning your enemies into floating targets.
+
+On hit, enemies are lifted into the air for 3 seconds, leaving them helpless and vulnerable to follow-up attacks.
+
+Miner Bow:
+A specialized tool for efficient resource gathering. Upon impact, it instantly breaks a 3x3x3 area of blocks at the hit point, dropping all harvested materials. Note: Does not affect Bedrock or indestructible structures. With Power III or higher, the area becomes 5x5x5.
+
+Lightning Bow:
+
+Command the power of the storm! On impact, it summons a powerful lightning bolt directly at the point of strike.
+
+Sponge Bow (NEW!):
+
+The bow that drains the sea. On impact, it absorbs all the water within a 3-block radius sphere centered on the point of impact.
+
+Improved animations: all bows use the real bow pose in third person and no longer play the draw animation when you have no arrows.
+
+Compatibility: for the third-person pose, the add-on modifies the players animation controller. It may conflict with other add-ons that change player animations.
+
+To use this add-on, make sure to enable beta APIs in your world experiments.
+
+Espanol:
+
+Alguna vez has sentido que los arcos vanilla son aburridos? Useful Bows es un complemento avanzado para Bedrock que introduce armas legendarias con logica de scripting unica para mejorar tu experiencia de supervivencia.
+
+Ender Bow: No es solo una herramienta de teletransportacion. Cuando la flecha impacta en el suelo, te teletransportas a su ubicacion. Mecanica unica: Tienes una ventana de 5 segundos para agacharte (Shift) y regresar instantaneamente a tu posicion de disparo original!
+
+Explosive Bow: Causa una explosion instantanea al impactar. Escalado dinamico: El poder de la explosion aumenta con el nivel del encantamiento 'Power' (Poder). Mas poder = crateres mas grandes!
+
+Void Bow (PRECAUCION): El arma definitiva. Al impactar, ejecuta un comando de muerte para todas las entidades en el area. Usa

@@ -1,0 +1,99 @@
+Extra Capitators
+
+Make everyday farming and resource gathering faster with Extra Capitators by FleetMc Studio. This lightweight Minecraft Bedrock addon adds useful capitator features for Sugar Cane, Hay Bales, and ground blocks, helping you collect more resources with fewer actions.
+
+Sugar Cane Capitator
+
+Break one Sugar Cane and the addon automatically harvests connected Sugar Cane plants around it. The system keeps the lower block intact where needed, allowing your farm to continue growing while collecting the upper parts automatically.
+
+Shovel Capitator
+
+Use a Shovel to break supported ground blocks and nearby connected blocks in a 333 area. Dirt, Grass Block, Sand, Gravel, Clay, Mud, Soul Sand, and other supported blocks can be cleared together, making digging and landscaping much faster.
+
+Normal Minecraft drops are preserved, including Clay Balls from Clay and the chance of getting Flint from Gravel.
+
+Hay Bale Capitator
+
+Break a Hay Bale with a Hoe and connected Hay Bales are automatically harvested. Without Silk Touch, Hay Bales drop their normal Wheat equivalent, while Silk Touch allows you to collect the Hay Bales themselves.
+
+Tool Durability
+
+Extra blocks broken by the capitator systems properly consume tool durability. The addon also respects Creative Mode, where tool durability is not consumed.
+
+Supported Blocks
+
+- Sugar Cane
+
+- Hay Bale
+
+- Dirt
+
+- Grass Block
+
+- Coarse Dirt
+
+- Podzol
+
+- Mycelium
+
+- Dirt Path
+
+- Sand
+
+- Red Sand
+
+- Gravel
+
+- Clay
+
+- Mud
+
+- Soul Sand
+
+Features
+
+- Sugar Cane Capitator.
+
+- Hay Bale Capitator.
+
+- 33 Shovel Capitator.
+
+- Silk Touch support for Hay Bales.
+
+- Proper tool durability usage.
+
+- Normal Minecraft-style drops.
+
+- Works in Survival and Creative.
+
+- Simple and automatic gameplay.
+
+- Designed for Minecraft Bedrock Edition.
+
+- Multiplayer friendly.
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21+.
+
+- Compactable with other Add-ons
+
+Installation
+
+- Download the addon.
+
+- Open the file with Minecraft.
+
+- Activate the Behavior Pack in your world.
+
+- Enter your world and start using the capitator features.
+
+Created by FleetMc Studio
+
+Support FleetMc Studio
+
+If you enjoy this addon and would like to support future Minecraft Bedrock projects, consider supporting FleetMc Studio on Ko-fi. I'm currently saving for a new laptop so I can create bigger, higher-quality addons, maps, and texture packs with faster updates and more features. Every contribution helps bring future projects to life.
+
+Report a bug by clicking Here!
+
+Also, give your rating by scrolling down

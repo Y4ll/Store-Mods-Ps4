@@ -1,0 +1,72 @@
+OP TOOLSMITH [ YS ] Instant Netherite Tools
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21+
+
+OP Toolsmith [ YS ] turns every Toolsmith Villager into a fully overpowered gear dealer. Trade simple iron ingots for emeralds, and turn those emeralds into fully enchanted Netherite tools, diamonds, netherite ingots, and even Ancient Debris no mining, no enchanting table, no grinding required.
+
+This is a lightweight, fully data-driven trade overhaul built for Bedrock Edition, designed around one idea: the best tools in the game should be a trade away, not a hundred-hour grind.
+
+WHAT'S INSIDE
+
+Iron Into Emeralds
+
+Every Toolsmith Villager will trade a single iron ingot for a full emerald right from tier one no waiting, no leveling up required to get started.
+
+Netherite Pickaxe (Fortune)
+
+Trade a single emerald for a Netherite Pickaxe fully enchanted with Efficiency V, Fortune III, Unbreaking III, and Mending.
+
+Netherite Pickaxe (Silk Touch)
+
+Prefer Silk Touch? Trade for a second Netherite Pickaxe variant enchanted with Efficiency V, Silk Touch, Unbreaking III, and Mending perfect for collecting blocks intact.
+
+Netherite Shovel
+
+A fully enchanted Netherite Shovel with Efficiency V, Unbreaking III, and Mending clear dirt, sand, and gravel instantly.
+
+Netherite Axe
+
+A dual-purpose Netherite Axe enchanted with Efficiency V, Sharpness V, Unbreaking III, and Mending chop trees and mobs with equal ease.
+
+Diamonds In Bulk
+
+Trade emeralds directly for a full stack of 64 diamonds.
+
+Netherite Ingots
+
+Skip the Nether grind entirely trade emeralds for 8 Netherite Ingots at a time.
+
+Ancient Debris
+
+Trade emeralds for 16 Ancient Debris, ready to smelt into even more Netherite.
+
+HOW IT WORKS
+
+1) Pure Data-Driven Trades: Built entirely on Bedrock's economy_trades system no scripts, no experimental toggles, no performance overhead.
+
+2) Single Accessible Tier: All trades are unlocked from tier one, so nothing is locked behind excessive villager leveling.
+
+3) Pre-Enchanted Tools: Every pickaxe, shovel, and axe comes with its enchantments already applied no enchanting table, no anvil, no XP grinding.
+
+4) Zero Setup: No commands, no configuration drop it into any world and every Toolsmith Villager is instantly upgraded.
+
+5) Multiplayer Ready: Trades work consistently across singleplayer, Realms, and multiplayer servers.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+OP Toolsmith [ YS ] is an evolving project. Future updates are planned to add more tool variants and optional balance settings for a more controlled OP experience.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio OP Toolsmith [ YS ] v1.0 Bedrock Edition

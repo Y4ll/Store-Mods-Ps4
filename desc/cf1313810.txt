@@ -1,0 +1,11 @@
+This add-on is an unofficial port of the Plushies Mod to Bedrock Edition , This Addon adds 90 cute plushies to Minecraft
+
+Port Permission
+
+The Plushies mod on Java edition is under the MIT License. This license allows me to port it to bedrock edition.
+
+Here is the original project link: Plushie Mod- Minecraft Mods - CurseForge
+
+Special thanks to Link4real for creating this excellent mod!
+
+SreenShots

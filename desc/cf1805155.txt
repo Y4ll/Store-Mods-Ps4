@@ -1,0 +1,169 @@
+Transform the way you interact with Minecraft!
+
+Cinematic Interactions is a Minecraft Bedrock addon designed to bring a new level of immersion, realism, and interactivity to the game.
+
+Instead of simply opening traditional interfaces, players can experience cinematic camera movements, animated interactions, immersive 3D item displays, and unique workstation mechanics.
+
+Our goal is to make every workstation feel like a natural part of the Minecraft world while preserving the original game's visual identity.
+
+Main Features
+
+Cinematic Camera System
+
+-
+
+Smooth camera transitions when interacting with workstations.
+
+-
+
+Unique camera positioning for different workstations.
+
+-
+
+More immersive first-person interactions.
+
+Interactive Workstations
+
+-
+
+Interactive crafting experiences.
+
+-
+
+3D item visualization.
+
+-
+
+Animated workstation interactions.
+
+-
+
+Custom interfaces designed for different workstation types.
+
+Player Animations
+
+-
+
+Immersive hand and arm movements.
+
+-
+
+Custom animations during workstation interactions.
+
+-
+
+Animations designed to enhance the crafting experience.
+
+Vanilla-Inspired Visuals
+
+-
+
+Visual elements inspired by Minecraft's original style.
+
+-
+
+Familiar item textures and models.
+
+-
+
+Custom visual effects and animations.
+
+Workstations
+
+The project includes systems for several Minecraft workstations, such as:
+
+-
+
+Crafting Table
+
+-
+
+Furnace, Blast Furnace, and Smoker
+
+-
+
+Anvil and Grindstone
+
+-
+
+Smithing Table
+
+-
+
+Enchanting Table
+
+-
+
+Brewing Stand
+
+-
+
+Stonecutter
+
+-
+
+Cartography Table
+
+-
+
+Loom
+
+-
+
+Lectern and Chiseled Bookshelf
+
+-
+
+Beacon
+
+-
+
+And more!
+
+Each workstation is being developed with its own interaction mechanics and cinematic experience.
+
+Beta Development
+
+Cinematic Interactions is currently under active development.
+
+Some features are still being improved, and bugs or compatibility issues may occur.
+
+Future updates will focus on:
+
+-
+
+Improving animations and camera movements.
+
+-
+
+Expanding interactive workstation mechanics.
+
+-
+
+Improving performance and stability.
+
+-
+
+Fixing reported bugs.
+
+-
+
+Expanding compatibility with other addons.
+
+-
+
+Adding new immersive interactions.
+
+Your feedback is extremely important to the development of this project!
+
+A Free Community Project
+
+Cinematic Interactions is a passion project created to make Minecraft Bedrock more immersive and enjoyable.
+
+The addon is completely free, and its development is driven by creativity, dedication, and community feedback.
+
+Thank you for supporting this project!
+
+Join Our Community
+
+Follow development progress, download Beta versions, report bugs, and share your suggestions on our Discord server.

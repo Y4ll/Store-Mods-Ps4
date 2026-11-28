@@ -1,0 +1,71 @@
+Instant Night Vision v1 (Achievement Friendly)
+
+Creator: UpCraftX
+
+Overview
+
+Instant Night Vision v1 (Achievement Friendly) is a lightweight Minecraft Bedrock Edition add-on that improves visibility in every environment by automatically applying the Night Vision status effect to players. It is designed to enhance exploration in caves, underground mines, nighttime adventures, and dark structures while remaining Achievement Friendly.
+
+This add-on runs efficiently using Minecraft functions, requires no complicated setup, and is suitable for both single-player and multiplayer worlds.
+
+Features
+
+- Automatically maintains the Night Vision status effect.
+
+- Makes caves, tunnels, and underground exploration much easier.
+
+- Improves visibility during nighttime adventures.
+
+- Explore ancient structures, mineshafts, and deep underground areas with clear vision.
+
+- Lightweight and optimized for smooth gameplay.
+
+- Works in both Survival and Creative worlds.
+
+- Multiplayer compatible.
+
+- Achievement Friendly.
+
+Installation
+
+- Import the .mcpack file into Minecraft Bedrock Edition.
+
+- Activate the Behavior Pack in your world.
+
+- Enter the world and enjoy enhanced visibility automatically.
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21+
+
+- Achievement Friendly
+
+- Lightweight performance
+
+- Multiplayer Supported
+
+Redistribution Policy
+
+Created by UpCraftX
+
+- You may showcase this add-on in videos, livestreams, or reviews.
+
+- Please give proper credit to UpCraftX when featuring this project.
+
+- Do not re-upload, redistribute, modify and publish, or claim this add-on as your own.
+
+- Do not share direct download links to this add-on.
+
+- Please share only the original download page or official release link.
+
+Notes
+
+- This add-on is designed to improve visibility without changing vanilla gameplay mechanics.
+
+- It is lightweight and intended to work smoothly with most other resource packs and add-ons.
+
+- For the best experience, keep your game updated to the latest supported Minecraft Bedrock version.
+
+Thank You
+
+Thank you for downloading and supporting UpCraftX! Your support helps create more high-quality Minecraft Bedrock add-ons. Enjoy your adventures and happy mining!

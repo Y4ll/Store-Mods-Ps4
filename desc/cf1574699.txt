@@ -1,0 +1,35 @@
+BladeX Better TNT Minecarts
+
+Improves TNT minecarts in Minecraft Bedrock Edition. Their explosion power now depends on arrow speed, allowing players to use new techniques like x-bow carting.
+
+Features:
+
+- Arrows catch fire when passing through fire or lava quickly.
+
+- TNT minecarts deal more damage than in vanilla Bedrock.
+
+- Faster arrows cause bigger explosions.
+
+- Three explosion levels based on arrow speed.
+
+- "/bt:settings" allows admins to turn the system on or off.
+
+Configuration
+
+You can change the settings and explosion power for each level in "tntConfig.js".
+
+Compatibility
+
+- No Beta APIs or experimental features required.
+
+Perfect For
+
+- SMPs, Servers or Realms
+
+- Cart PvP
+
+- Minigames
+
+- Traps
+
+This pack was mainly created for Cart PvP, where players use TNT Minecarts to blast their opponents.

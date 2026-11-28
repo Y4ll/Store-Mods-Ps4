@@ -1,0 +1,43 @@
+DESCRIPTION:
+
+VillagePlus brings more life and variety to Minecrafts world by adding custom villages to jungle, swamp, and badlands biomes. Each village has its own style, giving you new places to discover as you explore.
+
+Journey through the jungle to find treehouse settlements, uncover rustic swamp villages, or head into the red-sand badlands to discover a western-themed town. From wooden buildings and connecting walkways to decorated interiors, each settlement adds character to its surroundings.
+
+Explore homes, search storage areas, and collect basic survival supplies from chests, barrels, decorated pots, and furnaces. The loot is designed to offer a useful reward without making exploration overly powerful.
+
+VillagePlus villages generate naturally in newly explored terrain and support native /locate commands. The add-on also declares Vibrant Visuals compatibility, allowing you to pair your adventures with your preferred supported visual pack.
+
+Whether youre looking for a new base, supplies for your journey, or more reasons to visit overlooked biomes, VillagePlus gives your next expedition somewhere new to lead.
+
+MOBS:
+
+Taiga Villagers
+
+Mushroom Villagers
+
+Japanese Villagers
+
+STRUCTURES:
+
+Taiga Village:
+
+Lush Cave Village:
+
+Western Village:
+
+Jungle Village:
+
+Swamp Village:
+
+Japanese Village:
+
+Dappled Village:
+
+Birch Village:
+
+Mushroom Village:
+
+New villages coming soon...
+
+Make sure to leave the feedback, your opinion matters to us!

@@ -1,0 +1,9 @@
+Disclaimer: the image was created by AI
+
+Zombie Horde makes zombies spawn more frequently and behave much more aggressively, creating a challenging survival experience without overwhelming the player with excessive spawns. The addon is carefully balanced to remain survival-friendly while delivering the feeling of a true zombie apocalypse, similar to the large-scale zombie invasions often seen in game advertisements.
+
+All zombies featured in this addon are the original vanilla zombies from Mojang. This addon doesn't modify any zombie behavior files, such as zombie.json, or any other vanilla entity files. Instead, it adds a custom system that makes zombies spawn and behave like they're part of a zombie apocalypse event.
+
+Because no vanilla zombie files are edited, this addon is 100% compatible with virtually all other addons that use vanilla zombies.
+
+Note: In Survival (Hardcore), make sure to finish all your preparations before sunset. Zombie Horde events begin at or after sunset, so be ready before night falls.

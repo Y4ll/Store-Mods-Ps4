@@ -1,0 +1,2 @@
+Blade Motion Animation adds smooth animated movement to Minecraft Bedrock swords, making attacks and weapon handling look more dynamic without filling the screen with unnecessary effects.
+The pack focuses mainly on clean sword animation, giving PvP a more satisfying feel while keeping the original gameplay easy to see and comfortable.

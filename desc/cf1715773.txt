@@ -1,0 +1,161 @@
+# Terrestratopic
+
+### A Living Terrain Generation Overhaul for Minecraft Bedrock Edition
+
+**Terrestratopic** is a terrain-generation project for **Minecraft Bedrock Edition** focused on creating landscapes that feel larger, more natural, dramatic, and alive.
+
+Instead of simply adding more structures or scattering decorations across vanilla terrain, Terrestratopic reshapes the landscape itself creating broader valleys, stronger mountain silhouettes, rolling terrain, foothills, ridges, and natural elevation changes while retaining Minecraft's recognizable world.
+
+The goal is simple:
+
+> **Make exploration feel like discovering a world, not loading another random seed.**
+
+---
+
+## A More Natural Landscape
+
+Terrestratopic introduces multi-scale terrain shaping designed to produce more varied landscapes.
+
+Terrain can transition through different elevations instead of abruptly changing from flat land into enormous mountains.
+
+You can encounter:
+
+* Vast mountain ranges
+
+* Rolling hills
+
+* Deep valleys
+
+* Mountain foothills
+
+* High plateaus
+
+* Ridgelines
+
+* Rocky elevation changes
+
+* Broad lowlands
+
+* Dramatic slopes
+
+* Natural-looking terrain transitions
+
+The terrain is designed to create stronger silhouettes from a distance while still retaining smaller-scale variation when exploring up close.
+
+---
+
+## Multi-Scale Terrain
+
+One of Terrestratopic's main ideas is that terrain shouldn't rely on a single type of noise.
+
+The generation system combines different scales of terrain variation to create:
+
+**Large-scale forms**
+
+Continents, highlands, mountain regions and major valleys.
+
+**Medium-scale forms**
+
+Hills, ridges, slopes, foothills and smaller valleys.
+
+**Fine-scale forms**
+
+Subtle elevation variation and surface shaping.
+
+This helps prevent the landscape from looking like a collection of isolated random hills.
+
+---
+
+## Mountain & Valley Formation
+
+Mountains are designed to feel like part of larger geological regions.
+
+Instead of:
+
+`Flat Giant Mountain`
+
+Terrestratopic aims for:
+
+`Lowlands Hills Foothills Ridges Mountain Peaks`
+
+This creates more convincing transitions and gives mountains a stronger sense of scale.
+
+Valleys are also important. Large elevated regions can be separated by lower terrain, creating natural routes through mountainous areas and giving exploration more direction.
+
+---
+
+## Works With Minecraft's Biomes
+
+Terrestratopic does **not** simply replace Minecraft's entire biome system.
+
+The existing biome and feature ecosystem remains part of the world, while the terrain system provides additional landscape shaping.
+
+This means the world can still contain Minecraft's familiar environments while giving them more interesting terrain to exist on.
+
+Examples include:
+
+* Forests
+
+* Birch forests
+
+* Jungles
+
+* Taigas
+
+* Savannas
+
+* Deserts
+
+* Plains
+
+* Swamps
+
+* Mountains
+
+* Rivers
+
+* Oceans
+
+* Caves
+
+* Special cave environments
+
+The goal is to enhance the world rather than make it stop feeling like Minecraft.
+
+---
+
+## Performance Tiers
+
+Terrestratopic includes different terrain-generation performance levels.
+
+### Default
+
+Designed for normal gameplay with a balanced terrain-generation workload.
+
+### High
+
+Uses stronger terrain shaping and allows more terrain processing while exploring.
+
+### Ultra
+
+Designed for devices that can handle heavier terrain processing.
+
+Ultra focuses on producing the strongest terrain formations while maintaining controlled scripting workloads.
+
+---
+
+## Exploration-Based Generation
+
+Terrestratopic's terrain system works progressively as you explore.
+
+Instead of attempting to generate an enormous area all at once, terrain processing is performed around the player's explored region.
+
+The system also uses workload limits and queue management to prevent the terrain generator from continuously building an enormous backlog.
+
+This is especially important for Bedrock Edition, where excessive scripting workloads can affect performance.
+
+---
+
+## Stability
+
+Terrestratopic was designed with performance in mind.

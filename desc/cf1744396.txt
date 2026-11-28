@@ -1,0 +1,35 @@
+Fake hardcore hearts for Minecraft Bedrock. They look like the real hardcore ones, but they work in any world, so no permadeath.
+
+Features-
+
+- Cracked hardcore-style heart with a bold black outline
+
+- Every heart state restyled to match: normal, poison, wither, frozen and absorption
+
+- Matching half hearts for every type
+
+- Redesigned empty heart container and white damage-flash heart
+
+Hearts Included
+
+- Red: your everyday health
+
+- Green: poisoned
+
+- Dark: withered
+
+- Blue: frozen
+
+- Gold: absorption
+
+Compatibility
+
+- Minecraft Bedrock Edition 1.21.0+
+
+- Resource pack only, with no add-ons or experimental toggles needed
+
+- Light on performance: it only swaps HUD textures
+
+Note
+
+This pack is cosmetic only. It changes how your hearts look and does not turn on hardcore mode.

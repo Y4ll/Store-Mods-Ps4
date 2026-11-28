@@ -1,0 +1,95 @@
+Mob Levels Stronger Mobs Every Day
+
+Every hostile mob gets a level from Lv.1 to Lv.100! Mobs grow stronger as your world gets older, high-level mobs wear iron or diamond armor, and beating them gives better rewards. No experiments needed.
+
+What it does
+
+- Hostile mobs get a level above their head: white, green, blue, purple, gold, and red at Lv.100.
+
+- The base level goes up by 1 every 2 days (up to Lv.50 by default). Weak and very strong mobs can still appear.
+
+- Higher levels mean more health (up to 4x), speed, damage and resistance.
+
+Features
+
+- Armored elites iron armor from Lv.50, full diamond from Lv.75. The armor never drops.
+
+- Rare threats Lv.80+ mobs glow with golden particles, and you get a warning when one is near.
+
+- Better rewards bonus XP, iron, gold, emeralds and enchanted books. Lv.80+ always drop at least one bonus item. Lv.70+ Breezes, Piglin Brutes and Elder Guardians can drop diamonds.
+
+- Farm-proof rewards only drop when a player deals at least half of the mob's health with direct attacks. Fall damage and lava farms give nothing extra.
+
+- Works with mobs from other add-ons.
+
+- English & Japanese
+
+Type
+Chance
+Level
+
+Weak
+15%
+Lv.1 to Lv.20
+
+Normal
+68%
+around the base level
+
+Strong
+15%
+base +10 to +25
+
+Very strong
+2%
+base +30 to +50
+
+Day 1: almost every mob is Lv.1 to Lv.6. After about 100 days: mostly Lv.40 to Lv.55, with a Lv.80 to Lv.100 mob now and then.
+
+Settings
+
+Gear icon of Mob Levels in the Behavior Packs list (per world):
+
+- Give levels to hostile mobs mobs get stronger over time
+
+- Maximum base level (10 to 100, default 50) chance of strong mobs (0 to 200%)
+
+- Armor extra rewards show levels above mobs
+
+- Also give levels to bosses and the Warden (OFF by default)
+
+Better together
+
+- Mobs Drop OP Loot higher-level mobs drop better OP loot (needs Mob Levels v1.0.2 or later).
+
+- Mob Health Bar & Damage Numbers the level is shown right next to each health bar.
+
+- OP Gear Upgrader mobs get stronger every day, so you'll need that +10 sword.
+
+Compatibility
+
+- No experimental features required
+
+- Minecraft Bedrock 1.26.30 or later (tested on 26.52, Windows)
+
+- Single player and multiplayer
+
+- Doesn't replace any vanilla entity or item
+
+Install: open the .mcaddon file, then activate Mob Levels under Behavior Packs (the Resource Pack is added automatically). Optional: also activate Mob Health Bar.
+Updating: remove the old version in your world settings and activate the new one.
+
+Good to know
+
+- Only mobs that spawn after installing get a level.
+
+- Wither, Ender Dragon and the Warden have no level unless you turn it on.
+
+- Armor goes only to mobs that can show it (zombies, skeletons, piglins and similar). From Lv.75 they wear a helmet, so they don't burn in sunlight.
+
+- If you remove the add-on, leveled mobs keep their armor and health until they despawn.
+
+- For screenshots (cheats on): /scriptevent mlv:summon zombie 80 spawns a Lv.80 zombie.
+
+Feel free to use this add-on in videos and streams (a link is appreciated). Re-uploading to other sites is not allowed.
+Bug reports: please leave a comment with your Minecraft version and device.

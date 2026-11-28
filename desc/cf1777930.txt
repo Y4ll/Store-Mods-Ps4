@@ -1,0 +1,48 @@
+Havoc Guns
+
+Bring heavy firepower to Minecraft Bedrock with Havoc Guns!
+
+This add-on adds 6 unique heavy weapons, each with its own special mechanic, custom 3D model, animations, particles and sounds.
+
+6 Powerful Weapons
+
+Inferno Flamethrower with continuous fire and burning damage
+
+Hailstorm Heavy 6-barrel minigun with spin-up and rapid fire
+
+Thumper Grenade launcher with bouncing explosive grenades
+
+Leviathan Harpoon launcher that pulls enemies or works as a grappling hook
+
+Singularity Gravity weapon that creates a temporary black hole
+
+Ricochet Rifle whose shots bounce off walls up to 3 times
+
+Each weapon plays differently and has its own ammunition and reload system.
+
+Features
+
+Custom glowing 3D weapon models
+Unique reload animations
+Custom weapon sounds
+Particles and muzzle effects
+Headshots and hitmarkers
+Custom ammunition
+Grappling hook mechanics
+Black hole gravity effects
+Bouncing grenades
+Ricochet shots
+PvP & PvE support
+No Experimental Toggles required
+
+Heavy Combat
+
+Use the Hailstorm to overwhelm enemies with rapid fire, burn groups with the Inferno, launch yourself with the Thumper, pull enemies toward you with the Leviathan, or create chaos with the Singularity black hole.
+
+The Ricochet rifle lets skilled players bounce shots around corners and off walls for creative kills.
+
+Minecraft Bedrock
+
+Havoc Guns is designed for Minecraft Bedrock and works entirely through the Script API.
+
+Grab your weapon, load your ammo and cause some Havoc!

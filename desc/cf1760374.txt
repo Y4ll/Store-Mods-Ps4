@@ -1,0 +1,73 @@
+SURVIVAL INSTINCT
+
+Think you know how to survive in Minecraft? Here, eating and sleeping are not enough. Your body breaks down part by part, the sun can kill you, the cold can freeze you, and at night the monsters are faster, stronger and smarter.
+
+Body-part health
+
+Your body has 8 parts: head, torso, both arms, both legs and both feet. Each one has its own health (2 hearts) and the game detects where you are hit.
+
+Head: an arrow to the head kills you instantly (can be turned off in the settings).
+
+Torso: makes you bleed and gives you nausea.
+
+Right arm: you mine slower and hit weaker.
+
+Left arm: your shield goes on cooldown for a few seconds every time you are hit.
+
+Legs and feet: you move slower. If they are completely broken, you can barely walk.
+
+Falls: falling 8 blocks or more breaks all the bones in your legs and feet. They heal on their own in a day and a half of Minecraft time, or faster with a bandage or pills.
+
+Thirst
+
+A 10-drop bar that goes down over time (faster when sprinting or in the heat). Refill it with water bottles, milk, honey bottles, melon and berries. At zero you dehydrate and die.
+
+Temperature: extreme heat and cold
+
+An animated gauge with a little face that changes with how you feel: it shivers from cold, sweats from heat, or passes out from heatstroke.
+
+Sun: every 10 seconds in the sun, the heat goes up one step. After about 35 seconds it starts hurting you, and every heat hit takes a full heart. If you don't cover up, you die.
+
+Any shade saves you: if there is a block above you, even if it only covers you partially, the sun stops affecting you and within about 5 seconds your temperature goes back to a medium level.
+
+Helmets protect you from the sun... but they melt: the sun wears them down very fast until they break.
+
+Cold: on snow or ice, every 10 seconds the cold goes down one step until you freeze. Water, rain, night and altitude also cool you down.
+
+Heat from lava, fire and the Nether.
+
+Global warming: every day that passes, heat rises faster (up to 200% more). The longer you live, the worse it gets.
+
+Harsher hunger
+
+You get hungry faster, and much faster when sprinting.
+
+Infections and raw food
+
+If a body part is badly hurt or you bleed for a long time without treatment, the wound gets infected: you get weak, nauseous and slowly lose health. Pills cure the infection, and a bandage cleans the wound before it gets infected.
+
+Eating raw meat or fish (or rotten flesh) poisons you: nausea, more hunger and poison. Cook your food.
+
+Campfires and clothing
+
+Standing near a lit campfire warms you up to a comfortable temperature and cuts the cold you've built up. It won't burn you.
+
+Clothing matters: leather armor keeps you warm and protects you from the cold; metal armor makes you colder in the cold. Any armor adds a bit of heat on top.
+
+Blood Moon
+
+Every 5 days (can be changed from 3 to 10, or turned off, in the settings) a Blood Moon rises: red sky and fog, horror sounds, distant lightning and ever-bigger waves of mobs. Mobs break blocks twice as fast and build towers, stairs and bridges. Creepers have a short fuse, zombies hit hard, and skeletons shoot more and break blocks with their arrows. You can't sleep, and at dawn the mobs burn. It brings the Blood Katana, the blood shard and defenses: reinforced wood and stone, wooden and iron spikes, an acid trap and a crossbow turret. Includes an optional red sky pack.
+
+Wet clothes, low health and sleep
+
+Wet clothes: if you get wet in water or in the rain, you stay cold until you dry (faster in the sun and next to a campfire).
+
+Low health: the screen turns red and pulses, you hear your heartbeat and it's hard to breathe. With very low health you move slower.
+
+Sleep and fatigue: if you go several days without sleeping in a bed, your eyes close, you move slower and you get micro-sleeps. Sleeping cures it.
+
+Custom visual effects and sounds
+
+Blood that splatters when you are hit and when a bone breaks, and drops that fall from your torso if you bleed.
+
+Sweat in 

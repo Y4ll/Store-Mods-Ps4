@@ -1,0 +1,92 @@
+IzH RD is a warm, simple, aesthetic RenderDragon shader for minecraft: bedrock edition
+This shader is not supported by original minecraft itself, so this shader will not work without using required patches! Please read the installation guide before downloading.
+
+Change logs:
+
+Version 0.5: Nov 15 - 2026
+
+-
+- Improved actors lighting
+- Added terrain diffuse lighting
+- Added texture-based underwater caustic
+- Added terrain exponential height-based fog thx to kren-0x
+- Improved clouds coloring
+- Improved ssr coloring (Mod compatiblity subpack)
+- Added ssr fallback (Mod compatiblity subpack), using the subpack without CustomBuffer mod now doesn't cause purple water
+- Added Sun/Moon reflection on ground
+- Added Dithering to actor related materials
+- Added ActorMultiTexture material
+- Improved Vanilla clouds color
+- Improved sky
+- Improved drift clouds
+- Reduced tonemapping exposes
+
+Features
+
+- Lighting: simple, warm lighting to your world.
+
+- Realistic clouds.
+
+- Realistic water, reflections.
+
+- Glow ores
+
+- Lens flare, etc...
+
+Installation
+
+Disclaimer: Minecraft Bedrock does not officially support loading custom shaders. The following are unofficial ways to load shaders.
+
+If you are having trouble following this guide, you can ask for support in Bedrock Graphics discord server
+
+Android
+
+- Install MB Loader app from Google Play.
+
+- Launch Minecraft through MB Loader.
+
+- Import the resource pack to Minecraft and activate it in global resources.
+
+Windows
+
+Method 1: Wyvern loader (recommended)
+
+- Download wyvern loader from Github
+
+- Run setup and open Wyvern app
+
+- Open minecraft and press "Inject" (if it injection succesfully minecraft title will change)
+
+- Activate the shader in global resources (active the shader in a world won't work) and enjoy!
+
+You can watch this tutorial on yt for a better example: https://youtu.be/YPGNs_saBtQ?si=ateQQyh0f2gt-KqH
+
+Method 2: BetterRenderdragon
+
+-
+
+- Use BetterRenderDragon to enable MaterialBinLoader (You can use Fzul's brd manager script to install/manage it easier)
+
+- Import the resource pack and activate it in global resources.
+
+Method 3: Matject
+
+- If both Wyvern and BetterRenderDragon do not support your Minecraft version, use Matject (make sure to not enable material-updater) instead to install shaders.
+
+IOS
+
+Use Hynis + HyniSign
+
+You can find the IPAs in Newb Community discord, Bedrock Graphics community or YSS group discord
+
+Credits
+
+- Screenshots taken in: Old Japanese Town in the Cherry Biome
+
+- Stuffs related to source code are listed in `CREDITS.txt` (check the package)
+
+Feedback & Support
+
+If you have suggestions, feedback, or encounter any issues, feel free to leave a comment. Your feedback helps improve the pack even further
+
+Use mcpedl or curseforge link if you want to share this shader.

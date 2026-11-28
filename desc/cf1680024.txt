@@ -1,0 +1,67 @@
+TC Spear Boost
+
+TC Spear Boost is a lightweight and powerful Minecraft Bedrock addon that turns spears into dynamic traversal weapons, allowing players to dash across terrain with high-velocity horizontal and vertical bursts.
+
+Features
+
+Spear Boost Mechanics
+
+- Attack (jab / left click) with any spear or trident to launch yourself forward in the direction you are looking.
+
+- Works out-of-the-box with all spears, including newly crafted non-enchanted spears.
+
+- Scaling Power: Spears enchanted with Lunge multiply dash distance according to the enchantment level.
+
+Visual and Audio Effects (VFX & Sound)
+
+- Shockwave Burst: Generates an explosive sonic shockwave and circular wind burst ring at the launch point.
+
+- Dynamic Wind Trail: Streams a continuous trail of vortex wind particles behind the player while in flight.
+
+- Audio Feedback: Plays high-velocity wind burst sound effects upon launch.
+
+Safety and Survival Options
+
+- Safety Shield: Grants temporary immunity to kinetic wall collision and fall damage.
+
+- Slow Falling: Configurable duration of slow falling to gently glide down after long dashes.
+
+- Height Boost: Optional vertical lift following view pitch, capped at a configurable block height.
+
+Advanced Mobility
+
+- Mid-Air Double Boost: Option to execute an extra dash while airborne to change direction or recover from falls.
+
+- Water and Rain Synergy: Enhances launch power by +30% when submerged in water or during rain.
+
+Commands and Settings
+
+- /tc:spear: Instantly launch forward using current player settings.
+
+- /tc:spearsettings: Open the full in-game settings modal form to customize multipliers, steps, effects, and toggles.
+
+- /tc:spear2 .. /tc:spear10: Quick preset commands to set the base multiplier to x2, x3, x5, x7, or x10.
+
+Installation
+
+- Download the TC Spear Boost .mcpack file.
+
+- Open or double-click the file to import it into Minecraft Bedrock.
+
+- Apply the Behavior Pack to your world.
+
+Important Notes
+
+- No Beta APIs or Experimental Toggles required: Runs completely on stable official script APIs.
+
+- Achievement / Trophy Friendly: Cheats are not required and will not be enabled.
+
+Support and Links
+
+- Ko-fi: https://ko-fi.com/toancao
+
+- YouTube: https://www.youtube.com/@toancaomc
+
+- Discord: https://discord.gg/9rch87H9yM
+
+- CurseForge: https://www.curseforge.com/members/toancao/projects

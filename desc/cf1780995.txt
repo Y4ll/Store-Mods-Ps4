@@ -1,0 +1,97 @@
+Cock Fighting
+
+Bring custom roosters to Minecraft Bedrock with detailed models, animated battles, equipment, care mechanics, and natural behaviors.
+
+Created by Hexbyte Official Team.
+
+Features
+
+Custom rooster models: Upright posture, layered feathers, curved tails, smaller heads, and walking head bobbing.
+
+Random skin variants: Original and golden-black appearances using the same entity and spawn egg.
+
+Rooster Controller: Select two named roosters, configure match duration, start fights, view match status, and stop a match.
+
+Optional combat damage: Disable Combat HP Damage for visual battles, or enable it for attacks that reduce health and can kill a rooster.
+
+Stamina and breathing: Longer battles create fatigue. Low-stamina roosters slow down and take breathing breaks.
+
+Tari equipment: Classic, Crescent, and Forked styles in several colors. Only one Tari attaches to the right foot, pointing backward. Every variant provides the same bonus.
+
+Colored leg rings: Customize the left leg with a colored ownership marker.
+
+Comb customization: Remove the comb using Shears.
+
+Carrying Gloves: Pick up your rooster and release it on nearby ground.
+
+Food and care: Feed your rooster, restore stamina, and manage its condition.
+
+Visible Bandages: Attach a bandage to a wounded rooster for temporary resting recovery.
+
+Fictional boosters: Apply different in-game combat effects.
+
+Natural behaviors: Ground pecking, morning crowing, hurt wing reactions, and automatic travel to reachable elevated platforms.
+
+Stay toggle: Keep your rooster in place outside fights.
+
+Bilingual guide: Players receive a reusable guide book with English and Filipino tutorials.
+
+How to Rename
+
+You can rename your rooster through:
+
+Rooster Status Rooster Information Rename Rooster
+
+Alternatively, hold a vanilla Name Tag, sneak, and interact with the rooster. Enter its name and select Save Name.
+
+How to Start a Fight
+
+Name two different living roosters.
+
+Place them on the same flat floor, at least 1 block apart and within 10 blocks of each other.
+
+Prepare a 10 10 full-block floor with 10 blocks of clear air above it.
+
+Hold and use the Rooster Controller.
+
+Select both roosters, choose the duration and Combat HP Damage setting, then continue.
+
+Confirm Start Fight.
+
+Water, gaps, uneven floors, partial blocks, and overhead obstructions can reject the starting area. Both roosters must fit inside the checked arena.
+
+Fights can start while Stay is enabled. Carried roosters must be released first.
+
+Crafting
+
+The add-on includes crafting recipes for foods, equipment, bandages, and colored rings.
+
+Rooster Guide: 1 Book + 1 Feather.
+
+Rooster Bandage: 3 Paper + 1 String produces 2 Bandages.
+
+Open the guide book for additional recipes and tutorials.
+
+Requirements
+
+Minecraft Bedrock Edition.
+
+Minimum engine version: 1.26.50.
+
+Both included Behavior and Resource Packs enabled.
+
+Uses stable Script API dependencies without beta dependencies.
+
+Content Notice
+
+Includes stylized pixel blood effects, fictional boosters, and optional lethal combat between game entities.
+
+Credits and Permissions
+
+Created by Hexbyte Official Team.
+
+You may share gameplay videos and screenshots with credit. Do not reupload, sell, or claim the teams original content without permission.
+
+Official creator page: https://mcpedl.com/user/Crsdncolz/
+
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.

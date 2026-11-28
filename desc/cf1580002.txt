@@ -1,0 +1,123 @@
+Safety Craft Advanced Security Systems for Minecraft Bedrock
+
+Safety Craft is a high-level security addon designed to transform your Minecraft world into a fully protected environment with interactive defense systems, surveillance tools, and smart access control mechanics.
+
+Built for Minecraft Bedrock Edition, this addon introduces functional security technology inspired by real-world systems and classic security mods, reimagined for Bedrock gameplay and Script API integration.
+
+Main Features
+
+Security Camera System
+
+Place and connect security cameras to monitor your base remotely using a Security Tablet.
+
+Register multiple cameras in different locations
+
+Switch between live camera views instantly
+
+Remove broken or destroyed cameras automatically
+
+Smooth teleport-based viewing system
+
+Security Tablet
+
+Your central control device for all security systems.
+
+View and manage all connected cameras
+
+Teleport into camera positions
+
+Clean UI interface for easy navigation
+
+Real-time updates of active systems
+
+Laser Defense System
+
+A fully functional laser security grid designed to protect areas automatically.
+
+Detects players inside laser zones
+
+Applies continuous damage while inside the beam
+
+Multi-block vertical laser structure
+
+Stable and optimized detection system
+
+Configurable damage and activation speed
+
+Secure Door Systems
+
+Advanced access control for protected areas.
+
+Password-protected doors
+
+Keycard-based access system
+
+Persistent saved passwords and permissions
+
+Multiplayer-safe logic
+
+Alarm System
+
+A reactive defense mechanism for intrusions.
+
+Triggered by redstone-style logic (script-based)
+
+Loud alert sound effects
+
+Can be connected to traps and security systems
+
+Security Blocks & Traps
+
+Expand your base defense with interactive blocks:
+
+Barbed wire that slows and damages players
+
+Security laser bases
+
+Custom trigger blocks for automation
+
+Integration-ready components for future updates
+
+Technical Features
+
+Fully Script API powered (Minecraft Bedrock 1.20+ compatible)
+
+Optimized interval-based system for performance stability
+
+Dynamic data storage for cameras and security devices
+
+Multiplayer-compatible logic
+
+Clean separation between UI, logic, and world systems
+
+Gameplay Experience
+
+Safety Craft turns survival gameplay into a strategic security simulation, where bases are no longer just structures they become fully monitored and defended installations.
+
+Players can:
+
+Build secure bases like high-tech facilities
+
+Monitor areas remotely
+
+Set traps and automated defense systems
+
+Create realistic security networks
+
+Perfect For:
+
+Survival servers
+
+Roleplay worlds
+
+Security-based gameplay
+
+Military / modern base builds
+
+Hardcore survival challenges
+
+Important Notes
+
+This addon is designed for Minecraft Bedrock Edition using Script API features. Some systems may require experimental gameplay enabled.
+
+This add-on has three different languages: Portuguese ; Spanish ...; English ; Select the language that best suits you!

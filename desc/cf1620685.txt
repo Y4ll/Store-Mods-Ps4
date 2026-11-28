@@ -1,0 +1,115 @@
+LUCKY CHUNK: TRINITY PRO
+
+Three Lucky Blocks. Endless Surprises. One Ultimate Adventure!
+
+Transform your Minecraft Bedrock world into an exciting adventure filled with unpredictable rewards, mysterious events, powerful loot, and incredible structures!
+
+Lucky Chunk: Trinity PRO introduces three unique Lucky Block types, each offering a completely different gameplay experience. Explore, break lucky blocks, discover secrets, complete missions, and see what surprises await you!
+
+THREE UNIQUE LUCKY BLOCKS
+
+Yellow Lucky Block Treasure & Rewards
+
+- Discover valuable items and exciting loot.
+
+- Unlock rare and powerful rewards.
+
+- Experience the special Luck Meter system.
+
+- Enjoy unpredictable treasure discoveries.
+
+Blue Lucky Block Chaos & Mystery
+
+- Trigger random positive and negative events.
+
+- Experience unpredictable gameplay situations.
+
+- Discover surprising effects and challenges.
+
+- Every activation brings a new possibility!
+
+Red Lucky Block Structures & Exploration
+
+- Generate exciting structures directly in your world.
+
+- Discover 15 different structures.
+
+- Explore creations such as Lucky Castle, Mythic Temple, Nether Forge, and Mini Dungeon.
+
+- Use the structure preview system to explore available possibilities.
+
+MAIN FEATURES
+
+- Three completely different Lucky Block experiences.
+
+- 15 unique structures to discover.
+
+- Luck Meter and special reward systems.
+
+- Random events, treasures, and surprises.
+
+- Missions and persistent reward progression.
+
+- Structure generation and recovery improvements.
+
+- Building protection features.
+
+- Mobile Lite mode for lighter gameplay.
+
+- Improved script reliability and error handling.
+
+- Multiplayer-aware systems.
+
+- Android-focused performance optimizations.
+
+- Operator World Status tools.
+
+WHAT'S NEW IN v4.1.0?
+
+This update focuses on improving reliability, performance, and the overall gameplay experience.
+
+- Improved structure-generation recovery.
+
+- Enhanced rollback and saved-build protection.
+
+- Improved retry handling after interrupted generation.
+
+- Reduced unnecessary progress-data updates.
+
+- Added better world-status information for operators.
+
+- Preserved existing structures, loot, and gameplay mechanics.
+
+SUPPORTED PLATFORMS
+
+Designed for Minecraft Bedrock Edition, including Android/MCPE and Windows.
+
+Minimum configured engine version: 1.21.50. Compatibility with newer versions and multiplayer environments should be verified in-game.
+
+HOW TO INSTALL
+
+- Download the Lucky Chunk: Trinity PRO .mcaddon file.
+
+- Open the file using Minecraft Bedrock Edition.
+
+- Wait for the import process to finish.
+
+- Create a world or open a backed-up existing world.
+
+- Activate the included Behavior Pack and Resource Pack.
+
+- Enter the world and begin your Lucky Block adventure!
+
+Note: Always back up important worlds before installing or updating add-ons. Achievement eligibility depends on Minecraft's current world settings and add-on rules.
+
+OFFICIAL CREATOR CREDITS
+
+Created by: BAKU
+
+Developed & Published by: BAKU
+
+All project creator credits belong to BAKU.
+
+BREAK THE BLOCK. DISCOVER THE UNKNOWN. EXPERIENCE THE LUCK!
+
+Download Lucky Chunk: Trinity PRO and bring a whole new level of surprise to your Minecraft adventures!

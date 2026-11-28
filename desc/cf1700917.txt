@@ -1,0 +1,295 @@
+YGP! Lucky Blocks
+
+Every Lucky Block Could Hide Something INSANE!
+
+YGP! Lucky Blocks is a Minecraft Bedrock Edition addon that transforms a custom Lucky Block into a randomized reward, treasure, equipment, mob, effect, weather, teleport, and chaos event system.
+
+Craft a YGP Lucky Block, place it in your world, and break it to trigger one random event.
+
+You could receive valuable Minecraft resources, rare items, powerful equipment, YGP V2 gear, dangerous mobs, positive effects, negative effects, lightning, explosions, XP, teleportation, weather changes, villagers, and much more.
+
+One block. One event. Anything can happen.
+
+Created by YGP Studio / YGP Minecraft.
+
+HOW YGP LUCKY BLOCKS WORK
+
+The system is simple:
+
+Craft a YGP Lucky Block
+
+Place the Lucky Block
+
+Break the block
+
+One random category is selected
+
+One random event from that category happens
+
+The addon uses an event-driven system so each successful Lucky Block break produces a single randomized outcome.
+
+You never know what the next block will contain.
+
+LUCKY BLOCK CATEGORIES
+
+Every Lucky Block event belongs to one of five categories:
+
+GOOD
+
+LUCKY
+
+OP
+
+UNLUCKY
+
+CHAOS
+
+Each category has its own event pool.
+
+EVENT PROBABILITIES
+
+The Lucky Block uses a complete 100% category probability distribution.
+
+50% Good
+
+25% Lucky
+
+10% OP
+
+8% Unlucky
+
+7% Chaos
+
+Total: 100%
+
+The category is selected first, then one event from that category is selected.
+
+GOOD EVENTS
+
+Good events provide useful rewards, resources, equipment, and positive effects.
+
+Possible Good outcomes include:
+
+Iron Stash
+
+Gold Stash
+
+Diamond Rewards
+
+Cooked Food
+
+Golden Carrots
+
+Golden Apples
+
+XP Bottles
+
+Emeralds
+
+Emerald Blocks
+
+Oak Logs
+
+Ore Packs
+
+Iron Tool Sets
+
+Bow Kits
+
+Shield Rewards
+
+Saddles
+
+Name Tags
+
+Building Materials
+
+Speed Boost
+
+Regeneration Boost
+
+Loyal Wolf
+
+Loyal Cat
+
+Good does not always mean ordinary.
+
+Some Good events can give extremely useful items.
+
+LUCKY EVENTS
+
+Lucky events can provide rare and powerful Minecraft rewards.
+
+Possible outcomes include:
+
+Diamond Chestplate
+
+Diamond Sword
+
+Enchanted Golden Apple
+
+Totem of Undying
+
+Elytra
+
+Trident
+
+Netherite Scrap
+
+Ender Pearls
+
+Eyes of Ender
+
+Shulker Shells
+
+Diamond Armor
+
+Heart of the Sea
+
+Nautilus Shells
+
+A Lucky Block can turn into valuable progression items in an instant.
+
+OP EVENTS
+
+The OP category contains some of the strongest rewards in the current event table.
+
+Possible OP outcomes include:
+
+YGP V2 Sword
+
+YGP V2 Pickaxe
+
+YGP V2 Axe
+
+YGP V2 Helmet
+
+YGP V2 Chestplate
+
+YGP V2 Leggings
+
+YGP V2 Boots
+
+Nether Star
+
+Beacon
+
+Netherite Ingots
+
+Dragon's Breath
+
+End Crystals
+
+The OP category combines powerful YGP equipment with rare Minecraft items.
+
+YGP V2 COMPLETE EQUIPMENT
+
+The addon includes the YGP V2 equipment generation.
+
+The complete YGP V2 set contains:
+
+YGP V2 Sword
+
+YGP V2 Pickaxe
+
+YGP V2 Axe
+
+YGP V2 Shovel
+
+YGP V2 Hoe
+
+YGP V2 Helmet
+
+YGP V2 Chestplate
+
+YGP V2 Leggings
+
+YGP V2 Boots
+
+The current Lucky Block event table directly includes several YGP V2 equipment rewards.
+
+UNLUCKY EVENTS
+
+Not every Lucky Block is lucky.
+
+The Unlucky category can create dangerous encounters and negative effects.
+
+Possible outcomes include:
+
+Zombie Surprise
+
+Skeleton Ambush
+
+Creeper Pair
+
+Spider Nest
+
+Phantom Swoop
+
+Silverfish Burst
+
+Slowness
+
+Mining Fatigue
+
+Lightning Strike
+
+Small Explosion
+
+Breaking the wrong Lucky Block can immediately turn a peaceful situation into a dangerous one.
+
+CHAOS EVENTS
+
+Chaos events create unpredictable situations.
+
+Possible Chaos outcomes include:
+
+Weather Flip
+
+Chicken Rain
+
+Risk and Reward
+
+XP Burst
+
+Short Teleport
+
+Visiting Villager
+
+Chorus Snack
+
+Chaos is designed to make Lucky Block openings less predictable.
+
+MINECRAFT REWARDS
+
+Lucky Blocks can provide a wide range of standard Minecraft resources and items.
+
+Possible rewards include:
+
+Diamonds
+
+Emeralds
+
+Netherite
+
+Netherite Scrap
+
+Nether Stars
+
+Beacons
+
+Golden Apples
+
+Enchanted Golden Apples
+
+Totems of Undying
+
+Elytra
+
+Tridents
+
+End Crystals
+
+Ender Pearls
+
+Eyes of En

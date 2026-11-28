@@ -1,0 +1,75 @@
+If you create horror maps and want a pack featuring sounds and effects from various horror games and movies to use in your maps (including FNAF, Backrooms, and other universes), this file is for you!
+
+HOW TO USE?
+
+You will need the command /playsound in Minecraft for it to work. Check out the list of sounds for you to type into command blocks or the chat:
+
+/playsound alien_monster_noises @s
+
+/playsound creaky_door_closing
+
+/playsound creepy_child_laughing @s
+
+/playsound creepy_footsteps @s
+
+/playsound creepy_girl_singing_lalala @s
+
+/playsound creepy_liminal_music @s
+
+/playsound creepy_music_box @s
+
+/playsound creepy_roar @s
+
+/playsound dbd_default_chase @s
+
+/playsound demoniac_woman_scream @s
+
+/playsound evil_clown_laugh @s
+
+/playsound exit8_sound_effect @s
+
+/playsound fnaf_footsteps @s
+
+/playsound fnaf_freddys_laugh @s
+
+/playsound fnaf_golden_freddys_laugh @s
+
+/playsound fnaf_nightmares_laugh @s
+
+/playsound fnaf_scary_moans @s
+
+/playsound fnaf2_mask_breathing @s
+
+/playsound fnaf2_music_box @s
+
+/playsound fnaf3_vents @s
+
+/playsound four_voices_whispering @s
+
+/playsound ghost_children_laughing @s
+
+/playsound greetings_in_55_languages @s
+
+/playsound horror_radio_signal @s
+
+/playsound i_see_you @s
+
+/playsound jumpscare_chase @s
+
+/playsound jumpscare_suspense @s
+
+/playsound rising_suspense @s
+
+/playsound scary_roar @s
+
+/playsound scary_witch_laughing @s
+
+/playsound silent_hill_siren @s
+
+/playsound siren_head_siren @s
+
+/playsound slenderman_music_box @s
+
+/playsound ticking_tension_soundtrack @s
+
+THIS PACK WILL BE CONTINUOUSLY UPDATED. SUBSCRIBE TO MY YOUTUBE CHANNEL AND STAY TUNED!

@@ -1,0 +1,25 @@
+## Relic Minimap Explore with Confidence
+
+Make every journey easier with **Relic Minimap**, featuring a live minimap on your HUD and a large, interactive map book. Get a clearer view of the terrain around you, find important places, and keep track of your adventures.
+
+### Features
+
+- **Live HUD minimap** with adjustable size, zoom, position, and visual style.
+
+- **Interactive map book** for exploring a wider area, panning across the map, and adjusting the zoom level.
+
+- **Custom waypoints** that you can create, edit, delete, share, and track.
+
+- **Entity markers** for players, hostile mobs, animals, and other entities, with individual display options.
+
+- **Death and spawn markers** to help you find your way back to important locations.
+
+- **Cave mode** for navigating underground.
+
+- **Map rotation, terrain shading, contour lines, chunk grid, and tree or building icons** for additional detail.
+
+- **Customizable map frames and information displays**, including coordinates, biome, and in-game time.
+
+Link Discord:https://discord.gg/CdjYgGN85d
+
+Link Youtube:https://www.youtube.com/@Nova_Sky_004

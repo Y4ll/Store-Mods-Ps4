@@ -1,0 +1,57 @@
+About
+
+XP = OP turns every XP level you earn into permanent survival power. Hit Level 1 for Strength I, then keep climbing to stack Haste, Speed, Resistance, Regeneration, Night Vision, Swim Boost, Bonus Loot, and auto-enchanted gear all the way to Level 200.
+
+100% Achievement Friendly zero experimental toggles required. Play solo or on multiplayer servers with per-player progression, saves, and controls.
+
+Showcase
+
+Whats New in v1.2.0
+
+- Ascension Codex Book & /xpa:menu: Open your powers, presets, XP Bank, and stats anytime from the Codex or chat command.
+
+- Worn Armor & Offhand Auto-Upgrade: Equipped armor and offhand items now upgrade automatically alongside your crafted gear as you level up.
+
+- Upgraded Vein Miner: Sneak-mine ores or logs with proper tool durability, Fortune drops, and stripped log support.
+
+- Active Swim Boost & Bonus Loot: Replaced inactive effects with real swimming speed and bonus loot perks.
+
+- 3 Difficulty Modes & Boss Gates: Tune your challenge curve with gated progression milestones and a clean Actionbar HUD.
+
+- Major Balance & Security Fixes: Patched XP bank dupes, Soul Retention & Silk Touch exploits, Resistance V godmode, and Day-1 Beacon abuse.
+
+Key Features
+
+- Stacking Level Powers (Lv 1200): Unlock Strength, Haste, Speed, Jump Boost, Resistance, Regeneration, Absorption, Health Boost, Water Breathing, Fire Resistance, Swim Boost, and Bonus Loot with individual tier sliders and 1-tap presets.
+
+- 7 Milestone Perks: XP Streak Multiplier (up to 3.0x), Item & XP Magnetism, Soul Retention on death, Vein Miner & Tree Capitator, Vampiric Strikes, Gale Leap double-jump, and Ascended Undying.
+
+- Auto-Enchanting Craft & Wear: Crafted tools, weapons, and armor come out enchanted for your level and scale automatically as you grow stronger (player-enchanted gear is left untouched).
+
+- XP Bank & Prestige: Safely store levels before risky boss fights, then Ascend at Level 200 for permanent XP gain and health rank bonuses.
+
+How to Use
+
+- Download the .mcaddon file, open it with Minecraft, and activate XP = OP on your world (no experimental toggles needed).
+
+- Join the world to receive the Ascension Codex Book use it or type /xpa:menu to open your power controls, difficulty modes, and XP Bank.
+
+- Earn XP naturally from mining, fighting, and farming to climb tiers and watch your Actionbar HUD power up.
+
+Join Our Discord Community!
+
+Want to join discussions, share your opinions, suggest new ideas, report bugs, or see sneak peeks of upcoming projects? Come hang out with us on our Discord server everyone is welcome!
+
+Join the HumanlyInfinite Discord Server
+
+More by HumanlyInfinite
+
+- Universal Enchantments Stack incompatible enchantments like Mending + Infinity on any item!
+
+- Fullbright Night Vision Toggle crystal-clear cave and night vision without potions!
+
+- Radiant X-Ray Spot diamonds, ancient debris, and ores instantly!
+
+- OP Villagers Every villager becomes a random OP loot box!
+
+Enjoying the pack? Leave a comment or rating it helps a ton! 2026 HumanlyInfinite.

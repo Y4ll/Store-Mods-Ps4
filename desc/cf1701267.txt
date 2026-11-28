@@ -1,0 +1,219 @@
+Galactic Horizons: Mercury Update
+
+Galactic Horizons is a space exploration addon for Minecraft Bedrock that expands the game beyond Earth.
+
+Explore Mercury, the Moon, Mars, Venus, the Sun, and other extraterrestrial environments, featuring custom terrain generation, new resources, equipment, environmental systems, and various elements designed for space exploration.
+
+Prepare your equipment, travel to new worlds, and discover what lies beyond the horizon.
+
+Starting Your Space Journey
+
+To begin your space exploration, you will need to prepare your equipment and build your own Level 1 Spaceship.
+
+The spaceship is crafted directly in a Crafting Table:
+
+Glass | Glass | Glass
+
+Trash Can | Diamond Block | Trash Can
+
+Redstone Block | Iron Block | Redstone Block
+
+Materials:
+
+- 3x Glass
+
+- 2x Trash Can
+
+- 1x Diamond Block
+
+- 2x Redstone Block
+
+- 1x Iron Block
+
+Trash Can
+
+The Trash Can is required to craft the Level 1 Spaceship.
+
+Recipe:
+
+Iron | Empty | Iron
+
+Iron | Empty | Iron
+
+Iron | Iron | Iron
+
+Total: 7x Iron Ingots.
+
+After crafting the spaceship, place it in the world and use it to begin your journey into space.
+
+Basic Spacesuit
+
+Before traveling to other worlds, you will need a suitable spacesuit.
+
+The Basic Spacesuit consists of four pieces and is crafted using materials available on Earth.
+
+The complete set is required to survive the extraterrestrial environments of Galactic Horizons.
+
+The Moon
+
+After leaving Earth and reaching space, you can travel to the Moon.
+
+The Moon has its own dimension, with procedural terrain generation created specifically for Galactic Horizons.
+
+Moon Features
+
+- Completely dark sky with no atmosphere.
+
+- Lunar regolith.
+
+- Multiple layers of lunar material.
+
+- Basalt seas.
+
+- Highlands.
+
+- Impact basins and craters.
+
+- Large cave systems and lava tubes.
+
+- Ice deposits in permanently shadowed polar regions.
+
+- Ores distributed according to lunar geology.
+
+- Approximately 16.5% of Earth's gravity.
+
+The terrain generator uses multiple noise scales to create large-scale regions, detailed terrain, impact craters, and natural surface variations.
+
+Lunar Resources
+
+You can find:
+
+- Silicon
+
+- Titanium
+
+- Helium-3
+
+- Redstone
+
+- Iron
+
+- Gold
+
+- Diamond
+
+The ores also have variants for deeper layers of the lunar crust.
+
+Mars
+
+Mars also has its own dimension and procedural terrain generation system.
+
+The planet features a very thin atmosphere, a reddish sky, and vast regions covered in dust.
+
+Martian Biomes
+
+Southern Highlands
+
+Ancient elevated regions featuring rough terrain and large numbers of impact craters.
+
+Northern Plains
+
+Large relatively low-lying regions representing the geological dichotomy between Mars' northern and southern hemispheres.
+
+Dune Fields
+
+Regions covered by large Martian dune formations.
+
+Tharsis Plateau
+
+A massive volcanic region.
+
+Valles Marineris
+
+A gigantic canyon system crossing the Martian surface.
+
+Polar Caps
+
+Polar regions covered in ice.
+
+Mars Features
+
+- Martian dust and rock.
+
+- Caves and lava tubes.
+
+- Impact craters.
+
+- Giant volcanoes.
+
+- Dunes.
+
+- Polar caps.
+
+- Dynamic dust storms.
+
+- Unique ores.
+
+- Approximately 38% of Earth's gravity.
+
+Martian Resources
+
+On Mars you can find:
+
+- Silicon
+
+- Titanium
+
+- Copper
+
+- Iron
+
+- Gold
+
+- Diamond
+
+Just like on the Moon, the ores also have deeper variants.
+
+Venus
+
+Venus is an explorable world with its own procedural terrain generation and environmental systems.
+
+Venus Features
+
+- Vast lava plains.
+
+- Tessera terrain.
+
+- Pancake-dome formations.
+
+- Chasmata.
+
+- Maxwell Montes.
+
+- Large volcanic regions.
+
+- Venusian rock.
+
+- Venusian regolith.
+
+- Multiple geological layers.
+
+- Venusian ore distribution.
+
+- Approximately 90% of Earth's gravity.
+
+Venusian Environment
+
+Venus features one of the most extreme planetary environments in Galactic Horizons.
+
+- Approximately 464C surface temperature.
+
+- Extremely dense atmosphere.
+
+- Approximately 92 times Earth's atmospheric pressure.
+
+- Extreme heat.
+
+- Acidic hazards.
+
+- Atmospheric movem

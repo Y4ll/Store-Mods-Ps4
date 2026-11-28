@@ -1,0 +1,25 @@
+A simple, lightweight health display for Minecraft Bedrock. A small pixel heart and a number appear above mobs and players so you always know how much health they have left.
+
+Features
+
+- Heart icon plus current HP above all supported vanilla mobs and players
+
+- Clean pixel style: red heart, white text with a soft gray shadow
+
+- Text always faces your camera and stays centered whether the value has one, two, or three digits
+
+- Adjustable display distance. Choose how far away the indicator stays visible: 5, 10, 20, 40, 70, or 100 blocks
+
+- Automatically hidden when the mob is dead or invisible, and in inventory/UI previews
+
+- Hidden on the mount you are riding when the camera is close, so it never blocks your first-person view on horses, camels, and similar mounts
+
+- Resource pack only: no behavior pack, no experiments, no scripts
+
+Compatibility
+
+- Pack order matters. This pack overrides the client entity files of vanilla mobs, and Bedrock uses only one definition per mob. If another pack (a visual pack, mob retexture, or animation pack) overrides the same mobs, whichever pack is higher in your list wins for those mobs.
+
+- Only vanilla mobs and players are supported. Mobs added by add-ons are not covered.
+
+- Because it is a resource pack, it only changes what you see on your own device.

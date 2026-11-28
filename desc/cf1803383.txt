@@ -1,0 +1,51 @@
+# ZN PACK V4!
+
+*** V4 NEW FEATURES AND IMPROVEMENTS***
+
+# TEXTURES
+
+**- Tool icons in enchanted book descriptions.
+
+- Custom interfaces for crafting stations.
+
+- Revamped sky appearance.
+
+- Trees with rounded inner trunk textures.
+
+- New health and hunger icons.
+
+- 3D mace model.
+
+- Removal of random dirt and coarse dirt textures.**
+
+# UI
+
+**- Smaller crosshair.
+
+- Numbers on hotbar slots.
+
+- Purple hearts in Hardcore style.
+
+- Hunger bar redesigned with a golden carrot appearance.
+
+- Armor bar redesigned with a diamond appearance.
+
+- Quick Craft button in the Stonecutter.**
+
+# SUBPACKS
+
+**- Simplified subpacks, removing several options and keeping only the main ones.
+
+- Subpack for an immersive UI.
+
+- Subpack with visually smaller tools.
+
+- Subpack to enable or disable glass textures on doors.**
+
+# IMPORTANT NOTE
+
+**- Enable the "Selection Box" option in Minecraft settings to prevent bugs with the block outline.
+
+- Set the UI Profile to "Classic" instead of "Pocket" to avoid bugs with quick item movement and the Quick Craft button.**
+
+******

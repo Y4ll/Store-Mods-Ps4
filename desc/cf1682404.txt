@@ -1,0 +1,35 @@
+Java Regeneration
+
+Java Regeneration brings the food regeneration mechanics from Minecraft Java Edition to Minecraft Bedrock Edition.
+
+This addon changes how food restores health, making regeneration feel more like Java Edition while keeping the original Minecraft experience and mechanics intact.
+
+Features
+
+-
+
+Java-style health regeneration from food.
+
+-
+
+Works with Minecraft food items.
+
+-
+
+Faster and more responsive health regeneration.
+
+-
+
+Designed to preserve the vanilla Minecraft experience.
+
+-
+
+Achievements remain enabled.
+
+-
+
+No commands or complicated setup required.
+
+The goal of Java Regeneration is simple: bring the familiar Java Edition food regeneration behavior to Bedrock Edition without unnecessarily changing the rest of the game.
+
+Enjoy a more Java-like survival experience while keeping your world and achievements intact!

@@ -1,0 +1,43 @@
+Ironclad: Ordinance and Aeronautics
+
+A free Create: Aeronautics + Big Cannons inspired addon for Minecraft Bedrock.
+
+Build and pilot airships, mount heavy cannons, and rain ordinance on your enemies (or friends). Take to the skies with physics-based vehicles and large-scale vehicle combat that Bedrock has been missing.
+
+Features
+
+- Fully functional airships you can build and fly (and shoot with and shoot at and if you)
+
+- Heavy cannons and powerful shells (No really these are great you got to try it)
+
+- Physics assemblers, motors, balloons, and more
+
+- Combat-focused vehicle gameplay (Why did I write this? I sound like a AI)
+
+- Regular updates and bug fixes
+
+- Works with current Bedrock versions
+
+How to get started
+
+- Enable the required experiments (Beta APIs)
+
+- Craft or obtain the necessary components
+
+- Build your airship or mount your cannons
+
+- Assemble, take off, and go BLASTING
+
+This addon is still in beta. Everything currently works (Not garuenteed), but expect ongoing improvements, new textures, and additional features.
+
+Showcase video by drowned_4 (bugs shown in the video have been fixed): (Its abt one of the older versions though so dont rely on it)
+
+Found a bug or have a suggestion? Drop it in the comments I read them and update frequently.
+
+Also now it has proper physics, and i would advise building the ship before assembling it. No glue needed! You can just assemble it with the click of a button because of the special algorithm that detects a ship!
+
+The skies are waiting, Soldier.
+
+Come back often for updates.
+
+*NEW TEXTURES COMING SOON!*

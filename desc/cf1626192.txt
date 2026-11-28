@@ -1,0 +1,48 @@
+Adds 14 Jujutsu Kaisen character posters as craftable wall decoration blocks.
+
+How to craft:
+Place a vanilla painting in a Stonecutter and choose the poster you want.
+
+Characters included:
+
+-
+
+- Gojo Satoru
+
+- Gojo Satoru (Blindfold)
+
+- Sukuna
+
+- Sukuna (Fire)
+
+- Yuji Itadori
+
+- Megumi Fushiguro
+
+- Nobara Kugisaki
+
+- Nanami Kento
+
+- Maki Zenin
+
+- Naoya Zenin
+
+- Suguru Geto
+
+- Choso
+
+- Toji Fushiguro
+
+- Jogo
+
+- Toge Inumaki
+
+JJK Poster 1.0.2 Changelog
+
+- Added Toge Inumaki poster
+
+- Added Maki Zenin (Shibuya) poster
+
+All posters are 1x1 wall blocks with a matching thin frame design and rotate correctly based on placement direction.
+
+Comment your favorite JJK character you want me to add with the next update!

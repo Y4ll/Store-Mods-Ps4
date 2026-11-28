@@ -1,0 +1,25 @@
+Mentor PvP Bot
+
+Mentor PvP Bot is a Minecraft Bedrock add-on featuring a combat bot that imitates a PvP players behavior. You can control it through an in-game menu. Summon Mentor into your world, equip it with a UHC kit, and practice on your own or in an arena. Mentor is a separate in-game entity, not a real player; its combat and item use are implemented using Bedrocks in-game systems.
+
+UHC Kit and Combat
+
+The kit includes diamond armor, a sword, an axe, a shield, a bow, a crossbow, arrows, golden apples, cobwebs, water, lava, and building blocks. Mentor pursues its selected target and attacks with a sword. If the target blocks with a shield, Mentor switches to an axe. At range, it uses a bow and crossbow, consumes arrows, and fires visible projectiles. In close combat, it can place cobwebs or lava. If its opponent is holding a bow or crossbow, Mentor can build cover before healing or charging its own crossbow.
+
+Movement and Survival
+
+Mentor moves using in-game physics: it runs, jumps over obstacles, and can build a block staircase while chasing or retreating. It does not teleport to its target. Water helps it extinguish fire and survive falls. When water is unavailable, it can use cobwebs to help break a fall. Consumable items are gradually used up, so Mentor depends on the contents of its kit.
+
+Controls
+
+Hold the Mentor Control Panel item to open the menu. You can summon Mentor, mark yourself as its target or remove that mark, and select or remove its UHC kit. Choosing Make Yourself a Target starts the fight; choosing it again ends the pursuit.
+
+Get the control panel with:
+
+/give @s mentor:control_panel
+
+Installation and Compatibility
+
+Enable both the Behavior Pack and Resource Pack in your world settings. The stated minimum version is Minecraft Bedrock 1.26.23. The add-on has been tested in-game and on a 1.26.52 server.
+
+This is a beta version. Mentors behavior, combat, and animations are still being developed.

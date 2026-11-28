@@ -1,0 +1,59 @@
+Lapidas epicas | Aptas para logros
+
+Epic Tombstones es un complemento para Minecraft Bedrock que genera una lapida al morir, almacenando tus objetos y experiencia de forma segura para que puedas recuperarlos mas tarde. Incluye proteccion para la tumba, maldiciones para intrusos, un objeto de teletransporte y ajustes tanto para jugadores como para operadores.
+
+Caracteristicas
+
+Centro
+
+- Las lapidas aparecen automaticamente cuando un jugador muere llevando objetos o experiencia.
+
+- Recupera todos los objetos perdidos y los puntos de experiencia directamente de tu tumba.
+
+- Objeto opcional: Fragmento de alma para teletransportarse de vuelta a tu tumba.
+
+- Anuncios opcionales de coordenadas de defuncion.
+
+Proteccion y maldiciones
+
+- Las tumbas protegidas impiden que otros jugadores saqueen demasiado pronto.
+
+- Las maldiciones configurables castigan a los intrusos que lo intentan de todos modos.
+
+- Duracion de la proteccion y dificultad de la maldicion ajustables.
+
+Personalizacion
+
+- Soporte en ingles y espanol de serie.
+
+- Configuracion personalizada para cada jugador.
+
+- Configuracion global para operadores.
+
+- Numero maximo de tumbas por jugador configurable.
+
+Vealo en accion
+
+Muerte y lapida
+Recuperacion de sus articulos
+
+maldicion del intruso
+
+Ajustes
+
+Ejecuta /settingspara abrir el menu de configuracion.
+
+OMS
+Se puede configurar
+
+Operadores
+Proteccion de tumbas, dificultad de maldiciones, limites de tumbas, anuncios de muerte
+
+Jugadores
+Preferencias de recuperacion, visibilidad del HUD, visibilidad de la barra de ubicacion
+
+Gracias!
+
+Acabamos de superar las 7000 descargas . Muchas gracias a todos los que han instalado, jugado y dado su opinion sobre Epic Tombstones! Su apoyo es fundamental para definir el futuro de este complemento.
+
+Has encontrado un error o tienes alguna sugerencia? Ven a saludarnos en Discord!

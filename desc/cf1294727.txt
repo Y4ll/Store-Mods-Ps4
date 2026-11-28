@@ -1,0 +1,47 @@
+texture preview:
+
+background:
+
+whitespace
+
+blackspace
+
+if you want more colors other than black and white, please download "morecolors.mcpack". the preview of the colors will be in the media section.
+
+classic
+
+circle
+
+self
+
+chross
+
+features:
+
+- animated xp bar ( new )
+
+- animated selected hotbar ( new )
+
+- custom start menu background
+
+- smooth chat animation
+
+- hidden xp-bar ( when xp is 0 )
+
+- 3rd person crosshair render
+
+- ...
+
+removed settings ui bc of oreui
+
+check it out yourself! let me know if there is a bug
+
+special thanks to:
+
+Minecraft9a7z ( https://b23.tv/1ln4tcr ) - animated selected hotbar
+
+@ya_rifat / EchoRif (discord) - animated bar for xp bar
+
+play.modernbeta.org ( server ) - "classic" screenshot background
+
+terramath ( java mod ) - "circle" screenshot background

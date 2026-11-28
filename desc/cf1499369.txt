@@ -1,0 +1,61 @@
+ShowCase
+
+How To Use
+
+Download the .mcpack file
+
+Tap/double-click it Minecraft will open and import it automatically
+
+Wait for the "Successfully imported" message
+
+Open Minecraft and go to Play
+
+Create a new world or edit an existing one
+
+Scroll down to Behavior Packs
+
+Find Infinite Durability and tap the + to activate it
+
+Hit Confirm if it warns about cheats
+
+Launch your world!
+
+Features
+
+- **Tools never break** pickaxes, shovels, axes, hoes always stay full durability
+
+- **Weapons stay sharp** swords, tridents, and axes don't wear down from combat
+
+- **Armor lasts forever** helmet, chestplate, leggings, and boots ignore damage
+
+- **Shield protection** offhand shield never degrades from blocking
+
+- **All items covered** fishing rods, flint & steel, shears, and more
+
+- **Real-time restoration** durability resets instantly after every action
+
+- **Armor tick check** scans every second to catch any missed durability loss
+
+- **Multiplayer ready** works on all players simultaneously
+
+- **Plug & play** no config needed, just add to your world and it works
+
+You are allowed to:
+
+- Showcase this addon WITH CREDITING
+
+- Use this addon in your worlds/servers/realms
+
+- Modify this addon (Without removing the credits)
+
+You are NOT allowed to:
+
+- Repost this addon to other sites (This includes apps)
+
+- Create your own download link
+
+- Claim this addon as your own
+
+Support
+
+If you had any problem with the addon you can join our discord server

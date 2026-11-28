@@ -1,0 +1,65 @@
+MUTATION 1.0
+
+Your evolution starts now.
+
+MUTATION is an evolving Minecraft Bedrock addon built around races, unique abilities, progression, and player choice.
+
+Choose your race, discover its unique perks, level up your mutation, and build your own combination of abilities. Each race has 6 unique perks, but you can equip only 3 at a time, forcing you to decide which abilities fit your playstyle.
+
+CURRENT FEATURES
+
+5 Unique Races
+
+- Infernal
+
+- Frostborn
+
+- Volt
+
+- Voidborn
+
+- Mutant
+
+30 Unique Perks
+
+Each race has 6 different perks with their own effects and abilities.
+
+Equip System
+
+Choose up to 3 perks at a time and customize your active abilities.
+
+Race XP & Levels
+
+Gain experience and progress through your chosen mutation.
+
+Perk Progression
+
+Level up to unlock more powerful perks.
+
+Perk Bag
+
+Manage and swap your equipped perks whenever you want.
+
+Powerful Abilities & VFX
+
+Abilities feature noticeable particle effects, activation effects, trails, impacts, and other visual feedback.
+
+Persistent Progression
+
+Your race, progression, perks, and equipment are saved.
+
+---
+
+THIS IS ONLY THE BEGINNING.
+
+MUTATION is designed as a long-term evolving addon, not a one-update project.
+
+Version 1.0 establishes the core mutation and perk system. Future updates will continue expanding the world of MUTATION with new races, new abilities, new progression systems, new mechanics, and major gameplay features.
+
+The goal is to eventually create a huge mutation system with dozens of unique races and hundreds of different abilities and combinations.
+
+Expect the project to grow substantially with future updates.
+
+YOUR MUTATION. YOUR BUILD. YOUR CHOICE.
+
+The evolution has only just begun.

@@ -1,0 +1,79 @@
+Created by Baku_Studio | Supports Minecraft Bedrock / MCPE 1.21.80 Latest (1.26+)
+
+Tired of feeling lonely in your singleplayer survival world? AI Girl Multiplayer transforms your solo Minecraft Bedrock world into a lively multiplayer-like adventure! Summon and command a squad of up to 3 intelligent AI Girl companionsLuna, Aria, and Novawho walk, fight, mine, chop trees, farm crops, build shelters, pick up dropped loot, and chat with you just like real co-op teammates.
+
+Key Highlights & Features
+
+Command a Squad of Up to 3 AI Girls (Luna, Aria & Nova)
+
+- Individual or Full-Squad Spawning: Summon Luna (#1), Aria (#2), or Nova (#3) individuallyor click "Spawn All 3 AI Girls Together!" to bring out your entire 3-girl team at once.
+
+- Temporary Hide / Vanish System: Need your companions out of the way during a boss fight or tight build? Use "Temporarily Hide All Girls (Vanish)" (or hide a single AI Girl) to store them safely and recall them anytime with "Show / Bring Back All Girls" without losing their skins, weapons, or status!
+
+- Two Easy Ways to Control:
+
+- Master Controller Item: Right-click / Long-press anywhere with the AI Girl Controller item in your hand to open the AI Girl Squad Controller.
+
+- Direct Cursor Button: Walk up to any AI Girl and aim your crosshair at her to see the "Open AI Girl Menu" interaction promptor tap her directly to open her personal control dashboard!
+
+5 Custom 3D 128x128 HD Skins & Outfits
+
+Every AI Girl uses a custom-sculpted 3D Slim Female Geometry Model (128x128 HD texture resolution) with layered 3D hair, bangs, twin-tails, outfit layers, shoes, and expressive eyes. Switch outfits and custom names at any time straight from her menu:
+
+Skin #
+Outfit Name
+Visual Style
+
+Skin 1
+Sakura Adventurer
+Soft Pink Hair with Indigo & White Adventurer Outfit
+
+Skin 2
+Ruby Crimson Dress
+Dark Crimson-Tipped Hair with Ruby Gothic Dress
+
+Skin 3
+Cyber Neon Gamer
+Vibrant Cyan Hair with Dark Neon Tech Hoodie
+
+Skin 4
+Golden Summer Style
+Bright Golden Blonde Hair with Coral Summer Outfit
+
+Skin 5
+Royal Valkyrie Knight
+Silver-White Hair with Royal Blue & Gold Tunic
+
+Realistic Bare-Hands vs. 3D Sword Combat System
+
+- Starts with Bare Hands (4 DMG): When first summoned, each AI Girl fights with her bare handsno fake permanent sword stuck to her hand!
+
+- Give Her Any Sword or Tool: Hold any sword or weapon (Wooden, Stone, Copper, Iron, Golden, Diamond, or Netherite) and select "Give Held Sword / Tool / Item to Her" in her menu (or Sneak + Tap her).
+
+- Full 3D Held Item Rendering: She immediately holds the exact 3D sword or tool in her right hand with scaled combat damage (up to 13 DMG with Netherite!).
+
+- Switch Back Anytime: Select "Switch to Bare Hands (Unequip Weapon)" whenever you want her to put her weapon away.
+
+- Real Player-Like Monster Aggro: Zombies, Husks, Drowned, and Skeletons treat your AI Girls just like real human players! If a Zombie spots heror attacks youyour squad automatically sprints in to defend you.
+
+Autonomous Survival Tasks & 27-Slot Backpack
+
+Assign each AI Girl her own survival job while you explore:
+
+- Come Here / Teleport to Me: Instantly warps her to your side.
+
+- Follow & Wander Near Me: Follows you on adventures and naturally strolls and looks around when idle instead of freezing in place.
+
+- Stay Here (Sit Pose): Commands her to sit and guard a specific spot or base.
+
+- Fly / Hover Mode (Toggle): Lets her levitate and glide across rivers, ravines, or high builds.
+
+- Task: Chop Wood Logs: Automatically locates and harvests nearby tree logs (Oak, Birch, Spruce, Jungle, Acacia, Dark Oak, Cherry, Mangrove).
+
+- Task: Mine Stone & Ores: Mines nearby stone, cobblestone, coal, copper, iron, gold, redstone, emerald, and diamond ores.
+
+- Task: Farm & Replant Crops: Harvests mature wheat, carrots, potatoes, and beetroots and automatically replants fresh seeds!
+
+- Task: Build Shelter or Campfire: Constructs a quick 3x3 Wooden Emergency Shelter with a torch or places a cozy lit Campfire next to you.
+
+- 

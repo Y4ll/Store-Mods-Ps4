@@ -1,0 +1,21 @@
+Tank Harimau Addon
+
+Bring modern armored warfare to your Minecraft Bedrock Edition world with the Tank Harimau Addon! Inspired by modern medium tank architecture, this project introduces tactical depth, immersive mechanics, and realistic armored vehicle simulation to elevate your survival and combat gameplay.
+
+Key Features & Player Experience
+
+-
+Interactive Inventory-Based Ammunition System No more firing infinite projectiles out of nowhere! To fire the main cannon, you must store your ammunition directly inside the tanks internal inventory. The system strictly reads active ammunition from the top-left slot. This introduces a realistic logistical requirement, forcing players to manage resupplies before heading into battle.
+
+-
+Tactical Auto-Reload Mechanism Each shot initiates an automated reload delay sequence. This adds an intense combat rhythm where timing and positioning matterpreventing mindless cannon spamming and rewarding strategic tactical decisions.
+
+-
+Realistic Projectile Ballistics Cannon shells feature authentic gravity drop, high velocity, and destructive impact feedback. Experience true long-range engagement mechanics whether taking down mob hordes or destroying heavily fortified structures.
+
+-
+Historically & Realistically Calibrated Mobility Vehicle acceleration, weight handling, and top speed are carefully tuned based on real-world military specifications to deliver a authentic, balanced simulation without feeling overpowered.
+
+Dual-Language Support / Bahasa Indonesia
+
+Addon ini menghadirkan pengalaman tempur lapis baja modern di Minecraft Bedrock. Dilengkapi dengan sistem amunisi berbasis inventory (membaca peluru dari slot paling kiri atas), mekanisme auto-reload taktis, fisika proyektil realistis dengan gravitasi, serta kecepatan kendaraan yang disesuaikan dengan spesifikasi realistis di dunia nyata.

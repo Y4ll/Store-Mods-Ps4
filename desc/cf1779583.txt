@@ -1,0 +1,65 @@
+ORE BOOST [ YS ] More Ores In Every Chunk
+
+by YS Studio | v1.0 | Minecraft Bedrock 1.21+
+
+Ore Boost [ YS ] adds extra ore veins to your Overworld, so you spend less time searching and more time building. Diamonds, iron, gold and copper all generate in larger numbers, and you choose how much extra you want.
+
+This is a lightweight addon built for Bedrock Edition, designed around one idea: mining should feel rewarding.
+
+WHAT'S INSIDE
+
+Four Boosted Ores
+
+Extra veins of Diamond, Iron, Gold and Copper are added to every new chunk, in both normal stone and deepslate. Each ore spawns at the same depth range as in vanilla Minecraft, so caves and mining still feel natural.
+
+Two Boost Levels
+
+Pick the boost you like in the pack settings:
+Extra ores: +50% (default)
+Extra ores: +75%
+
+Built On Top Of Vanilla
+
+The addon does not replace vanilla ore generation. It adds its own extra veins on top, so your world keeps all of its normal ores.
+
+EXTRA VEINS PER CHUNK
+
++50% boost:
+Diamond 1 | Iron 5 | Gold 2 | Copper 8
+
++75% boost:
+Diamond 1.5 | Iron 7.5 | Gold 3 | Copper 12
+
+Depth ranges:
+Diamond -64 to -4 | Iron -64 to 72 | Gold -64 to 32 | Copper -16 to 112
+
+HOW IT WORKS
+
+1) Choose Your Boost: Open the pack settings and pick +50% or +75%.
+
+2) Overworld Only: The extra ores generate in all Overworld biomes. The Nether and the End are not changed.
+
+3) New Chunks Only: Ore generation only affects chunks that have not been explored yet. For the best result, use a new world or explore new areas.
+
+4) Zero Setup: No commands, no scripts and no configuration. Add it to a world and start mining.
+
+5) Lightweight: No scripts, no extra entities, no resource pack and no performance overhead.
+
+COMPATIBILITY
+
+Minecraft Bedrock 1.21+
+Works in Survival & Creative Worlds
+Multiplayer Friendly
+No Resource Pack Required
+Lightweight & Optimized
+No Commands Required
+
+FUTURE UPDATES
+
+Ore Boost [ YS ] is an evolving project. Future updates are planned to add more ores and new boost levels.
+
+CREDITS
+
+Created & Developed by: YS Studio
+
+Made by YS Studio Ore Boost [ YS ] v1.0 Bedrock Edition

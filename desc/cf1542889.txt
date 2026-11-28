@@ -1,0 +1,13 @@
+Blood FX is a cinematic visual addon for Minecraft Bedrock Edition that enhances combat with realistic blood-style particle effects.
+
+When a player takes damage, blood particles appear on the ground and slowly fade away.
+If the player's health drops below 50%, small blood puddles can remain for around 1020 seconds.
+Below 25% health, larger blood puddles appear more frequently and last around 37 seconds, while the player may also leave a subtle blood trail while moving.
+
+The addon is designed to feel smooth, immersive, and visually fitting for Minecraft Bedrock without affecting gameplay balance.
+
+Attention: To use this mod, please enable the Beta API in your world settings.
+
+Also, be sure to check out my other modifications you might find something else youll love!
+
+Join my Discord community to stay updated, get support, and connect with other players - https://discord.gg/UCrMnESjD

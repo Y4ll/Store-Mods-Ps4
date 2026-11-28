@@ -1,0 +1,106 @@
+Immersive Aircraft, Now on Bedrock!
+
+Immersive Aircraft: Bedrock Port (Official) brings all seven vanilla-style aircraft from Conczin's Java Edition Mod, Immersive Aircraft, directly to Bedrock! All of it! Their physics, multiplayer support, fuel, upgrades, weapons, models, animations, and sounds! It is a full port made with Conczin's permission. Vibrant Visuals isn't required, but there are VV features in the pack.
+
+(Some images are not in-game screenshots; they are scenes with the actual aircraft models & textures (courtesy of Conczin!) rendered in BlockBench.)
+
+Aircraft
+
+Several aircraft have been ported, and each has its own unique features!
+
+Biplane
+
+The Biplane has one seat. It's powered by a Boiler (furnace fuel). It has 16 cargo slots, 1 weapon slot, and 4 upgrade slots. It needs a runway to take off and has a booster slot for fireworks.
+
+Gyrodyne
+
+This has 2 seats and is powered by, well, nothing! (Okay, it's actually powered by your food, so bring snacks.) It has 18 cargo slots, 1 weapon slot, and 3 upgrade slots. Hold the W key to spin the rotor, then lift off. (For mobile players, hold the Forward button / Joystick forward to spin the rotor)
+
+Quadrocopter
+
+This copter has 1 seat and is powered by 1 boiler. It has 6 cargo slots, 1 weapon slot, & 1 upgrade slot. This mainly hovers in place and moves very precisely. It is built from bamboo.
+
+Airship
+
+The Airship has 2 seats, is powered by a boiler, and is easy to fly. It has 16 cargo slots, 1 weapon slot, & 3 upgrade slots. It is slow & steady, can climb altitude vertically (can move straight up), and has dyeable sails & banners!
+
+Cargo Airship
+
+This huge cargo ship has 2 seats, runs on a single boiler, and has 80 cargo slots (all on one screen), 0 weapon slots, & 4 upgrade slots. It's basically a huge flying warehouse, with, again, dyeable sails & banners!
+
+Warship
+
+This beast is the only thing you need for war. And that too, the best thing! It has 4 seats, needs 3 boilers, 66 cargo slots, 2 weapon slots, and 6 upgrade slots. The pilot can fly while gunners aim turrets at things. Has 3x the hull strength & a booster slot.
+
+Bamboo Hopper
+
+This ship has 3 seats and only needs one boiler. It has 16 cargo slots, 2 weapon slots, and 4 upgrade slots. It's a seaplane made of, well, you guessed it, bamboo. It can float and take off from water. It also has a booster slot!
+
+Upgrades
+
+You can install upgrades in an aircraft's upgrade slots. Different upgrades stack (each one fits once per aircraft), and each aircraft "remembers" its upgrades if you break it & pick it up again. Here's a helpful table!:
+
+="">upgrade"><span_style="color:#fff">upgrade">"="">upgrade">Upgrade
+="">effect"><span_style="color:#fff">effect">"="">effect">Effect
+
+Enhanced Propeller
++5% engine speed, 75% friction
+
+Sturdy Pipes
++8% engine speed
+
+Steel Boiler
++20% engine speed, +50% fuel use
+
+Nether Engine
++30% engine speed, +30% fuel use
+
+Eco Engine
+20% engine speed, 75% fuel use
+
+Industrial Gears
+20% fuel use
+
+Improved Landing Gear
++75% acceleration
+
+Hull Reinforcement
++100% durability
+
+Gyroscope
+No wind drift, +3% stabilizer
+
+Advanced Gyroscope
+Gyroscope effects plus a dial readout (airspeed, altitude, vertical speed, heading, warning lights)
+
+Electronic Gyroscope
+Gyroscope effects plus a full flight HUD (airspeed, altitude, heading, attitude, warnings)
+
+Weapons
+
+="">weapon"><span_style="color:#fff">weapon">"="">weapon">Weapon
+="">mount"><span_style="color:#fff">mount">"="">mount">Mount
+="">ammo"><span_style="color:#fff">ammo">"="">ammo">Ammo
+="">what_it_does"><span_style="color:#fff">what_it_does">"="">what_it_does">What it does
+
+Rotary Cannon
+Rotating, aims where you look
+Gunpowder (10 shots each)
+5 rounds per second, 5 damage per hit
+
+Heavy Crossbow
+Fixed, facing forward
+Arrows (2 shots each)
+Heavy, fast bolts
+
+Bomb Bay
+Underneath
+TNT (5 bombs each)
+Drops small TNT bombs that explode on a fuse
+
+Telescope
+Rotating
+None
+Click to zoom in, click again to zoom out
+
+Click to fire, or tap anywhere on mobile. I

@@ -1,0 +1,92 @@
+Gaveon The Sift
+
+Open a portal to The Sift: a brand-new dimension of towering cliffs, hidden ravines, living ichor pools and glowing soul-stone meadows, with its own blocks, creatures, boss and gear.
+
+ALPHA VERSION (v0.9.99) FOR TESTING ONLY Download it to try it out and experiment, not for your serious Survival world! Bugs, glitches and world-breaking surprises may happen. Back up your world before using it.
+
+Please leave feedback! Found a bug? Have an idea? Tell me in the comments and include your Minecraft version and platform. It really helps!
+
+DON'T ASK ME ABOUT ICHOR!!!
+
+Entering The Sift: the Sound Portal
+
+There is no flint and steel here. The portal answers to music.
+
+- Build a frame of Reinforced Deepslate (min. 23, up to 48 blocks across) around an empty space, or try one on an Ancient City!
+
+- Craft Echo Deepslate (8 Echo Shards around 1 Deepslate) and place a row of 8 Note Blocks on top of them, next to the portal. They turn into Sonorous Note Blocks.
+
+- Tune each one to the right note, in the right order. Colored Note Beams shoot up into the sky as you get it right, and the portal wakes up with a melody.
+
+- Stand inside the portal for a couple of seconds and the screen blinks teal as you cross over.
+
+Coming back? The Sift has its own frame made of Reinforced Siftslate. Portals in both dimensions are linked and reused.
+
+Your first crossing is now much faster, and you always arrive on a flat, safe spot.
+
+A Dimension of Terraces and Cliffs
+
+The Sift is now a terraced steppe world: wide flat terraces separated by sheer cliffs, joined by carved ramps, cliff-ledge trails, land bridges and cross tunnels. Look for:
+
+- River ravines with jagged comb-tooth banks, sudden pinch points you can walk across, and ichor on the floor
+
+- Foot ravines that open between two terraces of different heights
+
+- Tiered ravines and four-storey cave systems under the high plateaus
+
+- Ichor pools with irregular outlines, rock islands you can hop across, terraced shelves and a brown thallite shore
+
+- Sculk patches, giant fossils, tall White Willows and small white willows
+
+Biomes
+
+Biome
+What you'll find
+
+Meadow
+The main biome. Green Mossoe ground, orange grass clumps, Soul Stone patches, white willows and small willows.
+
+Blushland
+Pink grass and Rose Bristle on high plateaus (world Y 6080), with tiered ravines and caves below.
+
+Carapace
+A desert of Sift Sand and teal Sandstone, with giant fossils (skulls, ribcages, spines and tusks).
+
+Soul Meadow
+A damp, cold meadow of Mossoe mixed with Soul Stone, with sculk patches.
+
+Deep underground, rock turns into Soul Stone Forlorn, with Siftslate pockets (Iron and Gold ore) and Siftite Ore hidden right under the thallite lining of ichor pools.
+
+Find your way
+
+Use the built-in command (no cheats needed):
+
+/sift:getlocate <name>
+
+- Biomes: meadow, blushland, carapace, soul_meadow
+
+- Structures: portal, white_willow, small_willow, fossil, pool, sculk_patch
+
+- /sift:getlocate list shows every name in chat.
+
+Shortcuts: /sift:gosift and /sift:gohome take you in and out without a portal.
+
+New Blocks and Building Sets
+
+- Soul Stones: Brimming, Waning, Faint and Forlorn, each in its own colour ramp
+
+- Thallite, Cobblethall, Mossy Cobblethall, Red Moss and Mossoe
+
+- Siftslate family: Bricks, Tiles, Pillar, plus slabs, stairs and walls
+
+- Pale and Willow wood sets: planks, fences, slabs, stairs, saplings, sticks, crafting tables and wooden tools
+
+- Slabs, stairs and walls for Cinderrock, Rimestone, Thallite and Cobblethall
+
+- Lots of new plants: tall teal grass, tall rose bristle, dry tufts, ember grass, small flowers, cleaver plants, soul bubble flowers, carapace grass and flowers, wall leaves and hanging vines
+
+Leaves and grass drop only with shears and stone blocks need a pickaxe. Plants and vines break when their support is gone, and leaves fall when a tree loses its logs.
+
+Siftite, Soul Essence and Soulium
+
+- Mine Siftite Ore under ichor pools (obsidian-hard, diamond pickaxe required) and smelt the Raw Siftite

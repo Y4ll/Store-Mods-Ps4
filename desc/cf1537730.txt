@@ -1,0 +1,31 @@
+ACHIEVEMENT COMPATIBLE | NO player.json | NO EXPERIMENTAL FEATURES
+
+Important Notice
+
+Traveling while mounting or leashing entities (such as boats, horses, or other mounts) is currently highly unstable. Doing so may cause your entity to permanently disappear from the world. While this feature tends to function slightly better near the zero coordinates of each dimension (0 64 0 in the Overworld; 0 127 0 in The Nether; and 100 50 0 in The End), it is strongly recommended that you avoid taking entities with you during any type of jump.
+
+100% Translated Addon
+
+Establish an advanced logistics network by enabling instantaneous travel across all dimensions. This system enhances mobility while preserving the core survival experience, allowing players to build an interconnected grid of teleportation points, manage a personal fuel system, and securely venture into completely uncharted territories through a specialized exploration mode.
+
+Registration and Setup
+
+To begin building your network, place a Lodestone at any location and interact with it to open the configuration menu. You must assign a specific name to the site, such as "Home" or "Iron Farm," to register it. Once a name is set, the location is added to a global registry, making it a selectable destination for anyone using the network.
+
+Travel and Fuel System
+
+Standard teleportation requires energy derived from Ender Pearls. You can recharge your travel capacity by interacting with any registered Lodestone, provided you carry Ender Pearls in your inventory. Each standard jump between registered locations consumes exactly one pearl from your personal balance. While the list of destinations is shared globally among all players, the pearl balance is entirely individual; each traveler must provide their own fuel to use the system.
+
+Cross-Dimensional Navigation
+
+The network functions seamlessly across the Overworld, The Nether, and The End. Once a Lodestone is registered in any dimension, you can teleport to it directly from any other point in the network without the need for traditional portals. This allows for rapid transit between distant resource outposts and realms.
+
+World Explore Mode
+
+Unlike standard travel, which only allows you to move between previously linked points, this advanced mode lets you jump to any specific location and dimension without needing a pre-existing Lodestone at the destination. Because of its power, the fuel requirement for this method is unique. To initiate an exploration jump, you must provide 1 Ender Pearl + 1 Lodestone + 8 primary blocks of the dimension you wish to visit. Dirt for Overworld travels, Netherrack for The Nether, and End Stone for The End.
+
+Upon arrival at your new destination, the system automatically generates a small foundational platform using the 8 primary blocks you provided, with the Lodestone placed right in the center. This newly created outpost is instantly registered and linked to your grid. This mechanic allows for rapid exploration of unknown regions but guarantees that you have properly explored other dimensions beforehand to gather the necessary blocks, perfectly preserving the game's natural progression.
+
+Management and Maintenance
+
+The system provides tools to modify your network at any time. Through the Lodestone interface, you can rename an existing point or manually unlink it. If a registered Lodestone is broken or destroyed, it is automatically removed from the travel list to maintain network integrity. If a point is destroyed, you do not lose your stored fuel charges, as your fuel balance is tied to your character and remains available for use at any other functional Lodestone.

@@ -1,0 +1,23 @@
+Adds custom anime character posters as wall mountable blocks:
+
+Features
+
+- 10 unique poster blocks, each showing a different anime character (more with updates!)
+
+- Thin, wall-mounted frame model with a matching wood-frame edge.
+
+- Clean, flat 2D inventory/hotbar icons
+
+- Craftable via the Stonecutter: place a vanilla Painting inside, then pick which poster you want from the output list
+
+How to get one:
+
+- Craft or obtain a vanilla Painting
+
+- Open a Stonecutter and insert the Painting
+
+- Choose your favorite poster from the available outputs
+
+- Place it on any wall
+
+Comment your favorite waifu below and I'll consider adding her in the next update!

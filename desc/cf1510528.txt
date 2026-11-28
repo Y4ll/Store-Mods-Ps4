@@ -1,0 +1,63 @@
+It is necessary to download and install both packages BP and RP, otherwise it will not work!
+
+This addon requires at least version 1.21.130+, it does not work on older versions!
+
+Have you ever wanted more mace types or feel like the vanilla mace is a bit boring? If so, this addon is for you! This addon adds a wide variety of new maces to your world, each with special abilities when using its mace slam. The ability depends on the material it's made from. Now there are up to 23 new maces to try, useful for different situations!
+
+Mace List & Abilities:
+
+Amethyst Mace - Grants Absorption IV to the wielder for 20 seconds (scales with damage), and also grants Absorption IV for 10 seconds (scales with damage) to nearby non-monster/non-hoglin entities.
+
+Blaze Mace - Sets all nearby entities on fire for a minimum of 6 seconds (duration scales with damage).
+
+Breeze Mace - 350% knockback.
+
+Cactus Mace - 2-block radius. Splashes 20% of the main damage to all nearby entities.
+
+Crying Obsidian Mace - Grants Health Boost IV for 20 seconds (scales with damage), then heals 20% of the damage dealt.
+
+End Crystal Mace - 150% main damage. Splashes 40% of the main damage to all nearby entities. 200% knockback.
+
+Ender Pearl Mace - Teleports affected entities upward by 16 blocks (distance scales with damage, max 48 blocks).
+
+Ender Eye Mace - Teleports affected entities upward by 32 blocks (distance scales with damage, max 96 blocks).
+
+Honey Mace - Pulls entities to the center and applies Slowness III for 2 seconds (duration scales with damage).
+
+Ice Mace - Applies Slowness III for 5 seconds (duration scales with damage) to all nearby entities.
+
+Magma Mace - Splashes 20% fire damage to nearby entities, pulls them to the center, and grants Jump Boost IV for 10 seconds (duration scales with damage).
+
+Nether Star Mace - 275% damage, 150% knockback, 9-block radius. Splashes 70% damage and applies Slowness IV and Levitation IV for 5 seconds (duration scales with damage). Weakness effect removed.
+
+Prismarine Mace - Applies Weakness II and Mining Fatigue II for 6 seconds (duration scales with damage) within a 7-block radius. 150% knockback.
+
+Sculk Mace - Deals 50% of the main damage as sonic boom damage to all nearby entities.
+
+Shulker Mace - Applies Levitation III for 5 seconds (duration scales with damage) to all nearby entities.
+
+Slime Mace - Pulls entities to the center and grants Jump Boost IV for 10 seconds (duration scales with damage).
+
+Wither Skull Mace - Applies Wither II for 10 seconds (duration scales with damage) to all nearby entities.
+
+Lapis Lazuli Mace - 100% damage. Upon killing the target (Monster mob), drops XP orbs equal to 10% of damage dealt (max 20 orbs).
+
+Redstone Mace - 100% damage. Teleports all entities in the area to the exact position of the hit entity.
+
+Cobweb Mace - 100% damage. Places webs at the position of all affected mobs (excluding the main target) and applies Weaving effect for 30 seconds (scales with damage) to area mobs, and 60 seconds (scales with damage) to the wielder.
+
+Obsidian Mace - 160% damage, 160% knockback, vanilla radius. No area damage.
+
+Emerald Mace - 150% damage, 150% knockback. 3-block radius for area damage. Splashes 15% of the main damage to nearby entities.
+
+Bedrock Mace - 325% damage, 200% knockback, 9-block radius. Splashes 80% of the main damage to all nearby entities.
+
+Special Features and Bugs:
+
+Custom Sounds - Each mace has its own unique sound effects.
+
+Custom Particles - Special visual effects for every mace type.
+
+Known bugs: Due to certain limitations, the Enchant Wind Burst can sometimes fail and not be entirely accurate.
+
+Addon Gameplay:

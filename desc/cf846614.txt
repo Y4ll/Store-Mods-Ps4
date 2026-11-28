@@ -1,0 +1,21 @@
+This resource pack hides all traces of the preview or beta version of the game.
+
+Creator: AgentMindStorm, Bluesky Account, YouTube Channel
+
+Features
+
+- Replaced the main menu panorama with a normal one
+
+- Removed the debug text under the top of the screen
+
+- Removed the subtitle under "Minecraft"
+
+- Restored the default splashes (Previews only. Betas show a different splash that does not change.)
+
+- Restored the default loading messages
+
+- Removed the words "Preview" and "Beta" on the Play buttons
+
+This pack is great for people who dislike the changes to the main menu in the preview or beta.
+
+You can switch to the current release panorama by selecting the Wildneress Bound Panorama subpack. Select the pack in the Active section of the resource packs screen and press the Settings button to access the subpack menu.

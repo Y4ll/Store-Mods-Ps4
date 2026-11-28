@@ -1,0 +1,43 @@
+Features:
+
+- World Name: Shows the name of the world currently being played
+
+- Day count and Direction: Shows the current day count and the Direction facing
+
+- Chunk Information: Shows inforation about the chunk you're currently in
+
+- Your location relative to the chunk
+
+- The coordinate of the chunk
+
+- Chunk Border
+
+- FPS: Shows FPS count. [The button only shows in touch devices]
+
+- Moon Phase: Shows current moon phase
+
+- Time of Day and Speed-o-meter: Shows the current time (e.g.- Day, Noon etc.) of day. Speed-o-meter measures the speed of the player
+
+N.B: Make sure to turn on "Show coordinates" and "Show days played"
+
+Subpacks:
+
+- Always shown: All data are always shown on screen.
+
+- Toggle: Same as "Always shown" but the debug menu appears if F8 is pressed. [Or the button for Android/iOS]
+
+Known Issue:
+
+- Time of Day and Speed-o-meter doesn't show while Gliding with Elytra. It is very hard to fix.
+
+MSG:
+
+I'm changing this from a resource pack to an add-on for incompatibility issues. But that'll disable the achievements. So, this is the last version of this pack that's still only resource pack.
+
+I'm trying to find a way to update the information instantly or at least very fast. Then I'll upload the add-on.
+
+Warning: If you have a resource pack that modifies the style of the position text, then it might cause crash. To avoid any issues, keep this pack on top.
+
+MCPEDL Link: Mini Debug Menu
+
+*** - If you find any bugs or issues, feel free to let me know in my Discord

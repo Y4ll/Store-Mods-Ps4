@@ -1,0 +1,49 @@
+Viltrumite Reimagined is a Minecraft Bedrock addon inspired by the Viltrumite Core mod (NeoForge). It brings Viltrumite-style powers to Bedrock, with animations, effects and an ability wheel.
+
+Abilities
+
+Sonic Punch: a powerful strike that breaks blocks and launches entities.
+
+Barrage: a rapid sequence of punches.
+
+Flight: take off, land and lock your speed, with optional block breaking while flying.
+
+Thunderclap, Lethal Chop, Dash and Sky Breaker.
+
+Block and Grab and carry.
+
+Super Speed on the ground.
+
+Ability Wheel
+
+A 12-sector wheel, controlled by where you look, to pick and use each ability.
+
+An Ability Menu item that you receive automatically the first time you join a world.
+
+Optional gestures: sneak + jump to fly, sneak 2x to punch and sneak 3x for Barrage.
+
+Visuals and animations
+
+Third-person body animations for the punch (right and left), Barrage, Lethal Chop and Dash.
+
+First-person animations and a flight pose.
+
+Custom particles and sounds for impacts.
+
+Languages: English and Portuguese (Brazil).
+
+Installation
+
+Download the .mcaddon file and open it with Minecraft.
+
+Enable both the Behavior Pack and the Resource Pack in your world.
+
+Turn on the scripting options your game version requires.
+
+Compatibility: this addon replaces the player's client model, so it may conflict with other addons that also modify the player.
+
+Credits
+
+Inspired by Viltrumite Core, by baranhan.
+
+Invincible was created by Robert Kirkman, Cory Walker and Ryan Ottley.

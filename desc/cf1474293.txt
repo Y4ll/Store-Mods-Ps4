@@ -1,0 +1,31 @@
+The addition includes the Soviet and later Russian Oka 1111 passenger car.
+
+The mod adds
+Four items that you can interact with.
+These are the key that you use to start the engine, the headlights that will light your way, and the gas cans that you use to refuel the car when needed.
+And a spray can for repainting.
+The car has only four colors: red, green, blue, and white.
+
+You can also open the hood and all the doors on the car.
+If you open the trunk, you can put things inside.
+
+There are only two seats in the car, the driver's seat and the passenger's seat.
+
+The car can be controlled using the buttons on the Java screen:
+WASD
+On phones, you can use a joystick or buttons.
+
+To start the engine and drive, we need to open the car's menu and insert the key into the slot.
+
+Wait for the car to start properly and then drive.
+The car has five gears.
+
+If it starts to rain, the wipers will automatically turn on if the car is running.
+So if you pull out the key, the door will open.
+
+You may have noticed that the functions of this addon are no different from the S s3a project.
+
+But specifically for the Oka, we have added a menu with music.
+There are only two tracks available.
+To open the menu, get into the car, close the door, start the engine, and then hit.
+The menu will appear.

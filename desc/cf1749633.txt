@@ -1,0 +1,132 @@
+The Sift: Experience
+
+Step through a portal hidden in an Ancient City and explore a strange dimension of pink hills, pale weeping forests, red canyons, and glowing fungal fields. It is home to creatures that live nowhere else, bosses guarding pieces of legendary armor, and a world that changes with the tides.
+
+Getting In and Out
+
+- Find an Ancient City and its big reinforced deepslate frame.
+
+- Stand near the frame with a jukebox and play Music Disc 5. The frame fills with a portal.
+
+- Step in and you land on solid ground near the centre of the Sift.
+
+- You can also use /sift:travel at any time.
+
+- Use /sift:find to locate the nearest biome, boss arena or landmark.
+
+- The only way home is a Rift. A glowing orange, cross-shaped Rift tears open a few blocks ahead of you every couple of minutes and stays open for about 2 minutes. Walk into it to go home. If you miss it, wait for the next one.
+
+Biomes
+
+Biome
+Description
+
+Wild Meadows
+Dark pink grass, chime flowers and ichor ponds
+
+Choral Glen
+Pale pink grass that echoes with song
+
+Lullaby Hills
+Drowsy green hills with a ruined stronghold tower
+
+White Forest
+Tall white trees with hanging weeping foliage
+
+Humbler Huskland
+Red and orange stone canyons with sculk patches
+
+The Ravines
+Deep cuts in the Huskland where echoes gather
+
+Wild Sporefields
+Giant glowing fungi and drifting spores
+
+Ichor Ponds
+Shimmering pools that slow you down; creatures never spawn on them
+
+Mobs
+
+Peaceful and neutral: Blub, Nuzzle, Wobble, Tuner, Slabber, Singer
+
+Hostile: Bloombud, Seedling, Nester, Pollinator, Sentinel, Sprout, Roamroot, Hurler, Fusefly, Stalker, Scavenger
+
+Loot guardians: Lootkin
+
+Projectiles: goo, globs, explosive globs and darts fired by ranged mobs
+
+Every biome has its own weighted groups of peaceful creatures and hostile packs, so each region feels different.
+
+Bosses and Structures
+
+Boss
+Where to find it
+Drop
+
+Dartback
+Dartback Roost, White Forest
+Ichor Helmet
+
+Harmonizer
+Lullaby Sanctum, Lullaby Hills
+Ichor Boots
+
+Monarch
+Carapace Nest, Humbler Huskland
+Ichor Chestplate
+
+Echo Golem
+Echo Dens, Huskland and Sporefields
+Feed it 32 Soul Blocks for the Ichor Leggings
+
+Other structures: Soul Craters, Singer's Shrines, Ruined Stronghold Towers, Carapace Arches, Echo Dens, and fancy chests guarded by Lootkin.
+
+Ichor Armor
+
+Defeat the bosses, collect the four pieces and wear the full set:
+
+- Stronger than netherite
+
+- Every hit kills any mob in one shot
+
+- 12 effects at once: Resistance, Strength, Regeneration, Speed, Haste, Jump Boost, Night Vision, Fire Resistance, Water Breathing, Absorption, Health Boost and Saturation
+
+Sift Field Guide
+
+Every player receives the Sift Field Guide automatically. Right-click it or use /sift:guide to read about entering the Sift, biomes, bosses and the armor. Lost it? The command gives you a new copy.
+
+Blocks
+
+About 40 custom blocks, including:
+
+- Sift Stone, red and orange stone, and their bricks
+
+- Carapace plating in several variants
+
+- Echo Bricks and Echo Glyph blocks
+
+- Soul Blocks, Spore Moss, fungal stems and glowing caps
+
+- Chime Flowers and Sift grass in three colours
+
+- Ichor
+
+Commands
+
+Command
+What it does
+
+/sift:travel
+Travel to (or back from) the Sift
+
+/sift:guide
+Open the Field Guide and get a new copy
+
+/sift:find <target>
+Find the nearest Sift structure or biome
+
+Requirements
+
+- Minecraft Bedrock Edition 1.21.110 or newer
+
+- Behavior pack and resource pack both enabled

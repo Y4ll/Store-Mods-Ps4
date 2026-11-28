@@ -1,0 +1,21 @@
+This mod adds multiple strange entities: no_one, Fate, Someone, Pillar and Sorrow, these entities will stalk you and eventually they will try to take you into a "wonderland"
+
+"Wonderland" is a liminal dimension similar to backrooms, for now it has 25 levels and 32 entities
+
+Though even if you escape their "wonderland" things in your world may get worse...
+
+To clear up some confusion, spawnrates and chances in the config are chance 1 in X, so if you set no_one's spawnrate to 3 it'll be 1 in 3 chance of him spawning, and if you set it to 24 it'll be 1 in 24 chance of him spawning, I'm putting this here cause people keep increasing his spawn value trying to increase his spawnrate without reading FaQ or at least thinking what "chance 1 in X" means
+
+(Also don't put his spawnrate to 1 cause the game will probably bug out and/or crash as it'll probably try to choose between 1 and 1)
+
+The mod is supposed to be slow-burn and it is EXTREMELY random, in some worlds you'll get taken to "wonderland" on 2nd ingame day, in others it'll take 15 ingame days for anything to happen
+
+Credits to the original creator of the Java mod
+
+Alexander_25
+
+original mod
+
+https://www.curseforge.com/minecraft/mc-mods/wonderland-jar
+
+https://modrinth.com/mod/wonderland-jar

@@ -1,0 +1,27 @@
+How to Play
+
+Throw (drop with Q) 1 diamond within 2.5 blocks of any villager, including natural village villagers. The old villager transforms into a random OP villager and keeps a normal unnamed appearance. Each summon costs exactly 1 diamond, and joining players see instructions on entry.
+
+The pool holds 8 Masters with fixed 1-emerald trades, 29 Dirt Exchange villagers, 45 Book villagers from vanilla max to over-limit 999 and multi-enchant God books, 20 Lucky Book villagers with randomly generated books, and 28 themed villagers with many trades each, including a linked chain from dirt to diamonds to totems to full 32767 god gear.
+
+How to Install
+
+- Download TC_VillageOP_v1.0.0.mcpack.
+
+- Open the file to import the behavior pack into Minecraft.
+
+- Enable TC Village OP (BH) in Behavior Packs.
+
+- No Beta APIs needed. No resource pack required.
+
+- Join the world and throw a diamond at a villager.
+
+Notes
+
+- Requires Minecraft Bedrock with stable server 2.8.0 module support.
+
+- Do not modify manifest.json UUIDs. Keep the original folder structure.
+
+- Test summon rate, diamond cost and trade contents in a backup world first. NBT values above vanilla limits are stored data; the game decides how to apply them.
+
+- For support and updates visit https://ko-fi.com/toancao and https://www.youtube.com/@toancaomc

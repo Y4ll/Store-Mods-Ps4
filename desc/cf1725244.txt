@@ -1,0 +1,69 @@
+Your world was never this soft. Or this cozy.
+
+Cozy World turns Minecraft Bedrock into a dreamy pastel daydream. The colors bloom, a gentle pink mist drifts across the land, butterflies flutter by... and when night falls, the sky starts falling too.
+
+Built for Vibrant Visuals, the Bedrock shader system.
+
+Atmosphere
+
+- Saturated, vibrant colors with a slightly brighter, softer look
+
+- Baby-blue skies with pastel pink horizons
+
+- Hot-pink sunsets and calm lavender nights
+
+- Rosy sunlight and a soft lavender moon, with pastel sun, moon and pink-tinted clouds
+
+Fog & Light
+
+- Soft pink volumetric fog that floats where you walk and fades as you climb
+
+- God rays: rosy beams of light cut through the mist when you face the sun or the moon
+
+- Komorebi: golden-pink sunbeams falling through the treetops in forests, following the sun across the sky
+
+- Pastel glows: peachy torches and lanterns, dreamy froglights, lilac amethyst and dynamic light
+
+Water
+
+- Clear, turquoise water with Java-shader-style waves
+
+- Caustics: light dancing on the bottom of lakes and oceans
+
+Daytime Magic
+
+- Butterflies in four pastel colors fluttering around you
+
+- Every now and then, a flock of butterflies crosses the sky together
+
+- Falling petals, floating dandelion seeds and tiny sparkles in the air
+
+- Golden hour: glowing dust drifting in the light at sunrise and sunset
+
+- After the rain... a pastel rainbow appears, always on the opposite side of the sun
+
+Starry Nights
+
+- Shooting stars streaking across the sky, all flying the same way
+
+- Twinkling stars sparkling all over the night sky
+
+- And every night, a meteor shower. Look up, make a wish.
+
+Extra Touches
+
+- Lush, extra-vibrant grass and leaves
+
+- Brighter, more colorful water in every biome
+
+- Effects only appear on the Overworld surface, never in caves, the Nether or the End
+
+How to install
+
+- Download and open the `.mcpack` file
+
+- Activate it in Global Resources or in your world's Resource Packs
+
+- Switch your graphics to Vibrant Visuals
+
+- Wait for the stars to come out...

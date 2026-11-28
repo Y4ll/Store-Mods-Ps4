@@ -1,0 +1,75 @@
+Light FPS Performance & UI Enhancement Pack
+
+Light FPS is a lightweight performance and UI enhancement resource pack for Minecraft Bedrock / Pocket Edition. It offers three selectable performance modes, reduced visual effects, a cleaner interface and useful quality-of-life features.
+
+Whether you want fewer particles, reduced animations or a more convenient inventory experience, Light FPS gives you several options to customize your gameplay.
+
+Performance Modes
+
+Choose from three performance modes according to your preference and device.
+
+- Light Mode: Reduces selected ambient particles while keeping more of the original visual effects.
+
+- Balanced Mode: Further reduces particles and selected visual effects, including flames, smoke and splashes.
+
+- Ultra FPS Mode: Provides more aggressive visual optimization with additional particle reductions, reduced selected mob animations, simplified visual effects and closer fog.
+
+UI Enhancements
+
+Enjoy a cleaner and more convenient interface with:
+
+- Clean UI: Updated inventory and interface elements.
+
+- Smooth Font: Improved font appearance and readability.
+
+- Durability Display: Additional item durability information.
+
+- Numbered Hotbar: Numbered hotbar slots for easier identification.
+
+Quick Actions
+
+Useful interface improvements for everyday gameplay:
+
+- Quick Craft: Convenient crafting interface for faster crafting.
+
+- Quick Loot: Improved container-looting interface.
+
+- Quick Trade: Convenient villager-trading interface.
+
+Additional Features
+
+- Transparent Spyglass: A clearer viewing experience when using the spyglass.
+
+- Particle Optimization: Reduces selected visual particles and effects.
+
+- Animation Reduction: Reduces selected mob animations in Ultra FPS mode.
+
+Pack Information
+
+- Pack Name: Light FPS
+
+- Version: 1.4.1
+
+- Creator: The_Zahin_GAMER
+
+- Platform: Minecraft Bedrock / Pocket Edition
+
+- Pack Type: Resource Pack
+
+- Performance Modes: Light, Balanced and Ultra FPS
+
+Important Notes
+
+- Select your preferred performance mode from the available subpacks.
+
+- Some visual effects and animations may look different depending on the selected mode.
+
+- Performance improvements may vary depending on your device, Minecraft version and world settings.
+
+- This is a resource pack and does not guarantee a specific FPS increase.
+
+PLAY SMOOTHER, NOT HARDER.
+
+Enjoy a cleaner and more optimized Minecraft experience with Light FPS!
+
+Join our community:https://discord.gg/QC4QCkzjDf

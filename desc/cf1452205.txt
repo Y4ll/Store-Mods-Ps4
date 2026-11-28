@@ -1,0 +1,15 @@
+ANUBIS Client (v2.0) The ultimate 16x resource pack for Minecraft Bedrock (Render Dragon), optimized for PvP and BedWars.
+
+Features:
+
+Custom Combat: Exclusive Purple Bow and short swords for maximum visibility during fights.
+
+Dark UI: Sleek and elegant dark interface for menus and containers (Chest, Inventory, etc.).
+
+FPS Boost: 16x optimized textures to ensure smooth gameplay on all devices.
+
+Highlighted Ores: Brighter outlines for Diamond, Gold, and Iron for quick spotting in BedWars.
+
+Clean Particles: Reduced fire and clean critical hit particles.
+
+Note: The screenshots show the pack combined with a saturation shader/resource. For the best visual experience, it is recommended to use a saturation pack.

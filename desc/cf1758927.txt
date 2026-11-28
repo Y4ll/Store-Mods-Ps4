@@ -1,0 +1,53 @@
+Anzu Minimap v1.6.1
+
+A real-time minimap for Minecraft Bedrock, built for mobile. Works in singleplayer and multiplayer, and every player can customize it. No experimental toggles needed.
+
+What it shows
+
+Terrain, mobs, players, structures and your bed, plus coordinates and a compass.
+
+Automatic cave mode: shows the tunnels and caverns around you, with more range downward. You can also force it on or off.
+
+Waypoints
+
+Named, colored waypoints with simple icons.
+
+Light beams visible from far away.
+
+Automatic death marker (gravestone).
+
+Share waypoints with other players on the server.
+
+World map
+
+Full-screen map of explored areas, with zoom and panning.
+
+Height layers: the up and down buttons let you view the map level by level, so you can find caves, structures and more.
+
+Return trail (new)
+
+1. Place a temporary mark where you want to come back to.
+
+2. Explore. The add-on records where you go, including falls, pillar-building, digging straight down and climbing ladders.
+
+3. When you want to go back, open the map, tap Return trail and choose to return.
+
+4. A trail of colored dots appears above the blocks, following the shortest route among the paths you already walked.
+
+If the way back needs you to climb where you fell or dug down, it tells you how many blocks you'll have to climb.
+
+Customization
+
+Range up to 40 blocks, quality and update speed.
+
+On-screen position and size.
+
+Four performance presets: Performance, Normal, High and Max.
+
+Requirements
+
+Minecraft Bedrock 1.21.100 or newer. Enable both the behavior pack and the resource pack.
+
+Usage
+
+On first join you get the Minimap item and the Settings Gear. You can also use the commands /anzucubix:worldmap and /anzucubix:settings.

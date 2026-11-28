@@ -1,0 +1,77 @@
+Flesh & Bone
+
+Join our discord server
+
+Click here to Download for Actions and Stuff
+
+Make survival in Minecraft Bedrock more realistic with Flesh & Bone, an immersive butchering and body physics add-on!
+
+Animals no longer simply disappear after death. Their bodies remain in the world, allowing you to skin them, harvest meat, collect bones, and experience a detailed butchering system.
+
+Customization Book
+
+Features
+
+- Physics-Based Deaths: Mobs collapse into realistic ragdolls when killed, powered by the Better Physics engine.
+
+- Skinning System: Use a Butcher Knife to remove animal hides and reveal the flesh underneath.
+
+- Meat Harvesting: Use a Cleaver to harvest meat from butcherable animals.
+
+- Detailed Skeletons: Discover anatomically inspired skeletons with skulls, ribs, spines, pelvises, and limb bones.
+
+- Loose Bone Physics: Cut skeletons apart and collect individual bones that react to punches and explosions.
+
+- Body Decay: Non-butchering bodies gradually rot, exposing their skeletons before eventually falling apart.
+
+- Realistic Blood: Blood splashes onto the ground, spreads across surfaces, collects in pools, and falls when supporting blocks are broken.
+
+- Interactive Carcasses: Push, move, and leash dead animal bodies.
+
+- Vibrant Visuals Support: Enhanced material details for flesh, bones, blood, and tools.
+
+Supported Mobs
+
+- All 78 Better Physics mobs have physics-based death ragdolls.
+
+- 25 animals feature the complete butchering system.
+
+- 50 vertebrates have generated skeletons.
+
+- 26 non-butcherable mobs with skeletons gradually decay.
+
+How to Butcher
+
+- Kill an animal and let its body fall to the ground.
+
+- Use a Butcher Knife to remove its skin.
+
+- Use a Cleaver to harvest meat.
+
+- Collect the loose bones from the skeleton.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.62
+
+- Script API support
+
+- Better Physics engine included
+
+- Flesh & Bone brings a new level of realism and immersion to Minecraft Bedrock survival gameplay.
+
+Credits & Copyright
+
+Flesh & Bone is created and developed by Renderphoenix Creatives.
+
+All original models, textures, scripts, animations, and other assets are the intellectual property of Renderphoenix Creatives unless otherwise stated.
+
+You may not redistribute, reupload, modify, or republish this add-on or its assets on other platforms without explicit permission from the author.
+
+Do not claim this project or its assets as your own. If you want to showcase this add-on in videos or other content, please provide proper credit and link to the original CurseForge download page.
+
+Author: Renderphoenix Creatives
+
+AI Disclosure
+
+Some models and textures in Flesh & Bone were generated with the assistance of AI tools. All assets have been reviewed and integrated into the addon as part of the development process. The addon itself, its features, mechanics, and implementation were developed and assembled by Renderphoenix Creatives.

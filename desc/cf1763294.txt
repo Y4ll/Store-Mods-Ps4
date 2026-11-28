@@ -1,0 +1,48 @@
+Poke-Style Texture Pack
+
+Transform Minecraft Bedrock into a colorful Poke-style adventure!
+
+This Resource Pack redesigns many vanilla mobs, parts of the HUD, several items and the sky while keeping normal Minecraft gameplay completely unchanged.
+
+28 Poke-Style Mobs
+
+Many familiar Minecraft creatures receive new designs inspired by monster-catching adventures.
+
+Examples include Pikachu-style Bees, Growlithe-style Wolves, Squirtle-style Turtles, Ditto-style Slimes, Mewtwo-style Endermen, Rayquaza-style Ender Dragons, Lapras-style Dolphins and many more.
+
+Different vanilla variants are also supported for several mobs.
+
+Custom Poke-Style UI
+
+The pack also redesigns parts of the Minecraft interface.
+
+Hearts become Pokeballs, hunger icons become berries, armor icons become badges, and the Hotbar receives a red-and-white Pokeball-inspired design.
+
+The sun, moon and crosshair also receive matching visual changes.
+SUN:
+
+Redesigned Items
+
+Several vanilla items receive completely new looks, including the Ender Pearl, Eye of Ender, Egg, Experience Bottle, Nether Star, Apple and Golden Apple.
+
+The Ender Chest also becomes a special Pokeball-style chest.
+
+Inventory Detail
+
+The classic inventory screen includes a small custom Ash & Pikachu-style artwork underneath the crafting area.
+
+This feature is designed for the classic UI layout.
+
+Pure Resource Pack
+
+There are no scripts, custom mobs, custom blocks or Behavior Pack.
+
+Everything replaces existing vanilla textures, meaning normal Minecraft mechanics stay the same and the pack can be combined with many other add-ons.
+
+Compatibility
+
+This is an unofficial fan project and is not affiliated with Nintendo, Game Freak, Creatures Inc., The Pokemon Company or Mojang.
+
+The pack has been validated offline, but has not yet been fully tested inside the actual game.
+
+Turn your Minecraft world into a colorful Poke-style adventure!

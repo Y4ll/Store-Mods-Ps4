@@ -1,0 +1,37 @@
+Jujutsu Kaisen - Cursed Techniques
+
+An unofficial, fan-made Jujutsu Kaisen add-on for Minecraft Bedrock Edition. Use cursed energy, learn cursed techniques, open Domain Expansions, and fight curses and sorcerers.
+
+What is inside
+
+- Cursed techniques: Limitless (Infinity, Blue, Red, Purple, Unlimited Void), Malevolent Shrine (Cleave and Dismantle), Ten Shadows, Boogie Woogie, Idle Transfiguration, Blood Manipulation, Ice Formation Curse (Uraume), Inverted Spear of Heaven, Judgeman and more.
+
+- Domain Expansions with their own effects, plus Simple Domain.
+
+- New in version 3: Jogo (fire) with Coffin of the Iron Mountain, Hakari with Idle Death Gamble, Mahoraga (adapts to the attacks it takes), Geto, Nanami, Megumi and the blind curse. Many new curses, each with its own skills.
+
+- Phone: hold the phone item to open apps - shop, remittance, technique manager, curse map, curse dex, manual and more.
+
+- 17 Titles that give you bonuses, a progress screen, and a Binding Vow system.
+
+- Shibuya Incident: build Shibuya and play through the incident. Trains and an underground station included.
+
+How to install
+
+- Download the file and open it with Minecraft (it imports both packs).
+
+- Create or edit a world, and turn on both the Behavior Pack and the Resource Pack.
+
+- If the game asks, turn on the Beta APIs toggle in Experiments.
+
+- Join the world and get the phone item to begin.
+
+Requires a recent version of Minecraft Bedrock Edition (script API 1.15). Tip: if the add-on was installed before, remove the old version first.
+
+Notes
+
+- All in-game text is in English. A few pictures (some title banners and phone cards) still contain Japanese text.
+
+- Please report bugs in the comments.
+
+This is an unofficial fan project. Jujutsu Kaisen belongs to Gege Akutami, Shueisha and MAPPA. Not affiliated with Mojang or Microsoft.

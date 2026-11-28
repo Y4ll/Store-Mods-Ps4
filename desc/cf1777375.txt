@@ -1,0 +1,85 @@
+Aetheria Shaders Ultra Realistic Visuals & Atmosphere
+
+Compatible with Minecraft Bedrock (Render Dragon Engine 1.20 1.21+)
+
+Tired of dull colors and heavy shaders that crash your phone? Aetheria Shaders is a next-generation visual overhaul designed specifically for the Render Dragon engine. Experience vibrant Java-style biomes, crystal-clear tropical water with animated caustics, realistic round sun & moon phases, emissive glowing ores, and volumetric atmospheric fogall while maintaining a smooth 60+ FPS!
+
+Choose Your Tier (3 Separate Packs Included!)
+
+To make sure every player enjoys lag-free gameplay, we built 3 dedicated .mcpack versions:
+
+1. Aetheria Lite (Low-End / Potato Phones)
+
+- Best for: 2GB 4GB RAM Android, iOS, or budget laptops.
+
+- Key Features:
+
+- Maximum 60+ FPS performance lock (zero stutter).
+
+- Crystal-clear transparent cyan water (100% underwater visibility).
+
+- Lush Java-BSL green colormaps for grass and foliage.
+
+- HD circular glowing corona sun and realistic 8 moon phases.
+
+- Emissive glowing diamonds, emeralds, and gold ores.
+
+- Clean zero-lag horizon fog.
+
+2. Aetheria Medium (Balanced / Recommended)
+
+- Best for: 4GB 6GB RAM phones and mid-range devices.
+
+- Key Features:
+
+- Everything from Lite Edition.
+
+- Animated shimmering caustics on water surfaces.
+
+- Soft atmospheric horizon fog with warm golden dawn & sunset transitions.
+
+- Multi-layer realistic cloud mapping.
+
+- Enhanced ore bloom and deeper ambient contrast.
+
+3. Aetheria Ultra (Cinematic / Max Level)
+
+- Best for: 6GB+ RAM Flagship phones, iPads, Windows 10/11 PCs.
+
+- Key Features:
+
+- Everything from Lite & Medium Editions.
+
+- Volumetric morning mist and realistic atmospheric scattering.
+
+- Tropical water depth shading with specular light reflections.
+
+- Celestial Milky Way galaxy night sky with lunar corona haze.
+
+- Maximum emissive neon intensity on all underground ores.
+
+In-Game Highlights
+
+- Smooth Corona Sun: No more square boxes! Enjoy a natural circular glowing sun.
+
+- 8 Realistic Moon Phases: Full moon to crescent with cosmic night skies.
+
+- Glowing Ores: Never miss diamond or emerald veins in deep dark caves.
+
+- Crystal Clear Water: Ultra-transparent azure waters with moving caustic ripples.
+
+- Java Color Parity: Say goodbye to yellowish, dull Bedrock grass!
+
+- 100% Render Dragon Safe: Works on official vanilla Bedrock without patched APKs.
+
+How to Install
+
+- Download your preferred version (Aetheria_Lite.mcpack, Aetheria_Medium.mcpack, or Aetheria_Ultra.mcpack).
+
+- Tap / double-click the downloaded file Minecraft will import it automatically.
+
+- In Minecraft, go to Settings > Global Resources (or your World Resource Packs).
+
+- Activate Aetheria Shaders and put it at the very top of your active list.
+
+- Enter your world and enjoy the next-gen visuals!

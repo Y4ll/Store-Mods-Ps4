@@ -1,0 +1,121 @@
+Welcome to Golems Infinity! Enhance your Minecraft Bedrock experience with new Golems, each with a unique design and function.
+
+To learn more about the Golems in-game, craft the Golem Guidebook.
+
+The Guidebook can be crafted by combining a Book with a Carved Pumpkin or Jack o'Lantern.
+
+(The recipe is shapeless.)
+
+The Golem Guidebook has information about all the Golems in the Addon, and you can even view holograms of each Golem's structure using the Guidebook.
+
+GOLEMS:
+
+Note: Golems that are tameable are automatically tamed when built
+
+Emerald Golem:
+
+Utility Summary: Can be used to give yourself Hero of the Village without having to fight a raid.
+
+Emerald Golem Information:
+
+This is the structure for the Emerald Golem.
+
+Side View:
+
+Required Materials:
+
+1 Carved Pumpkin/Jack o'Lantern
+
+1 Emerald block
+
+1 Flower Pot
+
+Emerald Golem Statistics:
+
+Behavior: Passive
+
+Healable: No
+
+General Information:
+
+If you right-click on it while holding an Emerald, it consumes the Emerald and becomes Corrupted. When it becomes Corrupted, you receive the Hero of the Village effect. After thirty seconds the Emerald Golem returns to Normal. You can Corrupt the Emerald Golem only three times. Each time it gets Corrupted, the Hero of the Village effect gets stronger, but also shorter. After you corrupt the Emerald Golem a third time, something will happen...
+
+Quartz Golem:
+
+Utility Summary: Can be used to exchange Nether Quartz for Ores.
+
+Quartz Golem Information:
+
+This is the structure for the Quartz Golem.
+
+Side View:
+
+Required Materials:
+
+1 Carved Pumpkin/Jack o'Lantern
+
+1 Quartz block
+
+Quartz Golem Statistics:
+
+Behavior: Passive
+
+Healable: No
+
+General Information:
+
+You can trade with the Quartz Golem. If you give it Nether Quartz, it will give you any kind of Ore you seek. And thats pretty much it.
+
+Gold Golem:
+
+Utility Summary: Takes items received in Piglin trades and gives you Gold Nuggets in return.
+
+Gold Golem Information:
+
+This is the structure for the Gold Golem.
+
+Side View:
+
+Required Materials:
+
+1 Carved Pumpkin/Jack o'Lantern
+
+3 Gold blocks
+
+Gold Golem Statistics:
+
+Behavior: Neutral
+
+Healable: Yes; Gold Ingot
+
+General Information:
+
+The Gold Golem is hostile towards all mobs except Piglins, mobs wearing Gold Armor (Player included.), Golems that are partially made of Gold, and other Gold Golems. The Gold Golem can only sense targets within eight blocks of itself, however, if a Gold Golem starts attacking something, all other Gold Golems in a sixteen block area all run over to join the fight. If you have any items that a Piglin has given you (Like Soul Sand, Leather, Ender Pearls, Fire Charges, String, etc.) then you can right-click on a Gold Golem while holding that item and it will take your item and inspect it. Once it has inspected it, it will give you back a certain number of Gold Nuggets, depending on how rare the item you gave it was. Its like a Piglin refund! But just make sure to keep your Gold Armor on. If a Gold Golem sees you with your Armor off, it might keep attacking you, even if you put your Armor back on. Gold Golems can spawn naturally in the Nether. If you hold a Gold Ingot in your hand, Gold Golems will follow you. Gold Golems will follow Piglins and mobs wearing Gold Armor.
+
+Coal Golem:
+
+Utility Summary: Acts as a mobile Chest and Furnace, as well as providing light to see with.
+
+Coal Golem Information:
+
+This is the structure for the Coal Golem.
+
+Side View:
+
+Required Materials:
+
+1 Carved Pumpkin/Jack o'Lantern
+
+2 Coal blocks
+
+1 Furnace
+
+Coal Golem Statistics:
+
+Behavior: Passive
+
+Healable: Yes; Coal
+
+General Information:
+
+You can tame the Coal Golem using Coal. Once you tame it, the Coal Golem will follow you around. The Coal Golem also produces light for you. If you right-click on the Coal Golem while holding Raw Copper, Raw Iron, or Raw Gold, then it will smelt the Raw Ores for you. However, after 40 to 60 minutes of being spawned, the Coal Golem will run out of fuel, which means it cannot smelt Raw Ores or give off l

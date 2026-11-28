@@ -1,0 +1,16 @@
+Attention
+
+After careful consideration, I decided to stop maintaining Invisible Armor Model for Minecraft Bedrock. The main reason behind this is my lack of interest in Minecraft Bedrock and the overhead and pain of updating and testing this resource pack for Bedrock. I'm sorry for anyone who used this Bedrock port of Invisible Armor Model. Despite that, Invisible Armor Model will continue to be a Java Edition resource pack. You can find it on either Modrinth or CurseForge. Thank you!
+
+Description
+
+Invisible Armor Model is a resource pack for Minecraft Bedrock Edition that removes the visual model of armor. This includes every vanilla armor, except elytras and turtle shells. Keep in mind that other players may still be able to see armor as usual, since resource packs are client-side. Other than on Java Edition, armor trims on turtle shells will be invisible as well, and capes may float mid-air if you're wearing a chestplate. These issues are present due to limitations of resource packs.
+
+Features
+
+- Removes the visual model of vanilla armor (making them invisible)
+
+- Doesn't affect elytras, turtle shells, wolf and horse armor
+
+You play on Java Edition?
+Invisible Armor Model is officially distributed through Modrinth and CurseForge only!

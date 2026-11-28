@@ -1,0 +1,107 @@
+Minecraft But There Are Super OP Elemental Swords!
+
+About
+
+Welcome to the ultimate elemental combat expansion! This mod introduces 5 legendary Elemental Swords to your Minecraft world, each forged with unique elemental powers, passive buffs, dynamic combat abilities, and devastating area-of-effect attacks. Whether you are blasting enemies into the clouds, burying them alive, or siphoning their health into the void, this pack completely changes the way you fight, Also it's Achievement Friendly!
+
+Achievement Friendly
+
+Elemental Swords & Abilities
+
+1. Fire Sword
+
+- Passive Effect: Permanent Fire Resistance and immunity to lava damage.
+
+- Dash: Launches you 10 blocks forwards along with setting all mobs ablaze in your way!
+
+- 1st Power (Right-Click): Infernal Ascension Launches a concentrated flame burst that lifts surrounding mobs high into the sky, leaving them airborne and vulnerable.
+
+- 2nd Power (Sneak + Right-Click): Infernal Cataclysm Triggers a massive fiery detonation around the player, setting all nearby mobs ablaze.And turns mobs stepped on blocks into magma as well
+
+The magma block will disappear after a few seconds
+
+- 3rd Power (Sneak + Melee): Firefall Strike Hitting a target calls down an orbital meteor firefall from above that explodes on impact.
+
+2. Frost Sword
+
+- Passive Effect: Permanent Frost Walker, Water Breathing, and immunity to cold damage.
+
+- 1st Power (Right-Click): Glacial Spike Fires sharp ice projectiles that deal damage, slow down targets, and inflict Slowness IV.
+
+- 2nd Power (Sneak + Right-Click): Blizzard Surge Encases all surrounding enemies in a localized ice blizzard, freezing them in place for several seconds.
+
+- 3rd Power (Sneak + Melee): Frostbite Shatter Hitting a target freezes them solid in a block of ice and deals heavy shatter damage.
+
+The Ice cube will disappear after a few seconds
+
+3. Wind Sword
+
+- Passive Effect: Permanent Speed II, Jump Boost II, and complete immunity to fall damage.
+
+- 1st Power (Right-Click): Breeze Charge Shoots an explosive wind charge projectile that knocks targets far back.
+
+- 2nd Power (Sneak + Right-Click): Impact Slam Launches you straight into the air. When you land on the ground, it instantly triggers a massive shockwave blast that damages and launches nearby mobs.
+
+- 3rd Power (Sneak + Melee): Sky Launch Hitting any mob launches them straight up high into the clouds.
+
+4. Earth Sword
+
+- Passive Effect: Permanent Resistance II to absorb heavy incoming attacks.
+
+- 1st Power (Right-Click): Seismic Wave Spawns a traveling line of stone blocks that damages and violently knocks back foes.
+
+- 2nd Power (Sneak + Right-Click): Earthquake Shakes the ground, inflicting Nausea V, Slowness V, and continuous micro-shock damage to surrounding entities.
+
+- 3rd Power (Sneak + Melee): Sub-Earth Burial Teleports the target into the ground beneath their feet and places solid stone around their head to suffocate them.
+
+5. Dark Sword
+
+- Passive Effect: Permanent Night Vision and an automatic aura that blinds nearby hostile mobs.
+
+- 1st Power (Right-Click): Sonic Shriek Fires a powerful Warden sonic boom wave that pierces armor and knocks back everything in its path.
+
+- 2nd Power (Sneak + Right-Click): Eclipse Void Summons a darkness ring that blinds all surrounding mobs while draining their health to heal you.
+
+- 3rd Power (Sneak + Melee): Wither Drain Inflicts a continuous Wither II effect on hit targets while actively siphoning their health straight back into your health bar.
+
+Crafting & Recipes
+
+- Wind Sword Recipe:
+
+- Earth Sword Recipe:
+
+- Dark Sword Recipe:
+
+- Fire Sword Recipe:
+
+- Frost Sword Recipe:
+
+Cooldowns & Ability Timers
+
+Elemental Sword
+Right-Click Ability
+Sneak + Right-Click
+Sneak + Melee
+
+Fire Sword
+Dash (7s)
+Flame Trap (12s)
+Firefall (8s)
+
+Frost Sword
+Glacial Spike (3s)
+Blizzard Surge (10s)
+Frostbite Shatter (6s)
+
+Wind Sword
+Breeze Charge (2s)
+Impact Slam (8s)
+Sky Launch (5s)
+
+Earth Sword
+Seismic Wave (4s)
+Earthquake (15s)
+Sub-Earth Burial (10s)
+
+Dark Sword
+S

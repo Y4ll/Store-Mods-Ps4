@@ -1,0 +1,129 @@
+Take your Minecraft Bedrock survival experience to the next level with AurorianCraft: Insane Survival. This powerful add-on introduces a wide range of new items, mechanics and interactive systems, all carefully designed to bring a sense of realism and depth to the game.
+
+Whether youre gathering resources, crafting tools, or facing the harsh conditions of survival, every detail has been enhanced to feel more immersive and grounded. From visual effects to interactive elements, AurorianCraft transforms standard gameplay into a challenging and rewarding survival adventure.
+
+- Key Features:
+
+- Realism-focused systems that add depth and complexity to survival
+
+- A wide variety of custom items tailored for immersive gameplay
+
+- Interactive mechanics with visual feedback (VFX)
+
+- Fully integrated with Minecraft Bedrock Edition
+
+Curseforge
+
+MCPEDL
+
+Socials
+
+Discord
+
+Youtube
+
+- Requirements
+
+Upcoming Creator Experiment is necessary to play this addon
+
+This addon uses Player.Json, however it is not needed in order for the addon work. It just does the animal carrying system, meaning it can be deactivated with no problem.
+
+Version 1.26.50+
+
+~ Old Changelogs:
+
+- Changelog (drop 2.1)
+
+Added ducks.
+
+Increased drop rates for those ores: salpeter, lithium, aluminum, silver, tin.
+
+Removed addon's copper duo to vanilla drop 3.
+
+Debuffed the durabilities of those gears to match up better with vanilla copper's one: lithium, aluminum, silver, tin.
+
+Foundry cauldron can now be picken up. Cannot if it has metals inside.
+
+Added compatibility to the ore breaking script.
+
+Improvements and bug fixes.
+
+*Hotfix fixes a bug when breaking blocks
+
+- Changelog (drop 2.2)
+
+Added survival guide, a in-game guide book with detailed info.
+
+World rules changeable on survival guide:
+
+Lock Mode: Who can change the rules. If it's "everyone", any player can change the world rule. If it is "admins only", only players with the tag "admin" can acess this menu; best for servers/realms. If it's "nobody", it's permanently locked and nobody can change again; not recommended for now, more rules will be added soon. Default is "Everyone".
+
+Locked Inventory: determines if the player inventory will be locked(only hotbar will be unlocked) or not. Default is true.
+
+Updated and improved addon scripting for better performance.
+
+Retextured hammers.
+
+Renamed drying table to drying rack.
+
+New fiber gathering system: interact with grass block with empty hands while sneaking.
+
+Old method to get fibers now drops straw, used for tatch and fuel.
+
+String retextured.
+
+Retextured stone and flint(wooden) tools.
+
+Better knapping system: Interact with stone or flint on hard blocks while sneaking; then select the desired tool head.
+
+- Changelog (drop 2.3)
+
+Fixed many bugs related to scripting.
+
+Improved text formatting at guide book.
+
+Added a "go back" button for each category of guide book.
+
+Added 6 new animals:
+
+Turkey; pheasant; peacock; guineafowl; junglefowl; chicken
+
+Known issues: the dead animation of junglefowl and chicken is weirdly bugged.
+
+- Changelog (drop 2.4)
+
+Moved many script functions from commands to API methods. This reduces the lag and fixes issues that could occur on pc players.
+
+Added bonfires.
+
+Added firebows.
+
+Added torches.
+
+Added pit kilns.
+
+Added pottery items & system.
+
+Added phosphorus and sulphur ores and craftings.
+
+Removed foundry cauldron in order to the addition of the vessel.
+
+Hotfix:
+
+Fixed a bug where the loot obtained from the straw layers wasn't matching with the layer level
+
+Fixed a bug where interacting with a molten metal stack on a forge would get rid of the stack
+
+- Changelog (drop 2.5)
+
+- Improved stump system.
+
+- Axes now have tree capitator functionality with realistic tree chopping.
+
+- Many new carpentry items such as lumber, wooden buckets and barrels
+
+- new tool: saw.
+
+- Advanced Sleeping:
+
+- The Advanced Sleeping addon was implemented in AurorianCraft. Sneak and use the follow me emote on a comfortable block to sleep, and time, entities and blocks spe

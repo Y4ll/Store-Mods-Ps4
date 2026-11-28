@@ -1,0 +1,21 @@
+About:
+Do you hate the default glass with borders and want to clarify it? Better Glass is a resource pack that will give your glass a clearer, more transparent look and make your buildings look better.
+
+Features:
+- Makes your glass better and more transparent
+- Removes the border of the glass
+- Compatible with Vabriant Visuals
+Note:
+- If you are using another resource or texture pack, make sure you are activating the pack above the resource or texture pack
+- Make sure you download the latest version for a better experience
+
+Transparent Glass
+
+Borderless Glass
+
+Clear & Borderless Glass
+
+Thumbnail Shader Credits: HoneyStudios on Mcpedl/Curseforge
+Shader Link Here!
+
+Join our Discord for more support [Discord]

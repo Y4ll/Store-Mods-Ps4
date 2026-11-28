@@ -1,0 +1,43 @@
+ArachnoMod a.k.a. The Netherite Octoarachnopod Bedrock Edition
+
+(THAT Netherite Spider now on Bedrock)
+
+A boss-grade fight whichever face it wears: the netherite juggernaut packs 350 HP inside the stats of a full netherite armor suit; the mossy camo stalker runs 600 unarmored HP and hopes you never spot it every one of its legs repaints itself as the block it's standing on; the warped poison striker carries 500 HP and a venomous tarantula lunge; and the pitch-black HUNTER (400 HP, player-sized, dead silent) only moves when you're not looking. Kill it and it might just drop the netherite it's made of.
+
+ARACHNOPHOBIA WARNING
+
+This add-on is not kind to anyone with arachnophobia. Please read before installing. The spider is not a blocky vanilla mob: its eight legs are animated by a live inverse-kinematics simulation, so it moves, scurries, and plants each foot with unsettlingly lifelike, realistic spider motion the exact kind of movement arachnophobia responds to. It also:
+
+- hunts you it spots you from far away, stares you down, and charges;
+
+- is enormous up to ~16 blocks tall, towering over the trees as it closes in;
+
+- can be camouflaged the CAMO variant blends into the terrain and steps with the sound of the ground beneath it, so it can get very close before you notice it;
+
+- can pounce the POISON variant rears up with its front legs raised and lunges at you, like a real tarantula strike;
+
+- can stalk the pitch-black HUNTER follows you in total silence and only moves when you're not looking at it.
+
+There is no "cute mode." If realistic spider movement is a problem for you or the people you play with, consider hostileOnlyAtNight = true, lowering maxSize, or sitting this one out. You have been warned.
+
+Somewhere in your world, a spider is SPRINTING toward you at terrifying speed.
+
+This is the Bedrock Edition of ArachnoMod, the Java mod published as Netherite Octoarachnopod. It adds a single, relentless, procedurally animated spider that stalks players across the world. One roams at a time. It towers over the trees and charges in faster the farther away you are, then shrinks down as it closes for a 6-heart bite. Its eight legs are solved in real time with FABRIK inverse kinematics, running the same spider engine as the Java mod, so it walks, scurries, and clambers over any terrain like nothing else in Minecraft.
+
+But this isn't a tech demo for movement physics.
+
+It's a hunter.
+
+Features
+
+NOW ON MCPEDL! DOWNLOAD AND PLAY TODAY! Link
+
+- One spider, always hunting. Exactly one exists at a time. It wanders the world looking for the nearest player within its chase distance.
+
+- Wander / Alert / Chase AI. When no one's around, it calmly patrols its territory, pre-scanning every patrol route block by block so it plans around lava, water, chasms and cliff edges instead of tumbling into them. The instant it spots you, it freezes and snaps to face you one heart-stopping beat then charges, and keeps chasing until you truly escape (its give-up radius is wider than its detection radius, so it doesn't flicker at the edge). hostileOnlyAtNight makes it docile in daylight like a vanilla spider.
+
+- The hunt has pacing. The first spider arrives about a minute into a session. Slay it, and you've earned two full Minecraft days (40 min) of peace. Hide in Peaceful, and it returns one minute after peace ends but Peaceful can never cut a kill's cooldown short.
+
+- The CAMO variant. 25% of spiders are born with ACTIVE CAMOUFLAGE: every leg continuously repaints itself as the actual block it's standing on grass legs in the meadow, sand legs on the beach, see-through legs on glass changing leg by leg as it walks. It knows every vanilla block (over 1,300 of them). Its footsteps and landings play that block's own sound: it crunches on gravel, thuds on dirt, and goes whisper-quiet on wool.
+
+- The POISON variant. 20% of spawns, sheathed in the blue-teal of warped wart, its footsteps squishing like Nether fungus. In striking range it rears up, front legs raised 

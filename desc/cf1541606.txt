@@ -1,0 +1,69 @@
+About
+
+Craft and throw compact grenades and molotov cocktails for lightweight survival combat.
+
+Grenades adds stackable throwable weapons for Minecraft Bedrock. Grenades fly as custom 3D projectiles, play explosion effects and sound on impact, and deal balanced radial damage without breaking blocks. Molotov cocktails add a second option that breaks on impact, spreads fire around the hit area, and ignites nearby targets.
+
+Features
+
+- Adds a craftable Grenade item
+
+- Adds a craftable Molotov Cocktail item
+
+- Stacks up to 64
+
+- Crafting produces 16 grenades at a time
+
+- Molotov crafting uses common survival materials
+
+- Custom 3D grenade projectile
+
+- Custom flying molotov bottle projectile
+
+- Explosion sound and visual effects
+
+- Deals radial damage with distance falloff
+
+- Walls and solid cover reduce or block blast damage
+
+- Does not destroy blocks
+
+- Grenades do not start fires
+
+- Molotov cocktails spread fire and ignite nearby targets
+
+- 1-second throw cooldown to prevent spam
+
+How to use
+
+Craft grenades or molotov cocktails at a crafting table, equip them, then use/right-click to throw.
+
+Grenades explode on impact and damage nearby entities. The blast is safe for terrain and builds because block destruction is disabled.
+
+Molotov cocktails break on impact, scatter fire around nearby surfaces, and ignite entities near the hit area.
+
+Crafting
+
+Recipes use the ingredients and quantities shown below.
+
+Grenade
+
+Molotov Cocktail
+
+Molotov Cocktail (charcoal)
+
+Molotov Cocktail (sugar and paper)
+
+Notes
+
+Grenades are designed as a lightweight survival utility and combat item. They are weaker and smaller than TNT, but easier to carry and safe to use near structures.
+
+Molotov cocktails are intended for area denial and fire-based combat. They can start fires, so use them carefully near flammable builds.
+
+Blast damage is handled by script so it can respect distance and cover while keeping blocks intact.
+
+Requirements
+
+- Minecraft Bedrock Edition 1.26.30 or newer
+
+- No additional behavior pack dependency required

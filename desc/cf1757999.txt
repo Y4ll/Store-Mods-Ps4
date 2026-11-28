@@ -1,0 +1,11 @@
+Musket Era
+
+The Musket Era add-on enhances the realism of musket and flintlock pistol animations in Anh Em Steve's Villager Soldier 2 add-on.
+
+Apply add-on along with this: Villager Soldier 2 Version 3 The Rise - Minecraft Bedrock Addons - CurseForge
+
+It must be placed above the 'Villager Soldier 2' add-on like this:
+
+Powder keg
+
+The Powder Keg texture pack replaces the TNT textures with a barrel design.

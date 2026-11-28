@@ -1,0 +1,47 @@
+Blood and Mud brings WWI armored warfare to Minecraft Bedrock.
+
+Build your tanks, load your ammunition, and tear across the battlefield in the steel giants of the First World War. Blood and Mud puts you in command of legendary machines, from the Renault FT, British Mark IV, and German A7V to the newly arrived Mark C Hornet, Mark A Whippet, K-Wagen, and enormous Tsar Tank.
+
+WARNING! : THE HMS TIGER BATTLECRUISER IS NOT MOBILE SAFE YET. IT MAY CAUSE YOUR GAME TO LAG IF YOU SPAWN IT IN ON A LOW-TIER DEVICE. IT IS A TRULY ENORMOUS, WORLD RECORD BREAKING BATTLECRUISER.
+
+Update!
+
+Heres what just rolled onto the battlefield:
+
+The addons first 5 firearms: the SMLE Mk III Infantry rifle, The MP18, Luger, Gewehr 98, and Mosin Nagant. Boots in the mud. Rifle in hand. Youre part of the fight now.
+
+The Tank Hangar Machine with loads of features including storing tanks, deploying tanks, repairing tanks, transporting tanks, locating tanks, and adding livery (only one livery for the time being)
+
+A brand new custom shader!
+
+Landmines and a Remote Detonator. Give enemy tank crews a very good reason to watch where they drive.
+
+A dedicated Landmine Assembly Machine. Put the new mine components to work and assemble something guaranteed to ruin someones afternoon.
+
+Four new tanks: the Mark C Hornet, Mark A Whippet, K-Wagen, and Tsar Tank. From compact killing machines to engineering decisions that probably needed a second opinion. Ever wondered what the TSAR tank would've looked like if it actually made it off of the chalkboard and into the battlefield? Find out!
+
+New ammunition types for the tanks. An expanded arsenal to keep all that armor earning its place on the battlefield.
+
+The enormous HMS Tiger Battlecruiser (Beta) Bring naval firepower into the war aboard a ship built on an absolutely unreasonable scale. THE BATTLECRUISER IS STILL BETA! THERE ARE CERTAIN UNRESOLVED BUGS WITH IT, WE ARE WORKING TO IMRPOVE IT.
+
+A custom HMS Tiger Naval Guide. A detailed handbook with its own custom UI, covering anchoring, piloting with the helm, unanchoring, and firing the turrets with the lanyard.
+
+A complete inventory overhaul. Added items are now grouped and labeled by country of origin, with a dedicated INT. group for international equipment. Finding your gear just got a whole lot easier.
+
+Thank you to everyone who has downloaded, played, reported bugs, and stuck around while this update took shape.
+
+Made by Ballblaster_Studios x Dyfedian
+
+JOIN the Discord for events, updates, and direct votes on the future of Blood and Mud! Link on right panel near download button.
+
+If you don't like historically accurate tank speed, try applying the track grease to your tanks to speed them up for a short period. Just don't get caught greasing your tank in the open...
+
+(UPDATE!: Uniforms are now in the game for 3 major players in WWI...)
+
+This addon contains one packaged addon file with both the resource and behavior packs in it. Do not unzip the file. Double tap the file to launch it in Minecraft, or if on mobile, simply open it in Minecraft. The addon will automatically import the BP and RP packs. Activating the BP or RP under the addon tab inside your world edit page in Minecraft will automatically activate it's counterpart.
+
+These were the early days of armored warfare, and you can see it in every design. The FTs compact hull and rotating turret, the Mark IVs massive tracks and side-mounted guns, and the A7Vs towering armored body all have their own appeal. If you love early armor, theres plenty here to appreciate between fights.
+
+Once the shooting starts, youll have more to think about than the rivets. Bring enough ammunition, watch your tanks durability, and pay attention to where youre driving. Heavy armor is useful, but you still need room to maneuver and a good position to fire from.
+
+Detailed models, PBR textures, animated components, and working weapons give these machines the presence they deserve. Gloomy lighting and reworked terrain carry that wartime atmo

@@ -1,0 +1,119 @@
+OffHand-On-Bedrock
+
+Java-style offhand for Minecraft Bedrock. Use your offhand for weapons, projectiles, potions, food, tools and blocks, with a custom OffHand HUD. Works on touch, controller and PC keyboard. Over 1,400 items supported.
+
+Requires Minecraft Bedrock 1.26.50 or later.
+
+Achievement friendly: this addon does not disable achievements, and /f works without cheats.
+
+What's new in V1.5.0
+
+- Bow, Spear and Trident in the OffHand (Throw, Riptide, Loyalty)
+
+- Almost instant swapping: the cooldown used to be 10 ticks (0.5 seconds)
+
+- New OffHand blocks and items: Hoppers, Item Frames, Lingering Potions
+
+- Dynamic Light on more items
+
+- New item tooltips in the OffHand slot (Minecraft 26.50+)
+
+See the Files tab for the full changelog.
+
+Installation
+
+- Download the latest OffHand-On-Bedrock-V1.5.0.mcaddon and open it. It imports 3 packs: Behavior Pack, Resource Pack and Assets Pack.
+
+- Create or edit a world.
+
+- Under Behavior Packs, activate the OffHand Behavior Pack.
+
+- Under Resource Packs, activate the OffHand Resource Pack and the Assets Pack.
+
+- Put a supported item in your OffHand and use it.
+
+Make sure all 3 packs are activated, exactly as shown above, or the HUD icons and visuals will not work.
+
+Swap
+
+Swap your Main Hand and OffHand in one tap, now almost instant.
+
+Touch: tap the OffHand slot. With an empty OffHand, tap the red lined area shown in the image.
+
+Empty OffHand:
+
+With an item in the OffHand:
+
+Controller: double-press Sneak (B on Xbox, Circle on PlayStation).
+
+PC / keyboard: use the /f command (no cheats needed), or bind it to a Command Macro in Settings Controls Keyboard & Mouse.
+
+Left-handed players: select the Left Handed Inventory subpack in the Resource Pack settings to move the OffHand slot to the other side.
+
+The result, with the OffHand slot on the other side of the hotbar:
+
+Weapons
+
+Bow
+
+Hold to draw, release to shoot, with vanilla pull timing and a smooth FOV zoom.
+
+Bow zoom setup: run /setfov <30-110> (or /offhand:setfov) and enter the same value as your in-game FOV slider, so the zoom matches. It works for every player and does not need cheats.
+
+Spear
+
+Hold to charge, then move into mobs, like vanilla.
+
+Trident
+
+Throw the trident, Riptide through water or rain, or let Loyalty bring it back to your hand.
+
+Projectiles
+
+Most projectiles work from the OffHand: Wind Charge, Ender Pearl, Splash and Lingering Potions and more, with vanilla power.
+
+Consumables
+
+Eat and drink from the OffHand while your Main Hand stays ready. It works with any item in your Main Hand, or an empty hand, as long as that item is not in use. Includes a third-person eating animation. Potions are supported too.
+
+First person
+
+Third person
+
+Blocks
+
+Place any vanilla block with your OffHand, with the first-person render fixed.
+
+Place blocks in mid-air, just like normal Bedrock Edition placing.
+
+Tools and Dynamic Light
+
+Strip logs with an Axe, till dirt with a Hoe, or turn dirt into a path with a Shovel, straight from the OffHand. Dynamic Light now works on more light-emitting items.
+
+Fly with a Firework
+
+Use a Firework Rocket from the OffHand while gliding, even with an empty Main Hand, with vanilla boost speed.
+
+Supported items (1,400+)
+
+Foods, projectiles, armor, bow, spears, trident, blocks and more.
+
+Not added yet (WIP)
+
+Crossbow, Spyglass, Goat Horn, Fishing Rod, Shears, Clock, Compass, Books and more. See Not-Added-Yet.md inside the packs for the full list.
+
+Links
+
+- Discord: https://discord.com/invite/nzM6V2aVV
+
+- YouTube: https://www.youtube.com/@BrineFlashYT
+
+Credits
+
+- Created by BrineFlashYT
+
+- Assets Pack textures derived from McIcons by ccLeaf (ccvaults.com)
+
+- Wool and concrete slab and stair icons, and Stained Glass Pane icons, rendered by BrineFlashYT
+
+Independent community project. Not affiliated with or endorsed by Mojang Studios or Microsoft.

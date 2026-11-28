@@ -1,0 +1,92 @@
+Mo' Apples More apples. More adventure.
+
+Turn your Minecraft Bedrock world into a colorful orchard! Mo' Apples adds 8 special apples, 9 tree varieties, crafting recipes, renewable fruit harvesting and an automatic Orchard Harvester. Explore, grow your own trees and choose the apple effects that suit your adventure.
+
+Created by CROMOS.GG. YouTube: Cromos GG | CurseForge: CromosGG. In-game names support English, Portuguese and Spanish, following your Minecraft language setting.
+
+Eight apples with different effects
+
+Apple
+Effects
+
+Iron Apple
+Resistance I 60 seconds.
+
+Copper Apple
+Speed I and Haste I 60 seconds.
+
+Redstone Apple
+Haste II 90 seconds.
+
+Lapis Apple
+Night Vision 180 seconds.
+
+Diamond Apple
+Resistance II 90 seconds; Absorption II 120 seconds.
+
+Emerald Apple
+Regeneration II 30 seconds.
+
+Netherite Apple
+Fire Resistance 180 seconds; Resistance II and Absorption III 120 seconds.
+
+Rainbow Apple
+Regeneration III 45 seconds; Absorption IV 180 seconds; Resistance III, Strength II and Speed II 120 seconds; Fire Resistance 300 seconds.
+
+All special apples can be eaten even when your hunger bar is full. The Rainbow Apple is the most powerful apple in the addon!
+
+Craft your apples
+
+Place one common apple in the center of a crafting table and surround it with eight matching materials to craft one special apple:
+
+- Iron: 8 iron ingots.
+
+- Copper: 8 copper ingots.
+
+- Redstone: 8 redstone dust.
+
+- Lapis: 8 lapis lazuli.
+
+- Diamond: 8 diamonds.
+
+- Emerald: 8 emeralds.
+
+- Netherite: 8 netherite ingots.
+
+All 18 recipes are unlocked from the start: 8 apples, 9 saplings and the Orchard Harvester. If recipes are hidden while you lack ingredients, turn off the recipe book's craftable-only filter.
+
+Rainbow Apple and matching saplings
+
+Rainbow Apple: combine one Iron, Copper, Redstone, Lapis, Diamond, Emerald and Netherite Apple with one golden apple and one common apple. This is a shapeless crafting-table recipe: ingredient order does not matter. It produces one Rainbow Apple.
+
+Any apple sapling: combine one special apple + one vanilla oak sapling at a crafting table. You receive one sapling matching that apple, including Rainbow!
+
+Common Apple Tree
+
+Grow a renewable supply of regular vanilla apples! Combine one regular apple + one vanilla oak sapling in a shapeless crafting-table recipe to obtain the Common Apple Sapling. Plant and harvest it like the special varieties. Its fruit regrows in roughly 6075 seconds while the area is loaded.
+
+The Common Apple Tree is obtained through crafting; it is not added to natural world generation in this version. The eight special tree varieties retain their existing generation settings.
+
+Where do the trees generate?
+
+Natural generation is configured for plains and forest biomes in the Overworld. Each variety has its own colored leaves and matching fruit. Netherite and Rainbow trees are the rarest; Netherite trees are configured for the Overworld, rather than the Nether.
+
+Existing worlds: explore terrain that has not been generated yet, or create a new world with both addon packs enabled. Trees are not added retroactively to chunks you have already generated. Placement depends on available space and terrain; not every eligible chunk will contain a tree.
+
+Natural generation uses a 7% placement attempt chance per eligible chunk. Terrain and available space can prevent placement.
+
+Grow a renewable orchard
+
+- Craft a matching apple sapling.
+
+- Plant it on a supported dirt or grass block.
+
+- Leave a clear 5 6 5 space around the sapling.
+
+- Use bone meal for immediate growth, or wait for natural growth while the area is loaded.
+
+- Interact with a ripe leaf block to harvest one apple.
+
+- Fruit regrows while the area is loaded. Bone meal can also ripen an empty leaf block.
+
+Regrowth intervals increase with apple type, from roughly 11.25 minutes for Iron to 810 minutes for Rainbow. Breaking apple leaves has a 15% chance to drop a matching sapling. Harvest before breaking the leaves! Custom leaves do not currently de

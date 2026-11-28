@@ -1,0 +1,133 @@
+The Titans Mod Recreated for Bedrock!
+
+This add-on brings Witherzilla, the legendary final boss from The Titans Mod, into Minecraft Bedrock Edition!
+
+This is not a normal Wither, and it is definitely not a normal boss fight. Witherzilla is an enormous, reality-breaking god designed to be the closest Bedrock recreation of the original Java Witherzilla possible. He uses his legacy model, textures, animations, sounds and iconic appearancerebuilt with modern Bedrock JavaScript APIs and completely custom behavior.
+
+Witherzilla can render from thousands of blocks away, summon entire armies of Advanced Withers, erase other entities using multicoloured Ur-Lightning, fire gigantic Omega Skulls, resist commands and even hold conversations with players through Minecraft chat.
+
+You are not expected to defeat him.
+
+You are expected to survive him.
+
+Why This Witherzilla Is Different
+
+- Designed to be the closest Bedrock recreation of the original Java Witherzilla.
+
+- Visible from thousands of blocks awayeven beyond normal entity render distance.
+
+- Enormous legacy-inspired model with a moving blue Omega Shield.
+
+- Custom animated boss bar based on the original Titans Mod.
+
+- Interactive dialogue system that lets you speak directly to Witherzilla.
+
+- Near-impossible immortality capable of resisting damage, commands and other add-ons.
+
+- Multicoloured Ur-Lightning that can completely erase other entities.
+
+- Gigantic Omega Skulls dealing up to 1,000,000 damage.
+
+- Automatically creates an army of up to 100 Advanced Withers.
+
+- Custom legacy voice lines, ambient sounds, hurt sounds and death dialogue.
+
+- Independent head movement inspired by the vanilla Wither.
+
+- Custom 3D spawn egg.
+
+- Thunderstorms, camera shaking and apocalyptic visual effects.
+
+This image shows Witherzilla from 2000 blocks away
+
+Witherzillas Attacks
+
+Ur-Lightning Entity Erasure
+
+Witherzillas most powerful ability is Ur-Lightning.
+
+Any unprotected mob or modded boss that enters his enormous detection radius can be instantly struck by normal lightning and seven different colours of Ur-Lightning.
+
+Ur-Lightning does not simply deal damage. At full power, it attempts to completely remove its victim from existence, bypassing:
+
+- Health
+
+- Armor
+
+- Resistance
+
+- Damage sensors
+
+- Totems
+
+- Death animations
+
+- Conventional immortality
+
+- Most custom add-on protection
+
+This makes Witherzilla an incredibly powerful tool for testing supposedly invincible custom bosses.
+
+The Omega Skull
+
+Witherzilla fires a gigantic, glowing Omega Skull from his centre head every 15 seconds while he has a target.
+
+The Omega Skull features:
+
+- A moving, translucent blue Omega aura
+
+- Perfect target tracking
+
+- Approximately 1,000,000 impact damage
+
+- A gigantic explosion
+
+- Heavy terrain destruction
+
+- An enormous custom model
+
+- Custom Wither firing audio
+
+The projectile is intentionally slower than a normal Wither Skull, giving you just enough time to understand what is about to erase you.
+
+Advanced Wither Army
+
+Witherzilla constantly creates Advanced Withers, even when he has no target.
+
+He summons 10 every five seconds until his army reaches 100.
+
+Every Advanced Wither has:
+
+- 50,000 health
+
+- Significantly increased movement speed
+
+- Powerful explosive Wither Skulls
+
+- Independent side-head targeting
+
+- Projectile immunity
+
+- Explosion immunity
+
+- Potion-effect immunity
+
+- No vulnerable second phase
+
+- A large explosion upon death
+
+- Custom legacy-inspired textures and animations
+
+Advanced Withers remain near Witherzilla and will not attack other members of his army.
+
+Reality-Breaking Lightning Storms
+
+At full power, two permanent Ur-Lightning storms appear beside Witherzilla. These create constant multicoloured lightning strikes purely to make his arrival feel as apocalyptic as possible.
+
+These effects can be disabled using Optimized Mode.
+
+Witherzillas Mechanics
+
+Extreme-Distance Rendering
+
+Witherzilla uses a special extreme-distance rendering system that allows him to remain visible from thous

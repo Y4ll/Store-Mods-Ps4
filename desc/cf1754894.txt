@@ -1,0 +1,181 @@
+ACD More Tools and Armor
+
+12 new armor sets, full tool sets, spears and an endgame Sculk tier, all made to feel like vanilla Bedrock.
+
+It has adaptation to Actions and Stuff with own textures like original, show spoiler to see them.
+
+ACTIONS & STUFF STYLE
+
+WOODEN SET
+
+STONE SET
+
+COAL SET
+
+LAPIS LAZULI SET
+
+REDSTONE SET
+
+AMETHYST SET
+
+EMERALD SET
+
+QUARTZ SET
+
+RESIN SET
+
+OBSIDIAN SET
+
+PRISMARINE SET
+
+SCULK SET
+
+The armor renders like vanilla on players, mobs (they and armor stands. Ther're like vanilla ones, They can be found on estructure's loot on chests, etc
+
+ALL 12 SETS
+
+WOODEN SET
+
+STONE SET
+
+COAL SET
+
+LAPIS LAZULI SET
+
+REDSTONE SET
+
+AMETHYST SET
+
+EMERALD SET
+
+QUARTZ SET
+
+RESIN SET
+
+OBSIDIAN SET
+
+PRISMARINE SET
+
+SCULK SET
+
+Features
+
+- 12 armor sets, each with its own special protection
+
+- Sword, pickaxe, axe, shovel, hoe and spear for 10 materials
+
+- Spears that work exactly like vanilla spears
+
+- Sculk tier: 3D Warden-style armor, dynamic light-blue glow and tool abilities
+
+- New gear as loot in structures and on zombies, skeletons and drowned
+
+- Translated into 19 languages
+
+Armor Sets
+
+Each armor piece reduces one type of damage by 20%. A full set reduces it by 80%.
+
+Wooden: fall damage and flying into walls
+
+Stone: falling blocks, anvils, dripstone and suffocation
+
+Coal: freezing
+
+Lapis: magic and Wither
+
+Redstone: projectiles and fireworks
+
+Amethyst: Warden sonic boom and lightning
+
+Emerald: illagers (pillagers, vindicators, evokers, vexes, ravagers...)
+
+Quartz: fire, lava, magma blocks and campfires
+
+Resin: contact damage, creakings and bees
+
+Obsidian: explosions
+
+Prismarine: drowning, guardians and drowned
+
+Sculk: the Warden
+
+Redstone Boots
+
+With redstone boots on, you become a walking pressure plate. Your steps send a small redstone signal that turns on lamps, doors, pistons, dispensers and wires next to your feet or touching the block you're standing on.
+
+Tools and Spears
+
+Coal, lapis, redstone, amethyst, emerald, quartz, resin, obsidian, prismarine and sculk each have a sword, pickaxe, axe, shovel, hoe and spear.
+
+- Every tool can be enchanted and repaired with its material.
+
+- Their craft is exactly the same of vanilla ones.
+
+Examples,
+
+And lot more, but I don't want to screenhot.
+
+THEY ARE EXACLY RHE SAME THAT VANILLA ONES (only changes the mineral or block)
+
+Sculk: The Endgame Tier
+
+Stronger than netherite and inspired by the Warden.
+
+Armor
+
+- 3D design with glowing details, rib bones on the chestplate and horns
+
+- Dynamic light-blue glow that lights up the area around you as you move.
+
+- With Vibrant Visuals, the light is real light blue
+
+Tools
+
+- Sword: 9 damage, 6-block reach, slows enemies
+
+- Axe: fells the whole tree
+
+- Pickaxe: mines the whole ore vein (Silk Touch mines normally)
+
+- Shovel and Hoe: work in a 3x3 area
+
+- Abilities turn off while sneaking or in Creative
+
+Extra
+
+- All sculk items are fire resistant and don't burn in lava
+
+How to Get Sculk Gear
+
+1. Sculk Ingot
+
+Craft it with 4 Echo Shards and 4 Sculk (shapeless).
+
+2. Sculk Upgrade Smithing Template
+
+Find it in Ancient City chests.
+
+You can duplicate it on a crafting table: put the template in the top middle, an Echo Shard in the center and 7 Sculk blocks around them. You get 2 templates.
+
+3. Upgrade from Netherite
+
+On a crafting table, place in a row: Template + Netherite piece + Sculk Ingot.
+
+Tip: hold the netherite piece, shift and right-click a Smithing Table with a template and an ingot in your inventory. This keeps enchantments, name and durability.
+
+4. Duplicate Sculk Ingots
+
+Put a Sculk Ingot in the top middle, a Netherite Ingot in the center and 7 Sculk blocks around them. You get 2 Sculk Ingots.
+
+Exploration and Mobs
+
+- New gear appears as loot in most structures. Wood and stone are common; the rest are rare.
+
+- Village weaponsmiths and armorers often have emerald gear.
+
+- Zombies, skeletons and drowned can spawn wearing the new armor and holding the new weapons, and can drop what they wear.
+
+Requirements
+
+Minecraft Bedrock 1.26.10 o
