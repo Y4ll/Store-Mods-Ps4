@@ -250,7 +250,7 @@ def local_entries(old):
         key = "loc_" + hashlib.md5(fn.encode("utf-8")).hexdigest()[:12]
         e = {
             "name": name[:90],
-            "summary": (desc or "Pack propio de McStore")[:200],
+            "summary": (desc or "Pack propio de McStore")[:100],
             "file": fn[:90],
             "url": "%s/%s" % (ADDONS, urllib.parse.quote(fn)),
             "size": os.path.getsize(path),
@@ -431,7 +431,7 @@ def main():
                     shot_urls[img] = [u for u in su if u][:3]
                 items.append({
                     "name": m["name"],
-                    "summary": summary[:200],
+                    "summary": summary[:100],  # la app solo acepta catalogos de hasta 2 MB
                     "file": unique_name(m["id"], f["fileName"]),
                     "url": forge_url(f),
                     "size": f.get("fileLength", 0),
