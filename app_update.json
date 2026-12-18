@@ -1,1 +1,1 @@
-[{"name": "13.3", "summary": "arreglo: la app volvia a salir con 'respuesta demasiado grande' y cortaba el catalogo en 2500; ahora cabe y carga los 4324 packs", "url": "McStore.pkg", "size": 6619136}]
+[{"name": "13.4", "summary": "arreglo: error 'sin respuesta (0x8095177F)' al descargar: reintenta y prueba el otro servidor de CurseForge (mediafilez)", "url": "McStore.pkg", "size": 6619136}]
