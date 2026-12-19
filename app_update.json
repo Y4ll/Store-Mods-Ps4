@@ -1,1 +1,1 @@
-[{"name": "14.0", "summary": "arreglo: avisa al instalar si el addon usa scripts o necesita otro pack que falta", "url": "McStore.pkg", "size": 6619136}]
+[{"name": "14.1", "summary": "arreglo urgente: la comprobacion de tamano fallaba en la PS4 (leia 8 bytes) y bloqueaba la instalacion", "url": "McStore.pkg", "size": 6619136}]
