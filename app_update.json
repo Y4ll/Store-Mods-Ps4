@@ -1,1 +1,1 @@
-[{"name": "13.7", "summary": "arreglo: los .mcpack se instalan extraidos en carpeta (antes se copiaba el archivo y Minecraft lo mostraba roto con X)", "url": "McStore.pkg", "size": 6619136}]
+[{"name": "13.8", "summary": "arreglo: packs con client_data o modulos raros ya no se omiten en silencio y se avisa de los que no se instalan", "url": "McStore.pkg", "size": 6619136}]
