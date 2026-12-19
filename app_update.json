@@ -1,1 +1,1 @@
-[{"name": "13.8", "summary": "arreglo: packs con client_data o modulos raros ya no se omiten en silencio y se avisa de los que no se instalan", "url": "McStore.pkg", "size": 6619136}]
+[{"name": "13.9", "summary": "arreglo: comprueba cada archivo instalado y guarda registro en instalado.txt para ver que falta", "url": "McStore.pkg", "size": 6619136}]
