@@ -1,1 +1,1 @@
-[{"name": "13.6", "summary": "arreglo: menos memoria al abrir McStore y registro del paso de arranque", "url": "McStore.pkg", "size": 6619136}]
+[{"name": "13.7", "summary": "arreglo: los .mcpack se instalan extraidos en carpeta (antes se copiaba el archivo y Minecraft lo mostraba roto con X)", "url": "McStore.pkg", "size": 6619136}]
