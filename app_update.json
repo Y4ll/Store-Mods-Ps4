@@ -1,1 +1,1 @@
-[{"name": "13.9", "summary": "arreglo: comprueba cada archivo instalado y guarda registro en instalado.txt para ver que falta", "url": "McStore.pkg", "size": 6619136}]
+[{"name": "14.0", "summary": "arreglo: avisa al instalar si el addon usa scripts o necesita otro pack que falta", "url": "McStore.pkg", "size": 6619136}]
