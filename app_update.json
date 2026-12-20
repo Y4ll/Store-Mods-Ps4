@@ -1,1 +1,1 @@
-[{"name": "14.4", "summary": "arreglo: al instalar borra la copia vieja del mismo pack y los .mcpack sueltos, como al importar en PC y movil", "url": "McStore.pkg", "size": 6619136}]
+[{"name": "14.5", "summary": "arreglo: mas memoria para SSL/HTTP, el error 0x809517D5 es falta de memoria de SSL", "url": "McStore.pkg", "size": 6619136}]
