@@ -21,6 +21,13 @@ Minecraft (Bedrock) mod store and PS4 homebrew, with its own server and in-app u
 | `MCSTORE_UP_MAX` | Maximo de subidas por minuto por IP (por defecto 20) |
 | `GITHUB_TOKEN` | Token para el modo creador (publicar al catalogo) |
 | `CF_API_KEY` | Clave de CurseForge para el catalogo en linea |
+| `MCSTORE_REQ_MAX` | Maximo de peticiones por minuto y por IP (por defecto 600) |
+| `MCSTORE_MAX_TOTAL_MB` | Tope total de la carpeta `files/` (por defecto 2048) |
+| `MCSTORE_MAX_DL_MB` | Tope por archivo bajado de internet (por defecto 300) |
+| `MCSTORE_HOST` | `127.0.0.1` para aceptar solo conexiones de la misma maquina (por defecto `0.0.0.0`) |
+| `MCSTORE_CERT` / `MCSTORE_CERT_KEY` | Activan HTTPS opcional (el cliente tiene que soportarlo) |
+
+Las subidas revisan que el contenido coincida con la extension (zip valido, cabecera ELF/PKG), limitan el tamano (80 MB por archivo) y bloquean la IP tras demasiados intentos fallidos de clave.
 
 ## Licencia y credito / License and credit
 

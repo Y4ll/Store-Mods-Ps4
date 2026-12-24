@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8">
+<html lang="es"><head><meta http-equiv=Content-Security-Policy content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.github.com; img-src data:; base-uri 'none'; form-action 'none'"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>McStore - Publicar packs</title>
 <style>
@@ -63,7 +63,7 @@ go.onclick=async function(){
  if(!store.get('tok')){$('cfg').open=true;t.innerHTML='<span class=er>Falta el token (abre Configuracion).</span>';return}
  go.disabled=true;t.textContent='';var okN=0;
  for(var i=0;i<f.files.length;i++){var d=l.children[i];
-  try{await one(f.files[i],d);d.className='f ok';okN++}catch(e){d.className='f er';d.insertAdjacentHTML('beforeend','<br>'+String(e.message||e))}}
+  try{await one(f.files[i],d);d.className='f ok';okN++}catch(e){d.className='f er';d.appendChild(document.createElement('br'));d.appendChild(document.createTextNode(String(e.message||e)))}}
  t.innerHTML=okN?'<b class=ok>Listo ('+okN+'). En 1-2 minutos estaran en el catalogo; en la PS4 pulsa Options para recargar.</b>':'<span class=er>No se publico nada.</span>';
  go.disabled=false};
 </script></body></html>

@@ -15,13 +15,16 @@ Fuentes (combinables): carpeta files/, catalog.json y CurseForge (export CF_API_
 gratis en https://console.curseforge.com). Para las miniaturas:  pip install pillow
 Uso:  python3 server.py [puerto]   (por defecto 8080)
 """
+import hmac
 import html
 import io
 import json
 import math
 import os
 import re
+import secrets
 import shutil
+import ssl
 import struct
 import sys
 import threading
@@ -37,6 +40,8 @@ try:
     from PIL import Image
 except ImportError:  # sin Pillow no hay miniaturas, todo lo demas funciona
     Image = None
+else:
+    Image.MAX_IMAGE_PIXELS = 20_000_000  # rechaza imagenes gigantes (anti decompression bomb)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FILES_DIR = os.environ.get("MCSTORE_FILES", os.path.join(HERE, "files"))
@@ -45,7 +50,7 @@ CACHE_DIR = os.environ.get("MCSTORE_CACHE", os.path.join(HERE, "cache"))
 CF_KEY = os.environ.get("CF_API_KEY", "")
 CF_BASE = os.environ.get("CF_API_BASE", "https://api.curseforge.com")
 CF_GAME_ID = int(os.environ.get("CF_GAME_ID", "78022"))  # Minecraft Bedrock
-VERSION = "13.2"
+VERSION = "13.3"
 PAGE_SIZE = 16
 EXTS = (".mcpack", ".mcaddon", ".mcworld", ".mctemplate", ".zip", ".elf", ".pkg", ".bin")
 PACK_EXTS = (".mcpack", ".mcaddon", ".mcworld", ".mctemplate")
@@ -62,6 +67,17 @@ _inflight = {}  # clave -> Event (evita trabajos repetidos)
 _up_rate = {}   # ip -> [timestamps] (rate limit de subidas)
 _UP_MAX = int(os.environ.get("MCSTORE_UP_MAX", "20"))  # max subidas por ventana
 _UP_WIN = 60                                            # ventana en segundos
+_req_rate = {}  # ip -> [timestamps] (rate limit general de lecturas)
+_REQ_MAX = int(os.environ.get("MCSTORE_REQ_MAX", "600"))  # max peticiones por minuto y por IP
+_bad_auth = {}  # ip -> [timestamps] (intentos fallidos de clave)
+_AUTH_MAX = 10                                           # fallos permitidos cada 10 min
+MAX_UPLOAD = 80 * 1024 * 1024                            # tope por archivo subido
+MAX_TOTAL = int(os.environ.get("MCSTORE_MAX_TOTAL_MB", "2048")) * 1024 * 1024  # tope total de files/
+MAX_DOWNLOAD = int(os.environ.get("MCSTORE_MAX_DL_MB", "300")) * 1024 * 1024   # tope de bajadas externas
+MAX_UNZIP = 1024 * 1024 * 1024                           # tope de tamano descomprimido (anti zip bomb)
+ALLOWED_UP = (".mcpack", ".mcaddon", ".mcworld", ".mctemplate", ".zip", ".elf", ".pkg", ".bin")
+ZIP_EXTS = (".mcpack", ".mcaddon", ".mcworld", ".mctemplate", ".zip")
+MAGIC = {".elf": b"\x7fELF", ".pkg": b"\x7fCNT"}       # cabeceras reales de los formatos de la PS4
 
 
 def fold(s):
@@ -98,6 +114,58 @@ def once(key, fn):
         with _lock:
             _inflight.pop(key, None)
         ev.set()
+
+
+def rate_ok(table, ip, limit, window):
+    """True si la IP no se paso del limite. Limpia IPs viejas para no crecer sin fin."""
+    now = time.time()
+    with _lock:
+        if len(table) > 2000:
+            for k in [k for k, v in table.items() if not v or now - v[-1] > window]:
+                table.pop(k, None)
+        times = [t for t in table.get(ip, []) if now - t < window]
+        if len(times) >= limit:
+            table[ip] = times
+            return False
+        times.append(now)
+        table[ip] = times
+        return True
+
+
+def safe_name(name):
+    """Nombre de archivo seguro para cabeceras HTTP (sin comillas, saltos de linea ni raros)."""
+    return re.sub(r"[^A-Za-z0-9._ -]", "_", name or "") or "descarga"
+
+
+def copy_limited(src, dst, limit):
+    """Copia src a dst y aborta si pasa de limit bytes (evita llenar el disco con bajadas gigantes)."""
+    total = 0
+    while True:
+        chunk = src.read(262144)
+        if not chunk:
+            return total
+        total += len(chunk)
+        if total > limit:
+            raise ValueError("archivo demasiado grande")
+        dst.write(chunk)
+
+
+def zip_is_safe(z):
+    """Rechaza zips con demasiadas entradas o que al descomprimir pesan demasiado."""
+    infos = z.infolist()
+    return len(infos) <= 20000 and sum(i.file_size for i in infos) <= MAX_UNZIP
+
+
+def files_dir_size():
+    total = 0
+    try:
+        for n in os.listdir(FILES_DIR):
+            p = os.path.join(FILES_DIR, n)
+            if os.path.isfile(p):
+                total += os.path.getsize(p)
+    except OSError:
+        pass
+    return total
 
 
 # ---------------------------------------------------------------- CurseForge
@@ -263,7 +331,7 @@ def _thumb_source(mid):
         try:
             with zipfile.ZipFile(kv[1]) as z:
                 for n in z.namelist():
-                    if n.lower().endswith("pack_icon.png"):
+                    if n.lower().endswith("pack_icon.png") and z.getinfo(n).file_size <= 4_000_000:
                         return z.read(n)
         except Exception:
             pass
@@ -357,12 +425,14 @@ def normalize(path, fname):
         return path, fname
     try:
         with zipfile.ZipFile(path) as z:
+            if not zip_is_safe(z):
+                raise ValueError("zip sospechoso")
             names = [n for n in z.namelist() if not n.endswith("/")]
             inner = [n for n in names if n.lower().endswith(PACK_EXTS)]
             if len(inner) == 1:  # un pack dentro del zip: se saca tal cual
                 out = path + ".inner"
                 with z.open(inner[0]) as src, open(out, "wb") as dst:
-                    shutil.copyfileobj(src, dst)
+                    copy_limited(src, dst, MAX_UNZIP)
                 return out, os.path.basename(inner[0])
             mans = [n for n in names if n.lower().endswith("manifest.json")]
             if len(mans) >= 2:
@@ -372,8 +442,9 @@ def normalize(path, fname):
                 out = path + ".repack"
                 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as zo:
                     for n in names:
-                        if n.startswith(pre):
-                            zo.writestr(n[len(pre):], z.read(n))
+                        rel = n[len(pre):]
+                        if n.startswith(pre) and rel and not rel.startswith("/") and ".." not in rel.split("/"):
+                            zo.writestr(rel, z.read(n))
                 return out, stem + ".mcpack"
     except zipfile.BadZipFile:
         pass
@@ -412,7 +483,7 @@ def prepare_download(mid):
             os.makedirs(os.path.dirname(raw), exist_ok=True)
             tmp = raw + ".tmp"
             with urllib.request.urlopen(urllib.request.Request(src, headers=UA), timeout=30) as r, open(tmp, "wb") as o:
-                shutil.copyfileobj(r, o, 262144)
+                copy_limited(r, o, MAX_DOWNLOAD)
             path, name = normalize(tmp, fname)
             os.replace(path, raw)
             if path != tmp and os.path.exists(tmp):
@@ -441,8 +512,20 @@ def gh_token():
     """Token de GitHub del dueno (variable GITHUB_TOKEN o archivo github_token.txt junto a server.py)."""
     t = os.environ.get("GITHUB_TOKEN", "").strip()
     if not t and os.path.exists(TOKEN_FILE):
-        t = open(TOKEN_FILE).read().strip()
+        with open(TOKEN_FILE) as f:
+            t = f.read().strip()
     return t
+
+
+def save_token(tk):
+    """Guarda el token solo legible por el dueno (permisos 600)."""
+    fd = os.open(TOKEN_FILE, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w") as f:
+        f.write(tk + "\n")
+    try:
+        os.chmod(TOKEN_FILE, 0o600)
+    except OSError:
+        pass
 
 
 def gh_publish(path, name):
@@ -477,18 +560,56 @@ def gh_publish(path, name):
         return False, "sin conexion con GitHub: %s" % e
 
 
-UPLOAD_PAGE = "<!doctype html><html><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>McStore</title><style>\nbody{font-family:-apple-system,Helvetica,Arial,sans-serif;background:#16181d;color:#eee;margin:0;padding:22px;max-width:640px;margin:auto}\nh1{color:#6fd45a;margin:.2em 0}p{color:#aab}\nlabel.b,button{display:block;width:100%;box-sizing:border-box;padding:16px;margin:12px 0;border:0;border-radius:12px;font-size:18px;text-align:center;background:#6fd45a;color:#10200a;font-weight:700}\nbutton[disabled]{opacity:.4}input[type=file]{display:none}\ninput[type=password]{width:100%;box-sizing:border-box;padding:14px;margin:6px 0;border-radius:10px;border:1px solid #3a3f4b;background:#20232b;color:#eee;font-size:16px}\n.f{background:#262a33;border-radius:10px;padding:10px 12px;margin:8px 0;word-break:break-all}\n.bar{height:8px;background:#3a3f4b;border-radius:4px;margin-top:6px}.bar i{display:block;height:8px;background:#6fd45a;border-radius:4px;width:0}\n.ok{color:#6fd45a}.er{color:#ff7a6b}.pub{background:#262a33;border-radius:10px;padding:12px;margin:10px 0}summary{color:#6fd45a;font-weight:700;margin:14px 0}\n</style></head><body>\n<h1>McStore</h1><p>Sube archivos a la PS4 (.mcpack, .mcaddon, .elf, .pkg, etc). / Upload files to the PS4.</p>\n<label class=b for=f>1. Elegir archivos / Choose files</label><input id=f type=file multiple>\n<input id=key type=password placeholder='Clave de acceso (si el servidor la exige) / Access key' autocapitalize=off autocorrect=off style='margin:4px 0'>\n<div id=l></div>\n<div class=pub id=own style='display:none'><label><input type=checkbox id=pub checked style='display:inline;width:auto'> Publicar tambien para TODOS (catalogo de McStore)</label></div>\n<button id=go disabled>2. Subir / Upload</button><p id=t></p>\n<details id=cr><summary>Modo creador (solo para el dueno)</summary>\n<p>Pega tu token de GitHub (Contents: Read and write) para poder publicar para todos. Se guarda solo en la PS4.</p>\n<input id=tk type=password placeholder='github_pat_...' autocapitalize=off autocorrect=off><button id=stk type=button>Guardar token</button></details>\n<script>\nvar f=document.getElementById('f'),l=document.getElementById('l'),go=document.getElementById('go'),t=document.getElementById('t'),own=document.getElementById('own'),pub=document.getElementById('pub');\nfetch('/info').then(function(r){return r.text()}).then(function(x){if(x=='1')own.style.display='block'}).catch(function(){});\ndocument.getElementById('stk').onclick=function(){var v=document.getElementById('tk').value.trim();var x=new XMLHttpRequest();x.open('PUT','/token');\nx.onload=function(){if(x.status==200){own.style.display='block';t.innerHTML='<b class=ok>Token guardado.</b>';document.getElementById('tk').value=''}else t.innerHTML='<span class=er>Token no valido</span>'};x.send(v)};\nf.onchange=function(){l.innerHTML='';for(var i=0;i<f.files.length;i++){var d=document.createElement('div');d.className='f';\nd.innerHTML=f.files[i].name+' ('+Math.round(f.files[i].size/1024)+' KB)<div class=bar><i></i></div>';l.appendChild(d)}go.disabled=!f.files.length};\nfunction up(i){if(i>=f.files.length){t.innerHTML='<b class=ok>Listo. En la PS4 pulsa R2 para instalar. / Done: press R2 on the PS4.</b>';go.disabled=false;return}\nvar d=l.children[i],bar=d.querySelector('i'),x=new XMLHttpRequest();\nx.open('PUT','/up?name='+encodeURIComponent(f.files[i].name)+(own.style.display=='block'&&pub.checked?'&pub=1':''));\nvar key=document.getElementById('key').value;if(key)x.setRequestHeader('X-McStore-Key',key);\nx.upload.onprogress=function(e){if(e.lengthComputable)bar.style.width=(100*e.loaded/e.total)+'%'};\nx.onload=function(){if(x.status==200){bar.style.width='100%';d.className='f ok';if(x.responseText.indexOf('publicado')>0)d.innerHTML+='<br>Publicado para todos'}else{d.className='f er';d.innerHTML+='<br>'+x.responseText}up(i+1)};\nx.onerror=function(){d.className='f er';d.innerHTML+='<br>Error de red / network error';up(i+1)};x.send(f.files[i])}\ngo.onclick=function(){go.disabled=true;t.textContent='';up(0)};\n</script></body></html>\n"
+UPLOAD_PAGE = "<!doctype html><html><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>McStore</title><style>\nbody{font-family:-apple-system,Helvetica,Arial,sans-serif;background:#16181d;color:#eee;margin:0;padding:22px;max-width:640px;margin:auto}\nh1{color:#6fd45a;margin:.2em 0}p{color:#aab}\nlabel.b,button{display:block;width:100%;box-sizing:border-box;padding:16px;margin:12px 0;border:0;border-radius:12px;font-size:18px;text-align:center;background:#6fd45a;color:#10200a;font-weight:700}\nbutton[disabled]{opacity:.4}input[type=file]{display:none}\ninput[type=password]{width:100%;box-sizing:border-box;padding:14px;margin:6px 0;border-radius:10px;border:1px solid #3a3f4b;background:#20232b;color:#eee;font-size:16px}\n.f{background:#262a33;border-radius:10px;padding:10px 12px;margin:8px 0;word-break:break-all}\n.bar{height:8px;background:#3a3f4b;border-radius:4px;margin-top:6px}.bar i{display:block;height:8px;background:#6fd45a;border-radius:4px;width:0}\n.ok{color:#6fd45a}.er{color:#ff7a6b}.pub{background:#262a33;border-radius:10px;padding:12px;margin:10px 0}summary{color:#6fd45a;font-weight:700;margin:14px 0}\n</style></head><body>\n<h1>McStore</h1><p>Sube archivos a la PS4 (.mcpack, .mcaddon, .elf, .pkg, etc). / Upload files to the PS4.</p>\n<label class=b for=f>1. Elegir archivos / Choose files</label><input id=f type=file multiple>\n<input id=key type=password placeholder='Clave de acceso (si el servidor la exige) / Access key' autocapitalize=off autocorrect=off style='margin:4px 0'>\n<div id=l></div>\n<div class=pub id=own style='display:none'><label><input type=checkbox id=pub checked style='display:inline;width:auto'> Publicar tambien para TODOS (catalogo de McStore)</label></div>\n<button id=go disabled>2. Subir / Upload</button><p id=t></p>\n<details id=cr><summary>Modo creador (solo para el dueno)</summary>\n<p>Pega tu token de GitHub (Contents: Read and write) para poder publicar para todos. Se guarda solo en la PS4.</p>\n<input id=tk type=password placeholder='github_pat_...' autocapitalize=off autocorrect=off><button id=stk type=button>Guardar token</button></details>\n<p style='font-size:13px;margin-top:26px'>McStore por <a href='https://github.com/Y4ll/Store-Mods-Ps4' rel=noopener style='color:#6fd45a'>Y4ll</a> - MIT / CC BY 4.0</p>\n<script>\nvar f=document.getElementById('f'),l=document.getElementById('l'),go=document.getElementById('go'),t=document.getElementById('t'),own=document.getElementById('own'),pub=document.getElementById('pub');\nfetch('/info').then(function(r){return r.text()}).then(function(x){if(x=='1')own.style.display='block'}).catch(function(){});\ndocument.getElementById('stk').onclick=function(){var v=document.getElementById('tk').value.trim();var x=new XMLHttpRequest();x.open('PUT','/token');\nx.onload=function(){if(x.status==200){own.style.display='block';t.innerHTML='<b class=ok>Token guardado.</b>';document.getElementById('tk').value=''}else t.innerHTML='<span class=er>Token no valido</span>'};x.send(v)};\nf.onchange=function(){l.innerHTML='';for(var i=0;i<f.files.length;i++){var d=document.createElement('div');d.className='f';\nvar n=document.createElement('span');n.textContent=f.files[i].name+' ('+Math.round(f.files[i].size/1024)+' KB)';d.appendChild(n);d.insertAdjacentHTML('beforeend','<div class=bar><i></i></div>');l.appendChild(d)}go.disabled=!f.files.length};\nfunction up(i){if(i>=f.files.length){t.innerHTML='<b class=ok>Listo. En la PS4 pulsa R2 para instalar. / Done: press R2 on the PS4.</b>';go.disabled=false;return}\nvar d=l.children[i],bar=d.querySelector('i'),x=new XMLHttpRequest();\nx.open('PUT','/up?name='+encodeURIComponent(f.files[i].name)+(own.style.display=='block'&&pub.checked?'&pub=1':''));\nvar key=document.getElementById('key').value;if(key)x.setRequestHeader('X-McStore-Key',key);\nx.upload.onprogress=function(e){if(e.lengthComputable)bar.style.width=(100*e.loaded/e.total)+'%'};\nx.onload=function(){if(x.status==200){bar.style.width='100%';d.className='f ok';if(x.responseText.indexOf('publicado')>0)d.innerHTML+='<br>Publicado para todos'}else{d.className='f er';d.appendChild(document.createElement('br'));d.appendChild(document.createTextNode(x.responseText))}up(i+1)};\nx.onerror=function(){d.className='f er';d.innerHTML+='<br>Error de red / network error';up(i+1)};x.send(f.files[i])}\ngo.onclick=function(){go.disabled=true;t.textContent='';up(0)};\n</script></body></html>\n"
 
 
 class Handler(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.0"  # sin chunked: mas facil para la PS4
+    timeout = 60  # corta conexiones que se quedan colgadas (slowloris)
 
-    def _send(self, body, ctype, code=200):
+    def _sec(self):
+        """Cabeceras de seguridad en todas las respuestas."""
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("X-Frame-Options", "DENY")
+        self.send_header("Referrer-Policy", "no-referrer")
+
+    def _send(self, body, ctype, code=200, extra=None):
         self.send_response(code)
         self.send_header("Content-Type", ctype)
         self.send_header("Content-Length", str(len(body)))
+        self._sec()
+        for k, v in (extra or {}).items():
+            self.send_header(k, v)
         self.end_headers()
         self.wfile.write(body)
+
+    def _clen(self):
+        """Content-Length como entero; -1 si viene mal."""
+        try:
+            n = int(self.headers.get("Content-Length") or 0)
+            return n if n >= 0 else -1
+        except ValueError:
+            return -1
+
+    def _authed(self):
+        """Clave de admin (si MCSTORE_ADMIN_KEY existe). Comparacion en tiempo constante y limite de fallos."""
+        admin = os.environ.get("MCSTORE_ADMIN_KEY", "").strip()
+        if not admin:
+            return True
+        ip = self.client_address[0]
+        with _lock:
+            now = time.time()
+            fails = [t for t in _bad_auth.get(ip, []) if now - t < 600]
+            _bad_auth[ip] = fails
+            blocked = len(fails) >= _AUTH_MAX
+        if blocked:
+            return False
+        got = self.headers.get("X-McStore-Key", "")
+        if hmac.compare_digest(got.encode("utf-8", "replace"), admin.encode("utf-8", "replace")):
+            return True
+        with _lock:
+            _bad_auth.setdefault(ip, []).append(time.time())
+        return False
 
     def _json(self, obj):
         self._send(json.dumps(obj, ensure_ascii=True, separators=(",", ":")).encode(), "application/json")
@@ -498,40 +619,34 @@ class Handler(BaseHTTPRequestHandler):
         u = urllib.parse.urlparse(self.path)
         if u.path == "/token":
             # Si existe MCSTORE_ADMIN_KEY, exige header X-McStore-Key para cambiar el token
-            admin = os.environ.get("MCSTORE_ADMIN_KEY", "").strip()
-            if admin and self.headers.get("X-McStore-Key", "") != admin:
+            if not self._authed():
                 return self._send(b"forbidden", "text/plain", 403)
-            tk = re.sub(r"[^A-Za-z0-9_-]", "", self.rfile.read(min(int(self.headers.get("Content-Length") or 0), 300)).decode("latin1"))
-            ok = len(tk) >= 20
+            n = self._clen()
+            if n < 0:
+                return self._send(b"bad request", "text/plain", 400)
+            tk = re.sub(r"[^A-Za-z0-9_-]", "", self.rfile.read(min(n, 300)).decode("latin1"))
+            ok = 20 <= len(tk) <= 255
             if ok:
-                with open(TOKEN_FILE, "w") as f:
-                    f.write(tk + "\n")
+                save_token(tk)
             return self._send(b"ok" if ok else b"token no valido", "text/plain", 200 if ok else 400)
         qs0 = urllib.parse.parse_qs(u.query)
         name = os.path.basename(qs0.get("name", [""])[0])
         name = re.sub(r"[^A-Za-z0-9._ -]", "_", name)
-        size = int(self.headers.get("Content-Length") or 0)
-        # Extensiones permitidas (Minecraft + homebrew PS4) + tope de tamaño
-        ALLOWED_UP = (".mcpack", ".mcaddon", ".mcworld", ".mctemplate", ".zip", ".elf", ".pkg", ".bin")
-        MAX_UPLOAD = 80 * 1024 * 1024  # 80 MB
+        size = self._clen()
+        # Extensiones permitidas (Minecraft + homebrew PS4) + tope de tamano (ver ALLOWED_UP / MAX_UPLOAD)
         if u.path != "/up" or not name or size <= 0 or size > MAX_UPLOAD or not name.lower().endswith(ALLOWED_UP):
             self.send_response(400)
             self.send_header("Content-Length", "0")
             self.end_headers()
             return
-        # Auth opcional: si MCSTORE_ADMIN_KEY está definida, exige X-McStore-Key
-        admin = os.environ.get("MCSTORE_ADMIN_KEY", "").strip()
-        if admin and self.headers.get("X-McStore-Key", "") != admin:
+        # Auth opcional: si MCSTORE_ADMIN_KEY esta definida, exige X-McStore-Key (tambien para pub=1)
+        if not self._authed():
             return self._send(b"forbidden", "text/plain", 403)
         # Rate limit por IP: max _UP_MAX subidas en _UP_WIN segundos
-        now_ts = time.time()
-        ip = self.client_address[0]
-        with _lock:
-            times = [t for t in _up_rate.get(ip, []) if now_ts - t < _UP_WIN]
-            if len(times) >= _UP_MAX:
-                return self._send(b"demasiadas subidas, espera un momento", "text/plain", 429)
-            times.append(now_ts)
-            _up_rate[ip] = times
+        if not rate_ok(_up_rate, self.client_address[0], _UP_MAX, _UP_WIN):
+            return self._send(b"demasiadas subidas, espera un momento", "text/plain", 429)
+        if files_dir_size() + size > MAX_TOTAL:
+            return self._send(b"disco lleno (limite de files/)", "text/plain", 507)
         os.makedirs(FILES_DIR, exist_ok=True)
         part = os.path.join(FILES_DIR, name + ".part")
         left = size
@@ -545,6 +660,21 @@ class Handler(BaseHTTPRequestHandler):
         if left:
             os.remove(part)
             return
+        # Revision de contenido: el archivo tiene que ser realmente de su tipo
+        ext = os.path.splitext(name)[1].lower()
+        ok_type = True
+        if ext in ZIP_EXTS:
+            try:
+                with zipfile.ZipFile(part) as z:
+                    ok_type = zip_is_safe(z)
+            except zipfile.BadZipFile:
+                ok_type = False
+        elif ext in MAGIC:
+            with open(part, "rb") as f:
+                ok_type = f.read(4) == MAGIC[ext]
+        if not ok_type:
+            os.remove(part)
+            return self._send(b"el contenido no coincide con la extension", "text/plain", 415)
         os.replace(part, os.path.join(FILES_DIR, name))
         print("Recibido:", name)
         if qs0.get("pub", [""])[0] == "1":
@@ -558,18 +688,29 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         u = urllib.parse.urlparse(self.path)
         qs = {k: v[0] for k, v in urllib.parse.parse_qs(u.query).items()}
+        if not rate_ok(_req_rate, self.client_address[0], _REQ_MAX, 60):
+            return self._send(b"demasiadas peticiones", "text/plain", 429)
         try:
             if u.path == "/version":
                 return self._json({"version": VERSION})
             if u.path == "/info":
                 return self._send(b"1" if gh_token() else b"0", "text/plain")
             if u.path in ("/", "/index.html"):
-                return self._send(UPLOAD_PAGE.encode(), "text/html; charset=utf-8")
+                nonce = secrets.token_urlsafe(16)
+                page = UPLOAD_PAGE.replace("<script>", "<script nonce=%s>" % nonce)
+                csp = ("default-src 'none'; script-src 'nonce-%s'; style-src 'unsafe-inline'; "
+                       "connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; "
+                       "frame-ancestors 'none'" % nonce)
+                return self._send(page.encode(), "text/html; charset=utf-8",
+                                  extra={"Content-Security-Policy": csp, "Cache-Control": "no-store"})
             if u.path == "/browse":
-                page = max(1, int(qs.get("page", "1") or 1))
-                return self._json(browse(qs.get("q", ""), page, qs.get("sort", "popular"), qs.get("cat", "")))
+                page = min(400, max(1, int(qs.get("page", "1") or 1)))
+                cat = qs.get("cat", "")
+                if cat and not cat.isdigit():
+                    return self.send_error(400, "cat invalida")
+                return self._json(browse(qs.get("q", "")[:100], page, qs.get("sort", "popular"), cat))
             if u.path == "/search":
-                return self._json(browse(qs.get("q", ""), 1, "popular", "")["items"])
+                return self._json(browse(qs.get("q", "")[:100], 1, "popular", "")["items"])
             if u.path == "/categories":
                 return self._json(cf_categories())
             if u.path.startswith("/detail/"):
@@ -587,13 +728,16 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_response(200)
                 self.send_header("Content-Type", "application/octet-stream")
                 self.send_header("Content-Length", str(size))
-                self.send_header("Content-Disposition", 'attachment; filename="%s"' % fold(name))
+                self.send_header("Content-Disposition", 'attachment; filename="%s"' % safe_name(name))
+                self._sec()
                 self.end_headers()
                 with open(path, "rb") as f:
                     shutil.copyfileobj(f, self.wfile, 262144)
                 return
         except (BrokenPipeError, ConnectionResetError):
             return
+        except ValueError:  # id, pagina o tamano mal formados
+            return self.send_error(400, "peticion invalida")
         except Exception as e:
             print("error en", self.path, ":", e)
             return self.send_error(500, "error interno")
@@ -609,4 +753,15 @@ if __name__ == "__main__":
     print("McStore server en el puerto %d | files/: %s | CurseForge: %s | miniaturas: %s"
           % (port, FILES_DIR, "ON" if CF_KEY else "OFF (falta CF_API_KEY)",
              "ON" if Image else "OFF (pip install pillow)"))
-    ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()
+    host = os.environ.get("MCSTORE_HOST", "0.0.0.0")  # 127.0.0.1 = solo esta maquina
+    srv = ThreadingHTTPServer((host, port), Handler)
+    cert, key = os.environ.get("MCSTORE_CERT"), os.environ.get("MCSTORE_CERT_KEY")
+    if cert and key:  # HTTPS opcional (la app de PS4 tiene que soportarlo)
+        ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+        ctx.minimum_version = ssl.TLSVersion.TLSv1_2
+        ctx.load_cert_chain(cert, key)
+        srv.socket = ctx.wrap_socket(srv.socket, server_side=True)
+        print("HTTPS: ON")
+    if not os.environ.get("MCSTORE_ADMIN_KEY", "").strip():
+        print("AVISO: sin MCSTORE_ADMIN_KEY cualquiera en tu red puede subir archivos y cambiar el token.")
+    srv.serve_forever()

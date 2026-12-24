@@ -100,4 +100,6 @@ jobs:
 
       - name: Publicar en Releases (solo con tag v*)
         if: startsWith(github.ref, 'refs/tags/v')
-        run: gh release create "${{ github.ref_name }}" "$APP_DIR"/*.pkg --title "McStore ${{ github.ref_name }}" --notes "PKG para PS4 (OpenOrbis)"
+        env:
+          REF_NAME: ${{ github.ref_name }}
+        run: gh release create "$REF_NAME" "$APP_DIR"/*.pkg --title "McStore $REF_NAME" --notes "PKG para PS4 (OpenOrbis)"
