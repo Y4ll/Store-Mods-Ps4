@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Servidor para McStore (app PS4). Biblioteca estandar de Python 3.8+ (Pillow es opcional: miniaturas).
+"""McStore por Y4ll - https://github.com/Y4ll/Store-Mods-Ps4 - Licencia MIT (ver LICENSE y NOTICE).
+Servidor para McStore (app PS4). Biblioteca estandar de Python 3.8+ (Pillow es opcional: miniaturas).
 
 Endpoints:
   GET /browse?q=&page=1&sort=popular&cat=ID  -> {"page","pages","total","items":[...]}  (24 por pagina)

@@ -1,0 +1,39 @@
+McStore (Store-Mods-Ps4)
+Creado por Y4ll - https://github.com/Y4ll/Store-Mods-Ps4
+
+ATRIBUCION / CREDIT
+Si copias, republicas, redistribuyes o modificas este proyecto (o partes de el),
+debes:
+  1. Conservar el archivo LICENSE y este aviso (NOTICE).
+  2. Dar credito visible al autor original: "McStore por Y4ll" con enlace a
+     https://github.com/Y4ll/Store-Mods-Ps4
+  3. Indicar que tu version es una modificacion, si lo es.
+
+If you copy, republish, redistribute or modify this project (or parts of it)
+you must keep the LICENSE and this NOTICE, and give visible credit to the
+original author ("McStore by Y4ll", linking to the repository above), and state
+if your version is modified.
+
+ALCANCE / SCOPE
+La licencia MIT de este repositorio cubre unicamente el codigo y los archivos
+creados por el autor (server.py, build_catalog.py, subir.html y similares).
+
+TERCEROS / THIRD PARTY
+Los mods, addons, mundos, texturas, musica, imagenes y demas contenido de
+terceros que aparezcan en el catalogo o en las carpetas del repositorio
+pertenecen a sus respectivos autores y se rigen por sus propias licencias. No
+son relicenciados por este proyecto. El contenido obtenido de CurseForge
+pertenece a sus autores y esta sujeto a los terminos de CurseForge.
+Minecraft es una marca de Mojang AB / Microsoft. PlayStation es marca de Sony
+Interactive Entertainment. Este proyecto no esta afiliado ni respaldado por
+ninguno de ellos.
+
+Third-party content (mods, addons, worlds, textures, music, images) belongs to
+its respective authors and remains under its own licenses. Minecraft is a
+trademark of Mojang AB / Microsoft; PlayStation is a trademark of Sony
+Interactive Entertainment. This project is not affiliated with or endorsed by
+them.
+
+Si eres autor de algun contenido y quieres que se retire, abre un issue en el
+repositorio. / If you are an author and want your content removed, open an
+issue in the repository.
