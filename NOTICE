@@ -15,8 +15,14 @@ original author ("McStore by Y4ll", linking to the repository above), and state
 if your version is modified.
 
 ALCANCE / SCOPE
-La licencia MIT de este repositorio cubre unicamente el codigo y los archivos
-creados por el autor (server.py, build_catalog.py, subir.html y similares).
+El CODIGO (server.py, build_catalog.py, subir.html y similares) esta bajo licencia
+MIT (ver LICENSE). El resto del contenido ORIGINAL del autor (capturas, imagenes,
+textos, diseno, etc.) esta bajo CC BY 4.0 (ver LICENSE-CONTENT.md). Ambas exigen
+dar credito al autor.
+
+The CODE is under the MIT license (see LICENSE). All other ORIGINAL content by the
+author (screenshots, images, texts, design, etc.) is under CC BY 4.0 (see
+LICENSE-CONTENT.md). Both require credit to the author.
 
 TERCEROS / THIRD PARTY
 Los mods, addons, mundos, texturas, musica, imagenes y demas contenido de

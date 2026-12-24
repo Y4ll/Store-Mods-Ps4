@@ -24,7 +24,8 @@ Minecraft (Bedrock) mod store and PS4 homebrew, with its own server and in-app u
 
 ## Licencia y credito / License and credit
 
-El codigo y los archivos creados por el autor estan bajo licencia **MIT** (ver [LICENSE](LICENSE)).
+- Codigo: licencia **MIT** (ver [LICENSE](LICENSE)).
+- Contenido original del autor (capturas, imagenes, textos, diseno): **CC BY 4.0** (ver [LICENSE-CONTENT.md](LICENSE-CONTENT.md)).
 
 **Si republicas, redistribuyes o modificas este proyecto, tienes que dar credito visible: "McStore por Y4ll" con enlace a este repositorio, y conservar [LICENSE](LICENSE) y [NOTICE](NOTICE).**
 
