@@ -38,6 +38,8 @@ Las subidas revisan que el contenido coincida con la extension (zip valido, cabe
 
 If you republish, redistribute or modify this project, you must give visible credit ("McStore by Y4ll", linking to this repository) and keep [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
+La app de PS4 muestra el aviso (c) 2026 Y4ll en la pantalla de inicio y en la ayuda, y cada archivo del codigo lleva el copyright en su encabezado.
+
 El contenido de terceros (mods, musica, imagenes, etc.) pertenece a sus autores y mantiene sus propias licencias. Ver [NOTICE](NOTICE).
 
 ## Aviso / Disclaimer
